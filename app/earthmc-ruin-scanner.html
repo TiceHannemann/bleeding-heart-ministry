@@ -5285,7 +5285,8 @@ async function renderEditions() {
   const list = [...days.values()].slice(0, 14);
   const m = srvState?.memory, peak = [...(srvState?.recent || [])].reverse().find(r => r.peakMB)?.peakMB;
   const health = [m && `The server is using ${m.usedMB.toLocaleString()} MB${m.limitMB ? ` of its ${m.limitMB.toLocaleString()} MB` : ""}${peak ? `; the last scan needed at most ${peak.toLocaleString()} MB` : ""}.${m.oomKills ? ` It has run out of memory ${m.oomKills === 1 ? "once" : m.oomKills.toLocaleString() + " times"} since it started.` : ""}`,
-    srvState?.lastError && `Last scan failed: ${srvState.lastError}`].filter(Boolean).map(t => `<p style="margin:10px 0 0;color:var(--dim)">${esc(t)}</p>`).join("");
+    srvState?.lastError && `Last scan failed: ${srvState.lastError}`].filter(Boolean).map(t => `<p style="margin:10px 0 0;color:var(--dim)">${esc(t)}</p>`).join("")
+    + `<p style="margin:10px 0 0"><a href="/scans" style="color:var(--mut)">Every scan the server has run</a></p>`;
   el.hidden = !list.length && !health; if (el.hidden) return;
   const cls = d => /KINGDOM EYES/.test(d.classification) ? `<em style="color:var(--hq)">eyes only</em>` : `<em style="color:#5b9be0">releasable</em>`;
   el.innerHTML = `<b>Earlier editions</b>` + list.map(r => `<details><summary>${new Date(r.at).toLocaleDateString(undefined, { weekday:"short", day:"numeric", month:"short" })}<i>${new Date(r.at).toISOString().slice(11, 16)} UTC</i></summary>

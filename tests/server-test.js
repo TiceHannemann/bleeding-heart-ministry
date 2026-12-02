@@ -130,7 +130,7 @@ global.__collectorRoutes = async ctx => {
   const kpost = (body, token) => fetch('http://127.0.0.1:8799/api/kills-import', { method:'POST', headers:{ 'Content-Type':'application/json', ...(token ? { 'x-chat-token':token } : {}) }, body:JSON.stringify(body) });
   console.log('kills upload without token:', (await kpost({ kind:'kills', kills })).status, '| not kills:', (await kpost({ kind:'x' }, 'chat-token')).status, '| with token:', (await (await kpost({ kind:'kills', kills }, 'chat-token')).json()).message);
   // a bridge export uploaded for the briefings also gives up its kills
-  const bridge = { guild:{ name:'EarthMC' }, channel:{ name:'terra-nostra' }, messages:[{ id:'k1', type:'Default', timestamp:new Date(now - 6e4).toISOString(), content:'', author:{ name:'Bridge', isBot:true }, embeds:[{ author:{ name:'☠ R3\\_1 was killed by R4\\_1' } }] }] };
+  const bridge = { guild:{ name:'EarthMC' }, channel:{ name:'terra-nostra' }, messages:[{ id:'k1', type:'Default', timestamp:new Date(now - 6e4).toISOString(), content:'', author:{ name:'Bridge', isBot:true }, embeds:[{ author:{ name:'â˜  R3\\_1 was killed by R4\\_1' } }] }] };
   console.log('kills from a chat upload:', (await (await fetch('http://127.0.0.1:8799/api/chat-import', { method:'POST', headers:{ 'Content-Type':'application/json', 'x-chat-token':'chat-token' }, body:JSON.stringify(bridge) })).json()).kills);
   const v1 = collector.status().archiveVersion; await collector.refresh();
   for (let i = 0; i < 60 && collector.status().archiveVersion === v1; i++) await new Promise(r => setTimeout(r, 1000));
@@ -195,7 +195,7 @@ global.__collectorRoutes = async ctx => {
   await p.click('#brHistBtn'); await p.waitForTimeout(800);
   const ht = await p.evaluate(() => docText(brDoc));
   console.log('history doc:', await p.evaluate(() => brDoc.docTitle), '| chapters in:', /THE OPENING/i.test(ht), '| coverage line:', (ht.match(/Against the latest scan[^.]*\./) || ['none'])[0].slice(0, 160));
-  console.log('history annexes:', (ht.match(/Annex [A-C] — [^\n]*/g) || []).join(' | '), '| releasable drops sources:', await p.evaluate(() => !/Annex B/.test(docText(historyDoc(true)))));
+  console.log('history annexes:', (ht.match(/Annex [A-C] â€” [^\n]*/g) || []).join(' | '), '| releasable drops sources:', await p.evaluate(() => !/Annex B/.test(docText(historyDoc(true)))));
   console.log('assessment coverage line:', await p.evaluate(() => (docText(nationAssessment(findNation('Carthage'), null, false)).match(/The Ministry (does not read|reads) [^.]*\./) || ['none'])[0]));
   await shot('history');
   await p.evaluate(() => { location.hash = '#rankings'; }); await p.waitForTimeout(800);
@@ -257,9 +257,17 @@ global.__collectorRoutes = async ctx => {
   console.log("today's briefing:", (await p.locator('#brToday button').allInnerTexts()).map(t => t.replace(/\s+/g, ' ')).join(' | '));
   console.log('earlier editions:', (await p.locator('#brEditions a').allTextContents()).map(t => t.replace(/\s+/g, ' ')).join(' | '));
   await p.locator('#brToday [data-today="nation"]').first().click(); await p.waitForTimeout(400);
-  console.log('threat brief opens:', await p.evaluate(() => `${BR.kind} · ${BR.nation} · ${brDoc?.docTitle}`));
+  console.log('threat brief opens:', await p.evaluate(() => `${BR.kind} Â· ${BR.nation} Â· ${brDoc?.docTitle}`));
   await p.goto(base + '/gov/reports'); await p.waitForTimeout(500);
   console.log('old reports address goes to:', p.url());
+  // the Scans page: every scan, with its API requests and whether EarthMC refused any
+  const sj = await (await p.request.get(base + '/api/scans')).json();
+  console.log('scan log:', sj.length, 'scans |', sj.filter(s => s.ok).length, 'ok | newest:', JSON.stringify({ ok:sj[0].ok, towns:sj[0].towns, api:sj[0].api, key:sj[0].key, run:!!sj[0].run, reports:sj[0].reports }));
+  await p.goto(base + '/scans'); await p.waitForTimeout(300);
+  console.log('scans page:', await p.locator('.tile').allInnerTexts().then(t => t.map(x => x.replace(/\s+/g, ' ')).join(' | ')),
+    '| rows', await p.locator('tbody tr:not(.day):not(.why)').count(), '| summary link', await p.locator('tbody a[href$="intsum.pdf"]').count(),
+    '| failed tab', await (await p.request.get(base + '/scans?show=failed')).text().then(t => /No scan has failed/.test(t)));
+  await p.screenshot({ path:path.join(process.env.DATA_DIR, 'scans.png'), fullPage:true });
   const pdf = await p.request.get(base + '/reports/latest/intsum.pdf');
   console.log('intsum pdf:', pdf.status(), (await pdf.body()).slice(0, 8).toString());
   console.log('home page is the ministries:', await (await p.request.get(base + '/')).text().then(t => t.includes('MINISTRY_HOME') || /\/login/.test(t)));

@@ -8,6 +8,7 @@ const path = require("path");
 const zlib = require("zlib");
 const { DATA, APP, ASSETS, readJSON, writeJSON } = require("./paths");
 const collector = require("./collector");
+const { scansPage } = require("./scans-page");
 
 const PORT = +process.env.PORT || 8080;
 const EVERY_MIN = Math.max(15, +process.env.SCAN_EVERY_MINUTES || 60);
@@ -220,6 +221,13 @@ app.get("/reports/:run/:file", needLogin, (req, res) => {
 });
 // the hourly reports live in the Briefing Room now ("Today's briefing" and "Earlier editions")
 app.get("/gov/reports", needLogin, (req, res) => res.redirect("/gov#briefings"));
+// the Scans page: every scan the server has run, to check its work (and that EarthMC accepts its key)
+app.get("/scans", needLogin, (req, res) => {
+  const show = ["ok", "failed", "all"].includes(req.query.show) ? req.query.show : "ok";
+  res.setHeader("Cache-Control", "no-store");
+  res.type("html").send(scansPage({ scans:collector.scans(), status:collector.status(), runsDir:RUNS, show }));
+});
+app.get("/api/scans", needLogin, (req, res) => res.json(collector.scans().slice(0, Math.max(1, +req.query.limit || 500))));
 
 app.use((req, res) => res.status(404).type("text").send("Not found."));
 

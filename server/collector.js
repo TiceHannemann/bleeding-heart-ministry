@@ -20,6 +20,7 @@ const combat = require("./combat");
 const RUNS = path.join(DATA, "runs"), IMPORTS = path.join(DATA, "imports"), PROFILE = path.join(DATA, "profile");
 const STATUS_FILE = path.join(DATA, "status.json");
 const SCAN_TIMEOUT = 25 * 6e4;
+const KEEP_SCANS = 2400; // the scan log: about a hundred days of hourly scans, a few hundred bytes each
 
 const S = Object.assign({ running:false, lastRun:null, lastOk:null, lastError:null, nextRun:null, archiveVersion:null, scans:0, history:[] }, readJSON(STATUS_FILE) || {}, { running:false, fails:0 });
 const save = () => { try { writeJSON(STATUS_FILE, S); } catch (e) { console.warn("status not saved:", e.message); } };
@@ -69,7 +70,7 @@ function start(o) {
   keyed.start({ busy:() => S.running || finance.status().running, onNewDay:() => {
     const t0 = Date.now(), DELAY = (+process.env.NEWDAY_DELAY_S || 180) * 1000;
     const go = () => { if (S.running || finance.status().running) { if (Date.now() - t0 < 30 * 6e4) setTimeout(go, 3e4); return; }
-      console.log("collector: new day; scanning for fresh ruins"); S.newDayScan = Date.now(); runSoon(); };
+      console.log("collector: new day; scanning for fresh ruins"); S.newDayScan = Date.now(); S.nextIsNewDay = true; runSoon(); };
     setTimeout(go, DELAY);
   } });
   // open the browser straight away so live positions are recorded from the start, not only after the first scan
@@ -94,7 +95,9 @@ const slug = s => String(s).replace(/[^\w-]+/g, "_").slice(0, 60);
 
 // The collector's browser stays open all the time: between scans its page records live positions
 // (Movement Watch, through the server's /api/players relay). It is restarted once a day, and after a crash.
-const B = { ctx:null, page:null, started:0, opening:null, logs:[] };
+const B = { ctx:null, page:null, started:0, opening:null, logs:[], api:null };
+// what the page asked of the EarthMC API during the scan under way: requests, and the ones refused (by status code)
+const apiCount = () => ({ n:0, bad:0, codes:{} });
 const RESTART_MS = 24 * 36e5;
 async function closeBrowser() { const c = B.ctx; Object.assign(B, { ctx:null, page:null }); try { await c?.close(); } catch {} }
 function browser() {
@@ -111,6 +114,10 @@ function browser() {
     await emc.keyPage(ctx); // the page's API requests get the key on their way out (after the routes above, so it runs first)
     const page = ctx.pages()[0] || await ctx.newPage();
     page.on("pageerror", e => { B.logs.push("page error: " + e.message); B.logs = B.logs.slice(-20); });
+    // count the scan's API requests and how each was answered, for the Scans page
+    const isApi = q => /^https:\/\/api\.earthmc\.net\//.test(q.url()) && q.method() !== "OPTIONS";
+    page.on("response", r => { const a = B.api; if (!a || !isApi(r.request())) return; a.n++; if (r.status() >= 400) { a.bad++; a.codes[r.status()] = (a.codes[r.status()] || 0) + 1; } });
+    page.on("requestfailed", q => { const a = B.api; if (!a || !isApi(q)) return; a.n++; a.bad++; a.codes.failed = (a.codes.failed || 0) + 1; });
     // a crashed or closed browser is shut down and reopened in half a minute, so position tracking resumes by itself.
     // Shutting it down matters: a crashed page leaves Chromium running, holding memory and the profile's lock
     const lost = why => () => { if (B.page !== page) return; console.warn(`collector: browser ${why}; reopening`);
@@ -234,6 +241,7 @@ async function runOnce() {
   const t0 = Date.now(), oom0 = memory()?.oomKills || 0;
   // the most memory the scan needed, sampled every few seconds, so the limit can be set from experience
   let peak = 0; const sample = setInterval(() => { peak = Math.max(peak, memory()?.usedMB || 0); }, 5e3);
+  const api = B.api = apiCount(), key = !!emc.KEY, newDay = !!S.nextIsNewDay; S.nextIsNewDay = false;
   try {
     const page = await browser();
     const logs = B.logs.splice(0);
@@ -315,7 +323,8 @@ async function runOnce() {
     prune();
 
     Object.assign(S, { lastOk:Date.now(), lastError:null, fails:0, archiveVersion:String(Date.now()), scans:docs.scans });
-    S.history.push({ at:t0, ok:true, seconds:manifest.seconds, towns:docs.towns, ...(peak ? { peakMB:peak } : {}) }); S.history = S.history.slice(-200);
+    S.history.push({ at:t0, ok:true, seconds:manifest.seconds, towns:docs.towns, nations:docs.nations, run, reports:reports.length, api, key, ...(newDay ? { newDay } : {}), ...(peak ? { peakMB:peak } : {}) });
+    S.history = S.history.slice(-KEEP_SCANS);
     console.log(`collector: scan ${run} done in ${manifest.seconds}s · ${docs.towns} towns · ${reports.length} reports${peak ? ` · ${peak} MB at most` : ""}${logs.length ? " · " + logs.join("; ") : ""}`);
   } catch (e) {
     // say why, when it is known: Playwright only reports that the page went away
@@ -324,12 +333,13 @@ async function runOnce() {
     if (m && m.oomKills > oom0) why.push(`the server ran out of memory${m.limitMB ? ` (it is allowed ${m.limitMB} MB)` : ""} and the browser was stopped`);
     S.lastError = (String(e?.message || e).slice(0, 400) + (why.length ? ". Cause: " + why.join("; ") : "")).slice(0, 500);
     S.fails = (S.fails || 0) + 1;
-    S.history.push({ at:t0, ok:false, error:S.lastError, ...(peak ? { peakMB:peak } : {}) }); S.history = S.history.slice(-200);
+    S.history.push({ at:t0, ok:false, seconds:Math.round((Date.now() - t0) / 1000), error:S.lastError, api, key, ...(newDay ? { newDay } : {}), ...(peak ? { peakMB:peak } : {}) });
+    S.history = S.history.slice(-KEEP_SCANS);
     console.error("collector: run failed:", e, why.length ? "· " + why.join("; ") : "");
     // start the next attempt from a fresh browser, and have one tracking positions again meanwhile
     await closeBrowser(); setTimeout(() => browser().catch(() => {}), 30e3);
   } finally {
-    clearInterval(sample); S.running = false; save();
+    clearInterval(sample); if (B.api === api) B.api = null; S.running = false; save();
   }
 }
 
@@ -345,7 +355,10 @@ function prune() {
   }
 }
 
-module.exports = { start, status, tokenOk, runSoon, runOnce, refresh, closeBrowser, stop:keyed.stop };
+// the scan log, newest first, for the Scans page
+const scans = () => S.history.slice().reverse();
+
+module.exports = { start, status, scans, tokenOk, runSoon, runOnce, refresh, closeBrowser, stop:keyed.stop };
 
 // `node collector.js` runs one scan against a server already listening on PORT
 if (require.main === module) { opts.port = +process.env.PORT || 8080; runOnce().then(async () => { await closeBrowser(); process.exit(S.lastError ? 1 : 0); }); }
