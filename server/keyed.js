@@ -42,7 +42,7 @@ const save = () => {
 };
 
 /* ---------- requests ---------- */
-// The key travels in the request body (or the event stream's header) and is never put in an error message.
+// The key travels in the Authorization header (server/emc.js) and is never put in an error message.
 async function call(p, body) {
   const r = await emcFetch(p, body);
   const t = await r.text();
@@ -77,7 +77,7 @@ async function nameIds(kind, ids) {
 /* ---------- leaderboards ---------- */
 async function pollBoard() {
   const skill = BOARDS[state.next % BOARDS.length];
-  const j = asList(await call("/mcmmo-top", { query:skill, key:KEY }))[0] || {};
+  const j = asList(await call("/mcmmo-top", { query:skill }))[0] || {};
   const top = Object.keys(j).filter(k => /^\d+$/.test(k)).sort((a, b) => a - b).map(k => [j[k]?.player, +j[k]?.level || 0]).filter(r => r[0]);
   const old = state.boards[skill], upd = ms(j.lastUpdated) || Date.now();
   // ranks from the previous leaderboard, so climbers and newcomers can be marked
@@ -88,7 +88,7 @@ async function pollBoard() {
 }
 async function pollPursuits() {
   let j;
-  try { j = asList(await call("/pursuits", { query:"ALL", key:KEY }))[0] || {}; }
+  try { j = asList(await call("/pursuits", { query:"ALL" }))[0] || {}; }
   catch (e) { if (e.status === 404) { state.pursuits = { at:Date.now(), none:true }; return; } throw e; }
   const out = { at:Date.now() };
   for (const [K, kind, field] of [["PLAYER", "players", "player"], ["TOWN", "towns", "town"], ["NATION", "nations", "nation"]]) {
@@ -114,23 +114,23 @@ function ledger(raw) {
 }
 async function pollMe() {
   state.meAt = Date.now();
-  const p = asList(await call("/players", { query:[ME], key:KEY }))[0];
+  const p = asList(await call("/players", { query:[ME] }))[0];
   if (!p?.uuid) throw new Error(`${ME} was not found on the server`);
   const me = state.me = { ...(state.me || {}), name:p.name, uuid:p.uuid, town:p.town?.name || null, nation:p.nation?.name || null, at:Date.now() };
   const errs = [];
   // the API allows one shop request an hour, and one mcMMO request an hour
   if (!state.shops || Date.now() - state.shops.at > 65 * 6e4) {
-    try { state.shops = { at:Date.now(), list:asList(await call("/shop", { query:[p.uuid], key:KEY })).flatMap(o => Object.values(o || {})).filter(s => s && typeof s === "object").map(shopRow) }; }
+    try { state.shops = { at:Date.now(), list:asList(await call("/shop", { query:[p.uuid] })).flatMap(o => Object.values(o || {})).filter(s => s && typeof s === "object").map(shopRow) }; }
     catch (e) { if (!e.wait) errs.push(msg(e)); }
   }
   if (!me.skillsAt || Date.now() - me.skillsAt > 6 * 36e5) {
-    try { const s = asList(await call("/mcmmo", { query:p.uuid, key:KEY }))[0]; if (s) me.skills = Object.fromEntries(Object.entries(s).filter(([k, v]) => k !== "name" && typeof v === "number")); me.skillsAt = Date.now(); }
+    try { const s = asList(await call("/mcmmo", { query:p.uuid }))[0]; if (s) me.skills = Object.fromEntries(Object.entries(s).filter(([k, v]) => k !== "name" && typeof v === "number")); me.skillsAt = Date.now(); }
     catch (e) { if (!e.wait) { errs.push(msg(e)); me.skillsAt = Date.now(); } }
   }
   // bank history is filled only for a town or nation the key owner leads or keeps the books of
   const bank = { at:Date.now() };
   for (const [k, kind, name] of [["town", "towns", me.town], ["nation", "nations", me.nation]]) if (name) {
-    try { const x = asList(await call("/" + kind, { query:[name], key:KEY }))[0]; bank[k] = { name, bal:x?.stats?.balance ?? null, entries:ledger(x?.bankhistory) }; }
+    try { const x = asList(await call("/" + kind, { query:[name] }))[0]; bank[k] = { name, bal:x?.stats?.balance ?? null, entries:ledger(x?.bankhistory) }; }
     catch (e) { errs.push(msg(e)); }
   }
   state.bank = bank;

@@ -44,11 +44,9 @@ require('http').createServer((req, res) => {
   }
   let raw = ''; req.on('data', c => raw += c); req.on('end', () => {
     const b = raw ? JSON.parse(raw) : {}, q = b.query, u = req.url;
-    if (b.key === KEY) seen.bodyKey++;
-    // from 19 November 2026 EarthMC refuses every request without a key
+    // since 19 November 2026 EarthMC reads the key only from the header, on every request; a key in the body is a mistake
+    if ('key' in b) seen.bodyKey++;
     if (req.headers.authorization !== 'Bearer ' + KEY) return send(401, 'API key required', 'text/plain');
-    const keyed = ['/mcmmo-top', '/pursuits', '/shop', '/mcmmo'].includes(u);
-    if (keyed && b.key !== KEY) return send(401, 'Invalid API key', 'text/plain');
     if (u === '/mcmmo-top') {
       if (++seen.boards === 3) { seen.cool++; return send(429, 'Too Many Requests. Try again in 2 second(s)', 'text/plain'); }
       const si = ['power', 'SWORDS', 'AXES', 'ARCHERY', 'CROSSBOWS', 'MACES', 'SPEARS', 'TRIDENTS', 'UNARMED', 'ACROBATICS', 'TAMING', 'MINING'].indexOf(q) + 1 || 13;
@@ -64,7 +62,7 @@ require('http').createServer((req, res) => {
     if (u === '/mcmmo') return send(200, [{ name:'Me', SWORDS:950, AXES:400, MINING:300, ARCHERY:120 }]);
     if (u === '/players') return send(200, q.map(n => n === 'Me' || n === ME.uuid ? ME : /^R\d+_\d+$/.test(n) ? player(...n.slice(1).split('_').map(Number)) : n.startsWith('00000000-0000-4000-8000-') ? player(Math.floor(+n.slice(-12) / 10), +n.slice(-12) % 10) : null).filter(Boolean));
     if (u === '/towns') return send(200, q.map(n => n.startsWith('00000000') ? { name:townOf(+n.slice(-12)), uuid:n, nation:{ name:NAT[+n.slice(-12) % 8] } }
-      : { name:n, stats:{ balance:487.5 }, bankhistory:b.key === KEY && n === 'Town3' ? [{ timestamp:Math.floor(Date.now() / 1000) - 7200, amount:25, balance:500, reason:'Deposit by Me' }, { timestamp:Math.floor(Date.now() / 1000) - 3600, amount:-12.5, balance:487.5, reason:'Town upkeep' }] : [] }));
+      : { name:n, stats:{ balance:487.5 }, bankhistory:n === 'Town3' ? [{ timestamp:Math.floor(Date.now() / 1000) - 7200, amount:25, balance:500, reason:'Deposit by Me' }, { timestamp:Math.floor(Date.now() / 1000) - 3600, amount:-12.5, balance:487.5, reason:'Town upkeep' }] : [] }));
     if (u === '/nations') return send(200, q.map(n => ({ name:n, stats:{ balance:1000 }, bankhistory:[] })));
     send(404, 'Not found', 'text/plain');
   });
@@ -84,8 +82,8 @@ global.__collectorRoutes = async ctx => {
   await ctx.route('https://api.earthmc.net/**', async r => {
     apiCalls++;
     const req = r.request(), u = req.url();
-    // the collector adds the key to the page's requests: in the header, and in the body of a POST
-    if (req.headers().authorization === 'Bearer ' + KEY && (req.method() !== 'POST' || JSON.parse(req.postData()).key === KEY)) pageKeyed++;
+    // the collector adds the key header to the page's requests, and nothing to their bodies
+    if (req.headers().authorization === 'Bearer ' + KEY && (req.method() !== 'POST' || !('key' in JSON.parse(req.postData())))) pageKeyed++;
     if (req.method() === 'GET' && u.endsWith('/nations')) return r.fulfill({ json:NAT.map(name => ({ name })) });
     if (req.method() === 'GET') return r.fulfill({ json:Array.from({ length:200 }, (_, i) => ({ name:i ? 'Town' + i : 'Bleeding_Heart' })) });
     const q = JSON.parse(req.postData()).query;
@@ -110,7 +108,7 @@ global.__collectorRoutes = async ctx => {
   await collector.runOnce();
   console.log('feed polls:', feedHits, '| second scan:', collector.status().lastError || 'ok');
   const ks = collector.status().keyed;
-  console.log('key:', `${ks.boards} boards, live stream ${ks.live}, ${ks.events} events, errors ${JSON.stringify(ks.errs)}`, '| stream auth', seen.auth, '| key in bodies', seen.bodyKey, '| cooldowns honoured', seen.cool);
+  console.log('key:', `${ks.boards} boards, live stream ${ks.live}, ${ks.events} events, errors ${JSON.stringify(ks.errs)}`, '| stream auth', seen.auth, '| keys in bodies (should be 0)', seen.bodyKey, '| cooldowns honoured', seen.cool);
   console.log('new-day scan ran:', !!collector.status().newDayScan, '| scans so far', collector.status().recent.length);
   // the history: refused without the token, accepted with it, then refreshed into the archive without a scan
   const send = (body, token) => fetch('http://127.0.0.1:8799/api/history-import', { method:'POST', headers:{ 'Content-Type':'application/json', ...(token ? { 'x-chat-token':token } : {}) }, body:JSON.stringify(body) });
