@@ -3,6 +3,7 @@
 // 19 November 2026 every request needs it) and the reports it wrote. Plain HTML from the server, no archive needed.
 const fs = require("fs");
 const path = require("path");
+const { MC_CSS } = require("./mc-style");
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" })[c]);
 const num = n => Number(n).toLocaleString("en-GB");
@@ -54,41 +55,34 @@ function scansPage({ scans, status, runsDir, show = "ok", now = Date.now() }) {
 
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scans · Bleeding Heart</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root { --bg:#0a0a0a; --card:#0f0f0f; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.2); --fg:#f2f2f2; --mut:#8a8a8a; --dim:#5a5a5a; --red:#ff6b61; --intel:#7fe9ff;
-    --display:"Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace; color-scheme:dark; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.5 var(--display); }
-  main { max-width:1120px; margin:0 auto; padding:28px 16px 64px; }
+<style>${MC_CSS}
+  main { max-width:1120px; margin:0 auto; padding:24px 16px 64px; }
   a { color:inherit; }
-  .top { display:flex; justify-content:space-between; gap:16px; font:500 11px var(--mono); letter-spacing:.05em; color:var(--mut); }
+  .top { display:flex; justify-content:space-between; gap:16px; color:var(--mut); }
   .top a { text-decoration:none; } .top a:hover { color:var(--fg); }
-  h1 { font-size:clamp(32px, 6vw, 52px); font-weight:700; letter-spacing:-.03em; margin:28px 0 6px; line-height:1; }
-  .lede { color:var(--mut); max-width:62ch; margin:0 0 28px; }
-  .tiles { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); border-top:1px solid var(--line2); }
-  .tile { padding:14px 16px 16px 0; display:flex; flex-direction:column; gap:3px; min-width:0; }
-  .tile + .tile { padding-left:16px; border-left:1px solid var(--line); }
-  .tile span { color:var(--mut); font-size:12px; } .tile b { font-size:22px; font-weight:600; letter-spacing:-.01em; } .tile small { color:var(--dim); font-size:12px; }
+  h1 { font-size:48px; font-weight:700; margin:28px 0 8px; line-height:1; }
+  .lede { color:var(--mut); max-width:62ch; margin:0 0 24px; }
+  .tiles { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:12px; }
+  .tile { background:var(--p-bg2); border:2px solid var(--p-edge); padding:10px 12px 12px; display:flex; flex-direction:column; gap:2px; min-width:0; }
+  .tile span { color:var(--mut); } .tile b { font-size:24px; text-shadow:var(--shadow); } .tile small { color:var(--dim); font-size:16px; }
   .tile.bad b, .tile.warn small { color:var(--red); }
-  .alert { border-left:2px solid var(--red); padding:8px 12px; margin:20px 0 0; color:var(--fg); background:rgba(255,107,97,.06); }
+  .alert { border:2px solid #000; border-left:4px solid var(--red); padding:8px 12px; margin:20px 0 0; background:rgba(16,0,16,.9); }
   .note { color:var(--intel); margin:20px 0 0; }
-  .tabs { display:flex; gap:20px; margin:36px 0 0; border-bottom:1px solid var(--line); }
-  .tabs a { text-decoration:none; color:var(--mut); padding:0 0 10px; border-bottom:2px solid transparent; margin-bottom:-1px; }
-  .tabs a.on { color:var(--fg); border-color:var(--fg); } .tabs a i { font:normal 11px var(--mono); color:var(--dim); margin-left:4px; }
-  .wrap { overflow-x:auto; }
-  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
-  th, td { text-align:left; padding:9px 14px 9px 0; border-bottom:1px solid var(--line); white-space:nowrap; vertical-align:baseline; }
-  thead th { color:var(--mut); font-weight:500; font-size:12px; padding-top:14px; }
-  td.n, th.n { text-align:right; padding-right:22px; }
-  tr.day th { color:var(--fg); font-weight:600; padding-top:22px; border-bottom-color:var(--line2); }
-  tr.failed td { border-bottom:0; } tr.why td { color:var(--mut); white-space:normal; padding-top:0; font-size:13px; }
-  time { font-family:var(--mono); font-size:13px; }
+  .tabs { display:flex; gap:4px; margin:32px 0 0; border-bottom:2px solid var(--p-edge); padding-bottom:8px; }
+  .tabs a { text-decoration:none; color:var(--mut); padding:6px 12px; }
+  .tabs a:hover { color:var(--fg); background:rgba(255,255,255,.05); }
+  .tabs a.on { color:#fff; background:#2f6a46; text-shadow:var(--shadow); } .tabs a i { font-style:normal; color:var(--dim); margin-left:6px; } .tabs a.on i { color:#d4ffe0; }
+  .wrap { overflow-x:auto; background:var(--p-bg); border:2px solid var(--p-edge); border-top:0; padding:0 16px 8px; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:8px 16px 8px 0; border-bottom:2px solid var(--line); white-space:nowrap; vertical-align:baseline; }
+  thead th { color:var(--mut); font-weight:400; padding-top:12px; }
+  td.n, th.n { text-align:right; padding-right:24px; }
+  tr.day th { color:var(--fg); font-weight:700; padding-top:20px; border-bottom-color:var(--p-edge); text-shadow:var(--shadow); }
+  tr.failed td { border-bottom:0; } tr.why td { color:var(--mut); white-space:normal; padding-top:0; }
   .bad { color:var(--red); font-style:normal; } .dim { color:var(--dim); }
   .empty { color:var(--mut); padding:28px 0; }
-  .foot { color:var(--dim); font-size:12px; margin-top:20px; max-width:70ch; }
-  @media (max-width:720px) { .tiles { grid-template-columns:1fr 1fr; } .tile:nth-child(3) { padding-left:0; border-left:0; } .tile:nth-child(n+3) { border-top:1px solid var(--line); } .hide-sm { display:none; } }
+  .foot { color:var(--dim); margin-top:20px; max-width:70ch; }
+  @media (max-width:720px) { .tiles { grid-template-columns:1fr 1fr; } .hide-sm { display:none; } h1 { font-size:32px; } }
 </style></head><body><main>
 <div class="top"><a href="/gov">← The ministries</a><span>Ministry server</span></div>
 <h1>Scans</h1>

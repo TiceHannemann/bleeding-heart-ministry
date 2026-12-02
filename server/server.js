@@ -9,6 +9,7 @@ const zlib = require("zlib");
 const { DATA, APP, ASSETS, readJSON, writeJSON } = require("./paths");
 const collector = require("./collector");
 const { scansPage } = require("./scans-page");
+const { MC_CSS } = require("./mc-style");
 
 const PORT = +process.env.PORT || 8080;
 const EVERY_MIN = Math.max(15, +process.env.SCAN_EVERY_MINUTES || 60);
@@ -59,15 +60,13 @@ app.get("/healthz", (req, res) => res.json({ ok:true, ...collector.status() }));
 
 /* ---------- Sign-in ---------- */
 const loginPage = (err, next) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Government Sign-in</title><link rel="icon" href="/assets/logo/logo-64.png"><style>
-:root{--ink:#111;--mut:#666;--line:#ddd;--bg:#fff;--red:#b3123d}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#eee;--mut:#999;--line:#333;--bg:#0b0b0c}}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:15px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;padding:16px}
-form{width:100%;max-width:360px}.c{display:flex;gap:12px;align-items:center;margin-bottom:28px}.c img{width:48px;height:48px}.c b{font-size:17px;letter-spacing:-.01em}.c small{display:block;color:var(--mut);font-size:12px}
-label{display:block;font-size:13px;color:var(--mut);margin-bottom:6px}input{width:100%;padding:11px 12px;font:inherit;border:1px solid var(--line);background:transparent;color:inherit;border-radius:2px}
-button{margin-top:14px;width:100%;padding:11px;font:inherit;font-weight:600;background:var(--ink);color:var(--bg);border:0;border-radius:2px;cursor:pointer}
-.e{color:var(--red);font-size:13px;min-height:20px;margin-top:10px}a{color:var(--mut);font-size:13px}</style></head><body>
-<form method="post" action="/login"><div class="c"><img src="/assets/logo/logo-128.png" alt=""><div><b>Kingdom of The Bleeding Heart</b><small>Government staff sign-in</small></div></div>
+<title>Government Sign-in</title><link rel="icon" href="/assets/logo/logo-64.png"><style>${MC_CSS}
+body{min-height:100vh;display:grid;place-items:center;padding:16px}
+form{width:100%;max-width:400px;padding:20px 22px 22px}.c{display:flex;gap:12px;align-items:center;margin-bottom:24px}.c img{width:48px;height:48px;image-rendering:pixelated}.c b{text-shadow:var(--shadow)}.c small{display:block;color:var(--mut);font-size:16px}
+label{display:block;color:var(--mut);margin-bottom:6px}input{width:100%}
+button{margin-top:14px;width:100%;background:#3f8f5c;box-shadow:inset 2px 2px 0 #6fc28e,inset -2px -2px 0 #2a5e3d}
+.e{color:var(--red);min-height:24px;margin-top:10px}a{color:var(--mut)}</style></head><body>
+<form method="post" action="/login" class="mc-panel"><div class="c"><img src="/assets/logo/logo-128.png" alt=""><div><b>Kingdom of The Bleeding Heart</b><small>Government staff sign-in</small></div></div>
 <input type="hidden" name="next" value="${String(next || "/gov").replace(/[^\w\/#?=&.-]/g, "")}">
 <label for="pw">Ministry password</label><input id="pw" name="password" type="password" autocomplete="current-password" autofocus required>
 <button>Sign in</button><div class="e">${err || ""}</div></form></body></html>`;

@@ -54,8 +54,16 @@ Full specification: **`intel/RELAY-CONTRACT.md`**. Read it before touching anyth
 Reports read as real government prose: long paragraphs, numbered sections (1.1, 1.2), no bullet
 lists, no tinted "key judgment" boxes, no uppercase micro-labels. Tables and charts belong in
 annexes after the signature. Small numbers as words, changes in words ("fallen by 27", not "-27"),
-standard estimative language. The UI is minimal, monochrome dark and Swiss; detail hides behind
-hover, never crowds the screen.
+standard estimative language. Detail hides behind hover, never crowds the screen.
+
+The UI looks like Minecraft's own menus (modelled on EarthMC's town screen): the pixel font
+"mac's Minecraft" (OFL; embedded in the HTML, files and licence in `assets/fonts/macs-minecraft/`),
+dark panels with a coloured top edge, grey stone buttons, filled tabs, green and grey tags, black
+text fields and the purple tooltip. The theme layer sits at the end of the page's `<style>`;
+`server/mc-style.js` gives the server's own pages (sign-in, Scans) the same look. Keep every font
+size on the font's 8 px grid (16, 24, 32, 48, 64; 8 only for tiny marks) or the letters blur, and
+keep corners square. The Briefing Room's documents are pages of a written book; the PDFs still use
+the PDF standard fonts.
 
 ## Running and testing
 
