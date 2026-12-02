@@ -62,8 +62,9 @@ dark panels with a coloured top edge, grey stone buttons, filled tabs, green and
 text fields and the purple tooltip. The theme layer sits at the end of the page's `<style>`;
 `server/mc-style.js` gives the server's own pages (sign-in, Scans) the same look. Keep every font
 size on the font's 8 px grid (16, 24, 32, 48, 64; 8 only for tiny marks) or the letters blur, and
-keep corners square. The Briefing Room's documents are pages of a written book; the PDFs still use
-the PDF standard fonts.
+keep corners square. The Briefing Room's documents are pages of a written book. The PDFs embed the
+same font as TrueType subsets (`PDF_MC` in the page: WinAnsi characters only, with their widths), lines
+set ragged-right, italics slanted with the text matrix as the game slants them.
 
 ## Running and testing
 
