@@ -21,66 +21,100 @@ const MINISTRIES = ["attack", "intel", "finance", "population"];
 
 /* ---------- reading the archive without holding it ---------- */
 // A small JSON lexer walks the text as it is unzipped and hands over only the top-level parts asked for: whole
-// (want[key] = "whole") or one array element at a time (want[key] = element => ...). Everything else streams past.
+// (want[key] = "whole"), one array element at a time (want[key] = element => ...), or field by field (want[key] = a
+// further want, for an object such as the last scan). Everything else streams past.
 function readArchive(file, want) {
   return new Promise((resolve, reject) => {
     const out = {};
-    let depth = 0, inStr = false, esc = false, st = 0; // 0 key expected, 1 in key, 2 colon expected, 3 value expected, 4 in value, 5 in array (between elements), 6 in element
-    let key = "", keyBuf = "", keyFrom = 0, spec = null, buf = [], from = -1;
-    const endValue = text => { if (spec === "whole") { try { out[key] = JSON.parse(text); } catch {} } spec = null; buf = []; from = -1; };
-    const endElement = text => { try { spec(JSON.parse(text)); } catch {} buf = []; from = -1; };
+    let depth = 0, inStr = false, esc = false, keyBuf = "", keyFrom = 0, buf = [], from = -1;
+    // one context per object whose keys are being read: the top level, and each part asked for field by field.
+    // st: 0 key expected, 1 in key, 2 colon expected, 3 value expected, 4 in value, 5 in array (between elements), 6 in element
+    let cx = { base:1, want, out, st:0, key:"", spec:null }; const stack = [];
+    const endValue = text => { if (cx.spec === "whole") { try { cx.out[cx.key] = JSON.parse(text); } catch {} } cx.spec = null; buf = []; from = -1; };
+    const endElement = text => { try { cx.spec(JSON.parse(text)); } catch {} buf = []; from = -1; };
     const src = fs.createReadStream(file), gun = zlib.createGunzip();
     src.on("error", reject); gun.on("error", reject);
     gun.setEncoding("utf8");
     gun.on("data", s => {
-      if (from >= 0) from = 0; if (st === 1) keyFrom = 0;
+      if (from >= 0) from = 0; if (cx.st === 1) keyFrom = 0;
       for (let i = 0; i < s.length; i++) {
         const c = s.charCodeAt(i);
         if (inStr) {
           if (esc) esc = false; else if (c === 92) esc = true;
-          else if (c === 34) { inStr = false; if (st === 1) { key = keyBuf + s.slice(keyFrom, i); st = 2; } }
+          else if (c === 34) { inStr = false; if (cx.st === 1) { cx.key = keyBuf + s.slice(keyFrom, i); cx.st = 2; } }
           continue;
         }
         if (c === 32 || c === 10 || c === 13 || c === 9) continue;
-        if (st === 3) { spec = want[key] || null; if (typeof spec === "function" && c === 91) st = 5; else { st = 4; if (spec === "whole") from = i; } }
-        else if (st === 5 && c !== 44 && c !== 93) { st = 6; from = i; }
-        if (c === 34) { inStr = true; if (depth === 1 && st === 0) { st = 1; keyBuf = ""; keyFrom = i + 1; } continue; }
+        if (cx.st === 3) {
+          const spec = cx.want[cx.key] ?? null; cx.spec = spec;
+          if (typeof spec === "function" && c === 91) cx.st = 5;
+          else if (spec && typeof spec === "object" && c === 123) {
+            cx.st = 4; const o = cx.out[cx.key] = {}; stack.push(cx);
+            depth++; cx = { base:depth, want:spec, out:o, st:0, key:"", spec:null }; continue;
+          } else { cx.st = 4; if (spec === "whole") from = i; }
+        } else if (cx.st === 5 && c !== 44 && c !== 93) { cx.st = 6; from = i; }
+        if (c === 34) { inStr = true; if (depth === cx.base && cx.st === 0) { cx.st = 1; keyBuf = ""; keyFrom = i + 1; } continue; }
         if (c === 123 || c === 91) { depth++; continue; }
         if (c === 125 || c === 93) {
           depth--;
-          if (depth === 1 && c === 93 && (st === 5 || st === 6)) { if (st === 6) endElement(buf.join("") + s.slice(from, i)); st = 4; }
-          else if (depth === 0 && st === 4) endValue(buf.join("") + (from >= 0 ? s.slice(from, i) : ""));
+          if (depth === cx.base && c === 93 && (cx.st === 5 || cx.st === 6)) { if (cx.st === 6) endElement(buf.join("") + s.slice(from, i)); cx.st = 4; }
+          else if (depth === cx.base - 1) { if (cx.st === 4) endValue(buf.join("") + (from >= 0 ? s.slice(from, i) : "")); if (stack.length) cx = stack.pop(); }
           continue;
         }
-        if (c === 58 && depth === 1 && st === 2) { st = 3; continue; }
+        if (c === 58 && depth === cx.base && cx.st === 2) { cx.st = 3; continue; }
         if (c === 44) {
-          if (depth === 1 && st === 4) { endValue(buf.join("") + (from >= 0 ? s.slice(from, i) : "")); st = 0; }
-          else if (depth === 2 && st === 6) { endElement(buf.join("") + s.slice(from, i)); st = 5; }
+          if (depth === cx.base && cx.st === 4) { endValue(buf.join("") + (from >= 0 ? s.slice(from, i) : "")); cx.st = 0; }
+          else if (depth === cx.base + 1 && cx.st === 6) { endElement(buf.join("") + s.slice(from, i)); cx.st = 5; }
         }
       }
       if (from >= 0) buf.push(s.slice(from));
-      if (st === 1) keyBuf += s.slice(keyFrom);
+      if (cx.st === 1) keyBuf += s.slice(keyFrom);
     });
     gun.on("end", () => resolve(out));
     src.pipe(gun);
   });
 }
 
-// what the briefs need from the archive, kept until the next archive replaces it
-function archiveCache(file, version) {
+// what the briefs need from the archive, kept until the next archive replaces it. With a home town (a Kingdom without
+// a nation) it also keeps that town and its region from the last scan: each town's home block, claims and limit, its
+// residents' last logins, and the daily frame from about a day before, to see what moved
+const REGION = 96, NEAR = 24; // chunks between home blocks
+function archiveCache(file, version, homeTown) {
   const C = { v:undefined, data:null, err:null, loading:null };
   async function load() {
-    const since = Date.now() - KEEP, events = [], series = new Map();
-    const got = await readArchive(file, {
+    const now = Date.now(), since = now - KEEP, events = [], series = new Map(), town = homeTown(), all = [];
+    let hb = null, prev = null;
+    const want = {
       frame:"whole",
       events:e => { if (e && typeof e.at === "number" && e.at >= since && typeof e.type === "string") events.push(e); },
       series:s => { if (s?.name && Array.isArray(s.pts)) { const pts = s.pts.filter(p => Array.isArray(p) && p[0] >= since); if (pts.length) series.set(s.name, pts); } },
+    };
+    if (town) Object.assign(want, {
+      lastScan:{ details:t => {
+        const h = t?.coordinates?.homeBlock; if (!t?.name || !Array.isArray(h)) return;
+        all.push({ n:t.name, hb:[+h[0], +h[1]], b:t.stats?.numTownBlocks ?? null, max:t.stats?.maxTownBlocks ?? t.stats?.maxClaims ?? null, res:t.stats?.numResidents ?? (t.residents || []).length,
+          ru:!!t.status?.isRuined, oc:!!t.status?.isOverClaimed, people:[...new Set([t.mayor?.name, ...(t.residents || []).map(r => typeof r === "string" ? r : r?.name)].filter(Boolean))] });
+        if (t.name.toLowerCase() === town.toLowerCase()) hb = [+h[0], +h[1]];
+      }, lastOnline:"whole" },
+      // the daily frame nearest a day ago, its towns within the region only (the last scan comes first in the archive)
+      frames:f => { if (!hb || !f?.t || !f.at || f.at > now - 12 * HOUR || (prev && Math.abs(prev.at - (now - DAY)) <= Math.abs(f.at - (now - DAY)))) return;
+        prev = { at:f.at, t:Object.fromEntries(Object.entries(f.t).filter(([, v]) => v.x != null && Math.hypot(v.x / 16 - hb[0], v.z / 16 - hb[1]) <= REGION)) }; },
     });
-    return { relations:got.frame?.n || null, events:events.sort((a, b) => a.at - b.at), series };
+    const got = await readArchive(file, want);
+    let T = null;
+    if (town) {
+      const home = all.find(t => t.n.toLowerCase() === town.toLowerCase()) || null, lo = got.lastScan?.lastOnline || {};
+      const region = home ? all.map(t => ({ ...t, d:Math.hypot(t.hb[0] - home.hb[0], t.hb[1] - home.hb[1]) })).filter(t => t.d <= REGION && t !== home) : [];
+      // a town falls when its most recent login is older than the purge limit; only the region's are kept
+      const lastOf = t => { const ls = t.people.map(p => lo[p]).filter(v => typeof v === "number"); return ls.length ? Math.max(...ls) : null; };
+      T = { name:town, prev, home:home && { ...home, d:0, last:lastOf(home), logins:home.people.map(p => lo[p]).filter(v => typeof v === "number").sort((a, b) => b - a) },
+        region:region.map(t => ({ n:t.n, d:t.d, b:t.b, max:t.max, ru:t.ru, oc:t.oc, last:lastOf(t) })) };
+    }
+    return { relations:got.frame?.n || null, events:events.sort((a, b) => a.at - b.at), series, town:T };
   }
   // a new archive is read in the background; the first request after boot waits for it
   return async function get() {
-    const v = version();
+    const v = version() + "|" + (homeTown() || "");
     if (C.v === v && (C.data || C.err)) return C;
     if (!C.loading) C.loading = (fs.existsSync(file) ? load() : Promise.reject(new Error("no archive yet")))
       .then(d => Object.assign(C, { v, data:d, err:null }), e => Object.assign(C, { v, data:null, err:e.message })).finally(() => { C.loading = null; });
@@ -130,10 +164,14 @@ const p0Ok = (p, now) => p[0] >= now - WINDOW - 6 * HOUR;
 const last = pts => pts[pts.length - 1];
 const S = { a30:1, towns:4, falling:9, take:10, dHQ:11 }; // the series' columns (the page's nationPoint)
 
+// home: the Kingdom's nation (HOME_NATION, else the page's own setting). A Kingdom without a nation names its town
+// instead (HOME_TOWN, used only while HOME_NATION is unset): then there are no allies or enemies, and nearness decides
+const homeTown = () => !process.env.HOME_NATION && process.env.HOME_TOWN ? process.env.HOME_TOWN.trim() : null;
+const NO_NATION = "The Kingdom holds no nation, so there are no allies or enemies to weigh";
 function context(D, now) {
-  const st = D.collector.status(), manifest = latestManifest(D.runsDir);
-  const home = manifest?.home || process.env.HOME_NATION || null;
-  return { st, home, stale:!st.lastOk || now - st.lastOk > STALE, manifest };
+  const st = D.collector.status(), manifest = latestManifest(D.runsDir), town = homeTown();
+  const home = process.env.HOME_NATION || (town ? null : manifest?.home) || null;
+  return { st, home, town, stale:!st.lastOk || now - st.lastOk > STALE, manifest };
 }
 function latestManifest(dir) {
   try { const r = fs.readdirSync(dir).filter(d => /^\d{8}T\d{4}Z$/.test(d)).sort().pop(); return r ? JSON.parse(fs.readFileSync(path.join(dir, r, "manifest.json"), "utf8")) : null; } catch { return null; }
@@ -195,9 +233,57 @@ function intel(D, A, X, now) {
     const days = Math.max(1, Math.min(7, (now - WINDOW - (A.data.events[0]?.at ?? now)) / DAY)), avg = dip.filter(t => t < now - WINDOW).length / days;
     if (today >= 4 && today >= 2.5 * Math.max(avg, 0.5)) extremes.push({ metric:"diplomatic_changes", value:today, why_extreme:`${today} changes of alliance, enmity or government in a day, against about ${Math.round(avg * 10) / 10} a day over the past week` });
   } else unknowns.push("The server's own record of alliances and enmities could not be read, so only reported announcements are counted");
+  if (X.town) unknowns.unshift(NO_NATION);
   if (!D.signals.events().some(s => s.last >= now - 2 * DAY)) unknowns.push("No intelligence reports have arrived in two days; announcements made since then are unknown");
   if (changed.some(c => c.confidence !== "high")) unknowns.push("Some of these rest on reports that are not yet confirmed by the governments concerned");
   return { headline:changed[0] ? clip(changed[0].what, 140) : "No change of alliance, enmity or government in the last day.", changed, extremes, unknowns };
+}
+
+/* ---------- Attack, for a Kingdom that is one free town ----------
+   No nation, so no allies or enemies: what matters is nearness. The town itself comes first (ruined, over its claim
+   limit, residents lost or gone quiet, the ruin clock), then what moved within 24 chunks of it, then within 96; the
+   rest of the world follows as context. Ranks: the town 20 and up, near 12 and up, the region 6 and up, the world below. */
+const RUIN_DAYS = 42;
+function townItems(A, X, now, items, extremes, unknowns) {
+  unknowns.push(NO_NATION);
+  const T = A.data?.town;
+  if (!T?.home) { unknowns.push(`${X.town} was not in the latest scan, so its own exposure is unknown`); return; }
+  const h = T.home, name = h.n, full = h.max != null && h.b != null && h.b >= h.max, was = T.prev?.t?.[name];
+  // the town itself
+  if (h.ru) items.push({ rank:30, k:"0", what:`${name} has fallen to ruin`, so_what:"the Kingdom's only town is lost, and what is left in it is open to looting", confidence:"high" });
+  if (h.oc || (h.max != null && h.b > h.max))
+    items.push({ rank:29, k:"0", what:`${name} holds more land than its claim limit allows`, so_what:"any neighbouring town can overclaim the surplus now", confidence:"high" });
+  if (was?.r != null && h.res < was.r)
+    items.push({ rank:28, k:"0", what:`${name} lost ${count(was.r - h.res, "resident")} in the last day`, so_what:full ? "every claim block is in use, so a smaller town falls over its limit and can be overclaimed" : "a smaller town has a lower claim limit", confidence:"high" });
+  if (h.last != null) {
+    const eta = h.last + RUIN_DAYS * DAY - now;
+    if (eta < 14 * DAY) items.push({ rank:27, k:"0", what:`${name} falls to ruin within ${eta < 3 * DAY ? "three days" : eta < 7 * DAY ? "a week" : "two weeks"} unless a resident logs in`, so_what:"a single login by any resident resets the clock", confidence:"high" });
+    if (eta < 3 * DAY) extremes.push({ metric:"days_to_ruin", value:Math.max(0, Math.round(eta / DAY * 10) / 10), why_extreme:"the Kingdom's only town is days from ruin" });
+    const quiet = h.logins.filter(l => now - l > 7 * DAY).length;
+    if (quiet) items.push({ rank:24, k:"0", what:`${Cap(few(quiet))} of ${name}'s ${count(h.res, "resident")} ${quiet === 1 ? "has" : "have"} not logged in for over a week`,
+      so_what:full ? "residents who stop playing stop counting toward the claim limit, and the town has no claim blocks to spare" : "the ruin clock runs from the last login, and reaches six weeks only if they all go quiet", confidence:"high" });
+  } else unknowns.push(`The last logins of ${name}'s residents were not in the latest scan, so its ruin clock cannot be read`);
+  // what moved around it in the last day, nearest first
+  const where = d => d <= NEAR ? `within a few hundred blocks of ${name}` : "in the surrounding region";
+  const dist = (x, z) => Math.hypot(x / 16 - h.hb[0], z / 16 - h.hb[1]);
+  const EV = { town_new:[1.5, e => `${e.town} was founded ${where(e.d)}`, "a new neighbour; watch whether it grows toward the Kingdom's land"],
+    town_ruin:[2, e => `${e.town}, ${where(e.d)}, fell to ruin`, "its contents are open to looting and its land is free to claim"],
+    town_gone:[1, e => `${e.town}, ${where(e.d)}, was deleted`, "its land is free to claim"],
+    land:[1, e => `${e.town}, ${where(e.d)}, ${e.dd > 0 ? "claimed" : "gave up"} ${few(Math.abs(e.dd))} chunks`, null] };
+  for (const e of A.data.events) {
+    if (e.at < now - WINDOW || !EV[e.type] || e.x == null || e.z == null || e.town === name) continue;
+    const d = dist(e.x, e.z); if (d > REGION) continue;
+    const [w, what, so] = EV[e.type], ev = { ...e, d, dd:e.d };
+    items.push({ rank:(d <= NEAR ? 12 : 6) + w - d / 1000, k:"1" + e.town, what:what(ev), so_what:so || (e.d > 0 ? (d <= NEAR ? "a neighbour is growing toward the Kingdom's land" : "a town in the region is growing") : "land near the Kingdom has been freed"), confidence:"high" });
+  }
+  // neighbours due to fall within three days, or holding more land than their limit
+  for (const t of T.region) {
+    if (t.ru) continue;
+    const near = t.d <= NEAR, eta = t.last != null ? t.last + RUIN_DAYS * DAY - now : null;
+    if (eta != null && eta < 3 * DAY) items.push({ rank:(near ? 12 : 6) + 1.2 - t.d / 1000, k:"2" + t.n, what:`${t.n}, ${where(t.d)}, is due to fall to ruin within three days`, so_what:"the nearest looting there will be, with no war needed", confidence:"moderate" });
+    if (t.oc || (t.max != null && t.b != null && t.b > t.max)) items.push({ rank:(near ? 12 : 6) + 0.8 - t.d / 1000, k:"3" + t.n, what:`${t.n}, ${where(t.d)}, holds more land than its claim limit allows`,
+      so_what:full ? `its surplus can be overclaimed, though ${name} has no claim blocks to spare to take it` : "its surplus can be overclaimed by a neighbour", confidence:"high" });
+  }
 }
 
 /* ---------- Attack: targets, threats and tempo ---------- */
@@ -228,7 +314,8 @@ function attack(D, A, X, now) {
     if (due >= 10 && due24 && due >= 2 * due24) extremes.push({ metric:"towns_due_to_fall", value:due, why_extreme:`${due} towns are due to fall within three days, twice as many as a day ago` });
   }
   if (X.home && A.data && !side.known) unknowns.push("The Kingdom's own alliances were not in the latest records, so threats to it cannot be judged");
-  if (!X.home) unknowns.push("The home nation is not set, so threats to the Kingdom cannot be judged");
+  if (X.town) townItems(A, X, now, items, extremes, unknowns);
+  else if (!X.home) unknowns.push("The home nation is not set, so threats to the Kingdom cannot be judged");
   // fighting: conflicts with kills in the last day, the Kingdom's own first
   const C = (() => { try { return D.combat.snapshot(D.population.nationOf); } catch { return null; } })();
   if (!C) unknowns.push("There are no kill records, so the tempo of fighting is unknown");
@@ -345,7 +432,7 @@ function chiefTokenOk(req) {
 }
 // deps: { collector, signals, finance, keyed, population, combat, warroom, runsDir, archive (path) }
 function create(D) {
-  const archive = archiveCache(D.archive, () => D.collector.status().archiveVersion || null);
+  const archive = archiveCache(D.archive, () => D.collector.status().archiveVersion || null, homeTown);
   async function brief(ministry, now = Date.now()) {
     const X = context(D, now);
     let A; try { A = await archive(); } catch (e) { A = { data:null, err:e.message }; }

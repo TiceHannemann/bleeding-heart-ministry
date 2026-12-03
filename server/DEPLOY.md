@@ -182,6 +182,8 @@ echo "CHIEF_READ_TOKEN=$(openssl rand -hex 32)" >> /root/bh.env
 
 `docker-compose.yml` passes it into the container; a copy of the compose file made before December 2026 needs the line `CHIEF_READ_TOKEN: ${CHIEF_READ_TOKEN:-}` added under `environment:`. Rebuild, then put the same value in the chiefs' own `.env` on the owner's machine.
 
+While the Kingdom holds no nation, leave `HOME_NATION` unset and name its town instead: `HOME_TOWN=Ivory_Bay` in `/root/bh.env` (and `HOME_TOWN: ${HOME_TOWN:-}` under `environment:` in an older compose file). The attack brief is then built around the town: its own claim limit, residents and ruin clock first, then what moved within 24 chunks, then within 96, with no allies or enemies weighed. `HOME_TOWN` is ignored whenever `HOME_NATION` is set.
+
 ## What allies receive
 
 Every report comes in two copies, Kingdom eyes only and Releasable to allies. The releasable copy keeps the picture of the server and the threats facing the alliance, and adds a section on the risks facing each ally. It leaves out:

@@ -93,6 +93,38 @@ const noSources = b => !/Nostra Times|nostra-times|1567159686|OldKing|NewKing|Of
   financeThrows = true; const broken = await C.brief('finance'); financeThrows = false;
   check(broken.changed.length === 0 && broken.extremes.length === 0 && broken.unknowns.some(u => /could not be read/.test(u)) && !/\/data/.test(JSON.stringify(broken)), 'a module that throws gives empty fields and the reason, without file paths');
 
+  // ---- a Kingdom without a nation: Ivory_Bay, a free town (docs/CHIEFS.md, "Home when the Kingdom is a free town") ----
+  const town = (name, hb, o = {}) => ({ name, nation:o.nation ? { name:o.nation } : null, mayor:{ name:name + '_m' }, residents:(o.people || [name + '_m']).map(n => ({ name:n, uuid:'u' })),
+    coordinates:{ homeBlock:hb, spawn:{ x:hb[0] * 16, z:hb[1] * 16 } }, stats:{ numTownBlocks:o.b ?? 20, maxTownBlocks:o.max ?? 40, numResidents:(o.people || [1]).length }, status:{ isRuined:!!o.ru, isOverClaimed:!!o.oc }, quarters:['x'.repeat(500)] });
+  const ivory = ['Ivory_m', 'Ivory_a', 'Ivory_b'];
+  const details = [town('Ivory_Bay', [100, 100], { people:ivory, b:36, max:36 }), town('Nearby', [110, 104], { people:['N1'] }), town('Grabby', [90, 95], { oc:true, b:50, max:30 }),
+    town('Regional', [160, 140], { people:['R1'] }), town('Faraway', [2000, -900], { nation:'Persia', people:['F1'] }), ...Array.from({ length:3000 }, (_, i) => town('Filler' + i, [4000 + i, 4000], { nation:'Rome' }))];
+  const lastOnline = { Ivory_m:now - 2 * H, Ivory_a:now - 30 * H, Ivory_b:now - 10 * DAY, N1:now - 40.5 * DAY, R1:now - 41 * DAY, F1:now - 41.9 * DAY };
+  const fr = (at, r) => ({ at, t:{ Ivory_Bay:{ na:'', x:1600, z:1600, b:36, r }, Nearby:{ na:'', x:1760, z:1664, b:20, r:1 }, Faraway:{ na:'Persia', x:32000, z:-14400, b:20, r:1 } }, n:{} });
+  const tEvents = [ev(2, { type:'town_new', ns:[], town:'Freshling', x:1700, z:1550 }), ev(3, { type:'town_ruin', ns:['Persia'], town:'FarRuin', x:32000, z:-14400 }), ev(4, { type:'land', ns:[], town:'Regional', x:2560, z:2240, d:12 })];
+  const tArchive = { kind:'bleeding-heart-archive', v:1, exported:now, stats:{ scans:9 }, frame:fr(now - H, 3), lastScan:{ at:now - H, details, lastOnline, premium:{}, npc:{}, nationDetails:{} },
+    series:[], frameKeys:['a', 'b'], frames:[fr(now - 3 * DAY, 4), fr(now - 25 * H, 4), fr(now - H, 3)], events:tEvents };
+  const tFile = path.join(dir, 'town.json.gz'); fs.writeFileSync(tFile, zlib.gzipSync(JSON.stringify(tArchive)));
+  const nested = await chiefs.readArchive(tFile, { lastScan:{ lastOnline:'whole', details:() => {} } });
+  check(nested.lastScan?.lastOnline?.Ivory_b === lastOnline.Ivory_b && !('details' in nested.lastScan), 'the reader picks single fields out of the last scan without keeping the rest');
+  process.env.HOME_TOWN = 'Ivory_Bay'; delete process.env.HOME_NATION; // the manifest still names a nation; town mode must ignore it
+  const TC = chiefs.create({ ...D, archive:tFile, combat:{ snapshot:() => null }, warroom:{ read:() => ({ raids:[] }) } });
+  const ta = await TC.brief('attack'), whats = ta.changed.map(c => c.what);
+  console.log('     town attack:', JSON.stringify(ta.changed.map(c => c.what)), JSON.stringify(ta.unknowns));
+  check(/^Ivory_Bay lost one resident/.test(ta.headline), `the town's own exposure leads when it moves: "${ta.headline}"`);
+  check(whats.some(w => /One of Ivory_Bay's three residents has not logged in for over a week/.test(w)), 'a resident gone quiet is reported, without naming them');
+  const iNear = whats.findIndex(w => /^Nearby, within a few hundred blocks/.test(w)), iGrab = whats.findIndex(w => /^Grabby, within/.test(w)), iNew = whats.findIndex(w => /^Freshling was founded within/.test(w));
+  check(iNear > 0 && iGrab > 0 && iNew > 0, 'near neighbours falling, overclaimed or newly founded are reported');
+  check(!whats.some(w => /FarRuin|Faraway|Persia/.test(w)) || whats.findIndex(w => /FarRuin|Persia/.test(w)) > Math.max(iNear, iGrab, iNew), 'distant news ranks below everything near');
+  check(ta.unknowns.filter(u => /holds no nation/.test(u)).length === 1 && !JSON.stringify(ta.changed).match(/\bally|allies|enem/i), 'the no-nation fact is stated once in unknowns, and nothing speaks of allies or enemies');
+  check(bytes(ta) <= chiefs.CAP && noFigures(ta) && shapeOk(ta, 'attack'), `the free-town brief keeps the cap, the shape and the rule on figures (${bytes(ta)} bytes)`);
+  check(ta.changed.some(c => /no claim blocks to spare/.test(c.so_what)), 'a town with no claim blocks to spare is told it cannot take the surplus next door');
+  const ti = await TC.brief('intel');
+  check(ti.unknowns.filter(u => /holds no nation/.test(u)).length === 1, 'the intel brief states the no-nation fact once too');
+  process.env.HOME_NATION = 'Bleeding_Heart';
+  check(!(await TC.brief('attack')).unknowns.some(u => /holds no nation/.test(u)), 'with HOME_NATION set, HOME_TOWN is ignored');
+  delete process.env.HOME_NATION; delete process.env.HOME_TOWN;
+
   // the route over HTTP: 503 when the token is unset (whatever is sent), 403 without the right token, 404 for no such ministry
   const app = express(); app.get('/api/chief/:ministry', (req, res) => C.handler(req, res)); const srv = app.listen(8794);
   const get = (m, tok) => new Promise(r => http.get({ port:8794, path:'/api/chief/' + m, headers:tok == null ? {} : { 'x-chief-token':tok } }, res => { let b = ''; res.on('data', d => b += d); res.on('end', () => r({ code:res.statusCode, body:b, type:res.headers['content-type'] })); }));
