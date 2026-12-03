@@ -1,0 +1,11 @@
+{
+  "message_id": "1573256190220042361",
+  "discarded_at": "2026-11-20T08:57:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_message_id": "1573256190220042361",
+  "posted_at": "2026-11-20T08:38:25.435000+00:00",
+  "reason_code": "deleted_stub",
+  "reason": "A message carried to the collection server by channel-follow from The Nostra Times News at 08:38:25Z on 20 November 2026 whose whole text is '[Original Message Deleted]': the outlet had already deleted it before the relay read the channel, so the staging record holds no body, no embed and no caption. Nothing is retrievable from it - the file records zero attachments and the source message no longer exists in Discord - and it can yield neither an event, a nation, an office nor a point of contact. It is kept on the register only so it is not re-analysed on every run. It sits three minutes before the batch's other message, the Amazon denouncement of Alabama staged at 08:41:47Z from the same outlet and the same source channel, and is best read as a withdrawn or superseded post from that feed; the source cannot be recovered and nothing is inferred from it. The staging record is preserved in intel/inbox/raw/1573256190220042361.json.",
+  "attachments": 0
+}

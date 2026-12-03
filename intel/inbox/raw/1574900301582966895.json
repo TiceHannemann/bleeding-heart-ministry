@@ -1,0 +1,35 @@
+{
+ "message_id": "1574900301582966895",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-24T21:55:09.006Z",
+ "posted_at": "2026-11-24T21:31:32.130000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Songhai joins the IDA**\n\nTags: `alliance`\nReported by: @7hoi (Credit: @fordaloz)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574900301582966895",
+ "attachments": [
+  {
+   "filename": "IMG_8132.webp",
+   "size": 215836,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574900045227237496/IMG_8132.webp?ex=6b075377&is=6b0601f7&hm=ad7bd68eb7cb228de753f8479fd1d276cad132aaddba3e656b98d045efd9dcdc&",
+   "saved": "intel/attachments/1574900301582966895-IMG_8132.webp"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1573540534872440904",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-21T03:44:59.963Z",
+ "posted_at": "2026-11-21T03:28:18.483000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **AyamB is the New Leader of Nusantara**\n\nTags: `nation, governance`\nReported by: @7hoi (Credit: @kennz5820)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573540534872440904",
+ "attachments": [
+  {
+   "filename": "IMG_8109.webp",
+   "size": 135910,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573540372406214687/IMG_8109.webp?ex=6b02612b&is=6b010fab&hm=a2d3693c04e63234a022ff645f35f9de355b3e30127370c5f34423895fbec6fa&",
+   "saved": "intel/attachments/1573540534872440904-IMG_8109.webp"
+  }
+ ],
+ "reactions": 0
+}

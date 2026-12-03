@@ -1,0 +1,14 @@
+{
+  "message_id": "1571112448528752721",
+  "discarded_at": "2026-11-14T10:58:07Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1464009020963557542",
+  "origin_message_id": "1571112448528752721",
+  "posted_at": "2026-11-14T10:39:57.587000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "The Nostra Times bulletin 'The Nation of Ragusa Renames to Yugoslavia', reported by @pengpy and carried at 10:39:57Z on 14 November 2026, is the same act this relay analysed and sent eight and three-quarter hours earlier as bh-20261114-1570981644041715804-ragusa-renames-to-yugoslavia (message 1570981644041715804, carried 02:00:11Z). Its single attachment is a different file from the one held for that item - a 634 by 108 lossless WebP of 1906 bytes, SHA-256 da793e156615d5bce185c70f06279f229b3efb7bd80a00250108699e1d012aca, against the 1082 by 279 PNG of 73491 bytes, SHA-256 07c2cb3ca41c84b0fca3ad3abdaf8fc9c1938df01a50a0ee3fe4010e4619fcac - but OCR of it returns the same nation screen field for field: the same gold-bordered title 'Land of Yugoslavia (Nation)', the same '(Open) (Public) (Peaceful)' flags, the same unset board line '/nation set board [msg]', the same founding stamp 'Founded: Jul 13 2026', the same treasury 'Bank: 0G', the same home block '370, -536', the same leader line 'Dictator Alpajino', the same capital line 'Capital: Ragusa (Settlement)' and the same sub-menu row. It is a re-crop or re-encode of the screen already on the record, not a fresh reading of the nation, and the caption adds no date, no signatory, no figure and no clause. It is a second report of one event, and the contract writes one item per event. Nothing here is sent to the site. One change is noted for the record and for no other purpose: the registry read taken while writing this notice, at 10:57:19Z on 14 November 2026, shows Yugoslavia's ally list grown from the four names on the item (Afghanistan, Micronesia, Austria, Ottomans) to six, adding Poland and Libya, with the nation's crown, capital, board, three towns (Ragusa, Split, Zadar), six residents, zero balance, empty enemy list and founding stamp all unchanged. No message in this batch announces that growth, the registry carries no date for when an ally was added, and an item is written from a document rather than from a diff, so no item was written for it; it is recorded here only so the movement is not silently lost."
+  ,
+  "attachments": 1
+}

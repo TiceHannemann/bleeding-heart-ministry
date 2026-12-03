@@ -1,0 +1,35 @@
+{
+ "message_id": "1567971265606721576",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-05T18:45:07.950Z",
+ "posted_at": "2026-11-05T18:38:01.218000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Ming and Hokkaido sign an alliance**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567971265606721576",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 1139855,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567970900845002814/image.png?ex=6aee1e32&is=6aecccb2&hm=ec5d65cfa26a9adc3e866840305a742712a46517537cb873a63035b804646e13&",
+   "saved": "intel/attachments/1567971265606721576-image.png"
+  }
+ ],
+ "reactions": 0
+}

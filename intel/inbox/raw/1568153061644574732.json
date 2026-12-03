@@ -1,0 +1,35 @@
+{
+ "message_id": "1568153061644574732",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-06T07:11:09.673Z",
+ "posted_at": "2026-11-06T06:40:24.771000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Spain Denounces Nubia**\n\nTags: `conflict`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568153061644574732",
+ "attachments": [
+  {
+   "filename": "image_2026-11-06_163937030.png",
+   "size": 137893,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1568152899182141561/image_2026-11-06_163937030.png?ex=6aeec7b2&is=6aed7632&hm=e6b671afd1c1a47c9587407bf73ef3b09afddccb3650865b07b5785901ac01fe&",
+   "saved": "intel/attachments/1568153061644574732-image_2026-11-06_163937030.png"
+  }
+ ],
+ "reactions": 0
+}

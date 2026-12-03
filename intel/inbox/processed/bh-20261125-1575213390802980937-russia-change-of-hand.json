@@ -1,0 +1,51 @@
+{
+ "item_id": "bh-20261125-1575213390802980937-russia-change-of-hand",
+ "captured_at": "2026-11-25T18:31:00Z",
+ "type": "leadership_or_internal",
+ "nations": [
+  "Russia"
+ ],
+ "summary": "The account AndrewKase, returned by the register's read of 17 November 2026 as an exact resident of the nation of Russia, announced on 25 November 2026 that he had taken over the duties of Kris and of Saint Petersburg as his first decree, and subscribed the same day's treaty with Norway as 'TZAR OF RUSSIA' under the signature 32Andrew — a change of hand over Russia's crown that the register has not yet recorded, its read of 17 November 2026 still naming KristauxSoft as king with Saint Petersburg as the capital.",
+ "confidence": "moderate",
+ "status": "announced_officially",
+ "importance": 2,
+ "at": "2026-11-25T18:15:38.417000+00:00",
+ "tags_from_source": [
+  "alliance"
+ ],
+ "sources": [
+  {
+   "message_id": "1575213390802980937",
+   "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575213390802980937",
+   "origin": "The Nostra Times News #nostra-times",
+   "origin_guild_id": "1433001747277676635",
+   "origin_channel_id": "1464009020963557542",
+   "relayed_via": "#chat-a",
+   "posted_at": "2026-11-25T18:15:38.417000+00:00",
+   "attachment": "intel/attachments/1575213390802980937-IMG_1441.png",
+   "extraction": "vision-ocr"
+  }
+ ],
+ "evidence": {
+  "document_type": "A dark-mode Discord screenshot, 1206 by 825 pixels, cropped to a single message: the account name AndrewKase in a role colour, a circular avatar showing the painting 'Wanderer above the Sea of Fog', a client clock reading 12:57 PM, a five-line announcement, then 'Glory to Saint Petersburg' and 'Glory to Norway' each with a flag emoji, and an @everyone ping at the foot. No channel name, server name or date appears in the frame, so it cannot place the post in time or space; the relay's own record of the source-channel post supplies the timestamp. The same message carries the two-column treaty graphic treated in the sister item bh-20261125-1575213390802980937-norway-russia-nap, whose Russian signature reads '32Andrew' over 'TZAR OF RUSSIA'.",
+  "issuing_authority": "The announcing account is AndrewKase, a role-coloured (non-bot) user, whose name the register's read of 17 November 2026 returns as an exact resident of the nation Russia. The register's nation detail for Russia at that read names KristauxSoft as crown, Saint Petersburg as capital, and gives Russia 108 residents, 29 towns and nine allies. The name 'Kris', of which the announcement says it has taken over the duties, is the natural reading of KristauxSoft and appears nowhere in the register as a separate hand. The register returns no resident or officer by the spelling '32Andrew', the treaty signature; the two spellings are not asserted to be one.",
+  "key_text": "\"I took over the duties of Kris and Saint Petersburg and I would like to announce as my first decree that a Non Agression Treaty has been signed with the Kingdom of Norway!\" — \"Glory to Saint Petersburg\" — \"Glory to Norway\" — the treaty's Russian signature: \"32Andrew\" over \"TZAR OF RUSSIA\".",
+  "trigger": "The announcement states no cause; it presents the change of hand as the premise of a first decree rather than as the outcome of a dispute, an election, an abdication or a war, and gives no date for when the duties passed.",
+  "timing": "The Discord post is dated only by the relay's record of the source-channel carry, 18:15:38 UTC on 25 November 2026; the screenshot's own client clock reads 12:57 PM with no date and no recoverable offset. The register's most recent read is the survey of 17 November 2026 at 06:05:22Z, which still shows KristauxSoft as crown and must therefore fall before the change; the interval in which the hand passed is therefore eight days wide at most and unknown at its narrow end.",
+  "reactions": "Zero on the relayed post in the collection server.",
+  "ocr_notes": "The account name was re-read on a magnified pass and reads 'AndrewKase'; the register returns an exact resident of Russia by that spelling, which corroborates the reading. The word 'Kris' was re-read twice and reads identically; it is treated as an abbreviation of the registered crown KristauxSoft and not as the name of any separate hand in the register. The treaty's Russian signature was read on a separate magnified pass and reads '32Andrew', not 'AndrewKase'; the two are recorded as they stand.",
+  "full_transcription": "AndrewKase   12:57 PM\nHello everyone, I took over the duties of Kris and Saint Petersburg and I would like to announce as my first decree that a Non Agression Treaty has been signed with the Kingdom of Norway! We hope this will be a step in making northern Europe more peaceful and connected to each other ^^\n\nGlory to Saint Petersburg [imperial Russian tricolour flag emoji with the Saint Petersburg arms]\nGlory to Norway [flag of Norway emoji]\n@everyone"
+ },
+ "analyst_notes": "Claim against knowledge. What is claimed: that the account AndrewKase has taken over the duties of Kris and of Saint Petersburg. What is known: the register's read of 17 November 2026 returns AndrewKase as an exact resident of the nation Russia, returns KristauxSoft as Russia's crown with Saint Petersburg as its capital, and returns no one by the treaty signature '32Andrew'. The claim is corroborated in one direction and not in the other. It is corroborated by the treaty: the same account published a Norway–Russia treaty the same day and the instrument's Russian signature is styled 'TZAR OF RUSSIA', so a hand other than KristauxSoft is acting for Russia's crown — a crown role, not merely a ministry, on the treaty's own face. It is not corroborated by the register, which cannot be refreshed while the game's API is locked behind a key, so whether KristauxSoft remains king, whether the change is an abdication, an election, a succession on inactivity or a merely delegated regency, and whether it is complete or partial cannot be told from this batch. The register does not record an officer title for AndrewKase at all, so the announcement is the only evidence of the office, and the wording 'the duties of Kris and Saint Petersburg' is ambiguous between taking the crown and taking a viceroy's charge of the capital. For that reason the confidence is moderate and the importance a two: what matters for the Kingdom is the identity of the hand now speaking for a 108-resident, 29-town nation on Norway's new pact, and the check that settles it is the next successful registry read of Russia's crown and of AndrewKase's title, or a Russian government announcement naming its head of state. Watch next: whether the register's Russia detail changes its crown; whether Russia's own channel publishes the treaty; and whether the change is reflected in Russia's allies or enemies, none of which this item can show.",
+ "why_it_matters": "A nation of 108 residents and 29 towns has a new hand at its crown — one an eight-day-old register read cannot confirm — and that hand has just signed a non-aggression pact with Norway, so the identity of Russia's head of state is now load-bearing for reading a live northern accord.",
+ "links_to_scan_data": [
+  "Russia",
+  "Saint_Petersburg",
+  "KristauxSoft",
+  "AndrewKase",
+  "32Andrew",
+  "Norway",
+  "Normannaheim",
+  "Russian_Republic"
+ ]
+}

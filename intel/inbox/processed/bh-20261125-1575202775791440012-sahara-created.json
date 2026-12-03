@@ -1,0 +1,47 @@
+{
+ "item_id": "bh-20261125-1575202775791440012-sahara-created",
+ "captured_at": "2026-11-25T18:31:00Z",
+ "type": "server_news",
+ "nations": [
+  "Sahara"
+ ],
+ "summary": "A new nation named Sahara was created, the server's own Towny broadcast of the founding — for six and a half hours relayed by The Nostra Times under the caption 'The nation of Sahara was created' — naming thearbysworker as the player who created it.",
+ "confidence": "high",
+ "status": "announced_officially",
+ "importance": 1,
+ "at": "2026-11-25T17:33:27.601000+00:00",
+ "tags_from_source": [
+  "nation"
+ ],
+ "sources": [
+  {
+   "message_id": "1575202775791440012",
+   "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575202775791440012",
+   "origin": "The Nostra Times News #nostra-times",
+   "origin_guild_id": "1433001747277676635",
+   "origin_channel_id": "1464009020963557542",
+   "relayed_via": "#chat-a",
+   "posted_at": "2026-11-25T17:33:27.601000+00:00",
+   "attachment": "intel/attachments/1575202775791440012-Screenshot_2026-11-25_172859.png",
+   "extraction": "vision-ocr"
+  }
+ ],
+ "evidence": {
+  "document_type": "A single image attachment, 772 by 60 pixels, 14 KB — a tight horizontal crop of the in-game chat overlay. It shows one broadcast line in the server's own coloured formatting: the '[Towny]' label in gold, the notice in aqua, wrapped across two rows. It is a capture of the server's automated broadcast and not a /nation information panel, so it carries no board, no bank, no leader line, no capital, no town or resident count and no coordinates; unlike the Mojave founding this relay holds from 8 November 2026, no panel state accompanies it. The crop clips the partial remains of the chat lines immediately above and below, which are not read. No date, time, clock or channel name appears in the frame.",
+  "issuing_authority": "The EarthMC server itself: the line is the Towny plugin's automated nation-creation broadcast and not a player's proclamation, so the server is the source of the fact. The newspaper that relayed the capture is a player-run outlet and is not a party to it; the caption's credit line, 'Reported by: @sgtfelix', names the reporter of the repost and not the founder.",
+  "key_text": "\"[Towny] thearbysworker created a new nation called Sahara\" — outlet caption: \"The nation of Sahara was created. - Tags: nation - Reported by: @sgtfelix\".",
+  "trigger": "None, and none is possible: the line is the server's own record of an act, not a statement about one. No reason is given for the founding and no nation from which the founder or a town may have come is named.",
+  "timing": "The relayed post is timestamped 17:33:27 UTC on 25 November 2026; the capture bears no timestamp of its own, so the broadcast may precede the repost by any interval, but the newspaper normally posts such notices within the hour, and the figure is treated as the day of the founding and no more precise. The register's most recent read available to this relay is the survey of 17 November 2026, which predates the founding by eight days and returns no nation named Sahara.",
+  "reactions": "Zero on the relayed post in the collection server.",
+  "ocr_notes": "Read at full resolution; the single line is legible on two passes with identical wording. The founder's in-game name reads 'thearbysworker' — a single lower-case run with no interior capital, re-read to confirm, since a mis-split of the string would name the wrong player. The capture is a thin strip and the adjacent chat lines are cut off at the head and foot, so nothing above or below the broadcast is read. No panel accompanies it, so the nation's size, capital, location and board are unknown from the image.",
+  "full_transcription": "[Towny] thearbysworker created a new nation called Sahara\n\nOUTLET CAPTION: The nation of Sahara was created.  -  Tags: nation  -  Reported by: @sgtfelix"
+ },
+ "analyst_notes": "A founding and nothing more. What is established: the server recorded the creation of a nation named Sahara by the player thearbysworker, and the relay holds the broadcast itself, so the fact is not in doubt. What is not known and must not be filled in: the nation's size, capital, board, coordinates, neutrality and alliances, none of which the strip carries — the Mojave founding this relay holds was an order of magnitude better evidenced because it came with the game's own /nation panel and a registry read, whereas this is the bare broadcast line. The name gives the impression of a North African desert nation but no geography may be read from it, and the register's read of 17 November 2026 returns no nation called Sahara in any case, so the founding postdates the last survey this relay holds and cannot be checked against it. The two names to keep apart are the founder's and the reporter's: thearbysworker created the nation, sgtfelix relayed the notice, and only the first is a party to the act. The check that would give the founding its weight is the next successful registry read returning Sahara with its crown, capital, town and resident counts, and its ally and enemy lists; the item is filed as a one because nothing yet known makes it more. Watch next: whether Sahara appears large enough to matter — a nation that springs up with a pre-existing town is a secession, as the Mojave item showed — and whether its location falls near any charted nation of the Kingdom's sphere.",
+ "why_it_matters": "A new nation has appeared on the server and this relay has only its name, so it is recorded against the day the next registry read gives it a crown, a capital and a weight — the point being not the founding but that the map changed and the survey has not caught it.",
+ "links_to_scan_data": [
+  "Sahara",
+  "thearbysworker",
+  "Mojave",
+  "Sahul"
+ ]
+}

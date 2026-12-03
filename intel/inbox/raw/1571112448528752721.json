@@ -1,0 +1,35 @@
+{
+ "message_id": "1571112448528752721",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T10:56:29.215Z",
+ "posted_at": "2026-11-14T10:39:57.587000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The Nation of Ragusa Renames to Yugoslavia**\n\nTags: `nation`\nReported by: @pengpy",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571112448528752721",
+ "attachments": [
+  {
+   "filename": "image.webp",
+   "size": 1906,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571112230932455516/image.webp?ex=6af98bc9&is=6af83a49&hm=24e624fdcab1d69e5a88f724da6a7fd67fdc5565bcbf9447a75203a6d35822c3&",
+   "saved": "intel/attachments/1571112448528752721-image.webp"
+  }
+ ],
+ "reactions": 0
+}

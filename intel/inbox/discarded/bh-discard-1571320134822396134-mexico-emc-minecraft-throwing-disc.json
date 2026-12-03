@@ -1,0 +1,13 @@
+{
+  "message_id": "1571320134822396134",
+  "discarded_at": "2026-11-15T00:38:10Z",
+  "channel": "#chat-a",
+  "origin": "Mexico (EMC) #announcements",
+  "origin_guild_id": "1565229942265086132",
+  "origin_channel_id": "1565231514256548021",
+  "origin_message_id": "1571320134822396134",
+  "posted_at": "2026-11-15T00:25:13.858000+00:00",
+  "reason_code": "real_world_game_news",
+  "reason": "Continuation of the paired notice, posted two seconds later at 00:25:13Z on 15 November 2026: a YouTube link (watch?v=5um9-i2Ta7w) whose embed text reads \"NEW WEAPON AND OFF-HAND FOR BEDROCK! | TwitchCon San Diego — Take a first look at the upcoming features coming to Minecraft in 2027! A brand new weapon, the throwing disc ...\". This is Mojang's own platform announcement for a 2027 Minecraft feature, surfaced by the outlet's feed; it describes no EarthMC nation, figure or act and could not be verified against anything on the server registry. Same judgement as its pair: real-world game news, discarded, nothing sent.",
+  "attachments": 0
+}

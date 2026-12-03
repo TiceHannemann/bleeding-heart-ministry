@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261103-1567285009037922314-nubia-algeria",
+  "captured_at": "2026-11-03T21:58:00Z",
+  "type": "alliance",
+  "nations": ["Nubia", "Algeria"],
+  "summary": "The Grand Pasture of Nubia and Algeria concluded a friendship, non-aggression and one-way protection treaty, under which Nubia undertakes to defend Algeria, may seat an adviser in the Algerian government, and both agree to recognise Algerian independence and sovereignty.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-03T21:11:04.902Z",
+  "tags_from_source": ["alliance"],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1567285009037922314",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567285009037922314",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-03T21:11:04.902Z",
+      "attachment": "intel/attachments/1567285009037922314-Screenshot_2026-11-03_at_9.09.19_pm.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Seven-article bilateral treaty, forwarded into the Nubian announcements channel and re-posted there with a chat announcement carrying an @Nubian News role ping; the outlet relayed a screenshot of that post.",
+    "issuing_authority": "The Grand Pasture of Nubia and Algeria (joint instrument; posted publicly by the Nubian side, the Discord user twomoo1119, at 8:58 pm on 3 November 2026)",
+    "key_text": "The Grand Pasture of Nubia and Algeria agree to establish friendly relations and cooperate in matters of diplomacy and security under the following terms. 1. Non-Aggression: Both nations agree not to invade, attack or otherwise engage in acts of aggression against one another. 2. Diplomatic Support: Both nations agree to support one another diplomatically, including defending each other's interests and positions in international affairs where appropriate. 3. Protection: Nubia agrees to protect Algeria and provide military assistance when reasonably requested. This is a one-way commitment, and Algeria is not required to provide military assistance to Nubia in return. 4. Advising: Nubia may appoint a representative to participate in Algerian government discussions and provide advice on governmental decisions. 5. Aligned Diplomacy: Neither nation will enter into alliances with the enemies of the other without prior consultation. 6. Independence and Sovereignty: Both nations recognize Algeria as an independent and sovereign nation and agree to respect its independence. 7. General Cooperation: Both nations agree to maintain friendly relations and resolve any disagreements through diplomatic discussion.",
+    "trigger": "Not stated in the instrument. The announcement presents the treaty as following Algeria's recent independence from Spain, so the protectorate appears to have been taken up by Algeria at or shortly after it gained sovereignty.",
+    "timing": "Forwarded source footer reads #algeria-diplomacy, 3:08 am; the public announcement carrying it is timestamped 8:58 pm on 3 November 2026, and the Nostra Times relayed it at 9:09 pm the same evening. Both times are consistent with a single day's work; the instrument itself carries no date of signature.",
+    "reactions": "Four fire and three thumbs-up reactions on the announced post. Invite card for the Algeria [TN] server shows 12 online of 16 members, established November 2026.",
+    "ocr_notes": "Read twice independently (full frame and zoom) with identical results. The treaty has no printed title and no signature block, so the parties are named only in its opening line; the opening line reads 'The Grand Pasture of Nubia', the formal style of the Nubian nation, which the outlet shortens to 'Nubia'. The flags in the announcement body could not be resolved to a standard country emoji for Nubia (custom server emoji) but the Algerian flag (DZ) is unambiguous.",
+    "full_transcription": "3 November 2026 — twomoo1119 8:58 pm — [Forwarded] The Grand Pasture of Nubia and Algeria agree to establish friendly relations and cooperate in matters of diplomacy and security under the following terms. 1. Non-Aggression — Both nations agree not to invade, attack or otherwise engage in acts of aggression against one another. 2. Diplomatic Support — Both nations agree to support one another diplomatically, including defending each other's interests and positions in international affairs where appropriate. 3. Protection — Nubia agrees to protect Algeria and provide military assistance when reasonably requested. This is a one-way commitment, and Algeria is not required to provide military assistance to Nubia in return. 4. Advising — Nubia may appoint a representative to participate in Algerian government discussions and provide advice on governmental decisions. This is intended to improve communication and cooperation between the two governments. 5. Aligned Diplomacy — Neither nation will enter into alliances with the enemies of the other without prior consultation. 6. Independence and Sovereignty — Both nations recognize Algeria as an independent and sovereign nation and agree to respect its independence. 7. General Cooperation — Both nations agree to maintain friendly relations and resolve any disagreements through diplomatic discussion. #algeria-diplomacy • 3:08 am > — @Nubian News treaty with Algeria! ^^ — Please congratulate them on their recent independence from Spain. :) — [invite] Algeria [TN], 12 Online, 16 Members, Est. Nov 2026, Discord for the Nation of Algeria [EMC] — https://discord.gg/xWnDKDUh2"
+  },
+  "analyst_notes": "This is an alliance in the loose sense the outlet uses, but it should be read precisely rather than as a mutual-defence pact. Article 3 is expressly one-way: Nubia protects Algeria; Algeria owes nothing back. Article 4 lets Nubia seat a representative inside Algerian government discussions. That combination — one-way defence plus an advisory presence, with no Algerian counter-commitment — is the shape of a protectorate, not of a partnership of equals. Algeria signed away little of substance in return except article 5, which limits its ability to align against Nubia's enemies. The instrument is silent on the specific casus belli it is aimed at, on duration, and on withdrawal. The strongest reading of the motive is that Nubia is buying influence over a newly sovereign state cheaply, and that Algeria accepted protection because it does not yet have the means to defend itself. Note the source: the document was published by the Nubian side and reported by an outlet that classifies it 'alliance'; no Algerian channel or official is cited as having signed or announced it, so whether Algiers frames it the same way is unverified. The check that would settle the framing is the Algeria [TN] server (invite in the announcement, 16 members, founded November 2026) and the Algerian government's own announcements. Contact twomoo1119 (Discord) acts as the Nubian announcements voice and could be reached for terms; that name belongs in Kingdom-eyes-only material, never in a releasable report. Neither Nubia nor Algeria appears anywhere in the current scan archive, so the site does not yet chart either nation and the treaty will lead where the scans have nothing.",
+  "why_it_matters": "A new outside power has taken a protectorate over a newly independent nation in the Maghreb, giving Nubia a defended foothold and an advisory seat inside another government at no reciprocal cost.",
+  "links_to_scan_data": ["Nubia", "Algeria", "twomoo1119"]
+}

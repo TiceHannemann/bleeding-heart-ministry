@@ -1,0 +1,11 @@
+{
+  "message_id": "1567755905162805358",
+  "discarded_at": "2026-11-05T05:12:00Z",
+  "channel": "#chat-a",
+  "origin": "Mexico (EMC) #announcements",
+  "origin_message_id": "1567755905162805358",
+  "posted_at": "2026-11-05T04:22:15.287000+00:00",
+  "reason_code": "small_talk",
+  "reason": "A single line of banter, 'Tex-Mex was right there', mirrored from Mexico's announcements channel with no attachment, no embed, no named town or nation change and no act of any kind. It is a joke about a naming opportunity and carries no event; the relay's text extraction folds embeds into the message text, so the line is the whole of the message and nothing has been withheld. No item.",
+  "attachments": 0
+}

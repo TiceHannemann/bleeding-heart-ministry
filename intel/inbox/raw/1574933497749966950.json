@@ -1,0 +1,47 @@
+{
+ "message_id": "1574933497749966950",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T00:09:09.117Z",
+ "posted_at": "2026-11-24T23:43:26.713000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **America and Norway sign an NAP**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574933497749966950",
+ "attachments": [
+  {
+   "filename": "IMG_1433.png",
+   "size": 771521,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574932898333593693/IMG_1433.png?ex=6b07720f&is=6b06208f&hm=6640da38f5e5e097a8fc1d9258d09c247023dbaf402be25568749acb8d951334&",
+   "saved": "intel/attachments/1574933497749966950-IMG_1433.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 252082,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574932898685911040/image.png?ex=6b07720f&is=6b06208f&hm=dde603bd422cb02a616e13980be8df9ae1c151d5f408d647fc4ff28be1d0960b&",
+   "saved": "intel/attachments/1574933497749966950-image.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 148950,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574932898992103536/image.png?ex=6b07720f&is=6b06208f&hm=0e92983ac47955762fe4ff0428b5199786062d3b3b89c12ef8e3a39624d72a6a&",
+   "saved": "intel/attachments/1574933497749966950-image.png"
+  }
+ ],
+ "reactions": 0
+}

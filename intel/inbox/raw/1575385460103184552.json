@@ -1,0 +1,35 @@
+{
+ "message_id": "1575385460103184552",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-26T05:59:12.055Z",
+ "posted_at": "2026-11-26T05:39:22.935000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1482499831774839027",
+  "label": "The Nostra Times News",
+  "channel": "articles-newspaper"
+ },
+ "author": {
+  "id": "1567141078069674104",
+  "name": "The Nostra Times News #articles-newspaper",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "# :nt: Nostra Times Newspaper Issue #10 - November 26th 2026\n\nFeaturing:\n***Main Features***\n- ❌ *Doxxing Bans - What Happened?*\n- :nt: *THE NEWSPAPER IS BACK! - Issue 10*\n\n***Features***\n- 🇵🇱 *Tomekirys Banned - Is Poland Done?*\n- 🛡️ *New Alliances Formed - IDA, NATO, Comintern*\n- 🇺🇸 *The Surrender of Alabama*\n\n-# I would love to hear your feedback! Tell me in <#1433001748078923849> or DM me.\n\n@Articles @Newspaper",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575385460103184552",
+ "attachments": [
+  {
+   "filename": "51CfAAAAABJRU5ErkJggg.png",
+   "size": 1696133,
+   "url": "https://cdn.discordapp.com/attachments/1482499831774839027/1575385340359737406/51CfAAAAABJRU5ErkJggg.png?ex=6b09176e&is=6b07c5ee&hm=c16f95665b3813a3e850110bd778fd4a85513877bd2a5042f720b87f010d0952&",
+   "saved": "intel/attachments/1575385460103184552-51CfAAAAABJRU5ErkJggg.png"
+  }
+ ],
+ "reactions": 0
+}

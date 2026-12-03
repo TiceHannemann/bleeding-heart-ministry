@@ -1,0 +1,35 @@
+{
+ "message_id": "1574269311105892383",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-23T03:56:06.334Z",
+ "posted_at": "2026-11-23T03:44:12.277000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Newfoundland and Canada Sign an Alliance**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574269311105892383",
+ "attachments": [
+  {
+   "filename": "image_2026-11-23_134239758.png",
+   "size": 53980,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574268986852376678/image_2026-11-23_134239758.png?ex=6b0507be&is=6b03b63e&hm=007721a73560c8f6268924d41f7784dd03d813c9618cb6a25972f5d23b06eb69&",
+   "saved": "intel/attachments/1574269311105892383-image_2026-11-23_134239758.png"
+  }
+ ],
+ "reactions": 0
+}

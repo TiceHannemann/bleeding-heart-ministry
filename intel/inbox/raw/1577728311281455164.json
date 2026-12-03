@@ -1,0 +1,41 @@
+{
+ "message_id": "1577728311281455164",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-02T17:00:28.426Z",
+ "posted_at": "2026-12-02T16:49:02.184000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Libya and Egypt sign a Friendship Treaty**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @jinvinho)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577728311281455164",
+ "attachments": [
+  {
+   "filename": "IMG_1480.png",
+   "size": 873735,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577728095308218519/IMG_1480.png?ex=6b119d4a&is=6b104bca&hm=5d2006ed3c428b791e5ce73afbe48bab6e31b947035287bcd6f31fe5dcec1251&",
+   "saved": "intel/attachments/1577728311281455164-IMG_1480.png"
+  },
+  {
+   "filename": "Screenshot_20261202_232725_Discord.jpg",
+   "size": 116407,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577728095568269342/Screenshot_20261202_232725_Discord.jpg?ex=6b119d4a&is=6b104bca&hm=78fa134e330159e3ff0674a2c35053ea7688e62d7dcf73cde699cd8f6560abda&",
+   "saved": "intel/attachments/1577728311281455164-Screenshot_20261202_232725_Discord.jpg"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1571634321985507391",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T21:52:32.414Z",
+ "posted_at": "2026-11-15T21:13:41.915000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Vym and Sahka sign a friendship treaty**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @xavi22_10)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571634321985507391",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 78072,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571634044817506374/image.png?ex=6afb71c3&is=6afa2043&hm=a1010e9c272518c3b42174c6075049a310049b3d0c6db659b8e19d1c4cd0ad96&",
+   "saved": "intel/attachments/1571634321985507391-image.png"
+  }
+ ],
+ "reactions": 0
+}

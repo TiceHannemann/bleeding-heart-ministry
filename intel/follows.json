@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-03T13:09:35.614Z",
- "count": 39,
+ "updated": "2026-11-06T05:09:10.325Z",
+ "count": 40,
  "follows": {
   "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #curia-announcements": {
    "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
@@ -217,6 +217,15 @@
    "relayed_via": "#chat-a",
    "first_seen": "2026-11-03T11:34:27.598000+00:00",
    "notice_id": "1567139897427370029"
+  },
+  "Polish-Lithuanian Commonwealth | TN #🛎ㆍannouncements": {
+   "label": "Polish-Lithuanian Commonwealth | TN",
+   "channel": "🛎ㆍannouncements",
+   "guild_id": "1303780651819859968",
+   "channel_id": "1556674086292422717",
+   "relayed_via": "#chat-c",
+   "first_seen": "2026-11-06T04:32:00.472000+00:00",
+   "notice_id": "1568120747472457769"
   },
   "Switzerland #🔔・announcements": {
    "label": "Switzerland",

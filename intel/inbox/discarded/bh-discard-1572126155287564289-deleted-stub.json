@@ -1,0 +1,13 @@
+{
+  "message_id": "1572126155287564289",
+  "discarded_at": "2026-11-17T12:03:10Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1464009020963557542",
+  "origin_message_id": "1572126155287564289",
+  "posted_at": "2026-11-17T05:48:04.112000+00:00",
+  "reason_code": "deleted_stub",
+  "reason": "The relayed message text reads only '[Original Message Deleted]', with no attachment, no embed and no reaction retained, so the post's content was withdrawn before this relay read it and nothing is withheld from the record. It is recorded here so the stub is not re-analysed on every run. Note for the record, without inference: it was posted by The Nostra Times at 05:48Z on 17 November 2026, about two minutes before the same outlet relayed Zion's declaration of war on Gulf_Union, and its subject cannot be recovered from this relay's holdings.",
+  "attachments": 0
+}

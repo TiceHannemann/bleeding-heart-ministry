@@ -1,0 +1,35 @@
+{
+ "message_id": "1571022710006489223",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T05:38:28.566Z",
+ "posted_at": "2026-11-14T04:43:22.256000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Bavaria Joins the Netherlands**\n\nTags: `nation, alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571022710006489223",
+ "attachments": [
+  {
+   "filename": "image_2026-11-14_144058413.png",
+   "size": 38655,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571022149370781776/image_2026-11-14_144058413.png?ex=6af937e4&is=6af7e664&hm=adb3962ae9ea455b5ff7ad2a6adb233b1e0985f37c41c28806a26cae3fbfb8fc&",
+   "saved": "intel/attachments/1571022710006489223-image_2026-11-14_144058413.png"
+  }
+ ],
+ "reactions": 0
+}

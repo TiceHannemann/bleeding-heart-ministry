@@ -1,0 +1,35 @@
+{
+ "message_id": "1576363095477977108",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-28T22:30:19.324Z",
+ "posted_at": "2026-11-28T22:24:09.372000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Peru joins the Panama meganation**\n\nTags: `nation, alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576363095477977108",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-28_172043.png",
+   "size": 187306,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576362859523211394/Screenshot_2026-11-28_172043.png?ex=6b0ca5d1&is=6b0b5451&hm=24bcbc03f2f8b8c76df525411ed89b78fcab67633ee11ef53d5e1130d44dff32&",
+   "saved": "intel/attachments/1576363095477977108-Screenshot_2026-11-28_172043.png"
+  }
+ ],
+ "reactions": 0
+}

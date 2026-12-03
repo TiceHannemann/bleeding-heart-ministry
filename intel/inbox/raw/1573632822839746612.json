@@ -1,0 +1,35 @@
+{
+ "message_id": "1573632822839746612",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-21T23:02:03.258Z",
+ "posted_at": "2026-11-21T09:35:01.649000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Nusantara and Lanfang Sign an NAP**\n\nTags: `alliance`\nReported by: @7hoi (Credit: @kennz5820)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573632822839746612",
+ "attachments": [
+  {
+   "filename": "image_2026-11-21_193239385.png",
+   "size": 159117,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573632264879734854/image_2026-11-21_193239385.png?ex=6b035f80&is=6b020e00&hm=d6f5a6d9b01514e9c02f9bcf620c38b2b78b19d2b4465d48e2e3d9dd8051c64f&",
+   "saved": "intel/attachments/1573632822839746612-image_2026-11-21_193239385.png"
+  }
+ ],
+ "reactions": 0
+}

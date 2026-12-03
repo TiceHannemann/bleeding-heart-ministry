@@ -1,0 +1,35 @@
+{
+ "message_id": "1572365260374024295",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T22:32:51.610Z",
+ "posted_at": "2026-11-17T21:38:11.207000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Florida Declares War on Gulf Union**\n\nTags: `conflict`\nReported by: @7hoi (Credit: @archimedes_099)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572365260374024295",
+ "attachments": [
+  {
+   "filename": "IMG_8090.webp",
+   "size": 518744,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572364924292698253/IMG_8090.webp?ex=6afe1a73&is=6afcc8f3&hm=d57c9b4da8e6ae5e34349fcf92d6a48b5b54197a2aa201583bb42ea53796af8e&",
+   "saved": "intel/attachments/1572365260374024295-IMG_8090.webp"
+  }
+ ],
+ "reactions": 0
+}

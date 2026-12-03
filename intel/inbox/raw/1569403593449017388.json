@@ -1,0 +1,35 @@
+{
+ "message_id": "1569403593449017388",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-09T18:12:18.225Z",
+ "posted_at": "2026-11-09T17:29:34.787000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Lake Victoria announces its new government**\n\nTags: `governance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569403593449017388",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-09_at_5.27.28_pm.png",
+   "size": 312723,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569403235519701003/Screenshot_2026-11-09_at_5.27.28_pm.png?ex=6af35429&is=6af202a9&hm=bf1d3b5b3381c74bc0de4b5b6a480eb6cf5dc4227943c6db0cf20de75844ebf2&",
+   "saved": "intel/attachments/1569403593449017388-Screenshot_2026-11-09_at_5.27.28_pm.png"
+  }
+ ],
+ "reactions": 0
+}

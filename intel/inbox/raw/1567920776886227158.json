@@ -1,0 +1,35 @@
+{
+ "message_id": "1567920776886227158",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-05T15:33:07.635Z",
+ "posted_at": "2026-11-05T15:17:23.769000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Ethiopia and Sumer sign a NAP**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567920776886227158",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 296591,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567920551018889247/image.png?ex=6aedef4d&is=6aec9dcd&hm=daf82a02224f9aa21673d528cf2d4e466c96c32588232295044b015557e4adfb&",
+   "saved": "intel/attachments/1567920776886227158-image.png"
+  }
+ ],
+ "reactions": 0
+}

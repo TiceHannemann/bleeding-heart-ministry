@@ -1,0 +1,35 @@
+{
+ "message_id": "1567666621865267453",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-04T22:53:05.691Z",
+ "posted_at": "2026-11-04T22:27:28.490000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## The Golden Globe, ISSUE XIV!\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567666621865267453",
+ "attachments": [
+  {
+   "filename": "Fake_doxxing.png",
+   "size": 426294,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1567666511383101633/Fake_doxxing.png?ex=6aed02b6&is=6aebb136&hm=0515bec995885c7a1ac8a79e8711c7678bf82af7f30b478fec0e8a1d4c4c1247&",
+   "saved": "intel/attachments/1567666621865267453-Fake_doxxing.png"
+  }
+ ],
+ "reactions": 0
+}

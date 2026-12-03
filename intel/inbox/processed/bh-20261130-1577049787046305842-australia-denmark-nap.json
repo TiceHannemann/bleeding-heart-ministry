@@ -1,0 +1,90 @@
+{
+  "item_id": "bh-20261130-1577049787046305842-australia-denmark-nap",
+  "captured_at": "2026-11-30T20:00:24Z",
+  "type": "non_aggression_pact",
+  "nations": [
+    "Australia",
+    "Denmark"
+  ],
+  "summary": "Australia and Denmark signed and published a non-aggression pact on 30 November 2026, its instrument a two-clause document headed 'Non-Aggression Pact' that binds the two to handle diplomatic issues in private channels, to drop any previous or existing embargoes, and to stay out of one another's affairs and of conflicts and wars inside each other's claimed land, announced in a message from Australia's registered king Near_r, in-game resident and mayor of the capital town Melbourne, displayed as 'Near_r | Melbourne', which thanked the Danish hand and pinged the server, and signed for Australia by Near_r as Australia Representative and for Denmark by a hand signing 'Yellow' as Denmark Representative, a name that is not the register's Danish king 32Jazper, neither nation appearing on the other's registered ally list at the Ministry archive's read of 19 November 2026.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-30T19:52:49.400000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "pact",
+  "sources": [
+    {
+      "message_id": "1577049787046305842",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577049787046305842",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1577049787046305842",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-30T19:52:49.400000+00:00",
+      "attachment": "intel/attachments/1577049787046305842-Screenshot_2026-11-30_145040.png",
+      "extraction": "vision-ocr"
+    },
+    {
+      "message_id": "1577049787046305842",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577049787046305842",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1577049787046305842",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-30T19:52:49.400000+00:00",
+      "attachment": "intel/attachments/1577049787046305842-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Two PNGs on one message, of two kinds. The first, intel/attachments/1577049787046305842-Screenshot_2026-11-30_145040.png, is 1150 by 508 pixels and 220,877 bytes: a Discord screenshot in dark theme cropped to a single post, showing an avatar, the display name 'Near_r | Melbourne' in a gold role colour with an AUS badge and a gold crown, the bare clock stamp '8:47 AM', the whole of the announcement text, a thumbnail of the treaty beneath it, and a reaction row of four marks, the room to the right of the post left empty. The second, intel/attachments/1577049787046305842-image.png, is 1086 by 1448 pixels and 2,664,005 bytes and is the instrument itself: a portrait document on an aged-parchment ground within a double decorative rule carrying small cross accents at the centre of the top, bottom and side margins, headed NON-AGGRESSION PACT in a blackletter face, with the Australian wattle flag at the left and the Dannebrog at the right below the title, then two numbered clauses and two sub-clauses, a two-column signature block each carrying a name, a hand-drawn signature and a rule, and a small engraving of a rat at the lower right. In form it is a document of state - a title, stated terms, and two signatories each styled a national Representative - but it is a short one: two substantive clauses, no preamble, no date, and no provision for duration or withdrawal, which distinguishes it from the six-article instrument Bavaria and Switzerland signed on 28 November 2026.",
+    "issuing_authority": "The announcement is the parties' own act, carried by the player-run newspaper The Nostra Times News under the caption 'Australia and Denmark sign an NAP', which is not a party and adds only its own classification, 'alliance', and the credit 'Reported by: @yerg_9347'. The Discord frame names the posting account 'Near_r | Melbourne', which resolves on the register to Near_r, the registered king of Australia and the resident and mayor of the capital town Melbourne - so the announcing hand is the Australian head of state's own. The Danish hand is not so settled: the treaty's Danish signature reads 'Yellow' and is styled Denmark Representative, while the register's king of Denmark is 32Jazper, capital Copenhagen, so the Danish signatory is read as an envoy or a second office-holder rather than the crown, and this is recorded as unresolved. No token, link or credential appears in either image.",
+    "key_text": "Announcement, as displayed: 'Hello everyone we have signed an NAP with Denmark. We are glad to be working alongside other friendly nations to ensure peaceful relations internationally.' then 'Thanks uces [clap emoji]' and a server-wide mention. The outlet's caption reads 'Australia and Denmark sign an NAP', tagged 'alliance', credited 'Reported by: @yerg_9347'. Treaty, as printed: 'NON-AGGRESSION PACT'; '1. Denmark and Australia agree to cooperate in any diplomatic issues between the two nations using private channels.'; '2. Denmark and Australia agree to drop any previous or existing embargoes and agree to stay out of one another's affairs.'; 'a. Denmark agrees to stay out of conflicts and wars inside of Australia's claimed land.'; 'b. Australia agrees to stay out of conflicts and wars inside of Denmark's claimed land.'; then the signature block, 'Near_r' over 'Australia Representative' and a cursive 'Yellow' over 'Denmark Representative'.",
+    "trigger": "None is recited in the instrument and none is evident. The document gives no preamble and names no grievance, no disputed claim and no common adversary; the United Kingdom, which both parties carry among their registered enemies, is not mentioned anywhere. The only oblique signal is the second clause's undertaking to 'drop any previous or existing embargoes', the document's own word, which implies that embargoes had stood between the two at some point, though this relay's register carries no embargo record for either nation and cannot confirm it. What the pact does is extend to Denmark the same abstention Australia had been building across November. At the Ministry archive's read of 19 November 2026 Australia carries ten allies (Canada, Germany, America, Switzerland, Amazon, SA, Oceania, Vym, Mali and Uruguay) and five enemies (PRC, Ming, Namibia, United_Kingdom and Vaygach), and Denmark ten allies (France, Spain, Scotland, Palestine, Sweden, Netherlands, Brazil, PLC, Lower_Saxony and Eire) and one enemy (United_Kingdom); neither appears on the other's ally list, so the pact is a first tie between them rather than a renewal. The register's Australian list is itself already stale in one place: this relay recorded on 24 November 2026 that Australia had severed its alliance with Germany, yet Germany still stands on the list at that earlier read.",
+    "timing": "The relayed copy is stamped 2026-11-30T19:52:49.400Z, which is this item's at; the relay staged the file at 19:57:23Z, some four and a half minutes later. The outlet's caption carries no date of its own. The instrument is undated: neither signature block carries a date, and the Discord frame's stamp is a bare '8:47 AM' with no date and no zone. The Ministry archive read behind every identification is the live scan whose frame is stamped 2026-11-19T06:05:22Z and carries 253 nations; it predates the announcement by eleven days, and the game's own API has required a key since 19 November 2026, so every later scan on the Ministry server has failed and no later read is available to this seat. Nothing here can therefore confirm or refute the pact from a registry diff.",
+    "reactions": "The screenshot's reaction row shows four marks on the original post - a custom wattle-flower emblem at four, a fire emoji at five, a red heart at four and the Israeli flag emoji at two - a modest public-interest signal on a post that also carries a server-wide ping. The relayed copy logs zero reactions in the collection server, a followed channel not carrying its counters through.",
+    "ocr_notes": "Both images were read whole and twice, the instrument for its clauses and signature block and the screenshot for its header, body and reaction row, and the two renderings of the treaty text agreed on every clause. Three points are put on the record rather than smoothed. First, the second clause's key word was returned as 'embargoes' on the fuller read and 'embargos' on another; 'embargoes' is recorded as read. Second, the Danish signature was read twice as the cursive word 'Yellow', which is neither the register's Danish king 32Jazper nor any name this relay can tie to a Danish office; it is recorded only as read and left unresolved. Third, the small mark beneath the Australian name was read as a hand-drawn squiggle with a resemblance to Arabic script and is recorded only as the signatory's own rendering of his name; no separate hand is inferred from it. The reaction emoji were read as the custom wattle emblem, the fire, the red heart and the Israeli flag, and the crown and AUS badge beside the poster's name are taken to be role labels in the posting server rather than words of the announcement. One vision pass on the screenshot estimated its pixel dimensions slightly larger than the file's actual 1150 by 508 and placed the treaty in a thumbnail at the lower left; the measurements recorded here are the file's own. Nothing in either image carries a token, a link or a credential.",
+    "full_transcription": "DISCORD POST (screenshot, dark theme, one post, 1150 by 508 px PNG, Screenshot_2026-11-30_145040.png)\n[header: avatar - display name 'Near_r | Melbourne' in gold - badge 'AUS' - gold crown - stamp '8:47 AM']\n\nHello everyone we have signed an NAP with Denmark. We are glad to be working alongside other friendly nations to ensure peaceful relations internationally.\n\nThanks uces [clap emoji]\n@everyone\n\n[attached thumbnail: the Non-Aggression Pact document]\n\n[reaction row: custom wattle-flower emblem 4 | fire emoji 5 | red heart 4 | Israeli flag emoji 2 | +]\n\nTREATY IMAGE (portrait, 1086 by 1448 px PNG, image.png)\n[aged-parchment ground, double decorative rule with small cross accents]\n[cross]\nNON-AGGRESSION PACT\n[Australian wattle flag]  [Dannebrog]\n\n1. Denmark and Australia agree to cooperate in any diplomatic issues between the two nations using private channels.\n2. Denmark and Australia agree to drop any previous or existing embargoes and agree to stay out of one another's affairs.\n   a. Denmark agrees to stay out of conflicts and wars inside of Australia's claimed land.\n   b. Australia agrees to stay out of conflicts and wars inside of Denmark's claimed land.\n\nNear_r\n[hand-drawn signature]\n_____________________\nAustralia Representative\n\nYellow [cursive]\n_____________________\nDenmark Representative\n\n[engraving of a rat, lower right]"
+  },
+  "analyst_notes": "What is established and what is claimed.\n\nThat Australia and Denmark published a signed non-aggression pact on 30 November 2026, in the form of a titled two-clause document with two named signatories, and announced it through the outlet The Nostra Times News under an Australian crown's own account, is established: the title, both clauses and both sub-clauses, and the two signature blocks were legible and identical on every pass. Because the announcement is the parties' own act and the instrument is a formal document rather than a paraphrase or a jest, the status is official and the confidence is put at high, with the only caveat being the identity of the Danish signatory, which is a question about the signer and not about whether the pact was made.\n\nWhat it is not. It is not an alliance. The two clauses bind the parties only to abstain and to cooperate privately - no embassy language, no mutual defence, no shared command - and the register carries neither nation among the other's allies at the read of 19 November 2026. The outlet's own tag is 'alliance', which is its classification and not the instrument's word; the treaty's word is non-aggression. The relation this item records is therefore 'pact' and not 'formed'. It is also markedly thinner than the pact this relay filed two days earlier between Bavaria and Switzerland: no preamble, two clauses against six, no dates, and no rule for withdrawal or duration, so it should be read as a light and easily abandoned undertaking rather than a treaty of state.\n\nWhy it is worth filing. Australia is one of the world's larger powers at five hundred and eighty-one residents and a hundred and forty-two towns, Denmark a substantial one at three hundred and eighty-one residents and forty-three towns, and the two had no tie to each other at the last read. Both, more tellingly, carry the United Kingdom among their registered enemies - Australia alongside the PRC, Ming, Namibia and Vaygach, Denmark alone - while sharing no common ally, so the pact joins two powers that stand on the same side of one live hostility. Nothing in the instrument says so, and a non-aggression pact is abstention rather than alignment; but the document's own undertaking to drop standing embargoes suggests the pair had recently been at friction, and the effect of the pact is to close a possible second front for both while each faces the United Kingdom. The relation between the two is left at 'pact'; the strategic shadow is recorded and not asserted. The check that would settle whether this is an isolated bilateral courtesy or the first step of an anti-United Kingdom grouping is a later read of either nation's ally and pact lists, which the register cannot supply while scans are paused by the missing API key. A second check is the identity of 'Yellow': if that hand is a Danish office-holder of standing rather than the king, the pact was made below the crown's own signature on that side, which would lower its weight.",
+  "why_it_matters": "Two of the region's larger powers - Australia, five hundred and eighty-one residents and a hundred and forty-two towns, and Denmark, three hundred and eighty-one residents and forty-three towns - have formalised non-aggression where they had no tie before, the more notable because both already carry the United Kingdom among their registered enemies while sharing no ally: the pact is abstention rather than alignment, but it removes a potential front between two powers standing against a common adversary, and it was announced by the Australian king in person.",
+  "links_to_scan_data": [
+    "Australia",
+    "Denmark",
+    "Near_r",
+    "Yellow",
+    "32Jazper",
+    "United_Kingdom",
+    "PRC",
+    "Ming",
+    "Namibia",
+    "Vaygach",
+    "Canada",
+    "America",
+    "Switzerland",
+    "Amazon",
+    "Oceania",
+    "Vym",
+    "Mali",
+    "Uruguay",
+    "Germany",
+    "France",
+    "Spain",
+    "Sweden",
+    "Netherlands",
+    "Brazil",
+    "PLC",
+    "Lower_Saxony",
+    "Eire",
+    "Scotland",
+    "Palestine",
+    "Melbourne",
+    "Copenhagen"
+  ],
+  "contact": "Near_r (in-game; the registered king of Australia, resident and mayor of the capital town Melbourne, displayed in the Discord frame as 'Near_r | Melbourne') - the head of state who announced the pact and signed it for Australia, and the Ministry's standing point of contact for the Australian crown. For Denmark the signatory is the hand signing 'Yellow' (styled Denmark Representative in the treaty), whose relation to the register's Danish king 32Jazper is not shown."
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1572061299255414827",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T11:33:51.238Z",
+ "posted_at": "2026-11-17T01:30:21.229000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## The Golden Globe, ISSUE XVII.5! (0.5) Edition!\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572061299255414827",
+ "attachments": [
+  {
+   "filename": "TGG_BREAKING_NATO.png",
+   "size": 948904,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1572061218015944734/TGG_BREAKING_NATO.png?ex=6afcff99&is=6afbae19&hm=5251ae60db27daeeaf2c93b5a164b91d05b97608f7427a2ada5b6398bde427d5&",
+   "saved": "intel/attachments/1572061299255414827-TGG_BREAKING_NATO.png"
+  }
+ ],
+ "reactions": 0
+}

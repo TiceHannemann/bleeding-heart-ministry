@@ -1,0 +1,35 @@
+{
+ "message_id": "1567650368907644981",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-04T21:45:06.349Z",
+ "posted_at": "2026-11-04T21:22:53.483000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sweden, Nordic, and FInland create the Northern Alliance**\n\nTags: `alliance`\nReported by: @yergemite",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567650368907644981",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-04_145059.png",
+   "size": 93907,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567650069140742204/Screenshot_2026-11-04_145059.png?ex=6aecf366&is=6aeba1e6&hm=88ce2bd7687f6a39f6a508871a93c50f3635a300eb880e6baf4103c34ff69e9b&",
+   "saved": "intel/attachments/1567650368907644981-Screenshot_2026-11-04_145059.png"
+  }
+ ],
+ "reactions": 0
+}

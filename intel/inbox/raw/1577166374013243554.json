@@ -1,0 +1,28 @@
+{
+ "message_id": "1577166374013243554",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T04:23:24.625Z",
+ "posted_at": "2026-12-01T03:36:05.899000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1425139628410671326",
+  "channel_id": "1489358506745139410",
+  "label": "Empire of Brazil | EMC",
+  "channel": "📢・announcements"
+ },
+ "author": {
+  "id": "1567141739213488209",
+  "name": "Empire of Brazil | EMC #📢・announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "https://klipy.com/gifs/333-larp-1\n333 larp",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577166374013243554",
+ "attachments": [],
+ "reactions": 0
+}

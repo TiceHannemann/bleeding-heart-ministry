@@ -1,0 +1,39 @@
+{
+  "item_id": "bh-20261103-1567232612425011210-greece-government",
+  "captured_at": "2026-11-03T18:05:00Z",
+  "type": "leadership_or_internal",
+  "nations": ["Greece"],
+  "summary": "Greece announced a temporary government, approved by a majority of the nation's mayors rather than by election, with Manoia as Vasiliás, _dDelirious as President and PROMY19 as Prothypourgós, each heading a named portfolio, to remain in effect until elections are held between political parties.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-03T17:40:00Z",
+  "tags_from_source": ["governance"],
+  "sources": [
+    {
+      "message_id": "1567232612425011210",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567232612425011210",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-03T17:42:52.576Z",
+      "attachment": "intel/attachments/1567232612425011210-Screenshot_2026-11-03_124133.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Cabinet announcement posted in Greece's own Discord by the President, bilingual (English then Greek), relayed to the outlet as a screenshot",
+    "issuing_authority": "_dDelirious (Athens), President of Greece — posted under an @everyone ping",
+    "key_text": "\"And with that, we officially announce the temporary government of Greece that was approved by the majority of mayors of the nation. It will be in effect until elections are held between political parties.\" — Vasiliás: Manoia; President: _dDelirious (Athens); Prothypourgós (Prime Minister): PROMY19 (Rhodopi); Minister for Foreign Affairs: Luciano_Austrian (Thessaloniki); Minister of Development & Economy: MorfOnios (Kastoria); Minister of Interior: Manapo (Pindus); Minister of National Defense: ItzGlazzy; Minister of Infrastructure: Japlo1505 (Drama); Minister of Justice: Szuper (Corinth). Greek text repeats the same roster (Βασιλιάς / Πρόεδρος / Πρωθυπουργός …), closing with \"Ζήτω η Ελλάδα!\".",
+    "trigger": "Absence of an elected government: the arrangement is explicitly provisional, ratified by a majority of town mayors, and lasts only until party elections are held.",
+    "timing": "Posted at 12:40 PM on the capturing client's clock on 3 November 2026 — 17:40 UTC if that client ran on UTC−5, consistent with the screenshot filename (12:41:33) and with the outlet relaying it at 17:42:52 UTC, two minutes later.",
+    "reactions": "One reaction at capture, the Greek flag. The post was minutes old when mirrored, so this is latency, not indifference.",
+    "ocr_notes": "Two independent reads agree on every handle except the Minister of Development & Economy, read as MorfOnios and Morf0nios (letter O versus digit zero) — a near-miss on a small glyph, as with the Byzantium cabinet earlier today. ItzGlazzy and Szuper carry no town tag in either read, so the English and Greek halves of the document are consistent in omitting them and this is not an OCR gap. Offices are given in two title systems at once — Greek royal and ministerial titles in the header line (Vasiliás, Prothypourgós, Ypourghós) with plain English portfolio names below — and the prefix @🏛️ marks the two government-role tags rather than separate persons, so the roster is nine people, not eleven.",
+    "full_transcription": "_dDelirious (Athens) 12:40 PM\n@everyone\n\n🇬🇧 - And with that, we officially announce the temporary government of Greece that was approved by the majority of mayors of the nation. It will be in effect until elections are held between political parties.\n\n@👑 - Vasiliás - @Manoia\n@President - @_dDelirious (Athens)\n@🏛️ - Prothypourgós: @PROMY19 (Rhodopi)\n\n@🏛️ - Ypourghós\n\nMinister for Foreign Affairs: @Luciano_Austrian (Thessaloniki)\nMinister of Development & Economy: @MorfOnios (Kastoria)\nMinister of Interior: @Manapo (Pindus)\nMinister of National Defense: @ItzGlazzy\nMinister of Infrastructure: @Japlo1505 (Drama)\nMinister of Justice: @Szuper (Corinth)\n---------------------------------------------------------------------------------------------------------------------------------\n\n🇬🇷 - Ανακοινώνουμε την προσωρινή κυβέρνηση της Ελλάδας που εγκρίθηκε από την πλειοψηφία των δημάρχων του κράτους, η οποία θα είναι σε ισχύ μέχρι να γίνουν εκλογές μεταξύ πολιτικών κομμάτων.\n\nΒασιλιάς: @Manoia\nΠρόεδρος: @_dDelirious (Athens)\nΠρωθυπουργός: @PROMY19 (Rhodopi)\nΥπουργός Εξωτερικών: @Luciano_Austrian (Thessaloniki)\nΥπουργός Ανάπτυξης & Οικονομίας: @MorfOnios (Kastoria)\nΥπουργός Εσωτερικών: @Manapo (Pindus)\nΥπουργός Εθνικής Αμύνης: @ItzGlazzy\nΥπουργός Υποδομών: @Japlo1505 (Drama)\nΥπουργός Δικαιοσύνης: @Szuper (Corinth)\n\n🇬🇷 Ζήτω η Ελλάδα! 🇬🇷\n\n[reactions: Greek flag 1]"
+  },
+  "analyst_notes": "The announcement matters less for who holds which portfolio than for what it says about how Greece is currently governed. Three details carry weight. First, the government is described as temporary and as approved by a majority of mayors, not by a vote of the nation: a mayoral ratification is a weaker mandate than an election, and the qualifier 'majority' implies part of the nation did not endorse it, so the document is evidence of an interim arrangement rather than a settled administration. Second, the term is bounded by an event that has not yet happened — elections between political parties — which says two things at once: parties exist and are expected to contest, and no date is given, so the interim period has no stated end. Until a date or a result appears, any statement about who rules Greece should be dated, not asserted. Third, the executive is split three ways — a Vasiliás, a President and a Prothypourgós — and it is the President, not the King, who issued the announcement, the reverse of the Byzantium presentation earlier today where the head of state spoke. Nothing here states foreign policy, alignment or hostility, so no assessment of Greece's stance should move on this document, and no alliance should be inferred from the shared Eastern Mediterranean vocabulary: Byzantium's 'Save the East' and Greece's Greek-language revival styling are rhetorical, not a pact. The claim that cannot be checked from this document is whether a Greek king's tenure has ended or been suspended to make room for the interim cabinet; the checks that would settle it are the scan archive for Greece's leader field across the last two frames and a comparison of the named towns with Greece's town list, since seven of the nine officeholders carry a town tag and Manoia, ItzGlazzy and Szuper carry none.",
+  "why_it_matters": "Greece has put an unelected interim cabinet on record naming every portfolio, which both dates its present leadership and gives the contact register seven more reachable officeholders and towns.",
+  "links_to_scan_data": ["Greece", "Athens", "Rhodopi", "Thessaloniki", "Kastoria", "Pindus", "Drama", "Corinth", "Manoia", "_dDelirious", "PROMY19", "Luciano_Austrian", "MorfOnios", "Manapo", "ItzGlazzy", "Japlo1505", "Szuper"],
+  "contact": "_dDelirious (in-game), President of Greece; PROMY19 (in-game), Prothypourgós"
+}

@@ -1,0 +1,41 @@
+{
+ "message_id": "1575235755557650450",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T20:37:11.254Z",
+ "posted_at": "2026-11-25T19:44:30.590000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Norway and Russia sign an NAP**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575235755557650450",
+ "attachments": [
+  {
+   "filename": "IMG_1441.png",
+   "size": 450802,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1575235368956198942/IMG_1441.png?ex=6b088bc2&is=6b073a42&hm=519f9f14eab537ad76ae9ff11e5e93632dfcef073d95540e7bdca92ca422d8e5&",
+   "saved": "intel/attachments/1575235755557650450-IMG_1441.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 598203,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1575235369337626684/image.png?ex=6b088bc2&is=6b073a42&hm=f1b9288e8368c6234668d3ac7ef4beb992acc84fc275897d11cb53154c72741e&",
+   "saved": "intel/attachments/1575235755557650450-image.png"
+  }
+ ],
+ "reactions": 0
+}

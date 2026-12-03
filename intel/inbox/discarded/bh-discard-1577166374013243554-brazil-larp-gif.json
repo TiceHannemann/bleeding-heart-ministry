@@ -1,0 +1,13 @@
+{
+  "message_id": "1577166374013243554",
+  "discarded_at": "2026-12-01T04:25:36Z",
+  "channel": "#chat-a",
+  "origin": "Empire of Brazil | EMC #📢・announcements",
+  "origin_guild_id": "1425139628410671326",
+  "origin_channel_id": "1489358506745139410",
+  "origin_message_id": "1577166374013243554",
+  "posted_at": "2026-12-01T03:36:05.899000+00:00",
+  "reason_code": "meme",
+  "reason": "A reaction GIF, not a finding. The Empire of Brazil's announcement channel relays into #chat-a at 03:36:05Z on 1 December 2026 a bare link, 'https://klipy.com/gifs/333-larp-1', with the two-word caption '333 larp'. It carries no message body, no quoted document, no nation, town or office acting, and no attachment (the raw record's attachment list is empty and the collection half downloaded no image); the link points to a third-party GIF host and the caption '333 larp' is chat shorthand with no state or diplomatic meaning. There is nothing to extract and no event of the kind this relay files. The raw record stays in intel/inbox/raw/1577166374013243554.json; there is no image.",
+  "attachments": 0
+}

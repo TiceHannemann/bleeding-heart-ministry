@@ -1,0 +1,35 @@
+{
+ "message_id": "1577802196077117532",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-02T22:09:29.102Z",
+ "posted_at": "2026-12-02T21:42:37.692000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## The Golden Globe, ISSUE XXI\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577802196077117532",
+ "attachments": [
+  {
+   "filename": "aegis-prc.png",
+   "size": 713594,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1577802115919908965/aegis-prc.png?ex=6b11e23a&is=6b1090ba&hm=b49a341bca5f2400139e0e67471a92bbad26ae3760af7cd7c57e1c458eee9191&",
+   "saved": "intel/attachments/1577802196077117532-aegis-prc.png"
+  }
+ ],
+ "reactions": 0
+}

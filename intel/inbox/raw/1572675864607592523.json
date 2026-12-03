@@ -1,0 +1,28 @@
+{
+ "message_id": "1572675864607592523",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T18:28:53.320Z",
+ "posted_at": "2026-11-18T18:12:25.027000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@everyone IM BACK!",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572675864607592523",
+ "attachments": [],
+ "reactions": 0
+}

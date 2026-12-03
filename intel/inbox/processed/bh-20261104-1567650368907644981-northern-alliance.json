@@ -1,0 +1,56 @@
+{
+  "item_id": "bh-20261104-1567650368907644981-northern-alliance",
+  "captured_at": "2026-11-04T21:52:15Z",
+  "type": "alliance",
+  "nations": [
+    "Sweden",
+    "Nordic",
+    "Finland"
+  ],
+  "summary": "Sweden, Nordic and Finland announced the founding of the Northern Alliance for mutual defence and close collaboration, opened it to further recruitment across Europe and the northern regions, and named Vinland as its first non-founding member.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-04T21:22:53.483Z",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1567650368907644981",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567650368907644981",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-04T21:22:53.483000+00:00",
+      "attachment": "intel/attachments/1567650368907644981-Screenshot_2026-11-04_145059.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Screenshot of a Discord announcement carrying an @everyone ping shut inside a collapsed ping pill, followed by a server-invite embed for the alliance's own Discord, which names the server Northern Alliance, gives it 31 members and 18 online, dates it to October 2026, and tags it Minecraft, EarthMC, alliance Discord. Relayed by The Nostra Times News under the one-line caption 'Sweden, Nordic, and FInland create the Northern Alliance' with the outlet's own tag, alliance.",
+    "issuing_authority": "Smafolk | Skien, posting under the community's own EMC badge rather than a national one, so the announcement is made in a community channel and not in the announcements channel of any of the three founding nations. No head of state or government of Sweden, Nordic or Finland appears in the document, no signatory is named, and the poster's own nation is not visible in the crop; the kings of the three nations in the game's registry are Grenv, Only_YouTube and CommunistBean respectively, and none of them is the poster.",
+    "key_text": "\"Today marks the beginning of the Northern Alliance, the founding member states are Sweden, Nordic, and Finland.\" — \"We are currently recruiting countries in Europe and northern areas of the world.\" — \"With the current collapse of the Entente many have said we are the strongest group in Europe. We also say that Vinland will join and is our first none founding member!\" — \"With this being said there will be strong collaboration between members and mutual defense.\" — \"Long live Scandinavia and long live the north, may pine trees grow.\" — \"Join our discord server for memberships and or asking for deal.\"",
+    "trigger": "Not stated as a cause. The announcement gives the collapse of the Entente as its context and as the reason others have called the new grouping Europe's strongest, and it gives no casus, no duration and no obligation beyond 'strong collaboration' and 'mutual defense'.",
+    "timing": "The outlet relayed it at 21:22:53Z on 4 November 2026, ninety seconds after the Russian Republic's withdrawal and two minutes after the PLC's recantation; the outlet carried the three within three minutes of one another. The announcement is stamped 1:46 PM and the screenshot file is named Screenshot_2026-11-04_145059, about sixty-five minutes later on the same clock; no date divider is visible, so the post is of the same day as the capture. The invite embed dates the alliance's Discord server to October 2026 and shows 31 members, 18 of them online at capture — the server predates the announced founding, which is itself consistent with a bloc assembled out of an existing community. Neither clock can be tied to a fixed zone from the crop, so only the relay time is firm.",
+    "reactions": "A heart and one add-reaction button on the original; none on the relayed post in the collection server. Two reactions is no public-interest signal either way.",
+    "ocr_notes": "Read three times — full frame, header-plus-body at full resolution, and the header band alone — with the founding list identical on every pass, 'the founding member states are Sweden, Nordic, and Finland'. Nordic is the spelling in the image and is not a misreading of Norway or an adjective: the game's registry carries a nation of exactly that name, with its capital at Nordic and its king Only_YouTube. The outlet's caption misspells Finland as 'FInland' and omits Vinland altogether; the image governs. The body carries a stray trailing pipe where the poster's cursor sat when the capture was taken, so the message may have been edited after this screenshot. The invite embed's icon is a flag of a red Nordic cross on a yellow field. The invite URL is legible and is recorded in the transcription for the record; it should not be treated as a contact route in any releasable document.",
+    "full_transcription": "[Avatar: Minecraft character skin on terrain] Smafolk | Skien  EMC badge  1:46 PM\n\nToday marks the beginning of the Northern Alliance, the founding member states are Sweden, Nordic, and Finland. We are currently recruiting countries in Europe and northern areas of the world. With the current collapse of the Entente many have said we are the strongest group in Europe. We also say that Vinland will join and is our first none founding member! With this being said there will be strong collaboration between members and mutual defense. |\n\nLong live Scandinavia and long live the north, may pine trees grow.\n\nJoin our discord server for memberships and or asking for deal.\n\n@everyone\n\nhttps://discord.gg/ZyGWuBDJX\n\n[Invite embed: red Nordic cross on a yellow field] Northern Alliance — 18 Online, 31 Members — Est. Oct 2026 — [grass block icon] Minecraft — Minecraft, EarthMC, Alliance Discord — [Join]\n\n[Reaction row: heart 2]\n\nOutlet caption: Sweden, Nordic, and FInland create the Northern Alliance — Tags: alliance — Reported by @yergemite."
+  },
+  "analyst_notes": "The founding is better supported than most announcements this relay sees, because the game's own registry corroborates the pairing independently of the announcement. Read against the registry (EarthMC API v4, 4 November 2026) the three founding nations are already declared allies of one another in the pairs that matter: Sweden lists Denmark, Finland and Nordic among its allies; Nordic lists Aba, Tuscany, Sweden and Finland; Finland lists Panama, Soviet_Union, Sweden, Russia and Nordic. Sweden to Finland, Sweden to Nordic and Nordic to Finland are therefore all in the game's record already, so the announcement formalises a set of bilateral allies into a named bloc rather than announcing something that does not yet exist — that is why the confidence is high and the relation formed. The weight is real but second-tier: Sweden is 44 towns and 154 residents, Nordic 22 and 51, Finland 44 and 119, which is 110 towns and 324 residents jointly, against the 149 towns and 623 residents of the Organisation of Turkic States recorded earlier the same day, and against the PLC's 159 towns and 667 residents. Vinland's accession is not in the registry — its allies are Baleares, Acadia, Norway, Canada, America, Nunavut, Uruguay and Ethiopia, and none of the founding three appears — and the document attributes the accession to the alliance's own voice ('we also say that Vinland will join'), so it is a claim about a third party and Vinland is accordingly left out of the nations list; the check is Vinland's own announcement or its registry entry. Three framings deserve scepticism. The collapse of the Entente is asserted as context and appears nowhere in this relay's holdings, so the bloc is claiming to be Europe's strongest after the fall of a coalition this record cannot confirm ever existed in this world; the check is the registry entries of the nations named as Entente members. The claim to be Europe's strongest is the poster's own ('many have said'), which is the ordinary vocabulary of a new alliance and not a finding. And the founding is announced in a community channel with no national signatory, so no government of the three has put its name to the obligation. The composition is the substantive point for our purposes: Finland is an ally of the Soviet Union and of Russia, and Denmark is an ally both of Sweden and of the PLC, so the Northern Alliance is not an anti-Russian or anti-PLC formation and it overlaps the eastern alignments discussed in the sister items of the same evening. None of Sweden, Nordic, Finland or Vinland appears anywhere in the scan archive this Ministry models, so the bearing on the Kingdom is indirect and no charted nation is affected; that would change only if one of them acquired towns in our sphere. Kingdom-eyes-only: the alliance's Discord, legible in the image, and its member count are the approach route, and the poster Smafolk of Skien is the individual who speaks for it in public.",
+  "why_it_matters": "A named mutual-defence bloc of 110 towns and 324 residents has formed in northern Europe, with the game's registry already carrying its founding pairs as bilateral allies, and it claims to be Europe's strongest grouping after the collapse of a coalition this relay has never recorded.",
+  "links_to_scan_data": [
+    "Sweden",
+    "Nordic",
+    "Finland",
+    "Vinland",
+    "Denmark",
+    "Norway",
+    "Entente",
+    "Soviet_Union",
+    "PLC"
+  ],
+  "contact": "Smafolk (in-game; Skien), poster of the founding announcement"
+}

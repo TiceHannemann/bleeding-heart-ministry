@@ -1,0 +1,63 @@
+{
+  "item_id": "bh-20261111-1570123632447987875-australia-condemns-comoros",
+  "captured_at": "2026-11-11T17:47:30Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "Australia",
+    "Comoros"
+  ],
+  "summary": "Australia's crown published an official condemnation of Comoros on 11 November 2026, stating that Comoros had taken more than two thousand gold from Australia's nation shop by exploiting the mispriced rates of the Australian town WA, naming no Comorian party, making no demand and declaring no sanction or threat of force.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 1,
+  "at": "2026-11-11T17:10:45.462Z",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "relation": "hostile",
+  "sources": [
+    {
+      "message_id": "1570123632447987875",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570123632447987875",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1570123632447987875",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-11T17:10:45.462000+00:00",
+      "attachment": "intel/attachments/1570123632447987875-Screenshot_2026-11-11_at_5.07.59_pm.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A message from the collection server carrying one image, roughly 600 KB, read whole and again in crops of the message text, the header line and the reaction bar. The image is a dark-theme Discord screenshot of a single post: a circular avatar, the display name with a town and nation tag and a crown, a clock reading 5:05 pm, two sentences of plain prose, a server-wide @everyone ping on its own line, an attached reaction image - a well-known 2023 police photograph of a former head of state in a dark suit, used here as a joke - and beneath the message a reaction bar of eight. The post carries no letterhead, no seal, no signature and no heading of any kind; the only formal element is the crown beside the author's name.",
+    "issuing_authority": "The post is written in the third person in the name of the state - 'Australia officially condemns the nation of Comoros for robbing our nation shop' - and its author's display name reads as 'Panth_r' with the town 'Melbourne', the tag 'AUS' and a crown. The registry read at 17:45Z on 11 November 2026 makes Panth_r king of Australia and mayor of the capital town Melbourne, an account registered in July 2020; the match of name, town, nation and rank is exact, so the condemnation is the crown's own and not a minister's or a member's. The outlet The Nostra Times News carried the screenshot and is the relay, not a party to it.",
+    "key_text": "\"Australia officially condemns the nation of Comoros for robbing our nation shop of over 2000G by abusing @Lord Ember of WA's shitty prices. Thank you for your attention to this matter.\" - followed by a server-wide @everyone ping. The named party in the complaint is a player of the town WA, not a party of Comoros: the message names no Comorian player, town or account.",
+    "trigger": "The stated cause is a loss of gold from Australia's nation shop, attributed to a pricing error on the Australian side being used by parties from Comoros. No Comorian party is named, no theft, raid or kill is reported, and no demand for restitution is made; the message closes with 'Thank you for your attention to this matter.', which is a rhetorically formal sign-off rather than an ultimatum.",
+    "timing": "The relayed post carries a client clock of 5:05 pm in a zone nowhere stated, and the outlet carried the screenshot to the collection server at 17:10:45Z on 11 November 2026 - within minutes, on the same evening - with the raw record captured at 17:39:23Z. The loss itself is undated; nothing in the message says when the shop was drained, whether it happened once or over a period, or whether the rates have since been corrected.",
+    "reactions": "The raw record logs zero reactions on the relayed copy, but the screenshot carries the original post's reaction bar: eight in all - a dancing figure and a monocled face at two each, then a biohazard symbol, a laughing face and three separate single letters that spell a three-letter insult. The reaction bar is the strongest evidence in the file that the post was read as a joke by its own audience, and the letters read as domestic mockery rather than support.",
+    "ocr_notes": "The image was read whole and again in crops of the header, the two sentences and the reaction bar; the message text is short and was legible in full on every pass. Four points belong on the record. First, the mention inside the sentence was read as '@Lord Ember of WA' on every pass including a tight crop; the registry holds no player of that name, and its fuzzy player search returns no other account for the string, so the mention itself does not identify a registered account. What it does give is a town: WA is a registered Australian town of eighteen residents whose mayor is the account 7ember, registered in October 2020, and 'Lord Ember' with the town appended is the form a Discord display name takes when a player's nickname carries their town's name; the identification of the mention with 7ember is therefore probable and is made by style and town rather than by name. Second, the figure for the loss is read as 'over 2000G' on every pass - the letter G being the server's gold - and it is the complainant's own figure with no ledger in the image to check it against. Third, the attached reaction image is a well-known 2023 police photograph of a former head of state of a real country; it is a joke attachment and carries no intelligence, and it is recorded here only so that the image is not mistaken on a later reading for a document. Fourth, the crown beside the author's name was read as a crown on every pass and matches the registry's record of Panth_r as Australia's king; the three further marks in the display name - a thought bubble emoji and the country tag - are decorative.",
+    "full_transcription": "Panth_r | Melbourne [thought bubble] AUS [crown]  5:05 pm\n\nAustralia officially condemns the nation of Comoros for robbing our nation shop of over 2000G by abusing @Lord Ember of WA's shitty prices. Thank you for your attention to this matter.\n\n@everyone\n\n[Attached reaction image: a 2023 police photograph of a former head of state, used as a joke]\n\n[Reactions] [dancing figure] 2   [monocled face] 2   [biohazard] 1   [laughing face] 1   [letter G] 1   [letter A] 1   [letter Y] 1\n\n[Outlet caption, relayed via #chat-a]\n:emoji: **Australia condemns Comoros**\n\nTags: `conflict`\nReported by: @fordaloz"
+  },
+  "analyst_notes": "What is established and what is claimed. That the king of Australia published a public condemnation of Comoros on 11 November 2026 is established and matches the registry exactly: name, town, nation and rank all agree, so confidence is high in the act and in its authorship. Everything about the loss is a claim. The figure of more than two thousand gold is the complainant's own; not one Comorian player, town or account is named; the theft, if it happened, would be a mechanical exploit of a shop's buy and sell rates, which leaves a ledger rather than a broadcast; and nothing in the document says whether the loss was single or repeated, or when. The check that would settle it is the server's shop data for Australia's nation shop - the per-shop sales and balance record behind /shop - which this relay does not hold; a second check would be whether Comoros's own treasury moved, its balance in the registry standing at zero.\n\nThe framing is the interesting part and it argues against taking the condemnation as the start of anything. The author blames the pricing - 'abusing @Lord Ember of WA's shitty prices' - and pings his own townsman in the same breath as the accusation, which reads as an internal reproach carried in public rather than a foreign grievance; the server-wide ping, the joke attachment and a reaction bar of eight in which three reactions spell an insult point the same way. Against that, the word chosen is 'officially condemns', the author is the crown, and the registry shows the two nations are otherwise unentangled: neither lists the other as an ally or an enemy.\n\nThe registry, read at 17:45Z on 11 November 2026, sets the weights, which are very unequal. Australia was registered on 19 April 2026 and stands at 597 residents, 142 towns, 11,346 town blocks and 14,225 gold, with ten allies - Canada, Germany, America, Switzerland, Amazon, SA, Oceania, Vym, Mali and Uruguay - and five enemies, PRC, Ming, Namibia, Sumatra and United_Kingdom; the town named in the complaint, WA, holds eighteen residents, its mayor the account 7ember having been last online in the small hours of the same morning. Comoros was registered on 28 August 2026 and stands at thirteen residents, eight towns, 625 town blocks, no balance and no outlaws, with four allies - Madagascar, Kerguelen, Rhodesia and Katanga - and no enemies. Even at the complainant's own figure the loss is about an eighth of the Australian national balance, so this changes nothing about Australia's means; what it does is put a great power's crown on the record as hostile to a small neutral island nation whose allies are all African or Indian Ocean states. It is a declaration of hostility and not a threat of force, and the item is typed as a hostility because that is what was declared, not because anything warlike is alleged.\n\nWhat to watch. Whether Comoros answers at all, and whether any Comorian party is named in an answer; whether Australia adds Comoros to its declared enemies, which is the step that would make the condemnation structural rather than rhetorical; and whether the shop's rates were corrected, which is the fix the message's own framing implies. If the answer is silence, this item is a two-day wonder and should not be carried into any assessment of Australia's intentions.",
+  "why_it_matters": "A great power's crown has declared itself officially hostile to a small neutral nation over a shop theft it cannot evidence, adding a fourteenth African and Indian Ocean party to the list of nations Australia has publicly taken against while its own allies stand nowhere near the dispute.",
+  "links_to_scan_data": [
+    "Australia",
+    "Comoros",
+    "Melbourne",
+    "WA",
+    "Moroni",
+    "Madagascar",
+    "Kerguelen",
+    "Rhodesia",
+    "Katanga",
+    "Panth_r",
+    "7ember",
+    "NathMN_",
+    "Canada",
+    "Germany",
+    "America",
+    "Namibia"
+  ],
+  "contact": "Panth_r (in-game; king of Australia and mayor of its capital town Melbourne, the author of the condemnation)"
+}

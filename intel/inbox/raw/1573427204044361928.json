@@ -1,0 +1,35 @@
+{
+ "message_id": "1573427204044361928",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-20T20:25:58.511Z",
+ "posted_at": "2026-11-20T19:57:58.308000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mojave announces its government**\n\nTags: `governance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573427204044361928",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-20_145500.png",
+   "size": 70650,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573427008266965122/Screenshot_2026-11-20_145500.png?ex=6b01f797&is=6b00a617&hm=7aa7f327234715cb1918299496f6341d3c623505bc7f19610c06781ac3784274&",
+   "saved": "intel/attachments/1573427204044361928-Screenshot_2026-11-20_145500.png"
+  }
+ ],
+ "reactions": 0
+}

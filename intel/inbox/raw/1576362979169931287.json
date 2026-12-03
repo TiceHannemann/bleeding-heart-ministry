@@ -1,0 +1,35 @@
+{
+ "message_id": "1576362979169931287",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-28T22:30:19.215Z",
+ "posted_at": "2026-11-28T22:23:41.642000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Panama leaves the Brazilian Empire**\n\nTags: `nation`\nReported by: @yerg_9347 (Credit: @amspyplayz)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576362979169931287",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-28_172024.png",
+   "size": 44895,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576362775465169028/Screenshot_2026-11-28_172024.png?ex=6b0ca5bd&is=6b0b543d&hm=450f1409ea37174505a1c767d63c2f1079ae985d8d6133c56171d4e0785e19be&",
+   "saved": "intel/attachments/1576362979169931287-Screenshot_2026-11-28_172024.png"
+  }
+ ],
+ "reactions": 0
+}

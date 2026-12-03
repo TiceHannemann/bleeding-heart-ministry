@@ -1,0 +1,35 @@
+{
+ "message_id": "1575012730291622010",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T05:53:09.933Z",
+ "posted_at": "2026-11-25T04:58:17.223000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Norway and Madagascar Sign a Treaty**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575012730291622010",
+ "attachments": [
+  {
+   "filename": "image_2026-11-25_145659320.png",
+   "size": 121642,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1575012450619621439/image_2026-11-25_145659320.png?ex=6b07bc26&is=6b066aa6&hm=5519ab8fa3082d683c99ae56168eab889129f76f3bf8612ecf8b58f9163ca22f&",
+   "saved": "intel/attachments/1575012730291622010-image_2026-11-25_145659320.png"
+  }
+ ],
+ "reactions": 0
+}

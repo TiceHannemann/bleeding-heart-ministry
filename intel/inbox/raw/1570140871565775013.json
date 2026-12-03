@@ -1,0 +1,35 @@
+{
+ "message_id": "1570140871565775013",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T18:50:22.737Z",
+ "posted_at": "2026-11-11T18:19:15.588000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada condemns Comoros**\n\nTags: `conflict`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570140871565775013",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-11_at_6.16.38_pm.png",
+   "size": 102622,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570140429633069197/Screenshot_2026-11-11_at_6.16.38_pm.png?ex=6af602ba&is=6af4b13a&hm=152619b2e3660f9c98351248129730b364df4515edcb966518db94d2d93f967a&",
+   "saved": "intel/attachments/1570140871565775013-Screenshot_2026-11-11_at_6.16.38_pm.png"
+  }
+ ],
+ "reactions": 0
+}

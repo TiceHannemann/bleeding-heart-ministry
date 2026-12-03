@@ -1,0 +1,35 @@
+{
+ "message_id": "1572759156417634497",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-19T00:02:54.502Z",
+ "posted_at": "2026-11-18T23:43:23.342000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Soviet Union announces its election results**\n\nTags: `governance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572759156417634497",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-18_184140.png",
+   "size": 54440,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572758970752569364/Screenshot_2026-11-18_184140.png?ex=6aff896f&is=6afe37ef&hm=ce7a243b9bdfd95999dd18fd01fe2b703a856e249b941c206157c2c67a05e7f5&",
+   "saved": "intel/attachments/1572759156417634497-Screenshot_2026-11-18_184140.png"
+  }
+ ],
+ "reactions": 0
+}

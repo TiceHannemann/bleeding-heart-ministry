@@ -1,0 +1,35 @@
+{
+ "message_id": "1574759754847363105",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-24T12:22:08.125Z",
+ "posted_at": "2026-11-24T12:13:03.177000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Libya and Soviet Union withdraw from the Organisation of Turkic States**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @omerpasa1)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574759754847363105",
+ "attachments": [
+  {
+   "filename": "Screenshot_20261124_123239.jpg",
+   "size": 130197,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574759205959766026/Screenshot_20261124_123239.jpg?ex=6b06d04c&is=6b057ecc&hm=21377f2ec97f351769cf03d20579d72deeb7ab7d3dcf73569814027a847525b8&",
+   "saved": "intel/attachments/1574759754847363105-Screenshot_20261124_123239.jpg"
+  }
+ ],
+ "reactions": 0
+}

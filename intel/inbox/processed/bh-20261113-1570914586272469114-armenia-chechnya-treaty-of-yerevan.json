@@ -1,0 +1,77 @@
+{
+  "item_id": "bh-20261113-1570914586272469114-armenia-chechnya-treaty-of-yerevan",
+  "captured_at": "2026-11-13T22:21:00Z",
+  "type": "alliance",
+  "nations": [
+    "Armenia",
+    "Chechnya"
+  ],
+  "summary": "Armenia and Chechnya announced on 13 November 2026 that they had signed a four-article Treaty of Alliance and Mutual Defence, dated the fourteenth and titled the Treaty of Yerevan, committing both to immediate military and logistical assistance should either be attacked, to free passage and tariff-free trade, and to recognition of each other's territorial claims; the registry read at 22:19Z the same day still listed neither nation as the other's ally, so the treaty records a tie not yet entered in the game's own lists.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-13T21:33:43.549Z",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1570914586272469114",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570914586272469114",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1570914586272469114",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-13T21:33:43.549000+00:00",
+      "attachment": "intel/attachments/1570914586272469114-yerevan.png",
+      "extraction": "vision-ocr"
+    },
+    {
+      "message_id": "1570914586272469114",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570914586272469114",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1570914586272469114",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-13T21:33:43.549000+00:00",
+      "attachment": "intel/attachments/1570914586272469114-Treaty_of_Yerevan.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Two images carried by one message. The first is a dark-theme Discord screenshot of the announcing post: a display name reading 'Agnes Phetrvaryan | Manzikert' in a dark red role colour, a client clock of 00:14, no date divider, no channel name and no server header in the crop, a server-wide @everyone ping, one line of italicised prose reading that the Treaty of Yerevan has been signed 'with our Chechen brothers', and beneath it a preview of the treaty graphic. The second image is the treaty itself: a white sheet in two columns of formal prose, headed in a maroon serif, with the flag of the Chechen Republic of Ichkeria at the upper left and the Artaxiad banner of Armenia at the upper right, small square dot dividers above and below, four numbered articles, and a signature block of typed names with cursive signatures under them. There is no seal and no witness.",
+    "issuing_authority": "Two crowns appear on the face of the document. For Armenia it is signed 'King Illmenia I & High Chancellor Agnesyatta Phetrvaryan'; the live registry read at 22:19Z on 13 November 2026 records Illmenia as king of Armenia, mayor of its capital town Manzikert and an account registered in September 2021, and records Agnesyatta as mayor of the Armenian town Tigranocerta holding the nation ranks of Chancellor and Treasurer. For Chechnya it is signed 'President Sayfoulpe'; the registry names Sayfoulpe as king of Chechnya and mayor of its capital town Groznyi. The announcing post was made under the display name 'Agnes Phetrvaryan | Manzikert' in Armenia's capital, matching the document's Armenian countersignatory; the surname 'Phetrvaryan' is a styled form not carried by the registry account name Agnesyatta, so that identification is probable rather than exact, and no registry account resolves the Announcer under the display name as written. The outlet The Nostra Times News is the relay, not a party, though it credited @agnesyatta for the material.",
+    "key_text": "\"We hereby announce that we have signed the Treaty of Yerevan with our Chechen brothers.\" - preceded by a server-wide @everyone ping. From the treaty: \"TREATY OF ALLIANCE AND MUTUAL DEFENSE BETWEEN THE KINGDOM OF ARMENIA AND THE CHECHEN REPUBLIC OF ICHKERIA - TREATY OF YEREVAN ... Both nations pledge full military defensive cooperation against common enemies. Should either signatory be attacked, raided, or face unlawful aggression, the other nation is bound to provide immediate military and logistical assistance in defense of its ally.\" Article I binds both to respect each other's 'current territorial claims' and forbids overclaiming; Article III grants citizens 'unrestricted free passage' and 'tariff-free trade'.",
+    "trigger": "No cause is stated. The treaty is framed as forward-looking - lasting peace, regional stability, shared prosperity - and its mutual-defence clause is written for a future attack rather than a present one. The timing is nevertheless unmistakable: it was announced within about twenty minutes of Chechnya's declaration of war on Bagratid and one day after Armenia's own declaration, and it names as its object 'common enemies' without naming any.",
+    "timing": "The announcing screenshot carries a client clock of 00:14 with no date divider, and the treaty sheet itself is dated 14/11/2026, while the outlet carried it to the collection server at 21:33:43Z on 13 November 2026 and the raw record was captured at 22:13:28Z. The clock and the document date together indicate a signatory working three hours ahead of UTC, for whom 21:14Z on the thirteenth was already the small hours of the fourteenth; the game event therefore belongs to the night of 13-14 November 2026, and the document's own date is the local one.",
+    "reactions": "No reaction row appears beneath the announcing post in the crop, and the relayed copy logs zero reactions. The announcement was made by a ping to the whole server rather than accumulated applause.",
+    "ocr_notes": "Both images were read whole and the second again in crops of the heading, the articles and the signature block; the treaty prose is large, clean and was legible in full on every pass, and its four articles are transcribed below without reconstruction. Six points are recorded. First, the displaying of flags and the spelling of the parties - 'the Kingdom of Armenia' and 'the Chechen Republic of Ichkeria' - are the document's own styling, not the registry's names; the registry names are Armenia and Chechnya. Second, the treaty's date 14/11/2026 sits one calendar day after the relay time because the signatory's clock runs ahead of UTC, as set out under timing, so there is no contradiction. Third, the announcing post's channel and server are cropped out, so the venue is unrecorded; the client clock alone cannot place it. Fourth, the Armenian signature block writes the Chancellor's name as 'Agnesyatta Phetrvaryan' while the registry account is 'Agnesyatta' - the styled surname is the document's, not the registry's, and the identity is recorded as probable. Fifth, the Chechen signature is accompanied by a cursive signature in Cyrillic script which was read as a rendering of the president's handle; the typed name 'President Sayfoulpe' is the reading relied on. Sixth, the document carries no date of ratification separate from the sheet date, no witness and no seal, so it is a bilateral statement of intent rather than an instrument with independent proof of delivery.",
+    "full_transcription": "Agnes Phetrvaryan | Manzikert   00:14\n\n*We hereby announce that we have signed the Treaty of Yerevan with our Chechen brothers.*\n\n@everyone\n\n--- TREATY SHEET, image 2 ---\n\nDate : 14/11/2026\n\nTREATY OF ALLIANCE AND MUTUAL DEFENSE BETWEEN THE KINGDOM OF ARMENIA AND THE CHECHEN REPUBLIC OF ICHKERIA\nTREATY OF YEREVAN\n\nPREAMBLE\nTo secure lasting peace, regional stability, and shared prosperity, the Kingdom of Armenia and the Chechen Republic of Ichkeria hereby enter into a formal treaty of alliance, bound by mutual respect and common interest.\n\nARTICLE I - TERRITORIAL INTEGRITY & CLAIMS\nBoth nations formally recognize and respect each other's sovereign borders and current territorial claims. Neither party shall infringe upon, overclaim, or contest the land claims of the other.\n\nARTICLE II - DIPLOMATIC & FRIENDLY RELATIONS\nBoth signatories commit to maintaining peaceful, constructive, and friendly relations. Any disputes arising between citizens or towns of either nation shall be resolved peacefully through direct diplomatic channels between leadership.\n\nARTICLE III - FREE TRADE & TRANSIT\nCitizens of both the Kingdom of Armenia and the Chechen Republic of Ichkeria are granted unrestricted free passage through each other's territories and transit networks. Both nations agree to promote open, tariff-free trade and economic cooperation between their markets.\n\nARTICLE IV - MUTUAL DEFENSE & MILITARY COOPERATION\nBoth nations pledge full military defensive cooperation against common enemies. Should either signatory be attacked, raided, or face unlawful aggression, the other nation is bound to provide immediate military and logistical assistance in defense of its ally.\n\nRATIFIED AND SIGNED BY:\n\nFor the Kingdom of Armenia, King Illmenia I & High Chancellor Agnesyatta Phetrvaryan   [cursive signatures: Illmenia, Phetrvaryan]\n\nFor the Chechen Republic of Ichkeria, President Sayfoulpe   [cursive signature in Cyrillic]\n\n[Flags: Chechen Republic of Ichkeria, upper left; Artaxiad banner of Armenia, upper right]\n\n[Outlet caption, relayed via #chat-a]\n:emoji: **Armenia and Chechnya sign the Treaty of Yerevan**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @agnesyatta)"
+  },
+  "analyst_notes": "What is established and what is not. That a four-article alliance and mutual-defence treaty was signed by Armenia and Chechnya, and announced the same night, is established by the document itself, which is a full text and not a headline. That it is a new tie rather than a published formality is established negatively: the registry read at 22:19Z on 13 November 2026 lists Armenia's allies as Romania, Rhodesia, Byzantium and Uzbekistan, and Chechnya's as Byzantium, Ukraine, Iberia and Ottomans - Chechnya appears nowhere in Armenia's list and Armenia nowhere in Chechnya's, so the game has not yet recorded the treaty. That is also the check that would settle it; if the two lists still show no link in a few days' time, the treaty exists on paper alone.\n\nThe treaty is not the news; the timing is. It was signed and announced within about twenty minutes of Chechnya's declaration of war on Bagratid and one day after Armenia's own declaration, and its mutual-defence clause is drafted for a future 'attack, raid or unlawful aggression' by 'common enemies'. Neither document names the other, but read together the two form a single act: Armenia acquired a co-belligerent, and Chechnya a guarantor. That the two also share Byzantium as an ally, and Byzantium a declared enemy of Bagratid, means the treaty adds no new party to the hostile network - it hardens one that the allies lists already implied.\n\nWhat is claimed and what follows from it. The treaty asserts the parties' 'current territorial claims' without stating any, so it settles nothing about the land dispute at the root of the quarrel; Article I forbids overclaiming by either party, which is a commitment that costs nothing to make and can be broken without formal notice. Article III's free passage and tariff-free trade will be invisible to this relay - the registry carries no trade record - so the operative provision is Article IV alone, and its worth will be tested only if Bagratid or an ally raids either party. The one materially new exposure is Chechnya's: a nation of thirteen residents has just bound itself to defend a nation of a hundred and seventeen, and to be defended by it.",
+  "why_it_matters": "The first formal instrument of the Bagratid quarrel: Armenia has converted a parallel denunciation into a mutual-defence alliance with a co-belligerent, giving the quarrel its first written casus foederis.",
+  "links_to_scan_data": [
+    "Armenia",
+    "Chechnya",
+    "Bagratid",
+    "Byzantium",
+    "Romania",
+    "Rhodesia",
+    "Uzbekistan",
+    "Ukraine",
+    "Iberia",
+    "Ottomans",
+    "Manzikert",
+    "Tigranocerta",
+    "Groznyi",
+    "Gyumri",
+    "Illmenia",
+    "Agnesyatta",
+    "Sayfoulpe",
+    "Tldigi"
+  ],
+  "contact": "Illmenia (in-game; King of Armenia, mayor of Manzikert) and Agnesyatta (in-game; Chancellor and Treasurer of Armenia, mayor of Tigranocerta, the probable author of the announcement)"
+}

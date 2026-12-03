@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261107-1568672885327929384-sumer-vizier-katasheep",
+  "captured_at": "2026-11-07T17:24:30Z",
+  "type": "leadership_or_internal",
+  "nations": ["Sumer"],
+  "summary": "Sumer promoted KataSheep, of the town of Agrabah, to the office of Vizier, a minister-level post in the Kingdom's patrimonial government, in a one-line notice carried by the nation's own announcements channel.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-07T17:06:00.395Z",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1568672885327929384",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568672885327929384",
+      "origin": "Kingdom of Sumer #announcements",
+      "origin_guild_id": "1512334178094678137",
+      "origin_channel_id": "1549454775391752212",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-07T17:06:00.395Z",
+      "extraction": "text-only — no image on the message; the text is the whole document"
+    }
+  ],
+  "evidence": {
+    "document_type": "One-line promotion notice posted by the Kingdom of Sumer in its own announcements channel, mirrored into the collection server by channel-follow rather than relayed by the news outlet",
+    "issuing_authority": "The Kingdom of Sumer — posted through the announcements-channel webhook, so the individual author is not shown",
+    "key_text": "\"Promotion alert ⚠️ @Royal News\" — \"@KataSheep | Agrabah --> Vizier\"",
+    "trigger": "None stated. The notice names the man, the town and the office, and nothing else; no portfolio, no reason, no ceremony.",
+    "timing": "Posted at 17:06:00 UTC on 7 November 2026 and staged by the relay eighteen minutes later, at 17:24 UTC. It follows the promotion of Oscario to the same title on the morning of 5 November by two days, and is the second Sumerian Vizier appointment inside seventy-two hours.",
+    "reactions": "None at capture. The post was under twenty minutes old when mirrored, so this is latency rather than indifference.",
+    "ocr_notes": "No image was attached, so there was nothing to OCR and no transcription risk on the document side. The uncertainty is in the reading of the tag, not the glyphs. The display-name convention in this community is 'name | town' (Salty | Arkhangelsk, Oscario | NR, Adrl_20 | Pamphylia), so '@KataSheep | Agrabah --> Vizier' reads as 'KataSheep, of Agrabah, promoted to Vizier'. The alternative reading — that Agrabah is a distinct nation and KataSheep its ruler, promoted into a Sumerian office — cannot be excluded from the line alone, but the notice is posted by Sumer in Sumer's own announcements channel, so the appointment is Sumer's in either case. A third reading, that the arrow means a transfer of the town of Agrabah into Sumer, is unlikely: the pattern used elsewhere for a town movement names a nation on the right-hand side of the arrow, where this line names an office. The message also carries an '@Royal News' mention, which is a routing artifact of the announcement template, not a second recipient.",
+    "full_transcription": "Promotion alert ⚠️ @Royal News \n\n@KataSheep | Agrabah  --> Vizier"
+  },
+  "analyst_notes": "This is the second Vizier appointment recorded for Sumer in three days — Oscario on the morning of 5 November, KataSheep this afternoon — and the pairing is the substance of the item rather than either line taken alone. Two readings follow from it and the record cannot yet separate them. On the fuller reading, Sumer is expanding its council: the nation's own wiki, last seen on 3 November, already listed four Vizier-level offices (Mine_bee as Grand Vizier and Legate of the West, Avesa_Vulpe as Vizier of Foreign Affairs, Threnodie as Vizier of the Community and Arsonixum as Vizier of Agrabah), and two promotions inside seventy-two hours would point to a growing or reshuffled bench rather than a single vacancy filled. On the narrower reading, the earlier notice filled Sumer's vacant Eastern Province — Oscario is mayor of New_Reykjavik, which the wiki places inside that province — and this one replaces the incumbent attached to Agrabah, which the same wiki tied to the office of Arsonixum. The second reading is the more specific and therefore the more interesting: if KataSheep now holds a post styled Vizier of Agrabah, the office Arsonixum held has changed hands, and that is a change to a named Kingdom-facing contact, not merely another seat at the table. Neither the notice nor the earlier one glosses a portfolio, so both readings remain open. The check that would settle it is Sumer's wiki page, which has carried the government roster as recently as 3 November: if it now shows KataSheep in the Agrabah seat, the incumbent has been replaced; if it shows both names, the council has grown; if Oscario now carries a provincial style, the Eastern vacancy has been closed. Nothing in this affects Sumer's foreign posture. The foreign affairs portfolio sits with Avesa_Vulpe, no stance is announced here, and the notice names no other nation, so the one-directional quarrel with Persia — Persia lists Sumer as its only enemy while Sumer's registry carries Saudi_Arabia as its single declared enemy — is untouched. KataSheep does not appear in the game register entries copied into this repository and Agrabah is not a nation name carried in the scan archive, so no in-game account or national alignment should be assumed from this line; the name and the town tag are recorded as written, and identification against the registry is the check for the implementing agent. The heavier reading is deliberately resisted: two one-line promotions are not evidence of a reorganisation of government, and nothing here bears on the balance of power.",
+  "why_it_matters": "Sumer has named a second minister-level officer in three days, adding another reachable officeholder to the contact register and suggesting either a growing council or a change in the seat attached to Agrabah.",
+  "links_to_scan_data": ["Sumer", "Agrabah", "KataSheep", "New_Reykjavik", "Oscario01", "Andakira", "Mine_bee", "Avesa_Vulpe", "Threnodie", "Arsonixum"],
+  "contact": "KataSheep (as named in the announcement), Vizier of Sumer, of Agrabah"
+}

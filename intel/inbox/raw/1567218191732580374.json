@@ -1,0 +1,35 @@
+{
+ "message_id": "1567218191732580374",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-03T16:47:03.232Z",
+ "posted_at": "2026-11-03T16:45:34.415000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Byzantium announces their new government**\n\nTags: `governance`\nReported by: @yergemite",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567218191732580374",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-03_114313.png",
+   "size": 111367,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567217981195427972/Screenshot_2026-11-03_114313.png?ex=6aeb60fc&is=6aea0f7c&hm=2e721fbe688fca5602f3edbf6a497b361082e0e3f24644add3a2c723ca398f2c&",
+   "saved": "intel/attachments/1567218191732580374-Screenshot_2026-11-03_114313.png"
+  }
+ ],
+ "reactions": 0
+}

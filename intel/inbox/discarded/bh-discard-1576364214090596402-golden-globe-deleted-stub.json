@@ -1,0 +1,13 @@
+{
+  "message_id": "1576364214090596402",
+  "discarded_at": "2026-11-28T22:35:08Z",
+  "channel": "#chat-a",
+  "origin": "The Golden Globe #golden-globe",
+  "origin_guild_id": "1542903014224953514",
+  "origin_channel_id": "1542923408956858408",
+  "origin_message_id": "1576364214090596402",
+  "posted_at": "2026-11-28T22:28:36.070Z",
+  "reason_code": "deleted_stub",
+  "reason": "A message carried into #chat-a by channel-follow from The Golden Globe's own channel at 22:28:36.070Z on 28 November 2026 whose text reads in full '[Original Message Deleted]', with no attachment, no embed, no reactions and nothing else in the raw record: the outlet withdrew its own post upstream, and Discord left only the tombstone, so no content of the original message exists in this repository or anywhere the relay can reach. There is no instrument, no signatory, no office, no nation, no date and no second party to analyse, and none of the item types in the relay contract fits an empty tombstone. Circumstantially the withdrawal is almost certainly the outlet's first attempt at the twentieth issue of The Golden Globe: fourteen seconds later, at 22:30:17.592Z, the same outlet posted in the same channel an issue headed 'ISSUE XX (20 issues!)' with the apology 'sorry for double ping, technical difficulties', which was analysed and filed as item bh-20261128-1576364639904727151-golden-globe-atlas-emc; but that is an inference about a deleted message and is not evidence of its contents, and the deleted post produced no item of its own. It is discarded as a deleted stub and no item is written, the raw record staying in intel/inbox/raw/1576364214090596402.json.",
+  "attachments": 0
+}

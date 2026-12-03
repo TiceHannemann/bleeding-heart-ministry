@@ -1,0 +1,67 @@
+{
+  "item_id": "bh-20261108-1569110595410722947-armenia-government",
+  "captured_at": "2026-11-08T23:16:35Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Armenia"
+  ],
+  "summary": "Armenia published the composition of its government in its own server under a stamp dated 27 October 2026 - a king, a chancellor, a first lady, three presidential officers and a cabinet of seven portfolios - carried unchanged by The Nostra Times twelve days later, and the game registry read on 8 November still returns the announced king and chancellor as the nation's only two holders of its Chancellor rank.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-08T22:05:18.611Z",
+  "tags_from_source": [
+    "governance"
+  ],
+  "sources": [
+    {
+      "message_id": "1569110595410722947",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569110595410722947",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-08T22:05:18.611Z",
+      "attachment": "intel/attachments/1569110595410722947-image.png",
+      "extraction": "vision-ocr + EarthMC API v4 cross-check"
+    }
+  ],
+  "evidence": {
+    "document_type": "A dark-theme Discord screenshot of one message posted in Armenia's own server by a member wearing the nation colour, relaying a full government roster under four headings - Presidency, Presidential Administration, Foreign Relations and Cabinet of Ministers - with each office followed by a user mention in this community's conventional \"name | town\" form and an \"(edited)\" marker at the end of the last line. It is a public roster and not an instrument of state: no letterhead, no seal, no preamble, no articles and no signature block, and no date other than the client's own \"27.10.2026 03:58\" stamp.",
+    "issuing_authority": "The state of Armenia, to the extent that the message is posted inside the nation's own server by a member wearing its role colour and speaking in the plural for the government; the individual author is the display name Agnes Phetrvaryan | Manzikert, which the registry matches to the account Agnesyatta, one of Armenia's two Chancellors. The outlet The Nostra Times carried the screenshot with the caption \"Armenia announces its new government\" and its own tag governance, credited \"Reported by @fordaloz\"; the outlet is not a party to the document and adds nothing to it.",
+    "key_text": "\"King of Armenia: @King Armen Illmenyan | Manzikert\" - \"Chancellor: @Agnes Phetrvaryan | Manzikert\" - \"First Lady: @Queen cursed_kitten | Alashkert\" - \"Speaker of Parliament: @Aklaplayz | Yerevan\" - \"Marshal: @TitaCrafter | Manzikert\" - \"Inspector: @MasterCFS | Vagharshapat\" - \"Head Diplomat: @Yesmens | Manzikert\" - \"Minister of Transport: @Armenian60r | Goris\" - \"Minister of Infrastructe: @yarchie | Tigranocerta\" - \"Minister of Foreign Affairs: @RAMSESIIGR | Stepanakert\" - \"Minister of Defense: @TitaCrafter | Manzikert\" - \"Minister of Internal Affairs: @Yesmens | Manzikert\" - \"Minister of Architecture: @Aklaplayz | Yerevan\" - \"Minister of Culture: @borjanoob2012| Moxoene\"",
+    "trigger": "None stated. The roster gives no cause, no election, no succession and no ceremony; it simply replaces or restates the government, and it carries the client's \"(edited)\" marker, so the form at the top may have been revised after the first posting.",
+    "timing": "The screenshot carries the client stamp \"27.10.2026 03:58\", day-first, so 27 October 2026; The Nostra Times relayed it on 8 November 2026 at 22:05:18Z, some twelve days later, and the relay staged it at 23:07Z the same evening. The registry read at 23:15Z on 8 November still returns Illmenia as Armenia's king and Agnesyatta as one of its two Chancellors, so the two offices the roster puts at the top of its Presidency have survived the twelve days between the stamp and the relay.",
+    "reactions": "None recorded. The raw record logs zero reactions on the relayed post in the collection server; a followed channel's reaction counts are not carried through, so this is not a public-interest signal either way.",
+    "ocr_notes": "The screenshot was read twice whole and twice more in crops (the upper half carrying the Presidency and the presidential offices, the lower half carrying the Cabinet of Ministers), and every name and town tag reads identically across passes; the date was confirmed day-first because 27 cannot be a month, and the misspelling \"Infrastructe\" in the image is preserved here rather than corrected. The document's uncertainty is in names, not glyphs, and it runs in three parts. First, the roster uses roleplay names that are not the accounts' names as the registry spells them: the announced King of Armenia styles himself \"Armen Illmenyan\" while the registry's king is Illmenia, and the announced Chancellor styles herself \"Agnes Phetrvaryan\" while the registry's Chancellor is Agnesyatta; the identifications are therefore made on office and town together - both sit in Manzikert, the capital - and the surnames are not treated as registry facts. Second, three of the announced officers match no account anywhere in the server's 43,647-name player registry under the spellings the image gives - the Inspector \"MasterCFS\" of Vagharshapat, the Minister of Transport \"Armenian60r\" of Goris and the Minister of Infrastructe \"yarchie\" of Tigranocerta - and the image was cropped and reread to confirm those spellings, the shapes of l, 1 and I being the only risk; the check that would settle whether they are display names or inventions is Armenia's own Discord member list, which this relay cannot read. Third, the First Lady's town tag is the one tag that matches nothing: Alashkert is not among Armenia's thirty-two towns, and the account cursed_kitten sits in Manzikert.",
+    "full_transcription": "DISCORD MESSAGE (screenshot, Armenia's server, dark mode)\n\nAgnes Phetrvaryan | Manzikert   27.10.2026 03:58\n\n**Presidency**\nKing of Armenia: @King Armen Illmenyan | Manzikert\nChancellor: @Agnes Phetrvaryan | Manzikert\nFirst Lady: @Queen cursed_kitten | Alashkert\n\n**Presidential Administration**\nSpeaker of Parliament: @Aklaplayz | Yerevan\nMarshal: @TitaCrafter | Manzikert\nInspector: @MasterCFS | Vagharshapat\n\n**Foreign Relations**\nHead Diplomat: @Yesmens | Manzikert\n\n**Cabinet of Ministers**\nMinister of Transport: @Armenian60r | Goris\nMinister of Infrastructe: @yarchie | Tigranocerta\nMinister of Foreign Affairs: @RAMSESIIGR | Stepanakert\nMinister of Defense: @TitaCrafter | Manzikert\nMinister of Internal Affairs: @Yesmens | Manzikert\nMinister of Architecture: @Aklaplayz | Yerevan\nMinister of Culture: @borjanoob2012| Moxoene   (edited)\n\nOUTLET CAPTION: Armenia announces its new government  -  Tags: governance  -  Reported by: @fordaloz"
+  },
+  "analyst_notes": "This is a contact-register item first and a piece of news second, and the distinction matters because a national roster and the game's own records do not measure the same thing. What is established: Armenia published a full government in its own server under a stamp dated 27 October 2026, naming twelve posts, and The Nostra Times carried the screenshot unchanged on 8 November. What the registry corroborates: Armenia exists, with capital Manzikert, king Illmenia, thirty-two towns, 117 residents, a balance of nil and nine outlaws, registered on 3 July 2026; it carries exactly two holders of its Chancellor rank, Illmenia and Agnesyatta, and those two accounts occupy the two offices the roster puts at the top of its Presidency, by office and by town together. Nothing below the top two is corroborated, and nothing below the top two is contradicted either: in this game a nation's government and its in-game rank list are separate instruments, so the seven announced ministers and officers who hold no national rank are behaving exactly as the document implies, and a later scan still showing them unranked is consistent with this item rather than evidence against it - the same point this relay recorded of Sumer's Vizier appointment on 5 November.\n\nThree cautions belong on the record and are set out in the OCR notes: the two top identifications rest on office and town rather than on name; three announced officers answer to no account in the registry at all; and the roster is internally stale in one place, tagging the First Lady to Alashkert, a town Armenia does not hold, while her account sits in Manzikert. A fourth caution is about what the document is not: it is a roster, so it neither states a policy nor records an appointment's reason, and the vacancies it leaves - no finance, no education, no intelligence portfolio - are as informative as the posts it fills.\n\nWhat the shape of the government shows is worth a line, because it is the register in which these documents are usually read. It is not a cabinet of equals: TitaCrafter holds both the Marshal's baton and the Defence portfolio, Yesmens both the diplomatic lead and Internal Affairs, Aklaplayz both the Speaker's chair and Architecture - three men hold six of the twelve named posts - and the yoking of the military office to the diplomatic one in particular is the mark of a small government working with the people it has rather than of an administration with a bench behind it. The King's title and the First Lady's presence fix the state as a monarchy with a presidential overlay rather than a republic, and the Cabinet sits below a Presidency and not below a parliament, the Speaker of Parliament holding no portfolio of his own beyond Architecture. On personnel, five of the recognisable officeholders are of long standing - Illmenia registered in September 2021, Yesmens in March 2022, Aklaplayz in October 2024 and TitaCrafter in September 2025 - while two of the cabinet are new to the game, RAMSESIIGR registered in October 2026 and borjanoob2012 in July, so the foreign affairs portfolio and the culture portfolio are in the hands of players with weeks rather than years behind them, and the diplomatic lead is not.\n\nWhat the document does not do is announce a stance, and it should not be read as one. The Foreign Affairs portfolio is a domestic appointment, the nation's registry entry is unchanged by it - five allies, Romania, Rhodesia, Byzantium, Israel and Uzbekistan, and a single declared enemy, Turkiye - and a scan showing the same lists tomorrow is not a contradiction of anything here. Watch next: whether the three unrecognised names reappear as accounts or drop out of the next roster; whether the four portfolios this government has left vacant are filled; whether Alashkert returns to the map or stays lost; and whether a nation of 117 residents with a full cabinet and one declared enemy moves that enemy list at all.",
+  "why_it_matters": "Armenia has put twelve named offices and their holders into the record in its own server, and the registry confirms the two at the top of it as the nation's only rank-holding officers - reachable names for a mid-sized Caucasus nation of thirty-two towns, and the first account this relay holds of how its government is organised.",
+  "links_to_scan_data": [
+    "Armenia",
+    "Manzikert",
+    "Yerevan",
+    "Goris",
+    "Tigranocerta",
+    "Stepanakert",
+    "Moxoene",
+    "Vagharshapat",
+    "Alashkert",
+    "Illmenia",
+    "Agnesyatta",
+    "Aklaplayz",
+    "TitaCrafter",
+    "Yesmens",
+    "RAMSESIIGR",
+    "borjanoob2012",
+    "cursed_kitten",
+    "Turkiye",
+    "Romania",
+    "Rhodesia",
+    "Byzantium",
+    "Israel",
+    "Uzbekistan"
+  ],
+  "contact": "Illmenia (in-game; registered king of Armenia and mayor of Manzikert, the capital) and Agnesyatta (in-game; one of Armenia's two Chancellors, resident of Manzikert) - the two offices the roster names at the top of its Presidency. The roster's other reachable names are Aklaplayz of Yerevan (Speaker of Parliament and Minister of Architecture), TitaCrafter of Manzikert (Marshal and Minister of Defence), Yesmens of Manzikert (Head Diplomat and Minister of Internal Affairs), RAMSESIIGR of Stepanakert (Minister of Foreign Affairs) and borjanoob2012 of Moxoene (Minister of Culture)."
+}

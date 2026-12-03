@@ -1,0 +1,55 @@
+{
+  "item_id": "bh-20261114-1571206208445087784-france-japan-economic-alliance",
+  "captured_at": "2026-11-14T17:18:22Z",
+  "type": "alliance",
+  "nations": ["France", "Japan"],
+  "summary": "France and Japan signed a five-article Treaty of Economic Alliance at Paris on 14 November 2026, recognising each other as allies and undertaking to impose embargoes and designate hostile nations jointly after mutual consultation, published by France's own announcement channel and reported the same evening by The Nostra Times.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 4,
+  "at": "2026-11-14T16:52:31.693000+00:00",
+  "tags_from_source": ["alliance"],
+  "sources": [
+    {
+      "message_id": "1571206208445087784",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571206208445087784",
+      "origin": "𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍] #📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬",
+      "origin_guild_id": "1456404580429463632",
+      "origin_message_id": "1571206208445087784",
+      "origin_channel_id": "1462516434222715184",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-14T16:52:31.693000+00:00",
+      "attachment": "intel/attachments/1571206208445087784-Vinland_20261114_111107_0000.png",
+      "attachment_secondary": "intel/attachments/1571206208445087784-Vinland_20261114_111107_0001.png",
+      "extraction": "vision-ocr"
+    },
+    {
+      "message_id": "1571207782454005942",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571207782454005942",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_message_id": "1571207782454005942",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-14T16:58:46.966000+00:00",
+      "attachment": "intel/attachments/1571207782454005942-Screenshot_2026-11-14_115617.png",
+      "attachment_secondary": "intel/attachments/1571207782454005942-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Bilateral treaty — 'TREATY OF ECONOMIC ALLIANCE / TRAITÉ D'ALLIANCE ÉCONOMIQUE', five articles, issued in matching English and French originals on a parchment-coloured sheet with the French tricolour left, an imperial coat of arms centre and the Japanese flag right; signed at Paris, dated 14/11/2026",
+    "issuing_authority": "The French Empire ('Empire Français') and the Japanese meganation ('Empire du Japon' / 'Japan Meganation'), jointly; announced publicly by the French announcement channel",
+    "key_text": "\"Japan Meganation and the French Empire shall maintain friendly relations and recognize each other as allied nation.\" / \"The two nation shall jointly impose embargoes and designate hostile nations. However, such mesaures shall be implemented only after consultation and mutual agreement between the two nations.\" / \"Both nations shall have the right to establish embassies in each other's cities\" / \"Either country may withdraw from this treaty by giving seven days notice to the other nation.\" / Caption: \"France is happy to announce our new Economic Alliance with our friend of Japan.\"",
+    "trigger": "None stated. The instrument recites no precipitating quarrel or threat; it is framed as an affirmation of existing friendship (\"our friend of Japan\").",
+    "timing": "Signed and dated 14/11/2026 at Paris; announced on France's channel at 16:52Z on 14 November 2026 and reported by The Nostra Times at 16:58Z, six minutes later.",
+    "reactions": "The France announcement record carries zero reactions in the collection server; the Nostra Times screenshot of the original post shows 4 thumbs-up, 4 French-flag and 4 Japanese-flag reactions — roughly a dozen, a modest public-interest signal consistent with a routine but formally published treaty.",
+    "ocr_notes": "Japan's emperor is rendered '173BigMac' on the English sheet and '173Bigmac' in the signature; one OCR pass of the Nostra Times screenshot read it as '170BigMac'. The register's earlier Japan items spell the same player 173BIGMAC, which is treated as authoritative here. France's sovereign is 'Pelle d'Orléans' (English sheet: 'H.I.M Pelle d'Orléans Emperor of the French'; French sheet: 'S.M.I Pelle d'Orléans Empereur des Français'), matching the 'Pelle d'Orleans' already on record from the Ragusa accession. The signature glyph beside the French name was read once as 'Nomme MD' and once as an unreadable stylised mark — not a name. Both sheets are typed with the same small errors ('mesaures', 'Furthemore', 'Establishement', 'immediatly' / 'realtions', 'ambasssades', 'consulttations'), so the two copies are the same instrument in two languages, not two separate treaties. The treaty names the parties 'French Empire' and 'Japan Meganation', which are the in-game nation names France and Japan.",
+    "full_transcription": "--- ENGLISH SHEET ---\nat Paris / 14/11/2026 / [French tricolour] [imperial coat of arms] [Japanese flag]\nTREATY OF ECONOMIC ALLIANCE\nFRENCH EMPIRE • JAPAN EMPIRE\nArticle I – Mutual Recognition. Japan Meganation and the French Empire shall maintain friendly relations and recognize each other as allied nation.\nArticle II – Economic alliance. The two nation shall jointly impose embargoes and designate hostile nations. However, such mesaures shall be implemented only after consultation and mutual agreement between the two nations. Furthemore, the two nation shall cooperate in other economic matters.\nArticle III – Establishement of Embassies. Both nations shall have the right to establish embassies in each other's cities\nArticle IV – Dispute resolution. Any differences of opinion between the two nations shall be resolved through sincere discussion and prior consultation.\nArticle V – Term and termination. This treaty takes effect immediatly upon signing. Either country may withdraw from this treaty by giving seven days notice to the other nation. Until such withdrawal takes effect, all provision of this treaty shall remain in effect.\nH.I.M 173BigMac Emperor of Japan [signature 173Bigmac]    H.I.M Pelle d'Orléans Emperor of the French [stylised signature]\n\n--- FRENCH SHEET ---\nfait à Paris / 14/11/2026 / [French tricolour] [imperial coat of arms] [Japanese flag]\nTRAITÉ D'ALLIANCE ÉCONOMIQUE\nEMPIRE FRANÇAIS • EMPIRE DU JAPON\nArticle I – Reconnaissance Mutuelle. La méganation du japon et l'Empire français s'engagent à entretenir des realtions amicales et à se reconnaître mutuellement comme nations alliées.\nArticle II – Alliance économique. Les deux nation s'engagent à imposer conjointement des embargos et à désigner les nations hostiles. Toutefois, de telles mesures ne pourront être mises en oeuvre qu'après consultation et accord mutuel entre les deux nations. En outre, les deux nations coopéreront dans les autres domaines économiques.\nArticle III – Établissement d'ambassades. Les deux nations disposent d'un droit d'établir des ambasssades dans les villes respectives de l'autre nation.\nArticle IV – Règlement des différents. Tout désaccord entre les deux nations devra être résolu par le biais de discussions sincères et de consulttations préalables.\nArticle V – Durée et résiliation. Le présent traité entre en vigueur immédiatement après sa signature. Chaque nation peut se retirer du présent traité en adressant un préavis de sept jours à l'autre nation. Jusqu'à la prise d'effet de ce retrait, l'ensembles des dispositions du présent traité demeurent pleinement applicable.\nS.M.I 173BigMac Empereur du Japon [signature]    S.M.I Pelle d'Orléans Empereur des Français [signature]\n\n--- DISCORD CAPTION (France #annonces, 16:52Z) ---\n📯 Treaty Announcement\nFrance is happy to announce our new Economic Alliance with our friend of Japan.\nLa France est heureuse d'annoncer son Alliance Économique avec ses amis du Japon.\nVive la France\n@everyone\n\n--- NOSTRA TIMES REPORT (16:58Z) ---\nFrance and Japan sign a treaty\nTags: alliance\nReported by: @yergiπ"
+  },
+  "analyst_notes": "Claim versus knowledge: the treaty's existence, text, date and signatories are directly witnessed in two matching language originals published by the French state itself and reprinted by an independent outlet, so the fact of the alliance is high-confidence; what it will do in practice is not. Article II is the only operative clause with teeth — joint embargoes and joint designation of hostile nations — and it is expressly conditioned on prior mutual agreement, so it commits the parties to consulting before coercing and names no current target. No nation is designated hostile in the instrument, and no clause mentions any third party. Who benefits from the framing: France presents the pact as friendship affirmed ('our friend of Japan') rather than as a bloc formed against anyone, which suits a power that has recently absorbed Ragusa and would rather not advertise encirclement; Japan, already bound to Vinland and to Australia and Canada through the Aegis Treaty Organisation, gains a second-theatre partner in Europe at no cost. Importance is set at four rather than the two or three the register gives routine bilateral alliances because this pairs two of the larger powers across two theatres and pools their hostility policy; it is set below five because nothing changes hands — no towns, no war, no territory — and the seven-day withdrawal clause makes it easily reversible. Note the sequencing: Japan has taken on Sumatra as a member state and signed with Vinland in the past week, so this is the third instrument in a widening Japanese set of alignments. Check that would settle the reading: whether the two publish a joint hostile designation or embargo, which would confirm Article II as a working mechanism rather than a formality; the site's scan data is the place to look for whether the two now act together against a common nation. No contradiction with the existing register: the France and Japan nation names are the register's spelling of the 'French Empire' and 'Japan Meganation' named in the text, and the French sovereign Pelle d'Orléans matches the 'Pelle d'Orleans' recorded at the Ragusa accession.",
+  "why_it_matters": "It formally aligns two of the larger powers — the French Empire and the Japanese meganation — across two theatres and gives them a standing mechanism to designate hostile nations and embargo jointly, creating a possible common front the assessments must track.",
+  "links_to_scan_data": ["France", "Japan", "Ragusa", "Vinland", "Sumatra", "Australia", "Canada", "Lanfang", "Shibuya", "Taiwan", "Korea", "Kingdom_Of_Spain", "Algeria", "Angola", "173BIGMAC", "Pelle d'Orleans"],
+  "relation": "formed",
+  "contact": "Pelle d'Orléans (Emperor of the French, in-game); 173BIGMAC (Emperor of Japan, in-game)"
+}

@@ -1,0 +1,28 @@
+{
+ "message_id": "1571320134822396134",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T00:36:31.100Z",
+ "posted_at": "2026-11-15T00:25:13.858000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1565229942265086132",
+  "channel_id": "1565231514256548021",
+  "label": "Mexico (EMC)",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567141912161292349",
+  "name": "Mexico (EMC) #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "https://www.youtube.com/watch?v=5um9-i2Ta7w\nNEW WEAPON AND OFF-HAND FOR BEDROCK! | TwitchCon San Diego\nTake a first look at the upcoming features coming to Minecraft in 2027! A brand new weapon, the throwing disc, will take your ranged combat to a new level. Craft it out of different metals, watch it ricochet, and wait for it to come back (unlike that wolf you thought you tamed!) But that's not all! Bedrock players will be able to enjoy the same ...",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571320134822396134",
+ "attachments": [],
+ "reactions": 0
+}

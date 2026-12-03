@@ -1,0 +1,28 @@
+{
+ "message_id": "1569930639871057920",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T05:08:21.252Z",
+ "posted_at": "2026-11-11T04:23:52.446000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1565229942265086132",
+  "channel_id": "1565231514256548021",
+  "label": "Mexico (EMC)",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567141912161292349",
+  "name": "Mexico (EMC) #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "https://klipy.com/gifs/literally1984-big-brother\n1984: Big Brother's Watchful Eye",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569930639871057920",
+ "attachments": [],
+ "reactions": 0
+}

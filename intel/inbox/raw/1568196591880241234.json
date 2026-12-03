@@ -1,0 +1,28 @@
+{
+ "message_id": "1568196591880241234",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-06T10:23:09.194Z",
+ "posted_at": "2026-11-06T09:33:23.188000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "[Original Message Deleted]",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568196591880241234",
+ "attachments": [],
+ "reactions": 0
+}

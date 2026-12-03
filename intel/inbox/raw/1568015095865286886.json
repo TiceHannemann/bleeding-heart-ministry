@@ -1,0 +1,41 @@
+{
+ "message_id": "1568015095865286886",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-05T21:55:09.222Z",
+ "posted_at": "2026-11-05T21:32:11.166000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Angola and Madagascar sign a NAP**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568015095865286886",
+ "attachments": [
+  {
+   "filename": "IMG_8865.png",
+   "size": 585183,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1568014603034689576/IMG_8865.png?ex=6aee46e5&is=6aecf565&hm=2c5377e808b02b144006c33bce237192795e4cf9e0ed76beb757a0c1b21b7ce4&",
+   "saved": "intel/attachments/1568015095865286886-IMG_8865.png"
+  },
+  {
+   "filename": "IMG_3025.png",
+   "size": 1056190,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1568014603424633053/IMG_3025.png?ex=6aee46e5&is=6aecf565&hm=147cb642eb7df0896e28692a7670cc5757e2907db54f8b732cc7fb1b8d71ce9e&",
+   "saved": "intel/attachments/1568015095865286886-IMG_3025.png"
+  }
+ ],
+ "reactions": 0
+}

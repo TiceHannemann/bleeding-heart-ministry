@@ -1,0 +1,46 @@
+{
+  "item_id": "bh-20261114-1571277643633000478-acadia-election-government",
+  "captured_at": "2026-11-14T22:30:38Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Acadia"
+  ],
+  "summary": "Acadia announced the November 2026 government of the nation on 14 November 2026, following a presidential election in which Deids was elected its fourth President with 55.26 per cent of the vote against morezucchini and MasterEWild was appointed its fourth Prime Minister, on a turnout of forty-four votes.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-14T21:36:23.169000+00:00",
+  "tags_from_source": [
+    "governance"
+  ],
+  "sources": [
+    {
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "message_id": "1571277643633000478",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571277643633000478",
+      "posted_at": "2026-11-14T21:36:23.169000+00:00",
+      "extraction": "vision-ocr",
+      "attachment": "intel/attachments/1571277643633000478-Screenshot_2026-11-14_163416.png"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a message in Acadia's own Discord server, posted by the account 'PM MasterEWild | Beacon' under the heading 'The November 2026 Government of Acadia', listing the presidential and prime-ministerial result, the Council of Ministers and the thirteen members of the Sixth House of Assembly, and concluding with a link to a compiled list of Acadian government members.",
+    "issuing_authority": "An Acadian government account, 'PM MasterEWild | Beacon', posting in Acadian channels; the announcement is countersigned in the text by the Chief Electoral Officer, 'Foreign Affairs Guy Dracnoian', stated to have run the election.",
+    "key_text": "\"Deids is elected the 4th President of Acadia.\" / \"MasterEWild is appointed the 4th Prime Minister of Acadia\" / \"Deid's ticket received 55.26% of the final vote against morezucchini.\" / \"Total turnout: 44 votes\"",
+    "trigger": "An ordinary presidential election, the fourth Acadia has held; no quarrel, crisis or extraordinary cause appears in the document.",
+    "timing": "The Discord message carries the local timestamp 4:24 PM; the relay staged it from a Nostra Times News post of 21:36:23 UTC on 14 November 2026, which is the underlying post time of the relayed copy, the Acadian message being the same day.",
+    "reactions": "None on the relayed copy in the collection server.",
+    "ocr_notes": "Player handles are lower-case and unspaced (for example 'mymomhadballs', 'm6nuspoiss', 'xultimate290bc') and member number 7 reads as 'm6nuspoiss | New-Tallinn', which The Golden Globe's reprint of the same document renders as 'm6nupoiiss', so the exact spelling of that handle is uncertain. The heading date reads 'November 2026' in this copy; the Globe's reprint of the same screenshot renders it 'November 2024', a transcription artefact of that newspaper, not of the underlying document.",
+    "full_transcription": "PM MasterEWild | Beacon 4:24 PM\nThe November 2026 Government of Acadia\n\nPrime Minister and President:\n@Prime Minister - @PM MasterEWild | Beacon\n@President of Acadia - @President Deids\n\nPresidential\nDeids is elected the 4th President of Acadia.\nMasterEWild is appointed the 4th Prime Minister of Acadia\n\nDeid's ticket received 55.26% of the final vote against morezucchini.\n\nThe Council of Ministers:\n@Minister of Culture - @Fallen12_ | Sainte-Therese\n@Minister of Defense - @itspico | Grand Falls\n@Minister of Finance - @Xeocas | Havaiki\n@Minister of Foreign Affairs - @Foreign Affairs Guy Dracnoian\n@Minister of Justice - @Farosh_ | Halifax\n@Minister of the Interior - @mymomhadballs | Pee_Pee_Island\n@Minister Without Portfolio - @! xultimate290bc | Charlottetown , @Princeling | Montreal\n\nThe Sixth House of Assembly:\n1. @Raptor\n2. @itspico | Grand Falls\n3. @Ahea (@Speaker of the House)\n4. @Farosh_ | Halifax\n5. @Xeocas | Havaiki\n6. @LordCatchemall | Pine Cove\n7. @m6nuspoiss | New-Tallinn\n8. @! xultimate290bc | Charlottetown\n9. @PM MasterEWild | Beacon (@Clerk of the House)\n10. @lavinika | Manitouana\n11. @Princeling | Montreal (@Doyen of the House)\n12. @FrontlineMan1 | Fort_Hamilton\n13. @mikesworldus | Augusta\n\nTotal turnout: 44 votes\n\nCongratulations to all those elected and appointed!\nThank you to @Foreign Affairs Guy Dracnoian for running this election as @Chief Electoral Officer\nGlory to Acadia\nList of Acadian government members"
+  },
+  "analyst_notes": "Known from an official source: Acadia's own government has published its November 2026 composition, and the document was relayed twice, once by The Nostra Times News and once inside The Golden Globe, Issue XVII, which corroborates it. The election is an internal affair of a secondary power and changes nothing in the balance of forces; its value lies in the contact register it supplies, town by town, and in fixing who speaks for Acadia for the coming term. No policy, alliance or hostility is announced and none should be read into it. Watch next for the new government's first foreign acts and for whether the continental bloc urged upon Acadia in the American race of 11 November finds any echo in this administration.",
+  "why_it_matters": "It refreshes the contact register for one of the western powers and fixes who speaks for Acadia for the coming term, though the result itself moves nothing.",
+  "links_to_scan_data": [
+    "Acadia",
+    "Deids",
+    "MasterEWild"
+  ]
+}

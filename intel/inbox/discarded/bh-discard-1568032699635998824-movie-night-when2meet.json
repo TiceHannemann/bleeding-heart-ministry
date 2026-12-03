@@ -1,0 +1,12 @@
+{
+  "message_id": "1568032699635998824",
+  "discarded_at": "2026-11-05T23:05:00Z",
+  "channel": "#chat-a",
+  "origin": "Kingdom of Sumer #announcements",
+  "origin_message_id": "1568032699635998824",
+  "posted_at": "2026-11-05T22:42:08.232000+00:00",
+  "reason_code": "event_logistics",
+  "reason": "Sumer community movie-night logistics: schedules a when2meet for a Project Hail Mary watch party and a popcorn-emoji ping role. A Discord diversion, not an in-game event; no intelligence value.",
+  "attachments": 0,
+  "notes": "The relay printed 'skip MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc._V1_.png: 16.2MB > cap' while reading #chat-a. That filename is an Amazon/IMDb artwork asset (the Project Hail Mary poster) and is not carried in the staged record, whose attachments[] is empty; it is the movie's poster, not a document."
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1574964699810758668",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T02:30:11.771Z",
+ "posted_at": "2026-11-25T01:47:25.864000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Australia Cuts Ties with Germany**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574964699810758668",
+ "attachments": [
+  {
+   "filename": "image_2026-11-25_114513264.png",
+   "size": 20805,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574964174214140086/image_2026-11-25_114513264.png?ex=6b078f30&is=6b063db0&hm=157d1329f44f38e7b5d43efb2d457e0bead8aac58d1ca73d8d43c9cdd984977c&",
+   "saved": "intel/attachments/1574964699810758668-image_2026-11-25_114513264.png"
+  }
+ ],
+ "reactions": 0
+}

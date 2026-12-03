@@ -1,0 +1,35 @@
+{
+ "message_id": "1574192295409098953",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-22T22:41:03.878Z",
+ "posted_at": "2026-11-22T22:38:10.304000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Newfoundland and Macedon sign an alliance**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @loganslair1)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574192295409098953",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 490784,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574191840607866890/image.png?ex=6b04bfe5&is=6b036e65&hm=6da1abca127a6e627dbc7e336392e1121f150dd11ae2a5913434b9889ddcdf1d&",
+   "saved": "intel/attachments/1574192295409098953-image.png"
+  }
+ ],
+ "reactions": 0
+}

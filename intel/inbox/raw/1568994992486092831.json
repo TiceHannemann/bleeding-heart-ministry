@@ -1,0 +1,28 @@
+{
+ "message_id": "1568994992486092831",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-11-08T14:40:14.794Z",
+ "posted_at": "2026-11-08T14:25:56.726000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1406033461701247028",
+  "channel_id": "1406033868057743471",
+  "label": "Florida - EarthMC",
+  "channel": "📣nation-announcements"
+ },
+ "author": {
+  "id": "1567144289962827806",
+  "name": "Florida - EarthMC #📣nation-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@everyone \n\n**FLORIDA ISSUES FINAL WARNING TO THE GULF UNION**\n\nAlabama has renamed itself the Gulf Union. The treaty they signed did not change with it.\n\nThe terms were simple: Florida keeps the coast, and there is no further town expansion inside Florida's claims. The Gulf Union agreed to both. They are now ignoring both, continuing to push into our claims and reaching out to our mayors in an attempt to take them from us.\n\nFlorida has kept every part of this peace. Our military stood down the day it was signed. That was good faith, and it is running out.\n\nAs of today, Florida's armed forces are back on alert. Any new town in our claims and any further attempt to poach our mayors will be treated as a breach of the peace and answered accordingly.\n\nThis is the only warning we will give. The Gulf Union can return to the terms they agreed to, or Florida will enforce them.",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1568994992486092831",
+ "attachments": [],
+ "reactions": 0
+}

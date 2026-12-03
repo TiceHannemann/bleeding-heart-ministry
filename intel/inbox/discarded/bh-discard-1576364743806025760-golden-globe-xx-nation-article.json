@@ -1,0 +1,13 @@
+{
+  "message_id": "1576364743806025760",
+  "discarded_at": "2026-11-28T23:42:43Z",
+  "channel": "#chat-a",
+  "origin": "The Golden Globe #golden-globe📰",
+  "origin_guild_id": "1542903014224953514",
+  "origin_channel_id": "1542923408956858408",
+  "origin_message_id": "1576364743806025760",
+  "posted_at": "2026-11-28T22:30:42.364000+00:00",
+  "reason_code": "advertorial",
+  "reason": "Third page of The Golden Globe, Issue XX, posted into #chat-a at 22:30:42Z on 28 November 2026 with no message text, twenty-five seconds after the issue's first page. The page is an advertisement: a solicitation headed 'WHAT MAKES YOUR NATION?' and credited to the paper's editorial manager 'Cookie', inviting nations, 'big or small, famous or forgotten', to approach the paper through its Discord with a view to an interview and a 'Nation Article', illustrated with a parody of the James Montgomery Flagg 'I WANT YOU' recruitment poster carrying a Minecraft player's face and the words 'For a GOLDEN GLOBE NATION ARTICLE', and footed by a join-our-Discord banner and a QR code. It records no in-game event whatever: no nation is named, no government has acted, no office, claim, treaty or territory changes hands, and it creates no obligation. It is the same order of material as the paper's editorial profile page discarded on 8 November 2026 (bh-discard-1569125389375111180-america-profile) and is filed as an advertorial rather than in the editorial_feature code only because its whole purpose is to recruit subjects for the paper. Its one use is a standing pointer - the outlet is soliciting interviews with national leaders, so a future Nation Article may quote a government directly - and that is recorded here for the register, not carried to the site. Nothing was invented from it and nothing is sent. The raw record stays in intel/inbox/raw/1576364743806025760.json and the image in intel/attachments/1576364743806025760-Nation_Article.png, whose QR code and Discord invite are not followed by this relay.",
+  "attachments": 1
+}

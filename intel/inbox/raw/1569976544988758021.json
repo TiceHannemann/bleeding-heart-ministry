@@ -1,0 +1,35 @@
+{
+ "message_id": "1569976544988758021",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T08:12:21.443Z",
+ "posted_at": "2026-11-11T07:26:17.079000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Amazon and Soviet Union sign a NAP**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569976544988758021",
+ "attachments": [
+  {
+   "filename": "cf517e58-2f48-45c5-86b2-052458625ac8.png",
+   "size": 1394261,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569976201886437436/cf517e58-2f48-45c5-86b2-052458625ac8.png?ex=6af569c7&is=6af41847&hm=08a80f537276aba0d8859772a0554dd29c29acce2ee9e3d50a9eb119bbc98e1d&",
+   "saved": "intel/attachments/1569976544988758021-cf517e58-2f48-45c5-86b2-052458625ac8.png"
+  }
+ ],
+ "reactions": 0
+}

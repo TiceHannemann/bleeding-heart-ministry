@@ -1,0 +1,71 @@
+{
+  "item_id": "bh-20261105-1567820271241531453-canada-france",
+  "captured_at": "2026-11-05T09:30:00Z",
+  "type": "peace_or_truce",
+  "nations": [
+    "Canada",
+    "France"
+  ],
+  "summary": "Canada publicly announced that it and France have come to terms and amended their relations to a neutral footing, thanking France's king Pelle_Nomme for the overture, though France's registry entry still carries Canada as one of its two declared enemies.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-05T08:38:01.356Z",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "relation": "peace",
+  "sources": [
+    {
+      "message_id": "1567820271241531453",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567820271241531453",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-05T08:38:01.356000+00:00",
+      "attachment": "intel/attachments/1567820271241531453-IMG_8021.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A single relayed post carrying one image: a cropped Discord screenshot of a message by 'George | Calgary' bearing the role badge 'SEAF', headed '@everyone PEACE (Officially)'. It is a plain announcement, with no treaty document, no article numbering, no signature block and no seal; the crop shows neither the date divider nor the server and channel the message was posted in. The outlet's own caption reads 'Canada and France Make Peace' under the tag conflict, reported by @7hoi and credited to @.georgie__.",
+    "issuing_authority": "Posted by the account George | Calgary, whom this relay identified on 3 November as Canada's Prime Minister in the Imperium Party's cabinet, and credited by the outlet to @.georgie__, almost certainly the same person. It is therefore a statement of the Canadian government, issued from a personal account rather than over a ministry signature. No French official posts in the image; France appears only as the author of the overture, thanked by name. There is no counter-statement from the French government in this batch.",
+    "key_text": "\"@everyone PEACE (Officially)\" — \"Canada and France have come terms and are publicaly announcing an amended relations to ground both nations on a neutral footing.\" — \"peace  and cooperation are finally achieveable and we would like to thank @Pelle_Nomme | France for his outreach of good faith to our nation to find this compromise.\" — \"Glory to Canada [flag of Canada]\" — \"Glory to France [flag of France]\" — \"God Bless Our nations! [handshake emoji]\"",
+    "trigger": "None stated, and the announcement gives no account of the quarrel it closes: no grievance, no incident, no date, no terms and no instrument. Its only attribution of cause is that France's king made 'his outreach of good faith to our nation to find this compromise', which places the initiative with Paris rather than Ottawa. The register of the game's own events held by this relay opens on 31 October 2026 and records no enemy entry added against either party in that window, so the hostility predates the relay's own record and cannot be dated from it.",
+    "timing": "The outlet relayed the post at 08:38:01Z on 5 November 2026. The screenshot's message clock reads '1:22 AM' in twelve-hour form and no date divider survives in the crop. If the clock is the poster's local Mountain Time (UTC-7 in November), the Canadian announcement was made at about 08:22Z, sixteen minutes before the outlet carried it, which fits this relay's usual pattern. If the clock were UTC the announcement would precede the relay by more than seven hours, which fits it less well. The reading is recorded, not resolved. The announcement lands about two hours after the Canada-Japan alliance was relayed the same morning, and the day after Ragusa acceded to the French Empire.",
+    "reactions": "None on the relayed post in the collection server. The screenshot itself shows three red-heart reactions and one saluting-face reaction on the original message, a modest public endorsement on Canada's own side; no comparable signal exists for France.",
+    "ocr_notes": "The crop is 1035 by 270 pixels and is headed by the author line only; the server and channel header, the date divider and any reply context are cut away, so the venue of the announcement (Canada's own server or an announcement channel) is unknown. The body was read twice at full resolution and the two passes differ in one word only, 'publicaly' against 'publicly'; the misspelling is retained here as printed, consistent with the same author's hurried style in the Canada-Japan announcement of the same morning. The message is marked (edited). 'SEAF' is read as a role badge beside the skull emoji; it is not an in-game rank and its expansion is not stated. The clock reading '1:22 AM' is legible and unambiguous as to the hour, but carries no timezone. No nation, player or place name in the text is uncertain.",
+    "full_transcription": "George | Calgary  [skull emoji] SEAF  1:22 AM\n\n@everyone PEACE (Officially)\n\nCanada and France have come terms and are publicaly announcing an amended relations to ground both nations on a neutral footing. peace  and cooperation are finally achieveable and we would like to thank @Pelle_Nomme | France for his outreach of good faith to our nation to find this compromise.\n\nGlory to Canada [flag of Canada]\nGlory to France [flag of France]\n\nGod Bless Our nations! [handshake emoji](edited)\n\n[reactions: red heart 3, saluting face 1]\n\nOutlet caption: Canada and France Make Peace — Tags: conflict — Reported by @7hoi (Credit: @.georgie__)."
+  },
+  "analyst_notes": "What is claimed against what is known: the claim is Canadian and official in provenance — the Prime Minister's own account, relayed by the outlet that carries this world's announcements — and it concerns only the state of relations, so there is little in it that could be false in a way that matters. What is known independently is narrower and contradicts it in one detail: on the registry of 5 November 2026 France still lists Canada as an enemy, one of only two on France's list, the other being United_Kingdom — and the enemy entry is one-directional, since Canada's own three declared enemies are Namibia, Sumatra and James_Bay and France is not among them. Four nations name Canada an enemy (France, Rashidun, James_Bay and Cascadia) while Canada names only two of them back, so the pair France-Canada is best described as a hostility France declared and Canada never reciprocated, which makes Canada's need for a quiet western flank, and France's willingness to grant one, both easier to read than the announcement itself admits. The registry has not yet been corrected: the last scan of the morning, at 09:06Z, twenty-eight minutes after the outlet carried the peace, still shows the enemy entry, and no enemy-drop event has been written for the pair. That is the pattern this relay has recorded all week — the announcement precedes the game by days or not at all — and the check is France's registry entry over the next few days. Two mismatches are worth putting on the record rather than smoothing over. The outlet classifies the news as conflict, which is the wrong tag for a peace, and it is the outlet's classification rather than a finding; and although the announcement has a signed-instrument shape in this world's diplomacy, no treaty was published with it, unlike the Canada-Japan pact of two hours earlier and the Ragusa accession of the day before, so there is nothing to say what 'amended relations' and 'a neutral footing' actually oblige either side to do, whether the enmity is formally renounced or merely suspended, or whether any claim, sanction or embargo falls with it. Neither side's embargo list carries the other, and Canada's only standing sanction is against Buraidah, so the peace has no material instrument to unwind; what it removes is the diplomatic state of enmity itself. Read for what it says about Canada, the morning is coherent as flank-clearing: within roughly two hours the same government announced an alliance with Japan, the largest nation in the world on both measures, and a peace with France, the richest nation in the world by treasury and the seventh by residents; Canada is fifth by towns and tenth by residents, and Japan's mutual-support clause points it at the East Asian bloc, so an accommodation with Europe's leading power removes the only active quarrel on Canada's other flank. Read for what it says about France, the peace sits alongside a day of accretion — Ragusa's foreign policy signed away on 4 November, and France's refusal to retract its condemnation in the PLC-Soviet affair, which its allies Spain and Norway have now settled — and it is consistent with a power that prefers to enter a quarrel, or to end one, on terms it sets. France's position in the game is larger than its town count suggests: 118 towns and 534 residents, but 15,305 town blocks against Canada's 11,470, and a treasury of 40,700 gold, the largest of any nation. Whether the outreach is connected to Canada's new alliance with Japan, to France's own relations with the United Kingdom, or to the recent wave of de-escalations this relay has recorded — the PLC-Soviet recantation, the Russian Republic's withdrawal from its denouncement, Spain's and Norway's apologies — cannot be settled from this document, and no source in it names either cause. One further watch-point: the Canadian minister named Minister of Foreign Affairs on 3 November, Poopypoop112, now reigns in Vinland, Canada's ally of long standing, so the same government is running a peace with France while its former foreign minister holds a neighbouring throne; the two facts are recorded together, not connected.",
+  "why_it_matters": "France — the richest nation in the game and its seventh by residents — has closed its declared enmity with Canada, the fifth by town count, within about two hours of Canada's alliance with Japan, so the most consequential western hostility in this relay's record is being wound down while the registry still shows it in force.",
+  "links_to_scan_data": [
+    "Canada",
+    "France",
+    "Japan",
+    "United_Kingdom",
+    "Rashidun",
+    "Cascadia",
+    "James_Bay",
+    "Namibia",
+    "Sumatra",
+    "Vinland",
+    "Ragusa",
+    "PLC",
+    "Soviet_Union",
+    "Spain",
+    "Norway",
+    "Australia",
+    "New_York",
+    "Zion",
+    "Baja",
+    "Texas",
+    "Florida",
+    "Paris",
+    "Vancouver",
+    "Calgary",
+    "Buraidah"
+  ],
+  "contact": "George (in-game; Canada, Prime Minister), author of the announcement, as George | Calgary on Discord; Pelle_Nomme (in-game; France, king), named as the author of the overture"
+}

@@ -1,0 +1,47 @@
+{
+ "message_id": "1576364516738998395",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-28T22:30:19.616Z",
+ "posted_at": "2026-11-28T22:29:48.227000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Vinland and the Civic Commonwealth sign and alliance**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576364516738998395",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-28_172532.png",
+   "size": 236431,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576364135648592072/Screenshot_2026-11-28_172532.png?ex=6b0ca701&is=6b0b5581&hm=400d9e0c78be1797515b00682187c821299b94269d3ebd490c1273c43e2f5fd4&",
+   "saved": "intel/attachments/1576364516738998395-Screenshot_2026-11-28_172532.png"
+  },
+  {
+   "filename": "Screenshot_2026-11-28_172431.png",
+   "size": 81759,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576364135871160542/Screenshot_2026-11-28_172431.png?ex=6b0ca701&is=6b0b5581&hm=ca079a330f559b6454cea1aff6442d166a2bf6ab6edd87a7dc4752be550e22a1&",
+   "saved": "intel/attachments/1576364516738998395-Screenshot_2026-11-28_172431.png"
+  },
+  {
+   "filename": "Screenshot_2026-11-28_172448.png",
+   "size": 54833,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576364136076677202/Screenshot_2026-11-28_172448.png?ex=6b0ca701&is=6b0b5581&hm=4beb08c0cf072148a60bc70ba5da238afe1cf62c75c71173125effe7d6c75044&",
+   "saved": "intel/attachments/1576364516738998395-Screenshot_2026-11-28_172448.png"
+  }
+ ],
+ "reactions": 0
+}

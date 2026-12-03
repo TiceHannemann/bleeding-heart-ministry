@@ -1,0 +1,11 @@
+{
+  "message_id": "1573086081203708027",
+  "discarded_at": "2026-11-19T22:29:17Z",
+  "channel": "#chat-b",
+  "origin": "[EMC] Holy Catholic Church #episcopal-announcements",
+  "origin_message_id": "1573086081203708027",
+  "posted_at": "2026-11-19T21:22:28.285000+00:00",
+  "reason_code": "event_logistics",
+  "reason": "A ceremony notice from the Holy Catholic Church's episcopal-announcements channel, posted through that server's announcement webhook at 21:22:28Z on 19 November 2026 and mirrored by channel-follow: '@ICRSS | @Diocese of Toledo ... This November 21st, His Excellency, Bishop CatchOx will ordain five new priests from the Institute in the Primate Basilica of N.S. Sacramontana', closed with a discord.com/events scheduled-event link and subscribed 'His Excellency, Most Reverend 1lum1nat1, ICRSS, Bishop of Toledo and Primate of Spain'. It is a dated worship ceremony with a calendar link - the same class of message, from the same channel, as the church-service notice analysed and discarded as event logistics on 7 November (bh-discard-1568644603513544864) - and not an act between nations: no treaty, pact, embargo, territorial change, town transfer, hostility or state office. The five ordinands are unnamed, so there is no point of contact to record; the subscribing bishop, 1lum1nat1, is already on the contact register from the Roman Curia item (bh-20261114-1571155435405316179-roman-curia-reform), where he appears as a resident of Spain and assistant in the curial section for communication, and his titles here (Bishop of Toledo, Primate of Spain) are church styling rather than any nation's government. The only new name is 'CatchOx', which appears nowhere on this relay's record and whose office is to conduct the ordination on 21 November; a single name attached to a ceremony is not worth an item. No attachment was on the message (imgs=0) and no embed beyond the event link, so nothing is withheld and no image was to be OCR'd; the message body is the whole document, preserved in intel/inbox/raw/1573086081203708027.json.",
+  "attachments": 0
+}

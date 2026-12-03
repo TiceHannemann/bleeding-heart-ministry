@@ -1,0 +1,35 @@
+{
+ "message_id": "1575270052087865434",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T22:41:12.124Z",
+ "posted_at": "2026-11-25T22:00:47.520000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mojave and European Union Sign an NAP**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575270052087865434",
+ "attachments": [
+  {
+   "filename": "IMG_8159.webp",
+   "size": 485114,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1575269431427465346/IMG_8159.webp?ex=6b08ab7b&is=6b0759fb&hm=9ea2f0a1407c2b32ad2f19c40fdcda3a6b2a539980dc19c2f18179104658f732&",
+   "saved": "intel/attachments/1575270052087865434-IMG_8159.webp"
+  }
+ ],
+ "reactions": 0
+}

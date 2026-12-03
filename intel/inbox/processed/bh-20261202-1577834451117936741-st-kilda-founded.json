@@ -1,0 +1,39 @@
+{
+  "item_id": "bh-20261202-1577834451117936741-st-kilda-founded",
+  "captured_at": "2026-12-03T00:20:00Z",
+  "type": "server_news",
+  "nations": ["St Kilda"],
+  "summary": "A new nation named St Kilda was created on 2 December 2026 by the player vikaness, announced to the world by the server's own Towny broadcast rather than by any government communiqué, and reported the same evening by The Nostra Times under its nation tag.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 1,
+  "at": "2026-12-02T23:50:47.893Z",
+  "tags_from_source": ["nation"],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1577834451117936741",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577834451117936741",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-02T23:50:47.893000+00:00",
+      "attachment": "intel/attachments/1577834451117936741-Screenshot_2026-12-02_184847.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A cropped screenshot of one line of in-game server chat, 7,274 bytes, relayed by The Nostra Times under the caption '**St Kilda has been created**' with the outlet's tag 'nation' and the credit 'Reported by: @yerg_9347'. The frame carries the gold [Towny] plugin prefix and a single aqua system line; it shows no nation screen, no town list, no coordinates, no letterhead and no signature. It is a system broadcast, not a document, and its whole evidential content is the birth notice.",
+    "issuing_authority": "The Towny plugin on the Terra Nostra server, speaking in its own system voice. The player named in the line, vikaness, is the founder; no office, title or nation of origin is shown for him, and no government of St Kilda is heard from in this record.",
+    "key_text": "\"[Towny] vikaness created a new nation called St Kilda\"",
+    "trigger": "A player's creation of a new nation through the game's own founding procedure. No cause, sponsor, parent nation or treaty is stated; a nation may be founded independently or split from an existing one, and this line does not distinguish the two.",
+    "timing": "The relay staged the newspaper's copy at 23:50:47.893Z on 2 December 2026, which is taken as the item's `at`; the outlet's own posting time is not printed in the frame, so the founding itself may be some minutes or hours earlier than the relay's timestamp.",
+    "reactions": "The relay's raw record logs zero reactions on the newspaper's copy, a followed channel's counts not being carried through; nothing registers public response to the founding.",
+    "ocr_notes": "The line was read twice and returned identically. Points recorded rather than smoothed. First, the nation's registry spelling is not established: the frame and the caption both print 'St Kilda' with a space, and EarthMC registry names use underscores, so the likely registry form is St_Kilda but is not confirmed - the live registry v4 API is key-gated and returned 'No API key specified' on this run, and the newest archive snapshot held here (30 November 2026) predates a 2 December founding, so no scan data could settle it. Second, the founder's name is read as printed, 'vikaness', in lower case, and is not matched to any registry account. Third, the screenshot is cropped to the single line, so the channel it was broadcast in and whether any other nation's chat saw it are not shown.",
+    "full_transcription": "[Towny] vikaness created a new nation called St Kilda\n\nOutlet caption, as relayed via #chat-a: :emoji: **St Kilda has been created** - Tags: `nation` - Reported by: @yerg_9347\n\nNo other text in frame. No date, no coordinates, no town name, no resident count."
+  },
+  "analyst_notes": "What is established is narrow and reliable: the server itself announced that an account displaying as vikaness founded a nation called St Kilda on 2 December 2026. This is the highest-confidence class of record this relay handles - a plugin broadcast cannot be spin - but it is also the thinnest: it says nothing about where the nation sits, how many towns or residents it holds, whether it was founded fresh or seceded from a parent, or who its government is. The Nostra Times appended the tag 'nation', consistent with the line, and no interpretation beyond it. The name is that of the Hebridean archipelago, which with a founder name in lower case suggests a small or personal project rather than a great-power venture; that is inference from naming convention, not evidence. Checks that would settle it: the registry record for St_Kilda once the API key is restored - capital, coordinates, town and resident counts, king - and a diff against the 30 November scan to see whether the founder's towns were previously held by another nation, which would distinguish a secession from a fresh founding. Until then this is a birth notice and nothing more, and it should not be read as a shift in any alignment.",
+  "why_it_matters": "A new nation has appeared on Terra Nostra, and a founding is the one moment at which a nation's alignment is genuinely open - worth a line in the summary only as an opening to watch, not as a change in the balance of power.",
+  "links_to_scan_data": ["St Kilda", "St_Kilda", "vikaness"]
+}

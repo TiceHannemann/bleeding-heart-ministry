@@ -1,0 +1,35 @@
+{
+ "message_id": "1571737759725391878",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-16T04:09:33.515Z",
+ "posted_at": "2026-11-16T04:04:43.394000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada Leaves the APP**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571737759725391878",
+ "attachments": [
+  {
+   "filename": "image_2026-11-16_140320332.png",
+   "size": 30958,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571737438534242324/image_2026-11-16_140320332.png?ex=6afbd20e&is=6afa808e&hm=560ae139cc771a1ace7964202fc0f3455df5b1929946af9cafd5eeab891f9ac5&",
+   "saved": "intel/attachments/1571737759725391878-image_2026-11-16_140320332.png"
+  }
+ ],
+ "reactions": 0
+}

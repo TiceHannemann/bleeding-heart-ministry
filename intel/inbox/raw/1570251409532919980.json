@@ -1,0 +1,28 @@
+{
+ "message_id": "1570251409532919980",
+ "kind": "content",
+ "channel": {
+  "id": "1567145449951989900",
+  "name": "chat-c",
+  "type": 0
+ },
+ "captured_at": "2026-11-12T02:35:26.354Z",
+ "posted_at": "2026-11-12T01:38:29.893000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1478543775902076998",
+  "channel_id": "1502826836235653270",
+  "label": "The Commonwealth of America",
+  "channel": "📃┃nominations-and-dismissals"
+ },
+ "author": {
+  "id": "1567146871301083217",
+  "name": "The Commonwealth of America #📃┃nominations-and-dismissals",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "um who else",
+ "url": "https://discord.com/channels/1567139487673487441/1567145449951989900/1570251409532919980",
+ "attachments": [],
+ "reactions": 0
+}

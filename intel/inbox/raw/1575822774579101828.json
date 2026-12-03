@@ -1,0 +1,35 @@
+{
+ "message_id": "1575822774579101828",
+ "kind": "content",
+ "channel": {
+  "id": "1567145449951989900",
+  "name": "chat-c",
+  "type": 0
+ },
+ "captured_at": "2026-11-27T10:46:15.785Z",
+ "posted_at": "2026-11-27T10:37:06.831000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1303780651819859968",
+  "channel_id": "1556674086292422717",
+  "label": "Polish-Lithuanian Commonwealth | TN",
+  "channel": "🛎ㆍannouncements"
+ },
+ "author": {
+  "id": "1568120746306310234",
+  "name": "Polish-Lithuanian Commonwealth | TN #🛎ㆍannouncements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "# :plc: NAP With Norway :norway: \n\n@everyone \n\nAn agreement between the PLC and Norway has been reached for a NAP. We hope this agreement is a step toward a more stable and safer Europe. This is only the beginning of the relationship and collaboration between Norway and us.\n\n:emoji_14: **TheMagicTom**",
+ "url": "https://discord.com/channels/1567139487673487441/1567145449951989900/1575822774579101828",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 186753,
+   "url": "https://cdn.discordapp.com/attachments/1556674086292422717/1575822737220575364/image.png?ex=6b0aaec9&is=6b095d49&hm=e1e3963b5f018cc33573e4eb5c50fc6aa24118be2e3bb9cf0ae8aa01d444cd81&",
+   "saved": "intel/attachments/1575822774579101828-image.png"
+  }
+ ],
+ "reactions": 0
+}

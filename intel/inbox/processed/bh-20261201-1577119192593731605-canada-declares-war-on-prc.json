@@ -1,0 +1,64 @@
+{
+  "item_id": "bh-20261201-1577119192593731605-canada-declares-war-on-prc",
+  "captured_at": "2026-12-01T01:17:33Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "Canada",
+    "PRC"
+  ],
+  "summary": "Canada declared war on the PRC and its associated nations on 1 December 2026, in a 'Call to war' published from the Discord account displaying as 'GEORGE | CALGARY' - the same display name this relay recorded as Canada's probable head of government on the American Protection Pact withdrawal of 16 November - which states that, in accordance with the Aegis Treaty Organisation, Canada is entering a state of war at the request of Japan and is declaring war on the PRC and the associated nations involved, closing 'Glory to Canada', 'Glory to Japan' and 'Glory to the ATO'.",
+  "confidence": "moderate",
+  "status": "announced_officially",
+  "importance": 4,
+  "at": "2026-12-01T00:28:36.972Z",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "relation": "hostile",
+  "sources": [
+    {
+      "message_id": "1577119192593731605",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577119192593731605",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-01T00:28:36.972000+00:00",
+      "attachment": "intel/attachments/1577119192593731605-canada.png",
+      "extraction": "vision-ocr + Ministry archive cross-check"
+    }
+  ],
+  "evidence": {
+    "document_type": "One screenshot of a single Discord message in dark theme, 21,981 bytes of PNG, named canada.png. The frame is cropped tightly to the message block: at the left an avatar showing an illustrated character in a hat, beside it the display name 'GEORGE | CALGARY' with a role badge reading 'SEAF' behind a skull emoji, then the client clock reading 16:16; below that a bold headline, three short lines of body and three loyalist slogans with flag and shield emoji, a server-wide ping and a row of reaction counters at the foot. No server name, channel header, date divider, reply line, letterhead, seal or signature block appears in the frame, so the community it belongs to is taken from the outlet's attribution and from the badge, not from the picture. It is a screenshot of a chat message and not an instrument of war: no declaration article, no ultimatum, no condition and no countersignature is attached or referenced.",
+    "issuing_authority": "The message is posted, in the frame's own showing, by the display name 'GEORGE | CALGARY', carrying a dark role pill whose device is a skull emoji followed by the letters 'SEAF' (a player-side community tag and not a nation, an alliance or an office). The Ministry archive read of 19 November 2026 places Calgary as a town of the nation Canada, and this relay's own items name the account behind the display name: its item of 3 November 2026 (bh-20261103-1567158377765802046-canada) records the Imperium Party's return to power in Canada and names 'George' as Prime Minister, and its item of 16 November 2026 (bh-20261116-1571737759725391878-canada-leaves-app) records the same display name 'George | Calgary' with the same 'SEAF' tag announcing Canada's withdrawal from the American Protection Pact and reads it as Canada's probable head of government. The identification of the poster as a Canadian government hand is therefore made on the display name, on the town suffix and on this relay's two earlier items, and is recorded as probable rather than exact; no office is printed in the frame. Canada's registered crown is PaNd0Ra__b0X (king of Canada, mayor of the capital Vancouver, last online 2026-10-25T02:47:41.521Z at the read), and no royal style, seal or signature appears in the message.",
+    "key_text": "\"Call to war\" - \"In accordance with the Aegis Treaty Organization, Canada is entering into a state of war at the request of Japan. We are declaring war on PRC and the associated nations involved.\" - \"Glory to Canada\" - \"Glory to Japan\" - \"Glory to the ATO\" - \"@everyone\". The passage fixes the actor (Canada), the object (the PRC and unnamed associated nations), the act (entry into a state of war) and the stated ground (the obligation of the Aegis Treaty Organisation and a request from Japan). It names one belligerent (the PRC), invokes one instrument (the ATO), and leaves 'the associated nations involved' unnamed; it names no town, no front, no operation, no ultimatum and no term.",
+    "trigger": "Stated in the document's own words: the Aegis Treaty Organisation and 'the request of Japan'. The archive corroborates the setting and cannot corroborate the instrument. At the read of 19 November 2026 Canada's registered enemies already include the PRC together with Ming, ROC and FengTian - the Chinese bloc - as well as Namibia, James_Bay and Earth, so the declaration formalises an enmity the register already carries on the Canadian side and extends it to 'the associated nations involved'. The PRC's own registered enemies at that read are Japan, Taiwan and Heavenly_Kingdom, and Canada is not among them, so the PRC had not reciprocated at the read. Japan's registered enemies include the PRC and its bloc; Canada is nowhere among Japan's allies at the read, nor Japan among Canada's, and the ATO itself has no registry existence - so the obligation invoked is asserted and not carried on the books. This relay's own item of 6 November 2026 (bh-20261106-1568198181022343220-aegis-treaty) records the Aegis Treaty Organisation as the three-power mutual-security alliance of Canada, Australia and Japan, whose Article 1 covers the case where one signatory 'come[s] under attack from another power' - the clause this message invokes.",
+    "timing": "The outlet carried the message into the collection server at 00:28:36.972Z on 1 December 2026 and the relay staged it the same minute, twenty-eight seconds after the Soviet denunciation of Canada in the same batch. The frame's own clock reads 16:16 and no date divider stands above the message; screenshot clocks carry no weight against the relay's own timestamps and none is claimed here beyond the consistency of the sequence. The registry read behind every identification is the Ministry archive's last successful scan of 2026-11-19T06:05:22.380Z (253 nations, 5,900 towns), twelve days before this message. The message bears no '(edited)' marker, so the text as captured stands as published. No term of notice and no date of effect is given; the entry into war is stated as immediate.",
+    "reactions": "A row of counters at the foot of the message: a fire emoji reading four, a raised-fist emoji reading two, and six single-letter regional-indicator emoji - rendered as the flags or letters G, T, A, V, I and the United Kingdom - each reading one. The letters have the look of a message spelled out in regional-indicator characters by the poster's own community, and their sense is recorded as printed and not asserted; the relay's forwarding copy logs zero reactions, a followed channel not carrying its counters through. The counts are thin and carry no public-interest signal of weight.",
+    "ocr_notes": "The image was read whole and again in crops of the header strip and the body. The passes agree on the display name, the badge, the clock, the headline, the body sentences and the three slogans. Four points are recorded rather than smoothed. First, the badge: it is read as a skull emoji followed by the letters 'SEAF', the same community tag this relay recorded beside the same display name on 16 November and read there as most likely 'Super Earth Armed Forces'; it is kept out of the nations field. Second, the display name is set here in capitals, 'GEORGE | CALGARY', where the 16 November item prints 'George | Calgary'; the two are one hand and the capitalisation is preserved as printed. Third, the instrument is spelled 'Aegis Treaty Organization' with a 'z' inside the message, where this relay's own item of 6 November titles it the 'Aegis Treaty Organisation'; the two are one body and the message's spelling is preserved. Fourth, the six single-letter regional-indicator emoji in the reaction row are transcribed as G, T, A, V, I and the flag of the United Kingdom; they are recorded as printed and their arrangement is not interpreted. The message is in English throughout. Nothing in the image carries a token, a link or a credential.",
+    "full_transcription": "GEORGE | CALGARY  [role pill: skull emoji + 'SEAF']  16:16\n\n**Call to war**\n\nIn accordance with the Aegis Treaty Organization, Canada is entering into a state of war at the request of Japan. We are declaring war on PRC and the associated nations involved.\n\nGlory to Canada [flag of Canada emoji]\nGlory to Japan [flag of Japan emoji]\nGlory to the ATO [shield emoji]\n\n@everyone  (edited)\n\n[reaction row] fire 4   raised fist 2   G 1   T 1   A 1   V 1   I 1   [United Kingdom flag] 1"
+  },
+  "analyst_notes": "What is established. On 1 December 2026 an account displaying as 'GEORGE | CALGARY' with the 'SEAF' community tag published a 'Call to war' stating that Canada is entering a state of war at the request of Japan and declaring war on the PRC and its associated nations, under the obligation of the Aegis Treaty Organisation. The identification of the poster as a Canadian government hand is probable rather than exact - it rests on the display name, the Calgary town suffix and this relay's items of 3 and 16 November naming 'George' as Canada's Prime Minister - because no office is printed in the frame. Claim and knowledge, kept apart. That Canada has declared war is the document's own act and is high confidence as a publication; that the ATO clause was formally invoked and that Japan formally requested it are claims the registry cannot carry, since the ATO has no registry existence and neither Canada nor Japan appears in the other's registered allies at the read. What the registry adds is the shape rather than the event: Canada already carried the PRC, Ming, ROC and FengTian among its enemies at the 19 November read, so this is the formalisation and widening of an existing hostility, and the PRC had not yet reciprocated. The phrase 'the associated nations involved' is deliberately open and is the item's one material gap: read against the register it points at the Ming-ROC-FengTian bloc that Canada already treats as an enemy, but the document does not say so. The check that would settle both the invocation and the target list is Canada's own announcement channel and the PRC's or ATO's answer, which this relay does not follow. Together with the Soviet denunciation and the Liao condemnation relayed the same quarter of an hour and the Sumatra declaration of war against the Soviet Union that followed four minutes later, this reads as the Aegis and Chinese camps squaring up in public on the same evening.",
+  "why_it_matters": "Canada, a top-tier power of some 156 towns and 449 residents and a founder of the Aegis Treaty Organisation, has invoked that alliance at Japan's request to open a second front against the PRC and the Chinese bloc, widening the East Asian war into the Asia-Pacific alliance system.",
+  "links_to_scan_data": [
+    "Canada",
+    "PRC",
+    "Japan",
+    "Australia",
+    "ATO",
+    "Aegis",
+    "Ming",
+    "ROC",
+    "FengTian",
+    "Vancouver",
+    "Calgary",
+    "PaNd0Ra__b0X",
+    "CookiesByGeorge",
+    "Jinan",
+    "SaltyColaa",
+    "Shibuya",
+    "zigorow",
+    "American Protection Pact"
+  ],
+  "contact": "CookiesByGeorge (in-game; the account the registry names as mayor of the Canadian town of Calgary, and on the display name 'GEORGE | CALGARY' and this relay's items of 3 and 16 November the probable hand behind this announcement and the 'George' named as Canada's Prime Minister) is the point of contact on the Canadian side and the hand that would confirm the ATO invocation and name 'the associated nations involved'. Canada's registered crown is PaNd0Ra__b0X (in-game; king of Canada and mayor of the capital Vancouver, last online 2026-10-25T02:47:41.521Z at the read). The party declared upon is the PRC, whose registered head of state is SaltyColaa (king, capital Jinan)."
+}

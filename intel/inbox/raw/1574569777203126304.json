@@ -1,0 +1,35 @@
+{
+ "message_id": "1574569777203126304",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-24T00:39:06.900Z",
+ "posted_at": "2026-11-23T23:38:08.977000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **California and Hawaii Sign an Alliance**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574569777203126304",
+ "attachments": [
+  {
+   "filename": "IMG_8122.webp",
+   "size": 379430,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574569427716935690/IMG_8122.webp?ex=6b061f8d&is=6b04ce0d&hm=6f89fbb3a1975d4b356dc8240977ae210721038d8b6d006d205db9c4c0dbd371&",
+   "saved": "intel/attachments/1574569777203126304-IMG_8122.webp"
+  }
+ ],
+ "reactions": 0
+}

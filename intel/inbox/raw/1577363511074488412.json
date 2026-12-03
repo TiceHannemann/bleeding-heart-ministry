@@ -1,0 +1,41 @@
+{
+ "message_id": "1577363511074488412",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T16:58:25.770Z",
+ "posted_at": "2026-12-01T16:39:27.037000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Katanga and Norway sign an NAP**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577363511074488412",
+ "attachments": [
+  {
+   "filename": "IMG_1469.png",
+   "size": 1137864,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577363207444762840/IMG_1469.png?ex=6b104976&is=6b0ef7f6&hm=956b3b194a7f6339db83ecfe063776bbda8ed2f1f0a382e9eea96518640d97f8&",
+   "saved": "intel/attachments/1577363511074488412-IMG_1469.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 774550,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577363207792763054/image.png?ex=6b104976&is=6b0ef7f6&hm=38d0e59580787cf72548ad29a66e34f19e3afe1d483e37351ac59dddd47e8d0a&",
+   "saved": "intel/attachments/1577363511074488412-image.png"
+  }
+ ],
+ "reactions": 0
+}

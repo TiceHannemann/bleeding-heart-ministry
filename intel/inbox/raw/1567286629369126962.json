@@ -1,0 +1,28 @@
+{
+ "message_id": "1567286629369126962",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-03T21:56:03.661Z",
+ "posted_at": "2026-11-03T21:17:31.219000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "Or would yall want me to host it both times so everyone can make it at some point?",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567286629369126962",
+ "attachments": [],
+ "reactions": 0
+}

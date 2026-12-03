@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261103-1567199349921026150-nunavut",
+  "captured_at": "2026-11-03T15:52:00Z",
+  "type": "leadership_or_internal",
+  "nations": ["Nunavut"],
+  "summary": "Nunavut announced its first government, naming Wooffers as head minister alongside four ministers and a capital governor.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-03T15:30:42.177Z",
+  "tags_from_source": ["governance"],
+  "sources": [
+    {
+      "message_id": "1567199349921026150",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567199349921026150",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-03T15:30:42.177Z",
+      "attachment": "intel/attachments/1567199349921026150-Screenshot_2026-11-03_102835.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Government announcement posted in the nation's own Discord by Head Minister Wooffers",
+    "issuing_authority": "Head Minister Wooffers, Nunavut",
+    "key_text": "Our new government — As of Tuesday November 3 2026. This is our current government, lead by your glorious dicta- I mean head minster. Once we have more members we will elect new leads to the positions. The current government is as follows: The head minister — @wooffers; Minister of economy — @Hollow; Minister of production — @Aetherous; Governor of the capital — @jakod026; Head of security — @obser22. Any empty government positions are open for applications in the [linked government-applications channel]. -Long live Nunavut • Vive le Nunavut-",
+    "trigger": "Formation of a new government; the post reads as the nation's first cabinet rather than a reshuffle.",
+    "timing": "Posted 10:25 on 3 November 2026, in-game the same day; relayed to the collection server at 15:30 UTC.",
+    "reactions": "1 (fire), which is a thin public-interest signal at best.",
+    "ocr_notes": "Author's display name reads \"Head Minister Wooffers\" with a role badge rendered as GD in dark green; signature block is blurred and followed by (edited), so nothing further could be read from it. The linked applications channel appears as a locked pill reading \"No Access\" on the capturing account, so the channel name is not recoverable. \"head minster\" is the poster's own typo, preserved above. Player handles are given without town names.",
+    "full_transcription": "Head Minister Wooffers [GD] 10:25 AM\n\nOur new government\n\nAs of Tuesday November 3 2026\n\nThis is our current government, lead by your glorious dicta- I mean head minster\n\nOnce we have more members we will elect new leads to the positions\n\nThe current government is as follows:\nThe head minister — @wooffers\nMinister of economy — @Hollow\nMinister of production — @Aetherous\nGovernor of the capital — @jakod026\nHead of security — @obser22\n\nAny empty government positions are open for applications in the [locked channel]\n\n-Long live Nunavut • Vive le Nunavut-\n[redacted] (edited)\n\n1 reaction: fire"
+  },
+  "analyst_notes": "This is an announcement of a government standing up rather than an established power reshuffling. Three things point that way and all are the poster's own words: the phrase \"our current government\" framing it as new, the explicit statement that new leads will be elected only \"once we have more members\", and the invitation for applications to unfilled posts. A nation large enough for its cabinet to matter does not leave portfolios open pending population. The joke at the head minister's own expense — \"your glorious dicta- I mean head minster\" — reads as a light touch about a single dominant founder, not as evidence of anything, and should not be reported as authoritarian intent. Nunavut appears nowhere in this repository's scan archive or previous items, so its size, location and even whether it holds a mapped town are unknown; it may be new, very small, or a Discord-roleplay community rather than an EarthMC nation proper. The check that would settle it is a scan lookup for the town behind @wooffers and, failing that, for any town named in the nation. Neither the head minister nor any of the four ministers is named with a town affiliation, which is the main reason this announcement cannot yet be tied to the map. The slogan is bilingual English and French, suggesting the founder is Canadian and possibly the same circle as the Canada item already sent, but that is inference from style only, not evidence, and no link should be asserted. Watch for a subsequent post naming towns or a founding location; until then this should not displace any assessed picture of the region.",
+  "why_it_matters": "A nation not previously on the Kingdom's books has just constituted a government, which is the earliest point at which a new settlement becomes worth watching.",
+  "links_to_scan_data": ["Nunavut", "Wooffers", "Hollow", "Aetherous", "jakod026", "obser22"],
+  "contact": "Wooffers (in-game), head minister"
+}

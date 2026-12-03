@@ -1,0 +1,35 @@
+{
+ "message_id": "1568198181022343220",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-06T10:23:09.195Z",
+ "posted_at": "2026-11-06T09:39:42.069000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The Aegis Treaty Organisation is Created between Canada, Australia, and Japan**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568198181022343220",
+ "attachments": [
+  {
+   "filename": "image_2026-11-06_193847175.png",
+   "size": 91253,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1568197978672472085/image_2026-11-06_193847175.png?ex=6aeef1ad&is=6aeda02d&hm=b00c73c538765f604eece02be0e2c2b1ecb3e305cad4a6542db801f110dbae00&",
+   "saved": "intel/attachments/1568198181022343220-image_2026-11-06_193847175.png"
+  }
+ ],
+ "reactions": 0
+}

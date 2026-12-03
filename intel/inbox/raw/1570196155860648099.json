@@ -1,0 +1,35 @@
+{
+ "message_id": "1570196155860648099",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T22:06:24.227Z",
+ "posted_at": "2026-11-11T21:58:56.391000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## The Golden Globe, ISSUE XVI!\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570196155860648099",
+ "attachments": [
+  {
+   "filename": "American_election.png",
+   "size": 759561,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1570196106904731799/American_election.png?ex=6af63694&is=6af4e514&hm=a791edc4a39c4ad867c202d8b0929bd8d905894f5d6c8e2944ae66912cdd9e42&",
+   "saved": "intel/attachments/1570196155860648099-American_election.png"
+  }
+ ],
+ "reactions": 0
+}

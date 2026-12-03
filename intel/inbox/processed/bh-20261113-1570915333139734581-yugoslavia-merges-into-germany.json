@@ -1,0 +1,74 @@
+{
+  "item_id": "bh-20261113-1570915333139734581-yugoslavia-merges-into-germany",
+  "captured_at": "2026-11-13T22:21:00Z",
+  "type": "merger_or_annexation",
+  "nations": [
+    "Yugoslavia",
+    "Germany"
+  ],
+  "summary": "The nation of Yugoslavia was disbanded on 13 November 2026 and its towns merged into Germany by agreement of its government, the merger being carried out by the man who had recently taken its crown, Nf_miracle, who now holds Germany's chancellorship and keeps its principal town Sarajevo; the nation is gone from the registry, and its principal towns now sit in Germany and in France, while the outgoing leadership published a state of emergency urging its people to leave Germany for seven named allies.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-13T21:36:41.616Z",
+  "tags_from_source": [
+    "nation"
+  ],
+  "sources": [
+    {
+      "message_id": "1570915333139734581",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570915333139734581",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1570915333139734581",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-13T21:36:41.616000+00:00",
+      "attachment": "intel/attachments/1570915333139734581-Screenshot_2026-11-13_163403.png",
+      "extraction": "vision-ocr"
+    },
+    {
+      "message_id": "1570915333139734581",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570915333139734581",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1570915333139734581",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-13T21:36:41.616000+00:00",
+      "attachment": "intel/attachments/1570915333139734581-yugoslavia_disbandment.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Two images carried by one message, and they are of different orders of evidence. The first is a dark-theme Discord screenshot of a single long post: a display name reading 'ttym' with a bracketed server tag reading 'EMC', a client clock of 3:36 PM, no date divider and no channel name in the crop, a server-wide @everyone ping, a bold heading 'State of Emergency', four paragraphs of plain prose, a patriotic slogan in Serbo-Croatian flanked by Yugoslav flag emojis, a reaction bar of four emoji, and - visible beneath the message in the same crop - the beginning of another user's line reading 'This is a good time to larp'. The second image is a thirty-eight-pixel-high strip of raw in-game chat, in the Minecraft pixel font against the standard translucent chat backing: two consecutive automated Towny plugin notices time-stamped 06:34:15, with the bottom two or three pixel rows of a preceding yellow line cut off above them. The second image is the game's own record of the merger; the first is a statement by the outgoing leadership.",
+    "issuing_authority": "The merger itself is attested by the game, not by a person: the Towny chat log carries the server's own notices that the nation Yugoslavia was disbanded and that it agreed to merge with 'the prevailing nation of Germany'. The accompanying statement is the losing side's. It is posted under the display name 'ttym' with an EarthMC server tag, and the live registry read at 22:19Z on 13 November 2026 contains an account named real_ttym, registered in October 2024, mayor of the town Belgrade and now a resident of France; the display name is a shortening of that account name, the account holds the town the statement's author would be expected to hold, and the post reads as the ousted leadership's farewell, so the identification is recorded as probable rather than exact. The man the statement accuses is identified exactly: the registry names Nf_miracle, registered in March 2025, as mayor of Sarajevo and a holder of the Chancellor rank in Germany, and the statement names him as the Yugoslav leader who 'came into power' and then merged the nation. The outlet The Nostra Times News is the relay, not a party.",
+    "key_text": "\"State of Emergency / Yugoslavia is no more. We have been betrayed by Nf_miracle, who was quite clearly a German bootlicker even before he came into power in Yugoslavia. Despite this, some of us chose to trust him, believing he would never betray us. Ironically, that trust was exactly what led to our downfall. Our fatherland has been merged into Germany, and we have lost everything we worked so hard to achieve over the past several months. Let this serve as a lesson to everyone: trust is earned, not given. Especially to the one who entrusted our nation to the fool who ultimately doomed it. Yugoslavia may be dead, but it will live on for as long as our community remains alive. I urge all of you to leave Germany and seek refuge among our allies: France, Byzantium, Ragusa, Romania, Sicily, SPQR, or Poland. / Our return is inevitable. / Zivela Jugoslavija! Smrt svabama i sloboda narodu!\" - preceded by a server-wide @everyone ping. From the game log: \"[06:34:15] [Towny] The nation Yugoslavia was disbanded! / [06:34:15] [Towny] The nation Yugoslavia has agreed to merge together with the prevailing nation of Germany.\"",
+    "trigger": "The stated cause is a decision taken inside Yugoslavia's own government: the statement says the nation's crown was entrusted to Nf_miracle and that he then merged it away. No foreign ultimatum, war or raid is alleged - the merger was by agreement between the two nations' governments, which is what the game's own notice says - so this is a collapse by its own leadership's act and not an annexation by conquest. The statement's demands are all turned inward: leave Germany, and resettle with the named allies.",
+    "timing": "The statement's client clock reads 3:36 PM in a zone nowhere stated and carries no date divider; the file was captured at 16:34:03 by its own name. The outlet carried the screenshot to the collection server at 21:36:41Z on 13 November 2026, and the raw record was captured at 22:13:28Z that day. The game's own merger notice is time-stamped only 06:34:15, without a date, which is the Minecraft server's own clock and cannot be tied to the statement's clock; the merger and the statement are nonetheless within minutes of one another in the relay, and the statement reads as a response to news already public.",
+    "reactions": "The relayed copy logs zero reactions, but the screenshot carries the post's own bar: a saluting-face reaction at seven, a skull emoji at five, the Yugoslav flag at three and the Polish flag at two. The bar is domestic and elegiac rather than a foreign verdict, and the Polish flag among the mourners is consistent with the statement's direction of travel toward Poland and its allies.",
+    "ocr_notes": "Both images were read whole and again in crops; the statement's prose is long but clean and was legible in full on every pass, and the game log's two lines are unambiguous. Seven points are recorded. First, the game-log image is cropped so tightly that the yellow line immediately above the two Towny notices is reduced to two or three pixel rows and is illegible; it is not reconstructed here, and its content is unknown. Second, that log carries no date, only the time 06:34:15, so the merger cannot be fixed to a day from the image alone. Third, the statement's client clock of 3:36 PM cannot be resolved to a zone; the relay time is the only firm anchor. Fourth, the line 'This is a good time to larp' visible beneath the post is a different user's message caught in the crop, not part of the statement, and is not attributed to its author. Fifth, the author's display name carries the server tag 'EMC' and no readable role; the office is inferred from the registry's account real_ttym and its town, and is recorded as probable. Sixth, the registry read at 22:19Z on 13 November 2026 returns no nation named Yugoslavia at all, against two hundred and fifty nations in the world, so the disbandment is confirmed by absence as well as by notice. Seventh, the statement's accusation of betrayal is a claim by a party that has just lost its nation, and is recorded as such and not as fact; nothing in either image supports or refutes it, and the merger notice describes an agreement, which is consistent with a lawful act that the outgoing leadership now repudiates.",
+    "full_transcription": "--- IMAGE 2, in-game chat log ---\n[06:34:15] [Towny] The nation Yugoslavia was disbanded!\n[06:34:15] [Towny] The nation Yugoslavia has agreed to merge together with the prevailing nation of Germany.\n\n--- IMAGE 1, Discord post ---\n\nttym [EMC]   3:36 PM\n\n**State of Emergency**\n\n**Yugoslavia is no more.**\nWe have been betrayed by Nf_miracle, who was quite clearly a German bootlicker even before he came into power in Yugoslavia. Despite this, some of us chose to trust him, believing he would never betray us. Ironically, that trust was exactly what led to our downfall. Our fatherland has been merged into Germany, and we have lost everything we worked so hard to achieve over the past several months. Let this serve as a lesson to everyone: trust is earned, not given. Especially to the one who entrusted our nation to the fool who ultimately doomed it. Yugoslavia may be dead, but it will live on for as long as our community remains alive. I urge all of you to leave Germany and seek refuge among our allies: France, Byzantium, Ragusa, Romania, Sicily, SPQR, or Poland.\nOur return is inevitable.\n\nYugoslav-flag-emoji Zivela Jugoslavija! Smrt svabama i sloboda narodu! Yugoslav-flag-emoji\n\n@everyone\n\n[Reactions] saluting face 7   skull 5   Yugoslav flag 3   Polish flag 2   (add-reaction)\n\n[Another user's line, visible beneath, not part of the statement]\nThis is a good time to larp\n\n[Outlet caption, relayed via #chat-a]\n:emoji: **Yugoslavia merges with Germany**\n\nTags: `nation`\nReported by: @yergiπ"
+  },
+  "analyst_notes": "What is established and what is claimed. That Yugoslavia was disbanded and merged into Germany is established twice over - by the game's own Towny notice, which is the server's record and not a player's, and by the registry, which read at 22:19Z on 13 November 2026 contains no nation of that name among two hundred and fifty. That the merger was by agreement rather than by conquest is likewise the game's own wording ('has agreed to merge'), so this is a state that dissolved itself, not one that was taken. What is claimed, and only claimed, is the moral character of the act: that Nf_miracle was a 'German bootlicker' who planned the betrayal from before he took the crown. The statement is the losing side's account, written immediately after the loss, and no evidence is attached; it is recorded here as an allegation.\n\nThe registry shows what the statement does not, and complicates it. The man accused is the one who kept the spoils: Nf_miracle is mayor of Sarajevo under the German crown and holds Germany's Chancellor rank, and Sarajevo, twenty-four residents, is the largest of the towns in question. Yugoslavia's people were not simply absorbed, though. Belgrade, ten residents, under the mayor real_ttym - the probable author of the protest - now sits not in Germany but in France, which the statement names first among the allies its people should flee to; and the town Novi_Sad sits in PLC, though whether it was ever Yugoslav is not settled by anything here. So within hours of a merger into Germany, at least one principal Yugoslav town had already moved out to another nation, and the outgoing leadership had done what it urged others to do.\n\nThe weight is small and the direction is not. Yugoslavia was not a great power - the towns attributable to it total something over forty residents - so Germany's gain is marginal and no balance of power turns on it. What matters is that Germany, already one of the largest nations in the world, has absorbed another state's towns and then kept the man who delivered them as its Chancellor, which is the sort of act that is remembered in a quarrel-prone world. The seven refuge nations named in the statement straddle both sides of the week's dispute, France and Byzantium among them, so the appeal is not a factional alignment; it is an invitation to dispersal. The check that would settle the merger's real size is a diff of Germany's resident and town counts against the relay's own earlier readings, and the check that would settle the accusation is any Yugoslav government record predating the merger - neither of which this relay holds.",
+  "why_it_matters": "A nation has been dissolved into Germany by its own government and the man who did it now holds Germany's chancellorship, extending German power into the Balkans with a rancour that will outlive the state - though the residents lost are too few to move the balance of power.",
+  "links_to_scan_data": [
+    "Yugoslavia",
+    "Germany",
+    "France",
+    "Byzantium",
+    "Ragusa",
+    "Romania",
+    "Sicily",
+    "SPQR",
+    "Poland",
+    "PLC",
+    "Sarajevo",
+    "Belgrade",
+    "Zagreb",
+    "Novi_Sad",
+    "Nf_miracle",
+    "real_ttym"
+  ],
+  "contact": "Nf_miracle (in-game; mayor of Sarajevo and Chancellor of Germany, the man who carried Yugoslavia into Germany)"
+}

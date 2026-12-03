@@ -1,0 +1,35 @@
+{
+ "message_id": "1572001344099848225",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T11:33:50.997Z",
+ "posted_at": "2026-11-16T21:32:06.806000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Pacific leaves the American Protection Pact**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572001344099848225",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-16_162906.png",
+   "size": 69687,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572001128382730300/Screenshot_2026-11-16_162906.png?ex=6afd7063&is=6afc1ee3&hm=5c2fc3c679c8f19fac4904b4772b7c179e5484c74222419f2e175619ecb3856a&",
+   "saved": "intel/attachments/1572001344099848225-Screenshot_2026-11-16_162906.png"
+  }
+ ],
+ "reactions": 0
+}

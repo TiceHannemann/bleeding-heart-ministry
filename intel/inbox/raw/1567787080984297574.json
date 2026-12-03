@@ -1,0 +1,41 @@
+{
+ "message_id": "1567787080984297574",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-05T07:11:06.444Z",
+ "posted_at": "2026-11-05T06:26:08.182000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada and Japan sign an alliance**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567787080984297574",
+ "attachments": [
+  {
+   "filename": "IMG_8856.png",
+   "size": 619992,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567786834531188817/IMG_8856.png?ex=6aed72c5&is=6aec2145&hm=6cc36d54a982b83f4b378513d14f474b2affb07d97edafc4fd66a750bd53bad8&",
+   "saved": "intel/attachments/1567787080984297574-IMG_8856.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 68904,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567786835072258079/image.png?ex=6aed72c5&is=6aec2145&hm=1c0c4b2f3d6b9cc947581a64083168757325aeb5cdb025ea153258ce6c03c7e7&",
+   "saved": "intel/attachments/1567787080984297574-image.png"
+  }
+ ],
+ "reactions": 0
+}

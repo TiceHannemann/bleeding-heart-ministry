@@ -1,0 +1,35 @@
+{
+ "message_id": "1577453824287973471",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T23:17:27.579Z",
+ "posted_at": "2026-12-01T22:38:19.385000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Anchorage renames to Beringia**\n\nTags: `nation`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577453824287973471",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-01_173357.png",
+   "size": 177639,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577453687176167627/Screenshot_2026-12-01_173357.png?ex=6b109dba&is=6b0f4c3a&hm=5390118f4eb4c300f1c20b40f5598f4cc6f6cafa39eb606bafa9454b5564013c&",
+   "saved": "intel/attachments/1577453824287973471-Screenshot_2026-12-01_173357.png"
+  }
+ ],
+ "reactions": 0
+}

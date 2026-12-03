@@ -1,0 +1,28 @@
+{
+ "message_id": "1571320126593171561",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T00:36:31.099Z",
+ "posted_at": "2026-11-15T00:25:11.896000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1565229942265086132",
+  "channel_id": "1565231514256548021",
+  "label": "Mexico (EMC)",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567141912161292349",
+  "name": "Mexico (EMC) #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "new discs coming 2027 around the time EMC updates",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571320126593171561",
+ "attachments": [],
+ "reactions": 0
+}

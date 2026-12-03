@@ -1,0 +1,41 @@
+{
+ "message_id": "1571207782454005942",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T17:16:30.489Z",
+ "posted_at": "2026-11-14T16:58:46.966000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **France and Japan sign a treaty**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571207782454005942",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-14_115617.png",
+   "size": 182730,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571207422067081508/Screenshot_2026-11-14_115617.png?ex=6af9e471&is=6af892f1&hm=e444e8c2db41a87c23af98fbced43934d3fa99ee7f5afdee99e2eb6bdece8823&",
+   "saved": "intel/attachments/1571207782454005942-Screenshot_2026-11-14_115617.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 520222,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571207422452826192/image.png?ex=6af9e471&is=6af892f1&hm=2dffc79e260f0c8be602eade7ec596988f25bcbb5fa7806b08ab0c92e1bd6729&",
+   "saved": "intel/attachments/1571207782454005942-image.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,28 @@
+{
+ "message_id": "1567326917827240037",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-04T00:01:04.127Z",
+ "posted_at": "2026-11-03T23:57:36.736000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Andakira | Agrabah @Carter | Switzerland @Lemon_Pot | Katanga @The Reverend, MrPickle26 @AbiKolrabi | Agrabah @Mr_bleppers | Uruk Movie night #1 starting soon! :D",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567326917827240037",
+ "attachments": [],
+ "reactions": 0
+}

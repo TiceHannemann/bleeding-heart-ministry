@@ -1,0 +1,35 @@
+{
+ "message_id": "1569490474232840253",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-09T23:25:18.717Z",
+ "posted_at": "2026-11-09T23:14:48.780000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Byzantium Denounces Bagratid**\n\nTags: `conflict, nation`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569490474232840253",
+ "attachments": [
+  {
+   "filename": "image_2026-11-10_091353302.png",
+   "size": 44559,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569490276144254996/image_2026-11-10_091353302.png?ex=6af3a539&is=6af253b9&hm=ee9a31d0e31382019031bd9e0450922261bfeb6eb19e316b593c1a0de691dc5a&",
+   "saved": "intel/attachments/1569490474232840253-image_2026-11-10_091353302.png"
+  }
+ ],
+ "reactions": 0
+}

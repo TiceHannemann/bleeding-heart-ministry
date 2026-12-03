@@ -1,0 +1,71 @@
+{
+  "item_id": "bh-20261119-1572843547512537110-gulf-union-renames-alabama",
+  "captured_at": "2026-11-19T05:24:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Alabama"
+  ],
+  "summary": "The nation this relay has recorded as Gulf_Union since 3 November 2026 renamed itself back to Alabama on 19 November 2026, a change the outlet announced with the nation's own information screen and the live registry confirms - the name Gulf_Union no longer resolves at all, while a nation called Alabama stands carrying the same crown (Hoffywin9999), the same capital (Montgomery), the same board ('Sweet home Alabama') and the same register entry of 28 August 2026 that the Gulf_Union carried.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-19T05:18:43.747Z",
+  "tags_from_source": [
+    "nation"
+  ],
+  "sources": [
+    {
+      "message_id": "1572843547512537110",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572843547512537110",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1572843547512537110",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-19T05:18:43.747000+00:00",
+      "attachment": "intel/attachments/1572843547512537110-image_2026-11-19_151714221.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "One message carried to the collection server from The Nostra Times News, holding one image, one hundred and twenty-one kilobytes, 1048 by 232 pixels, read whole and again in a crop. The image is a screenshot of the game's own nation-information screen, in the client's pixel font against a backing of Minecraft blocks of cobblestone and earth, cropped tight to the panel so that no chat history, no date divider, no channel name, no avatar and no role tag appear: three lines of gold decorative glyphs framing the title, the status flags on the line below, three lines of nation detail and a row of clickable sub-menus. The panel is not an instrument of state and carries no prose, no letterhead and no signature; the whole substance is the game's own record of the nation's name and standing. The outlet's caption above it supplies the event, the picture supplies the identity.",
+    "issuing_authority": "The act is the nation's own, performed by its government through the game's rename function, and the image is the game's register of the result rather than a statement by a person. The registry read at 05:21-05:24Z on 19 November 2026 names Hoffywin9999 as king of Alabama and mayor of its capital town Montgomery, online at the read and at 03:21Z that morning, the account registered on 16 November 2024, with no title. It is the same account the registry returned as king of Gulf_Union on every read this relay took of that name between 3 and 18 November 2026, the last of which was recorded with a nation screen headed 'The Alabama Realm' showing the same board, the same capital and the same leader title 'God Emperor'. The message itself was carried by the outlet The Nostra Times News, which is the relay, not a party.",
+    "key_text": "The nation screen, whole: \"The Alabama Realm / (Open) (Public) (Peaceful) / Board: Sweet home Alabama   Founded: Aug 28 2026 / Bank: 0G   [Home: -1957, -233] / Leader: God Emperor Hoffywin9999 / Capital: Montgomery (Large City) / [Rank List] [Towns] [Allies] [Enemies] / [Sanctioned Towns] [Stats] [Pacts] [Embargoes]\". The outlet's caption: \":emoji: **Gulf Union Renames to Alabama** / Tags: `nation` / Reported by: @7hoi (Credit: @archimedes_099)\".",
+    "trigger": "None is alleged and none is needed: a nation's name is changed by its own government and nothing here turns on a foreign act. The registry read in the same hour cannot show the former name, because the API exposes only current names; what it shows is that the name Gulf_Union, which returned a nation on every read this relay took between 3 and 18 November 2026, now returns nothing, and that a nation named Alabama returns carrying the record the Gulf_Union carried. The rename is the only reading consistent with both sets of reads, and the outlet's caption - 'Gulf Union Renames to Alabama' - is the party's own account of it. It is the state's second name change on this relay's record and it reverses the first: on 8 November 2026 Florida's ultimatum recorded that 'Alabama has renamed itself the Gulf Union', so the name has gone Alabama, then Gulf_Union, and now Alabama again.",
+    "timing": "The outlet carried the message at 05:18:43Z on 19 November 2026 and the relay captured the file at 05:18:54Z, eleven seconds later; the sender's clock inside the screenshot reads 15:17, the source server's time. The registry read at 05:21Z found no nation named Gulf_Union and Alabama standing, so the change falls before 05:21Z and no earlier bound can be had from this batch alone. A companion message of the same batch, the Arabia severance carried twenty-nine minutes earlier at 04:49Z, already wrote both names together as 'the Gulf Union/Alabama', so the change was being written both ways before the outlet announced it.",
+    "reactions": "The relayed copy logs zero reactions. The image is of a game panel and carries no reaction bar of its own.",
+    "ocr_notes": "Six points are recorded. First, the header reads 'The Alabama Realm', which is the screen's house style around the register name; the game's registry returns the nation simply as 'Alabama', no nation named 'The_Alabama_Realm' exists among the world's nations, and the tier note '(Large City)' beside the capital is the town size class and not a separate place. Second, 'Founded: Aug 28 2026' matches the registry's own registration stamp for Alabama of 28 August 2026, 02:19:51Z, and the capital town's stamp of 02:14:35Z five minutes earlier; a rename does not touch the founding date, so the screen's date is not evidence of a newly created nation and is in fact the check that ties the current name to the old record. Third, '[Home: -1957, -233]' multiplied by sixteen gives (-31312, -3728), within a few blocks of the registry's spawn for Alabama of (-31306.5, -3713.5), and it is this rather than the name that proves the screen is this particular record and not a namesake. Fourth, the panel is cropped and its sub-menu row is laid out over two lines, '[Rank List] [Towns] [Allies] [Enemies]' above '[Sanctioned Towns] [Stats] [Pacts] [Embargoes]'; other nation screens this relay has read carry a single row, so the wrapping is a rendering of the crop and not a difference of plugin. Fifth, '(Peaceful)' is the neutral-stance flag and corresponds to the registry's isNeutral true; it is not a claim about war, and the nation is at war with five states at the read. Sixth, 'God Emperor' is the leader's in-game title and not a registry office; the registry's king field is Hoffywin9999, and no date divider, channel name or author mark appears anywhere in the crop. The outlet's tag is its own classification and is preserved only as such.",
+    "full_transcription": "--- Message as carried to the collection server ---\n:emoji: **Gulf Union Renames to Alabama**\n\nTags: `nation`\nReported by: @7hoi (Credit: @archimedes_099)\n\n--- Nation screen, as displayed ---\n.o0o.____________________.[ The Alabama Realm ].____________________.o0o.\n .]|[.                (Open) (Public) (Peaceful)                .]|[.\nBoard: Sweet home Alabama     Founded: Aug 28 2026\nBank: 0G     [Home: -1957, -233]\nLeader: God Emperor Hoffywin9999\nCapital: Montgomery (Large City)\n[Rank List] [Towns] [Allies] [Enemies]\n[Sanctioned Towns] [Stats] [Pacts] [Embargoes]\n\n--- Registry read-back, 05:21-05:24Z on 19 November 2026 ---\nNation Alabama (uuid c88d8692-5dc8-4f6f-bf1b-424f9e00af9c), registered 2026-08-28T02:19:51Z; king Hoffywin9999 (mayor of Montgomery); board 'Sweet home Alabama'; status isPublic true, isOpen true, isNeutral true; 137 residents in 30 towns (Montgomery, Ardmore, Auburn_AL, Charles_Town, Cider_Ridge, Daphne, Decatur, Florence_AL, Fort_Gaines, Fort_Red, Iowaaa, Kings_Empire, Lafayette, Lunar_Shield, Mississippi, Morgan_City, New_Biloxi, Ocala, Opelika, Oxford_MS, Pancea, Seaside_Fl, Shreveport, Spanish_Fort, World, Water_Consumer, Clubhouse, Border, Kanal, Trinity); 1,625 town blocks; 26 outlaws; balance 0; spawn x -31306.5, z -3713.5; seven allies Mindanao, USA, Nicaragua, Tamaulipas, Vym, SA and USSR; five enemies Florida, Zion, America, Cuba and Pacific.\nNo nation named Gulf_Union returns from the registry in this read or in the reads of the same hour; a query for the name is silently dropped. The same terms returned a nation on the reads of 3, 8, 12 and 18 November 2026, the last holding board 'Sweet home Alabama', capital Montgomery, king Hoffywin9999, registered 28 August 2026, 139 residents in 30 towns, seven allies and four enemies.\nNation USSR (uuid 6ba766d3-f609-41a4-ab49-4bb8dc67461c), king L0RD_KRAT05, capital Karaganda, registered 2026-11-18T04:31:57Z, is a separate state and is not this nation under a second name."
+  },
+  "analyst_notes": "What is established, and what only inferred. The existence of a nation called Alabama, its crown, capital, size, alliances and enemies is established twice over in the same hour: by the screenshot's own fields and by the live registry read, and the two agree on every figure that can be compared - founding date to the day, home block to within a few blocks, status flags, leader title and treasury. What the registry cannot show is a nation's former name, because the API exposes only current names; the identification of this nation with the one this relay has been reporting as Gulf_Union therefore rests on the register's stable fields plus two parties' words: the register returns the same crown, the same capital, the same board and the same register entry of 28 August 2026 that the Gulf_Union carried on this relay's reads of 8, 12 and 18 November 2026; the name Gulf_Union no longer resolves at all, in the same hour when a nation named Alabama began to; and the change is announced by the outlet in the name of the nation itself. The identification is recorded as strong but not witnessed, and the checks that would close it are any statement in the nation's own channels or a scan entry dated between the two reads.\n\nThe naming history is the substance, and it matters because this relay has written a fortnight of war reporting under the other name. The state has now carried three names on this record: Alabama at its founding on 28 August 2026, Gulf_Union from some date before 8 November 2026 - the date by which Florida's ultimatum records that 'Alabama has renamed itself the Gulf Union' - and Alabama again from 19 November 2026. Its territory and people have not moved with the name: the thirty towns include Montgomery, Auburn_AL, Florence_AL, Daphne, Decatur, Opelika and Oxford_MS, which are Alabama places, and its board has been 'Sweet home Alabama' under both names, so on the evidence of the register itself the state has been an Alabama-themed nation throughout and only its public name has swung. The belligerent in the North American war is therefore one state under two names across the relay's own items, and the site must match it under both: the earlier items and the scan archive hold Gulf_Union, the registry now holds Alabama, and a reader that matches on one name alone will see two states where there is one. That is the practical consequence, and it is the reason this item exists at all.\n\nWhat is happening on the ground while the name changes. The registry read taken with this item shows 137 residents in 30 towns against 139 in 30 at 22:56Z the previous evening - a fall of two residents and no change in towns - with the same seven allies and one enemy added, Pacific, which matches that nation's declaration of war on the Gulf Union of 18 November 2026 that this relay already holds. So the state is at war with five nations under a name it has stopped using, its treasury is at zero, and the change of name is the only movement of the day on its own record. A rename mid-war is not a military act and this item is not graded as one; it is an administrative fact of the sort that corrupts name-matching, and the judgement worth recording is that the state chose to appear under its older, plainer name in the week the war turned against it.\n\nOne ambiguity to hold. The registry read cannot distinguish a nation renamed from a nation dissolved and refounded under the old name, and the second reading would be material - a refounding would show a new register entry, and this one instead shows 28 August 2026 unchanged, which is what a rename looks like and what a refounding would not. The founding date and the five-minute gap between the capital town's creation and the nation's own are the two facts that carry the identification.",
+  "why_it_matters": "The state at war with a North American coalition is now registered under the name it carried before the war - Alabama - and the name this relay has used for it in a fortnight of war reporting, Gulf_Union, no longer resolves at all, so every earlier record of that belligerent must now be read under the new name.",
+  "links_to_scan_data": [
+    "Alabama",
+    "Gulf_Union",
+    "Montgomery",
+    "Florida",
+    "Zion",
+    "America",
+    "Cuba",
+    "Pacific",
+    "Mindanao",
+    "USA",
+    "Nicaragua",
+    "Tamaulipas",
+    "Vym",
+    "SA",
+    "USSR",
+    "Hoffywin9999",
+    "L0RD_KRAT05",
+    "Karaganda",
+    "Auburn_AL",
+    "Daphne",
+    "Decatur",
+    "Opelika",
+    "Oxford_MS",
+    "Florence_AL",
+    "Mississippi",
+    "Shreveport"
+  ],
+  "contact": "Hoffywin9999 (in-game; registered king of Alabama and mayor of its capital Montgomery, styled 'God Emperor' on the nation screen; the same account that stood as king of Gulf_Union on every read of that name this relay took, and the point of contact the Gulf_Union advertised for itself when it went looking for a patron on 3 November 2026)"
+}

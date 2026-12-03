@@ -1,0 +1,68 @@
+{
+  "item_id": "bh-20261105-1567971265606721576-ming-hokkaido",
+  "captured_at": "2026-11-05T18:55:00Z",
+  "type": "alliance",
+  "nations": [
+    "Ming",
+    "Hokkaido"
+  ],
+  "summary": "The Republic of Ming and Hokkaido concluded an alliance treaty providing for mutual non-aggression, a mutual prohibition of embargoes and economic sanctions, and cooperation in trade, published by the Nostra Times on 5 November with the signatures of Ming's prime minister and two representatives of the Hokkaido government.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-05T18:38:01.218Z",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1567971265606721576",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567971265606721576",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-05T18:38:01.218000+00:00",
+      "attachment": "intel/attachments/1567971265606721576-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A purpose-made treaty graphic, not a Discord screenshot: 865 x 1024, parchment-cream field, centred serif type in the manner of a legal instrument. Title block in capitals reads THE ALLIANCE TREATY / BETWEEN / THE REPUBLIC OF MING AND AINU-HOKKAIDO, over two flags set side by side: on the left a gold-yellow field bearing a white disc with the character 明, on the right a white field with narrow light-blue bands above and below and a maroon leftward-pointing arrow emblem. Below: a four-line preamble, three numbered articles in capitals (1. MUTUAL NON-AGGRESSION, 2. PROHIBITION OF EMBARGOES, 3. COOPERATION AND TRADE), then a two-column signature block under the headings FOR THE REPUBLIC OF MING and FOR AINU-HOKKAIDO, each signed above a rule with the titles PRIME MINISTER / REPUBLIC OF MING and GOVERNMENT / AINU-HOKKAIDO printed beneath. The document carries no date, no place, no seal and no reference to a signing ceremony.",
+    "issuing_authority": "Signed on the Ming side by PreviousYun, styled 'Prime Minister' of the Republic of Ming, and on the Hokkaido side by two names rendered as 'f1or4s' and 'yukiyu' over the collective title 'Government'. Nothing on either side is signed by Hokkaido's head of state, whose registered king is Olivio90. The relayed caption attributes the report to the outlet and its reporter @fordaloz; the outlet issues no statement of its own beyond the caption 'Ming and Hokkaido sign an alliance'.",
+    "key_text": "\"Due to the intensifying geopolitical instability in the region, the Republic of Ming and Ainu-Hokkaido, hereinafter referred to as the \u201cParties\u201d, have concluded this Alliance Treaty and agree as follows:\" \u2014 \"1. MUTUAL NON-AGGRESSION: The Parties shall respect each other's sovereignty and territorial integrity, and shall not engage in any act of aggression or threat of force against the other.\" \u2014 \"2. PROHIBITION OF EMBARGOES: The Parties shall not impose any form of embargo, trade restriction, or economic sanction against each other.\" \u2014 \"3. COOPERATION AND TRADE: The Parties shall promote mutual trade, economic cooperation, and support each other's development.\" \u2014 \"FOR THE REPUBLIC OF MING: PreviousYun \u2014 PRIME MINISTER, REPUBLIC OF MING\" \u2014 \"FOR AINU-HOKKAIDO: f1or4s, yukiyu \u2014 GOVERNMENT, AINU-HOKKAIDO\"",
+    "trigger": "Stated in the preamble alone: 'the intensifying geopolitical instability in the region'. No adversary, dispute or grievance is named, and the text contains no mutual-defence or mutual-support clause, no intelligence-sharing clause and no reference to any third party or to either party's wars. In substance the treaty is a non-aggression pact with an embargo prohibition and a trade-cooperation undertaking, published under the title of an alliance.",
+    "timing": "The outlet relayed the document at 18:38:01Z on 5 November 2026; the relay captured it at 18:45:07Z. The document itself is undated, so the date of signature is known only from the outlet's publication and from the game's own records. Both Hokkaido signatories joined their present Hokkaido towns within hours of the publication: f1oR4s, mayor of Abashiri, joined that town at 16:40:36Z and yukiyuura joined Monbetsu at 17:41:57Z, one hour fifty-seven minutes and fifty-six minutes before the outlet posted. Ming's prime minister, PreviousYun, joined his town Chengtianfu on 3 November 2026, two days earlier.",
+    "reactions": "None on the relayed post in the collection server; the message carries no reactions and no replies.",
+    "ocr_notes": "The document was read whole and again in four crops (title block and flags; preamble and articles; cooperation article and signature block; the Hokkaido signature line), with the body wording identical in every read. Three points of uncertainty remain and are recorded rather than resolved. First, the Hokkaido signature rendered 'f1or4s' against the registry's f1oR4s in Hokkaido, whom the registry makes mayor of the town Abashiri \u2014 almost certainly the same account, the difference being the commission's own lettering of the 'R'. Second, the second Hokkaido signature is a cursive hand read variously as 'yukiyu' and 'yukiyuu'; the registry has no player of either spelling, and the nearest Hokkaido resident is yukiyuura of the town Monbetsu, so the identification is probable but not proved. Third, the document styles the second party 'Ainu-Hokkaido' while the game's registry spells the nation Hokkaido; Ming's own wiki uses '阿伊努-北海道' with the gloss Hokkaido, so the treaty is using the party's own long-form name. The flags are described as read; the Hokkaido flag is not the Japanese flag, and neither flag can be matched to a registered nation symbol with certainty.",
+    "full_transcription": "THE ALLIANCE TREATY\nBETWEEN\nTHE REPUBLIC OF MING AND AINU-HOKKAIDO\n\n[Flag: gold-yellow field, white disc bearing the character 明]   [Flag: white field with light-blue bands above and below, maroon leftward arrow]\n\nDue to the intensifying geopolitical instability in the region,\nthe Republic of Ming and Ainu-Hokkaido,\nhereinafter referred to as the \u201cParties\u201d,\nhave concluded this Alliance Treaty and agree as follows:\n\n1. MUTUAL NON-AGGRESSION\nThe Parties shall respect each other's sovereignty and territorial integrity,\nand shall not engage in any act of aggression or threat of force against the other.\n\n2. PROHIBITION OF EMBARGOES\nThe Parties shall not impose any form of embargo, trade restriction,\nor economic sanction against each other.\n\n3. COOPERATION AND TRADE\nThe Parties shall promote mutual trade, economic cooperation,\nand support each other's development.\n\nFOR THE REPUBLIC OF MING:\n[signature] PreviousYun\n____________________________________\nPRIME MINISTER\nREPUBLIC OF MING\n\nFOR AINU-HOKKAIDO:\n[signatures] f1or4s   yukiyu\n____________________________________\nGOVERNMENT\nAINU-HOKKAIDO"
+  },
+  "analyst_notes": "Claim against knowledge. What is established: an instrument headed an alliance treaty between the Republic of Ming and Hokkaido exists, is signed by Ming's sitting prime minister and two names presented as the Hokkaido government, and was published by the outlet on 5 November. PreviousYun's office is confirmed twice over \u2014 the registry makes him a Ming resident of Chengtianfu, and Ming's own wiki, updated 5 November 2026, records him as prime minister and head of cabinet since 23 April 2026 \u2014 so the Ming signature carries state authority. The Hokkaido signatures carry no verifiable office: the registry gives f1oR4s the mayoralty of Abashiri and no rank beyond it, and gives no rank at all to yukiyuura; neither is Hokkaido's registered king Olivio90, and the treaty is signed not for the crown but for the 'Government'. What is not established is that any of this is new. Ming's own wiki, in both its Chinese and its English form, records under 26 August 2026 that 'the Republic of Ming concluded an alliance treaty with Hokkaido', and its diplomacy section catalogues a copy of that treaty as the file MingHokkaido.png. The document relayed today bears the same two parties and the same subject, so the likeliest reading is a renewal, a re-signing or a reissue of the August instrument; the relay cannot yet distinguish those, and the possibility that the August alliance had lapsed and this is a fresh conclusion stands equally.\n\nWhat the game's own records say. Neither party's registry entry carries the alliance. Ming's ten registered allies are Han, Republican_China, Empire_Of_Japan, PRC, Yamato, ROC, Asia, Earth, Tang and FengTian \u2014 all of China's sphere and Japan's enemies \u2014 and Hokkaido is not among them. Hokkaido lists no allies at all and no enemies; no nation in the registry lists Hokkaido as an ally. Ming's registered enemies are Japan, Taiwan, China and (as recorded by the fourth party) Australia. Ming is the world's second nation by town count and seventh by population \u2014 160 towns, 394 residents, 16,079 chunks, 12,803 gold, capital Nanjing \u2014 and is a principal belligerent in the Anti-Japanese War of 8 June 2026 to the present, which its wiki carries as an ongoing war. Hokkaido is a small northern nation of 46 towns and 160 residents on the island Japan is named for, with a balance of nil.\n\nWhat the treaty actually does. Read against its title, the instrument is deliberately thin. Its three articles are negative obligations \u2014 no aggression, no embargo, no sanction \u2014 plus one undertaking to promote trade. There is no mutual-defence clause, no mutual-support clause of the kind Canada and Japan published on the same day, and no obligation that could draw either party into the other's war. Ming therefore obtains a docile northern border and a foothold on Hokkaido island, adjacent to the main theatre of its war with Japan, at no cost and with no commitment; Hokkaido obtains non-aggression from the leading power of the Sinosphere bloc without undertaking to fight anyone. The preamble's framing \u2014 'the intensifying geopolitical instability in the region' \u2014 is Hokkaido's language rather than Ming's: it is the smaller party stating a need for protection, and the larger granting it in the one form that commits it to nothing. Set beside the Canada\u2013Japan alliance relayed the same morning, the day reads as two halves of one contest: Japan and its new partner Canada on one side, Ming \u2014 Japan's heaviest registered enemy and the centre of the bloc around Yamato, ROC, PRC and FengTian \u2014 taking a second northern neighbour into its orbit on the other. Watch next: whether Ming's and Hokkaido's registry ally lists change (that is the check that would show the treaty in force rather than declared); whether Hokkaido's government announces it in its own channels, since no Hokkaido official spoke in this document; whether Japan responds, given that its registered enemies include Ming and that Hokkaido sits on its northern flank; and whether the August alliance is reissued or explained. Checks that would settle the unproven points: Hokkaido's own announcements for the office held by f1oR4s and yukiyuura, and the registry's town history for Abashiri, whose mayoralty changed hands on 5 November some two hours before the treaty was published.",
+  "why_it_matters": "Ming, the world's second nation by town count and a belligerent in the ongoing Anti-Japanese War, has published a treaty taking the northern nation of Hokkaido into its orbit, while neither side's registry entry yet carries the alliance and Ming's own wiki dates an alliance with Hokkaido to 26 August.",
+  "links_to_scan_data": [
+    "Ming",
+    "Hokkaido",
+    "Japan",
+    "Canada",
+    "Yamato",
+    "ROC",
+    "PRC",
+    "FengTian",
+    "Han",
+    "Tang",
+    "Empire_Of_Japan",
+    "Republican_China",
+    "Taiwan",
+    "China",
+    "Australia",
+    "Asia",
+    "Earth",
+    "Nanjing",
+    "Chengtianfu",
+    "Abashiri",
+    "Monbetsu",
+    "Store"
+  ],
+  "contact": "PreviousYun (in-game; Ming, prime minister and head of cabinet since 23 April 2026, town Chengtianfu) \u2014 signatory for Ming; f1oR4s (in-game; Hokkaido, mayor of Abashiri) and yukiyuura (in-game; Hokkaido, resident of Monbetsu) \u2014 signatories for the Hokkaido government; Ming's registered diplomatic contacts are Rain_Leng and ji_mo"
+}

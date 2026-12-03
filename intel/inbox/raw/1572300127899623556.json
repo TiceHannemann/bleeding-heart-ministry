@@ -1,0 +1,35 @@
+{
+ "message_id": "1572300127899623556",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T18:09:50.646Z",
+ "posted_at": "2026-11-17T17:19:22.415000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1425139628410671326",
+  "channel_id": "1489358506745139410",
+  "label": "Empire of Brazil | EMC",
+  "channel": "📢・announcements"
+ },
+ "author": {
+  "id": "1567141739213488209",
+  "name": "Empire of Brazil | EMC #📢・announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "# **NAP with Newfoundland**\n\n> Article I – Mutual Recognition\n> The two States mutually recognize and respect each other’s sovereignty, territorial claims, governments, and legitimate authorities.\n> \n> Article II – Non-Aggression Pact\n> Neither party shall undertake or support any hostile action against the other, directly or indirectly. This includes hunting, scamming, trapping, poaching of residents, and sniping towns.\n> \n> Article III – Diplomatic Cooperation\n> The two States commit to maintaining open diplomatic relations and to consulting one another on matters of common interest.\n> \n> Article IV – Trade and Prosperity\n> The parties shall encourage trade, investment, and cooperation among their citizens, cities, and institutions.\n> \n> Article V – Duration and Termination\n> This treaty shall remain in force for an indefinite period unless terminated by either party upon seven days’ written notice.\n\n**Long live Brazil! :flag_bre:**\n\n||@🇧🇷 | Citizen|| ||@🤝 | Ally||",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572300127899623556",
+ "attachments": [
+  {
+   "filename": "IMG_3179.png",
+   "size": 55690,
+   "url": "https://cdn.discordapp.com/attachments/1489358506745139410/1572300096450732153/IMG_3179.png?ex=6afdde12&is=6afc8c92&hm=a620f4d4995cfe8ae2608efcb4fceef4180d004f2df63eb5152ac7ee2821fd9f&",
+   "saved": "intel/attachments/1572300127899623556-IMG_3179.png"
+  }
+ ],
+ "reactions": 0
+}

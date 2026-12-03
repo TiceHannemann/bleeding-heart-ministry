@@ -1,0 +1,35 @@
+{
+ "message_id": "1573427502716559381",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-20T20:25:58.649Z",
+ "posted_at": "2026-11-20T19:59:09.517000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mojave declares war on Pacific**\n\nTags: `conflict`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573427502716559381",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-20_145517.png",
+   "size": 107334,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573427226567774479/Screenshot_2026-11-20_145517.png?ex=6b01f7cb&is=6b00a64b&hm=980fb5fde1af224d147b4bc21d0dee50bb5db6c641e9dbb21741eb881433ce91&",
+   "saved": "intel/attachments/1573427502716559381-Screenshot_2026-11-20_145517.png"
+  }
+ ],
+ "reactions": 0
+}

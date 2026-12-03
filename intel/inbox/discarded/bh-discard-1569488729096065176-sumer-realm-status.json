@@ -1,0 +1,11 @@
+{
+  "message_id": "1569488729096065176",
+  "discarded_at": "2026-11-09T23:29:00Z",
+  "channel": "#chat-a",
+  "origin": "Kingdom of Sumer #announcements",
+  "origin_message_id": "1569488729096065176",
+  "posted_at": "2026-11-09T23:07:52.707000+00:00",
+  "reason_code": "status_snapshot",
+  "reason": "A 'Realm Status' post from Sumer's own announcements channel carrying one in-game screenshot of the nation information screen for 'The Sumer Realm'. It records no in-game event: the image is a static Towny status page — nation name, status flags (Open, Public, Vreedzaam/Peaceful), board 'Land of Kengir!', founded 'Jun 19 2026', bank 40G, home coordinates, leader read as 'Andakira of Agrabah' (the registered king), capital 'Agrabah (Large City)', a tooltip reading Residents 120 (Inactive 60), Bonus 80, Size 1103, a row of navigation buttons and one unrelated nation-chat line ('thanks for dias'). There is no denouncement, alliance, treaty, embargo, sanction, leadership change or recruitment invitation anywhere in the image. Every figure it carries is derivable from the game registry, which the Ministry's own scans already read live (API v4 at 23:26Z on 9 November 2026 returns Sumer with 120 residents, 16 towns, 1103 town blocks, bonus 80, balance 40, king Andakira, capital Agrabah, open and public and neutral, allied to Nubia, Songhai, Narmada, Egypt, Angola, Lake_Victoria and Mali, enemy Saudi_Arabia), so an item would add nothing to the briefings and would breach the rule that items should carry what the scans cannot. The message text '@Royal News Realm Status' is a routing artifact of Sumer's announcement template, the same '@Royal News' mention the relay has already recorded as not being a second recipient, and not an outlet's report. Judgement stands unless the same series is later found to announce a change of posture — for instance a switch between open and closed, or the declaration or lifting of neutrality — which this single undated snapshot cannot show. The raw record stays in raw/ and nothing here is sent to the site.",
+  "attachments": 1
+}

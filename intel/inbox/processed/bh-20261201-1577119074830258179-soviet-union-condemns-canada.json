@@ -1,0 +1,58 @@
+{
+  "item_id": "bh-20261201-1577119074830258179-soviet-union-condemns-canada",
+  "captured_at": "2026-12-01T01:17:33Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "Soviet_Union",
+    "Canada"
+  ],
+  "summary": "The Union of Soviet Socialist Republics issued a formal denunciation of Canada, headed 'Union of Soviet Socialist Republics Official Denouncing of Canada' and dated 30 November 2026, published from the Discord account displaying as 'Chairman jotjotj0t' - the same hand this relay recorded the day before declaring war on Japan - which condemns Canada's declaration of war and denounces Canada for acting in favour of Japanese imperialism, closing with the slogan 'Glory to the Sino-Soviet relationship!'.",
+  "confidence": "moderate",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-12-01T00:28:08.895Z",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "relation": "hostile",
+  "sources": [
+    {
+      "message_id": "1577119074830258179",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577119074830258179",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-01T00:28:08.895000+00:00",
+      "attachment": "intel/attachments/1577119074830258179-Screenshot_2026-11-30_145613.png",
+      "extraction": "vision-ocr + Ministry archive cross-check"
+    }
+  ],
+  "evidence": {
+    "document_type": "One screenshot of a single Discord message in dark theme, 34,709 bytes of PNG, named Screenshot_2026-11-30_145613.png - the saver's name embeds a date of 30 November, which is the document's own dateline and not the relay's. The frame is cropped tightly to the message: a circular avatar of an anime character with blonde hair at the left, beside it the display name 'Chairman jotjotj0t' in a dark red role colour with a pink heart and a badge pill reading 'DOKI', then the client clock reading 11:59 AM; below that the body, set as three centred lines and a closing slogan. No server name, channel header, date divider, reply line, letterhead, emblem, seal, signature block or document number appears in the frame. It is styled as an instrument of state but carries the conventions of a chat message, exactly as the same account's declaration of war on Japan did the previous day.",
+    "issuing_authority": "The message is posted, in the frame's own showing, by the display name 'Chairman jotjotj0t', wearing a pink heart and a 'DOKI' badge pill, with a client clock reading 11:59 AM. The Ministry archive read of 19 November 2026 resolves the handle jotjotj0t to an exact account: a resident of the town Moscow in the nation Soviet_Union, registered 7 May 2026, holding no registry title, not a mayor and not a king, last recorded online 2026-11-19T01:34:48.264Z. The crown of the Soviet_Union on the registry remains rfbb1t (king of Soviet_Union, mayor of the capital Moscow, last online 2026-11-18T04:17:40.318Z). This relay's own item of 18 November 2026 (bh-20261118-1572759156417634497-soviet-union-election) already records that same account jotjotj0t elected President of the USSR, and its item of 30 November (bh-20261130-1576931946410541097-soviet-union-declares-war-on-japan) records the same hand declaring war on Japan. The styling here is 'Chairman', not 'President', and no office, title, seal or countersignature appears in the frame; the account that speaks for the Soviet Union is therefore, by this relay's earlier record, its elected president, and by the frame's own showing a registry-less 'Chairman'.",
+    "key_text": "\"UNION OF SOVIET SOCIALIST REPUBLICS OFFICIAL DENOUNCING OF CANADA\" - \"November 30th 2026.\" - \"We condemn Canada and it's declaration of war and we also denounce the fact that Canada is acting in favour of Japanese Imperialism.\" - \"Glory to the Sino-Soviet relationship!\" The passage fixes the actor (the Soviet Union), the object (Canada), the act (a condemnation and denunciation) and the stated cause (Canada's declaration of war and Canada's support for 'Japanese Imperialism'), and closes on a slogan affirming the Sino-Soviet relationship. It names no town, no front, no operation, no ally formally invoked, no ultimatum and no consequence.",
+    "trigger": "Stated in the document's own words: Canada's declaration of war, relayed to this Ministry the same hour, and Canada's siding with 'Japanese Imperialism' - that is, with Japan, the adversary the Soviet Union declared war upon on 30 November. The archive corroborates the setting and cannot corroborate the cause. At the read of 19 November 2026 the Soviet Union's registered allies are Finland, PRC, Cuba and Hungary - the PRC and its bloc, one of which the PRC is at war with Japan - and its registered enemies are Kazakhstan and Sumatra; Canada is nowhere among them. Canada's own registered enemies at that read are Namibia, James_Bay, Ming, PRC, FengTian, Earth and ROC, and the Soviet Union is not among them. The condemnation therefore follows the Soviet declaration of war on Japan by about twelve hours, and the framing of the dispute as Sino-Soviet against Japanese imperialism is the document's characterisation and not a fact the registry records.",
+    "timing": "The outlet carried the message into the collection server at 00:28:08.895Z on 1 December 2026 and the relay staged it the same minute. The frame's own clock reads 11:59 AM and the document's dateline reads 'November 30th 2026'; the relay's stamp falls about twelve hours after the same account's declaration of war on Japan (30 November, 12:04Z) and follows the Canadian declaration of war on the PRC and the Liao condemnation into the collection server inside four minutes. The registry read behind every identification is the Ministry archive's last successful scan of 2026-11-19T06:05:22.380Z (253 nations, 5,900 towns), twelve days before this document, and at that read neither belligerent carries the other among its enemies. No term, no condition and no date of effect is given.",
+    "reactions": "Reactions visible on the frame are none; no reaction row appears beneath the message as cropped. The relay's own copy in the collection server logs zero reactions, a followed channel not carrying its counters through. No public-interest signal is available and none is inferred.",
+    "ocr_notes": "The image was read whole and again in crops of the header band and the body, and the passes agree on the display name, the badge pill, the clock, the heading, the dateline, the body sentence and the closing slogan. Three points are recorded rather than smoothed. First, the display name and the styling: the frame prints 'Chairman jotjotj0t' with a pink heart and a 'DOKI' badge pill; the handle jotjotj0t is transcribed as the registry spells it, and the 'Chairman' styling is the frame's own and not a registry title. Second, the body contains the apostrophe form \"it's\" where 'its' is meant - a feature of the original wording, preserved as printed and not corrected. Third, the headings are set in full capitals and the word 'Imperialism' is capitalised where the sentence does not otherwise require it; both are preserved as read. The document is in English throughout. Nothing in the image carries a token, a link or a credential.",
+    "full_transcription": "Chairman jotjotj0t  [pink heart] [badge: DOKI]  11:59 AM\n\nUNION OF SOVIET SOCIALIST REPUBLICS OFFICIAL DENOUNCING OF CANADA\n\nNovember 30th 2026.\n\nWe condemn Canada and it's declaration of war and we also denounce the fact that Canada is acting in favour of Japanese Imperialism.\n\nGlory to the Sino-Soviet relationship!"
+  },
+  "analyst_notes": "What is established. On 1 December 2026 an account displaying as 'Chairman jotjotj0t' - the same hand this relay has twice before recorded speaking for the Soviet Union, once as its elected President and once declaring war on Japan - published a denunciation of Canada, dated 30 November, over Canada's declaration of war and its siding with Japan. The document is styled as an instrument of state and confidence in its publication is therefore moderate rather than high, the one weakness being that the channel it was posted in is hidden by the crop and the account holds no registry office. Claim and knowledge, kept apart. That Canada declared war and that the Soviet Union is ranged with the Chinese bloc are established elsewhere in this batch and on this relay's own record; that Canada is 'acting in favour of Japanese Imperialism' is the Soviet characterisation. What the registry adds: the Soviet Union is allied to the PRC, is at war with Japan by its own declaration of the previous day, and at the 19 November read carries no enmity toward Canada; Canada carries no enmity toward the Soviet Union. The denunciation names no town, front, operation or ultimatum, so it is a statement in the register of a history-book proclamation rather than a war instrument - a hostile act of the diplomatic order, which is what the relation field records. It completes a diplomatic front: within a quarter of an hour on 1 December the Soviet Union denounced Canada, Liao condemned Canada and Sumatra declared war on the Soviet Union, so the East Asian war's alignments were being nailed down on three sides at once.",
+  "why_it_matters": "The Soviet Union, already at war with Japan and allied to the PRC, has extended its hostility to Canada for siding with Japan - turning Canada's entry into the East Asian war into a second Soviet front, and putting the Sino-Soviet relationship on the record as the axis against the Aegis powers.",
+  "links_to_scan_data": [
+    "Soviet_Union",
+    "Canada",
+    "Japan",
+    "PRC",
+    "Moscow",
+    "jotjotj0t",
+    "rfbb1t",
+    "China",
+    "Finland",
+    "Cuba",
+    "Hungary",
+    "Kazakhstan"
+  ],
+  "contact": "jotjotj0t (in-game; registry account of that exact spelling, resident of the town Moscow in the nation Soviet_Union, no title, not a mayor and not a king, registered 7 May 2026, last online 2026-11-19T01:34:48.264Z) - the account behind the display name 'Chairman jotjotj0t' that published the denunciation and, by this relay's earlier record, the elected President of the USSR and the hand that declared war on Japan on 30 November; the point of contact for the denouncing side. The crown of the Soviet_Union remains rfbb1t (in-game; king of Soviet_Union and mayor of the capital Moscow) at the last registry read. The party denounced upon is Canada, whose registered head of state is PaNd0Ra__b0X (king, capital Vancouver)."
+}

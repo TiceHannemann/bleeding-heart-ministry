@@ -1,0 +1,35 @@
+{
+ "message_id": "1567820271241531453",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-05T09:15:07.309Z",
+ "posted_at": "2026-11-05T08:38:01.356000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada and France Make Peace**\n\nTags: `conflict`\nReported by: @7hoi (Credit: @.georgie__)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567820271241531453",
+ "attachments": [
+  {
+   "filename": "IMG_8021.png",
+   "size": 64930,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567820100915175505/IMG_8021.png?ex=6aed91c0&is=6aec4040&hm=56f69c393f2f59ba3b4543bc545dab7d4e99a4c5cb312d5522dee0133b7f7147&",
+   "saved": "intel/attachments/1567820271241531453-IMG_8021.png"
+  }
+ ],
+ "reactions": 0
+}

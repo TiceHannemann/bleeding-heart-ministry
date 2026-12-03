@@ -1,0 +1,28 @@
+{
+ "message_id": "1573380318486859939",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-11-20T17:17:58.236Z",
+ "posted_at": "2026-11-20T16:51:39.920000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "1077048649353277510",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "episcopal-announcements"
+ },
+ "author": {
+  "id": "1567143187661725706",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #episcopal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "Following the granting of permission to the Institute of Christ the King Sovereign Priest to exercise its faculties within our Diocese, I am also pleased to welcome Deacon Heitor, who, together with his friends, founded a city within the Diocese, where he has begun designing a church and evangelising the young hearts of our Diocese.\n\nAlthough our Diocese is still in its early stages of development, I am grateful to Almighty God for the progress that has already been made and for all those who have contributed to it. I kindly ask you all to keep our young Diocese, its clergy and faithful in your prayers, so that, through the grace of God, we may continue to grow both in number and in faith.\n\nMay the Blessed Virgin Mary, Mother of the Church, be with us under her maternal care.\n\nin Christ,\n+ His Excellency Most Reverend TikTak, ICRSS\nBishop of Salzburg\n*Ministare non Ministrari*",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1573380318486859939",
+ "attachments": [],
+ "reactions": 0
+}

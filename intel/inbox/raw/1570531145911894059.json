@@ -1,0 +1,35 @@
+{
+ "message_id": "1570531145911894059",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-12T20:24:25.489Z",
+ "posted_at": "2026-11-12T20:10:04.243000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Armenia declares war on Bagratid**\n\nTags: `conflict`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570531145911894059",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 224086,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570530965564948540/image.png?ex=6af76e71&is=6af61cf1&hm=ff1f66743b6d5286cf93f0c90500a2ca1852cf5e99c61b2a0aaf98571d1bba27&",
+   "saved": "intel/attachments/1570531145911894059-image.png"
+  }
+ ],
+ "reactions": 0
+}

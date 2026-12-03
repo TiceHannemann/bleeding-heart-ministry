@@ -1,0 +1,35 @@
+{
+ "message_id": "1572126828250792036",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T11:33:51.497Z",
+ "posted_at": "2026-11-17T05:50:44.559000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Zion declares war on Gulf Union**\n\nTags: `conflict`\nReported by: @yergiπ (Credit: @iamlifelol)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572126828250792036",
+ "attachments": [
+  {
+   "filename": "IMG_5083.png",
+   "size": 285542,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572126687133438002/IMG_5083.png?ex=6afd3c92&is=6afbeb12&hm=3c0d757574606c7ddc05dbb1e0712ea582c81e73ed6535cd4880a58f57753a90&",
+   "saved": "intel/attachments/1572126828250792036-IMG_5083.png"
+  }
+ ],
+ "reactions": 0
+}

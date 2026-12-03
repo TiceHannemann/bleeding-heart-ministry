@@ -1,0 +1,41 @@
+{
+ "message_id": "1572064464830996580",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T11:33:51.333Z",
+ "posted_at": "2026-11-17T01:42:55.961000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **America and Florida create the North American Treaty Organization**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @burneremc_72424)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572064464830996580",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-16_203636.png",
+   "size": 121923,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572064094700441731/Screenshot_2026-11-16_203636.png?ex=6afd0247&is=6afbb0c7&hm=853e8e0e389644cc6da82015060059eded9ea219e8c0dc8d80517c6200b4a51f&",
+   "saved": "intel/attachments/1572064464830996580-Screenshot_2026-11-16_203636.png"
+  },
+  {
+   "filename": "Screenshot_2026-11-16_203615.png",
+   "size": 71244,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572064094935318598/Screenshot_2026-11-16_203615.png?ex=6afd0247&is=6afbb0c7&hm=044f375971983fea94d11dd4514a69be168bc261e0c0e473367947fa5c601cc9&",
+   "saved": "intel/attachments/1572064464830996580-Screenshot_2026-11-16_203615.png"
+  }
+ ],
+ "reactions": 0
+}

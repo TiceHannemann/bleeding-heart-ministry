@@ -1,0 +1,35 @@
+{
+ "message_id": "1577526430189748245",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-02T03:31:27.155Z",
+ "posted_at": "2026-12-02T03:26:49.981000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mauretania announces its new government**\n\nTags: `governance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577526430189748245",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-01_222517.png",
+   "size": 47016,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577526271846523000/Screenshot_2026-12-01_222517.png?ex=6b10e154&is=6b0f8fd4&hm=3bd41ac3524d72e9267afbcca6e3078f8d49b11601a25de6570dc5385d2c7827&",
+   "saved": "intel/attachments/1577526430189748245-Screenshot_2026-12-01_222517.png"
+  }
+ ],
+ "reactions": 0
+}

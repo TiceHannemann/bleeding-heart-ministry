@@ -1,0 +1,28 @@
+{
+ "message_id": "1567284885889224810",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-03T21:56:03.243Z",
+ "posted_at": "2026-11-03T21:10:35.541000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@everyone\nMovie night! 👀 (We're watching Obsession)\nWould tonight at <t:1793750400:t> (<t:1793750400:R>) work? (1)\nOr would you rather tomorrow at <t:1793829600:t> (<t:1793829600:R>) work? (2)\n\nVote 1 or 2 using reactions, vote both if either time works for you",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567284885889224810",
+ "attachments": [],
+ "reactions": 0
+}

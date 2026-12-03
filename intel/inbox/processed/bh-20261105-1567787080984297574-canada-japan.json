@@ -1,0 +1,79 @@
+{
+  "item_id": "bh-20261105-1567787080984297574-canada-japan",
+  "captured_at": "2026-11-05T07:12:49Z",
+  "type": "alliance",
+  "nations": [
+    "Canada",
+    "Japan"
+  ],
+  "summary": "Canada and Japan signed a six-article alliance pact of non-aggression, mutual respect for territory, mutual support, economic cooperation and intelligence sharing, and Canada's government announced it publicly on 5 November.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 4,
+  "at": "2026-11-05T06:26:08.182Z",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1567787080984297574",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567787080984297574",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-05T06:26:08.182000+00:00",
+      "attachment": "intel/attachments/1567787080984297574-image.png",
+      "extraction": "vision-ocr"
+    },
+    {
+      "message_id": "1567787080984297574",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567787080984297574",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-05T06:26:08.182000+00:00",
+      "attachment": "intel/attachments/1567787080984297574-IMG_8856.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A single relayed post carrying two images. The first is a formal treaty document headed 'Japanese-Canadian Alliance Pact', with six numbered articles under a rule and, below a second rule, two signatories each above a national flag. The second is a screenshot of Canada's own Discord announcement of the same pact, with the date divider 5 November 2026, the author George | Calgary, the heading 'A day to Celebrate', and closing slogans under the flags of Canada and Japan. The relayed caption reads 'Canada and Japan sign an alliance' under the outlet's own tag, alliance.",
+    "issuing_authority": "The treaty carries no issuing state or seal; it is signed by two named representatives, limao_mao styled 'Minister of Defence' on the Canadian side and 173Bigmac styled 'King Of Japan' on the Japanese side. The public announcement is made by George | Calgary, whom this relay's record of 3 November identifies as Canada's Prime Minister in the Imperium Party's cabinet, and it thanks limao_mao for conducting the negotiation. No Japanese official posts in either image, so the Japanese half of the announcement rests on the signature alone.",
+    "key_text": "\"Japanese-Canadian Alliance Pact\" — \"Article I. Treaty of Non-Agression: The nations, including their subsequent meganations, of Japan and Canada shall not infringe upon each other's territories, as outlined per their claim maps and in-game cities.\" — \"Article II. Mutual Respect for Territory: Japan and Canada shall maintain mutual respect for territories, including but not limited to the Japanese sphere of influence throughout East Asia, and the Canadian territories in IRL Canada and California.\" — \"Article IV. Mutual Support Act: During times where either side is met with hostility, Japan and Canada shall mutually support each other, including methods such as embargoes, denouncements, and potential involvement.\" — \"Article V. Economic Cooperation: Japan and Canada shall cooperate economically, such as mutual promotion of nation and town shops, and priority in purchasing materials.\" — \"Signed and Approved by the following representatives of Japan and Canada:\" — \"A day to Celebrate\" — \"thanks to the wonderful work of @limao_mao | Wilhelmina, the Commonwealth Of Canada, and Japan have put forward an alliance that will only serve to benefit both of our nations in total prosperity.\" — \"Glory to Canada. Glory to Japan. God bless our nations.\"",
+    "trigger": "None stated. The pact gives no cause, no grievance and no adversary. Its framing is entirely prospective: the mutual support clause is written for 'times where either side is met with hostility', and the territorial article names two spheres to be kept apart rather than any dispute to be settled — the Japanese sphere of influence throughout East Asia, and Canadian territory in IRL Canada and California.",
+    "timing": "The outlet relayed the pair at 06:26:08Z on 5 November 2026. The Canadian announcement screenshot carries the date divider 5 November 2026 and an internal clock reading 06:22, so the government post precedes the outlet by about four minutes and the pact was published and relayed within the same quarter-hour. The treaty document itself carries no date, no place and no reference to a signing ceremony. Neither the treaty nor the announcement states when the obligations begin, whether the pact has a term, or whether either legislature ratified it.",
+    "reactions": "None on the relayed post in the collection server. No public-interest signal either way; the outlet's own reporting credit reads 'Reported by @fordaloz'.",
+    "ocr_notes": "Both images were read whole and again at full resolution for the signature block. Two discrepancies between the document and the game's registry are worth recording rather than resolving. First, the treaty styles 173Bigmac 'King Of Japan', but Japan's registered king is zigorow, who is mayor of Shibuya, the Japanese capital; 173BIGMAC is a long-registered resident of Japan whose own town is Kagaya, and nothing in the treaty explains the title — the check is Japan's own announcements or the ranks on the registry. Second, the Canadian signatory is rendered 'Limao_Mao'; the registry spells the player limao_mao, of the Canadian town Bundestag, so the two are almost certainly the same account and the capitalisation is the commission's. The announcement spells the same name in lower case and attributes the town Wilhelmina, which is a Canadian town, while the registry now puts him in Bundestag. The treaty's Article I heading reads 'Non-Agression', a misspelling carried through the image. No town, date or clause is uncertain in either image.",
+    "full_transcription": "IMAGE 1 — Japanese-Canadian Alliance Pact\n\nJapanese-Canadian Alliance Pact\n\nArticle I. Treaty of Non-Agression\nThe nations, including their subsequent meganations, of Japan and Canada shall not infringe upon each other's territories, as outlined per their claim maps and in-game cities.\n\nArticle II. Mutual Respect for Territory\nJapan and Canada shall maintain mutual respect for territories, including but not limited to the Japanese sphere of influence throughout East Asia, and the Canadian territories in IRL Canada and California.\n\nArticle III. Treaty of Friendship\nThe two countries shall cooperate as friendly nations under this treaty, ensuring mutual prosperity, growth, and friendship.\n\nArticle IV. Mutual Support Act\nDuring times where either side is met with hostility, Japan and Canada shall mutually support each other, including methods such as embargoes, denouncements, and potential involvement.\n\nArticle V. Economic Cooperation\nJapan and Canada shall cooperate economically, such as mutual promotion of nation and town shops, and priority in purchasing materials.\n\nArticle VI. Information Sharing\nJapan and Canada will exchange information with each other when needed.\n\nSigned and Approved by the following representatives of Japan and Canada:\n\n[Flag of Canada] Limao_Mao — Minister of Defence\n[Flag of Japan] 173Bigmac — King Of Japan\n\nIMAGE 2 — Canada's announcement\n\n5 November 2026\n\nGeorge | Calgary  [skull emoji] SEAF  06:22\nA day to Celebrate\nthanks to the wonderful work of @limao_mao | Wilhelmina, the Commonwealth Of Canada, and Japan have put forward an alliance that will only serve to benefit both of our nations in total prosperity.\nThroughout this process Limao has been nothing but exceptional in furthering our relations and with this step forward we are committed to fostering the best enviorment for Canada to thrive.\nI am excited to work with our new partners in Japan, and hope to see this relationship prosper and thrive under this treaty.\nGlory to Canada [flag of Canada]\nGlory to Japan [flag of Japan]\nGod bless our nations. [handshake emoji]\n\nOutlet caption: Canada and Japan sign an alliance — Tags: alliance — Reported by @fordaloz."
+  },
+  "analyst_notes": "This is the heaviest alliance this relay has recorded, and it is squarely on the pattern of the last week: the fact is announced in chat well before the game's registry carries it. Read against the registry (EarthMC API v4, 5 November 2026) Japan is the largest nation in the world on both measures, 185 towns and 725 residents, and Canada the fifth by towns and tenth by residents, 155 towns and 478 residents; the pairing is 340 towns and 1,203 residents, larger than the Northern Alliance and larger than the Organisation of Turkic States, both recorded in the past two days. Neither party lists the other as an ally, and no third nation lists either as an ally of the other, so the pact exists in the announcement alone. Canada's registered allies remain Australia, Zion, Baja, Texas, New_York, Vinland and Florida; Japan's remain Kingdom_Of_Spain, Korea, WA, Taiwan, Lanfang and Sahul, all of which list Japan back. The announcement is official in provenance — it is posted by Canada's Prime Minister and signed by Canada's defence minister — so confidence attaches to the claim that the two governments have agreed, not to the claim that the alliance is in force. The mutual support clause is the part with teeth: it names embargoes, denouncements and 'potential involvement' as instruments, which is a commitment to act in a third party's quarrel. That matters because Japan's registry entry carries the heaviest enemy list in the world — Yamato, ROC, PRC, Ming, Liao, SA and FengTian, the Sinosphere bloc led by the 160-town Ming and the 124-town PRC — and Article II fixes Japan's sphere of influence as East Asia. Canada's enemies are Namibia, Sumatra and James_Bay, all distant from East Asia, so the pact plausibly points Canadian support eastward rather than the reverse. Two further observations for the record. The treaty's Article I reaches beyond the two signatories to their 'subsequent meganations', which is the language of bloc construction rather than a bilateral pact, and no meganation of either is visible in the registry. And Canada's internal position is unsettled in a way this item raises but does not settle: Poopypoop112, named Canada's Minister of Foreign Affairs on 3 November with the town Ungava, is today the king of Vinland, and Ungava is a Vinland town of 56 residents — a minister's town has left the Canadian ledger between the two records, and the check is Vinland's own announcement. The pair should be watched for what the registry does next, since on this relay's evidence alliances in this world appear in the registry within days of being announced or not at all.",
+  "why_it_matters": "The world's largest nation, Japan, has bound itself to the fifth-largest by town count, Canada — a 340-town, 1,203-resident pairing bigger than any alliance this relay has recorded — and neither side's registry entry yet reflects it.",
+  "links_to_scan_data": [
+    "Japan",
+    "Canada",
+    "Ming",
+    "PRC",
+    "Yamato",
+    "FengTian",
+    "Kingdom_Of_Spain",
+    "Korea",
+    "Taiwan",
+    "Sahul",
+    "Lanfang",
+    "WA",
+    "Vinland",
+    "Australia",
+    "America",
+    "PLC",
+    "Vancouver",
+    "Shibuya",
+    "Kagaya",
+    "Calgary",
+    "Bundestag",
+    "Ungava"
+  ],
+  "contact": "George (in-game; Canada, Prime Minister), poster of the announcement; limao_mao (in-game; Canada), treaty signatory and Minister of Defence"
+}

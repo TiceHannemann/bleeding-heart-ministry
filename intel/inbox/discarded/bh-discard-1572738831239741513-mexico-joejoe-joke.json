@@ -1,0 +1,12 @@
+{
+  "message_id": "1572738831239741513",
+  "discarded_at": "2026-11-18T22:58:20Z",
+  "channel": "#chat-a",
+  "origin": "Mexico (EMC) #announcements",
+  "origin_guild_id": "1565229942265086132",
+  "origin_channel_id": "1565231514256548021",
+  "origin_message_id": "1572738831239741513",
+  "posted_at": "2026-11-18T22:22:37.442000+00:00",
+  "reason_code": "small_talk",
+  "reason": "A follow-relayed post from the Mexico announcements channel carrying one line and nothing else: 'Joejoe will return in avengers doomsday'. It is a joke built on the title of a forthcoming film, not a statement of any kind about the nation, and the relay downloaded no image for this id (attachments empty), so there is no primary source to weigh against the caption and only the channel webhook appears as author. Nothing in it is an act between nations: no treaty, no denouncement, no appointment, no defection, no hostility and no territorial change, no office is claimed, no date is set, and no individual is named who can be settled in the registry - the nearest matches on a search of the player list are several unrelated accounts carrying the name in compounds, none of them evidence of anything. It is also not a government notice: the channel is an announcements channel, but the message announces no appointment and no measure, so it contributes nothing even to the contact register, which is the one place this relay keeps the cheap material. The check that would give it substance is a later Mexico post naming an office or a policy in the same channel, which this relay will analyse when it arrives. No in-game event and no item; nothing withheld."
+}

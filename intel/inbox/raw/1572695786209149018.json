@@ -1,0 +1,35 @@
+{
+ "message_id": "1572695786209149018",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T20:37:53.689Z",
+ "posted_at": "2026-11-18T19:31:34.707000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Amazon announces its new government**\n\nTags: `governance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572695786209149018",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-18_142948.png",
+   "size": 72213,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572695602670735540/Screenshot_2026-11-18_142948.png?ex=6aff4e6a&is=6afdfcea&hm=00135b8102ce44c2330d153674eab53e3bc43dbf4dbe9f73c1404a5077ae10aa&",
+   "saved": "intel/attachments/1572695786209149018-Screenshot_2026-11-18_142948.png"
+  }
+ ],
+ "reactions": 0
+}

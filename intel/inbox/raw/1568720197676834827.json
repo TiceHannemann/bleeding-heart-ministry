@@ -1,0 +1,35 @@
+{
+ "message_id": "1568720197676834827",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-07T20:40:12.796Z",
+ "posted_at": "2026-11-07T20:14:00.538000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1020296884990001224",
+  "channel_id": "1269626075303116862",
+  "label": "スペイン王国 | The Kingdom of Spain【 TNs EMC】",
+  "channel": "📢｜notice｜お知らせ"
+ },
+ "author": {
+  "id": "1567141354499342396",
+  "name": "スペイン王国 | The Kingdom of Spain【 TNs EMC】 #📢｜notice｜お知らせ",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "# We made an alliance with Peru 🇵🇪 \n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568720197676834827",
+ "attachments": [
+  {
+   "filename": "Friendship_Treaty_PERU.png",
+   "size": 2549462,
+   "url": "https://cdn.discordapp.com/attachments/1269626075303116862/1568720155608092754/Friendship_Treaty_PERU.png?ex=6af0d7fe&is=6aef867e&hm=65da09b535ba6e6dcc630d0511cf395775c0cf4425063cb9631c5f7811aa823a&",
+   "saved": "intel/attachments/1568720197676834827-Friendship_Treaty_PERU.png"
+  }
+ ],
+ "reactions": 0
+}

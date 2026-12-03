@@ -1,0 +1,11 @@
+{
+  "message_id": "1567285945089138872",
+  "discarded_at": "2026-11-04T15:30:00Z",
+  "channel": "#chat-a",
+  "origin": "Kingdom of Sumer #announcements",
+  "origin_message_id": "1567285945089138872",
+  "posted_at": "2026-11-03T21:14:48.074000+00:00",
+  "reason_code": "deleted_stub",
+  "reason": "Tombstone — the original post was deleted before the relay read it. No text and no image survive; nothing to analyse.",
+  "attachments": 0
+}

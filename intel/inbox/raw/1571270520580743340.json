@@ -1,0 +1,28 @@
+{
+ "message_id": "1571270520580743340",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T21:28:30.789Z",
+ "posted_at": "2026-11-14T21:08:04.901000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1456404580429463632",
+  "channel_id": "1462516434222715184",
+  "label": "𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍]",
+  "channel": "📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬"
+ },
+ "author": {
+  "id": "1567142328358142044",
+  "name": "𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍] #📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## ANNONCE\n\n🇫🇷 je ping pas parce que c'est pas assez important; les guignolitos de \"European Union\" sont mis en n enemy et embargo évidement, et on demandera a nos alliés de faire de même   \n> 🇬🇧 I’m not pinging because it’s not important enough; the clowns in \"European Union\" are being set to n enemy and placed under embargo, ofc and we’ll ask our allies to do the same.",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571270520580743340",
+ "attachments": [],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1572729886450393252",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T22:53:54.196Z",
+ "posted_at": "2026-11-18T21:47:04.838000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## The Golden Globe, ISSUE XVIII!\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572729886450393252",
+ "attachments": [
+  {
+   "filename": "WAR__GTA6.png",
+   "size": 1016893,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1572729642916257862/WAR__GTA6.png?ex=6aff6e1e&is=6afe1c9e&hm=73ea6f8751738c832ab2011cde2858a4882783ea08a0e7f5340efa560fcf82cd&",
+   "saved": "intel/attachments/1572729886450393252-WAR__GTA6.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,28 @@
+{
+ "message_id": "1567755905162805358",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-05T05:06:06.205Z",
+ "posted_at": "2026-11-05T04:22:15.287000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1565229942265086132",
+  "channel_id": "1565231514256548021",
+  "label": "Mexico (EMC)",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567141912161292349",
+  "name": "Mexico (EMC) #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "Tex-Mex was right there",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567755905162805358",
+ "attachments": [],
+ "reactions": 0
+}

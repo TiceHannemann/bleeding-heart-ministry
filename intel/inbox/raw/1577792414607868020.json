@@ -1,0 +1,35 @@
+{
+ "message_id": "1577792414607868020",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-02T21:07:28.963Z",
+ "posted_at": "2026-12-02T21:03:45.608000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1456404580429463632",
+  "channel_id": "1462516434222715184",
+  "label": "𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍]",
+  "channel": "📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬"
+ },
+ "author": {
+  "id": "1567142328358142044",
+  "name": "𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍] #📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577792414607868020",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 448271,
+   "url": "https://cdn.discordapp.com/attachments/1462516434222715184/1577792313525018784/image.png?ex=6b11d919&is=6b108799&hm=2720a4d4d8f826e418d37bc8ac55f7fd8ae7951e5a5ad1da07d308d9d9a2b7b5&",
+   "saved": "intel/attachments/1577792414607868020-image.png"
+  }
+ ],
+ "reactions": 0
+}

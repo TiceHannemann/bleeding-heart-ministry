@@ -1,0 +1,28 @@
+{
+ "message_id": "1572061485801148477",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T11:33:51.842Z",
+ "posted_at": "2026-11-17T01:31:05.705000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1406033461701247028",
+  "channel_id": "1406033868057743471",
+  "label": "Florida - EarthMC",
+  "channel": "📣nation-announcements"
+ },
+ "author": {
+  "id": "1567144289962827806",
+  "name": "Florida - EarthMC #📣nation-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@everyone \n**Statement from the Government of Florida**\n\nFlorida has today signed the North American Treaty and will become a founding member of the North American Treaty Organization, alongside the Commonwealth of America.\n\nThe Treaty commits its members to collective defense, the peaceful settlement of disputes, and closer economic cooperation. Under Article 5, an armed attack against one member is considered an attack against all, and each member will come to the aid of the others.\n\nAs a founding member, Florida holds a permanent seat and an equal vote on the North American Council, the governing body of the alliance. Florida retains sovereign command of its armed forces, and no Floridian forces or resources may be committed without Florida’s consent.\n\nThis alliance rests on principles Florida already holds: democracy, individual liberty, and the rule of law. We are glad to stand with our allies in defending them, and we look forward to the work ahead.",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1572061485801148477",
+ "attachments": [],
+ "reactions": 0
+}

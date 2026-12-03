@@ -1,0 +1,35 @@
+{
+ "message_id": "1577120263571505243",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T01:12:24.382Z",
+ "posted_at": "2026-12-01T00:32:52.313000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sumatra declares war on the United Front of Chinese Nations and Soviet Union**\n\nTags: `conflict`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577120263571505243",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-30_193013.png",
+   "size": 117342,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577119947308536035/Screenshot_2026-11-30_193013.png?ex=6b0f66e8&is=6b0e1568&hm=7a5a393b49806b75b2a591b737bd919a3570136753cc78d88ef92710c64db06b&",
+   "saved": "intel/attachments/1577120263571505243-Screenshot_2026-11-30_193013.png"
+  }
+ ],
+ "reactions": 0
+}

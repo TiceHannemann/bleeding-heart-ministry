@@ -1,0 +1,35 @@
+{
+ "message_id": "1573053448826396759",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-19T20:07:56.009Z",
+ "posted_at": "2026-11-19T19:12:48.120000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada declares war on Gulf Union (Alabama)**\n\nTags: `conflict`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573053448826396759",
+ "attachments": [
+  {
+   "filename": "IMG_1392.png",
+   "size": 437018,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573053248577994854/IMG_1392.png?ex=6b009b80&is=6aff4a00&hm=2211f7fb032f7d683a93af4f892944e4b5d3c5595094a66b97434f33faa818f7&",
+   "saved": "intel/attachments/1573053448826396759-IMG_1392.png"
+  }
+ ],
+ "reactions": 0
+}

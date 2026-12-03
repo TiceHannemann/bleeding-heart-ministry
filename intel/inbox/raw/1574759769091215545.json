@@ -1,0 +1,35 @@
+{
+ "message_id": "1574759769091215545",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-24T12:22:08.432Z",
+ "posted_at": "2026-11-24T12:13:06.573000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mojave joins the North American Treaty Organization as an observer state**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574759769091215545",
+ "attachments": [
+  {
+   "filename": "IMG_1422.png",
+   "size": 584171,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574759485702934538/IMG_1422.png?ex=6b06d08f&is=6b057f0f&hm=d09028e79d780dd3cf008c01d1256765d2816fcfa31b93af993ba0f5411546cc&",
+   "saved": "intel/attachments/1574759769091215545-IMG_1422.png"
+  }
+ ],
+ "reactions": 0
+}

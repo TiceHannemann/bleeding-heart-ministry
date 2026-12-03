@@ -1,0 +1,35 @@
+{
+ "message_id": "1571565070641537226",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T17:25:32.171Z",
+ "posted_at": "2026-11-15T16:38:31.108000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1020296884990001224",
+  "channel_id": "1269626075303116862",
+  "label": "スペイン王国 | The Kingdom of Spain【 TNs EMC】",
+  "channel": "📢｜notice｜お知らせ"
+ },
+ "author": {
+  "id": "1567141354499342396",
+  "name": "スペイン王国 | The Kingdom of Spain【 TNs EMC】 #📢｜notice｜お知らせ",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## 🇯🇵 \n# 台湾と同盟を締結しました。\n\n## 🇬🇧 \n# We made an alliance with Taiwan.\n\n## 🇪🇸 \n# Hemos creado una alianza con Taiwan.\n\n## 🇪🇸 ❤️ 🇹🇼  \n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571565070641537226",
+ "attachments": [
+  {
+   "filename": "4d876345976ab8d0928c98c962338aa2.png",
+   "size": 114510,
+   "url": "https://cdn.discordapp.com/attachments/1269626075303116862/1571565047799353374/4d876345976ab8d0928c98c962338aa2.png?ex=6afb3181&is=6af9e001&hm=3238f83e301fe4c3be708a691e9bd165fc6007ccf460bb6e8e72d09c8223ee2c&",
+   "saved": "intel/attachments/1571565070641537226-4d876345976ab8d0928c98c962338aa2.png"
+  }
+ ],
+ "reactions": 0
+}

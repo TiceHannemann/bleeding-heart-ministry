@@ -1,0 +1,35 @@
+{
+ "message_id": "1572000588097527949",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T11:33:50.822Z",
+ "posted_at": "2026-11-16T21:29:06.561000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The Civic Commonwealth denounces Gulf Union**\n\nTags: `conflict`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572000588097527949",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-16_162628.png",
+   "size": 78857,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572000199109255268/Screenshot_2026-11-16_162628.png?ex=6afd6f85&is=6afc1e05&hm=342bee34c2044ba9e5b5e279bcc9e7767cab119c7f46e7467a0280c4dae29f48&",
+   "saved": "intel/attachments/1572000588097527949-Screenshot_2026-11-16_162628.png"
+  }
+ ],
+ "reactions": 0
+}

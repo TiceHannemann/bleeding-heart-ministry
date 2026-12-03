@@ -1,0 +1,13 @@
+{
+  "message_id": "1576731158740209745",
+  "discarded_at": "2026-11-29T23:23:22Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #articles-newspaper",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1482499831774839027",
+  "origin_message_id": "1576731158740209745",
+  "posted_at": "2026-11-29T22:46:42.492000+00:00",
+  "reason_code": "editorial_feature",
+  "reason": "A publication notice, not a finding. The Nostra Times News posts into #chat-a at 22:46:42Z on 29 November 2026 the single line '@Articles' followed by the headline 'New EarthMC East Asian War History by @181cm'. It is a bare announcement that the paper has published a piece on the history of East Asian wars on the server, with the byline handle '@181cm' naming a player account rather than a nation, town or office, and it carries no message body, no article text, no quoted document, no link text and no attachment whatever (the raw record's attachment list is empty and the collection half downloaded no image). There is therefore nothing to extract: no nation is named, no government has acted, no treaty, claim, town or territory changes hands, and no event of the kind this relay files can be read from the notice or reconstructed from the source, because the relay reads Discord only and the article itself lies outside it. It is the same order of material as the paper's own editorial features and feature pages this relay has filed to the register rather than to the site - Issue XX's 'Paper Wars' page (bh-discard-1576364690961858691-golden-globe-xx-paper-wars), Issue XVII's front page (bh-discard-1571282627288109159-golden-globe-xvii-front) and Issue XIV's second page (bh-discard-1567666688990781471-duplicate-coverage) - and it is weaker than any of them, since even their images carried text while this notice carries none. Its one standing pointer, recorded here for the register only: the paper's articles-newspaper channel is the one that produced the relay's low-confidence Communist International sighting in bh-20261126-1575385460103184552-comintern-reported, so a later Nostra Times article that quotes governments directly, or is posted as a screenshot like the paper's other pages, would be worth a real reading; a headline alone is not. Nothing was invented from it and nothing is sent to the site. The raw record stays in intel/inbox/raw/1576731158740209745.json; there is no image.",
+  "attachments": 0
+}

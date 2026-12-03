@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261104-1567666621865267453-plc-insiding-attribution",
+  "captured_at": "2026-11-04T22:58:00Z",
+  "type": "other_intel",
+  "nations": ["PLC", "Soviet_Union"],
+  "summary": "A player-run newspaper published an account of the treasury theft at the heart of the PLC's denouncement, dating the operation to early October, naming the operative and two alleged intermediaries, and attributing the planning of it to the Soviet king rfbb1t himself \u2014 an attribution the PLC's own recantation, which blamed only former Soviet officials, did not make.",
+  "confidence": "low",
+  "status": "reported",
+  "importance": 3,
+  "at": "2026-11-04T22:27:28.490000+00:00",
+  "tags_from_source": [],
+  "relation": "hostile",
+  "sources": [
+    {
+      "message_id": "1567666621865267453",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567666621865267453",
+      "origin": "The Golden Globe #golden-globe\ud83d\udcf0",
+      "origin_guild_id": "1542903014224953514",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-04T22:27:28.490000+00:00",
+      "attachment": "intel/attachments/1567666621865267453-Fake_doxxing.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Front page of The Golden Globe, Issue XIV, headed 'FAKE DOXXING ALLEGATIONS' \u2014 the same page and the same image as the companion item of this batch (bh-20261104-1567666621865267453-plc-ally-recantations); a single image attachment under the caption 'The Golden Globe, ISSUE XIV!' with an @everyone ping.",
+    "issuing_authority": "The Golden Globe, a player-run news outlet publishing in its own Discord server; no government and no named official stands behind the operation's attribution.",
+    "key_text": "\"THE BACKGROUND \u2014 In early October, trusted PLC member Droetker stole gold and assets working for the Soviet Union. Correspondence links the operation to a former Soviet official known as N2O, and MudFight, with Soviet leader rfbb1t later involved in planning the theft. Their discussions covered using trusted access to national funds and selling towns for gold.\" And: \"SOVIET EVIDENCE \u2014 The Soviet side acknowledged the theft but strongly denied doxxing. Released messages showed Droetker, using the account 'onlyailean', discussing espionage, sabotage and stealing PLC wealth.\"",
+    "trigger": "The reporter's own reconstruction of the affair, published on the day of the settlement rather than in response to any new act by either party.",
+    "timing": "The outlet posted the issue at 22:27:28Z on 4 November 2026, roughly one hour after the PLC's public recantation (21:20:04Z) and within the same evening as the Russian Republic's withdrawal of its separate denouncement (21:21:32Z). The operation it describes is dated by the outlet to early October, a month before the denouncement was issued.",
+    "reactions": "Zero on the relayed message in the collection server.",
+    "ocr_notes": "Read three times on the full page and twice on the left-hand column at full resolution; the passage is stable across reads. 'N2O' is transcribed as printed and is a handle, not an in-game name; 'onlyailean' is given by the outlet as an account name rather than a nation or town identity; 'MudFight' likewise is a handle. None of the three is verified against any registry entry, and the paper gives no image of the correspondence it cites, so the attribution rests on the outlet's assertion alone.",
+    "full_transcription": "See bh-20261104-1567666621865267453-plc-ally-recantations, whose full_transcription reproduces this page in its entirety; the passages bearing on this item are the sections headed THE BACKGROUND and SOVIET EVIDENCE, quoted verbatim in key_text above."
+  },
+  "analyst_notes": "Separated from the companion item because it is a different kind of finding: the companion records what the PLC's allies did in response to the recantation, this records what is alleged about the act that caused the crisis, and the two carry different confidences. What the image actually adds to what this relay already holds is narrow and should be stated exactly. The PLC's recantation, transcribed in full in bh-20261104-1567649661530017845-plc-soviet-recantation, already records the insiding and already attributes it \u2014 to 'former Soviet Union government members' who 'fabricated doxxing allegations'. It does not name rfbb1t as a planner; it exonerates the sitting king by addressing the apology to him. This outlet names him, and adds three things the first-party document did not carry: a date for the operation (early October), the mechanism (trusted access to national funds, and the sale of towns for gold), and a named intermediary described as a former Soviet official, N2O, alongside MudFight, a handle that also appears in the confession the PLC itself published. The distinction matters because it goes the opposite way to the PLC's own account: the PLC, which had every reason to keep the accusation alive, wound it down; the outlet, which was blocked by the PLC's king and has published the exchange in which he says 'i am not speaking to a journalist that chooses sides', keeps it alive and pushes the authorship one rung further up than the PLC did. That is the framing to be sceptical of \u2014 a party with a grievance and an interest in embarrassing the PLC benefits from a construction in which the PLC has settled with a man it should not have \u2014 but it cuts against its own interest too, since asserting the sitting king's involvement vindicates the very denouncement the PLC retracted, and a newspaper does not normally invent a specific, falsifiable attribution against a head of state. What is claimed versus what is known: the theft is admitted by the PLC and acknowledged by the Soviet side, so the act is well attested; the attribution of its planning to rfbb1t is the outlet's assertion, unsupported by any document in this relay's holdings, and is recorded as reported and low-confidence. Checks that would settle it: the released correspondence the outlet cites, none of which is reproduced here; the account history of the handles N2O, MudFight and onlyailean against the registry, which would show whether any of them still holds a town or nation; and any Soviet statement on the theft's authorship. Relation is recorded as hostile because the item concerns a covert operation by the Soviet Union's operatives against the PLC's treasury; it is not a fresh hostile act between the two, and the companion item's de-escalation of the same day's politics stands. Kingdom-eyes-only: the handles, the accused head of state and the outlet's dispute with the PLC's king may not appear in a releasable document.",
+  "why_it_matters": "A third party has put the blame for the treasury theft on the sitting Soviet king by name, which is further than the PLC itself went when it recanted \u2014 an unresolved attribution under a settlement that both parties have an interest in calling closed.",
+  "links_to_scan_data": ["PLC", "Soviet_Union", "rfbb1t", "TheMagicTom", "droetker", "N2O", "MudFight", "onlyailean"]
+}

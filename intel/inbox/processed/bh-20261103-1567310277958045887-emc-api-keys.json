@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261103-1567310277958045887-emc-api-keys",
+  "captured_at": "2026-11-03T23:01:00Z",
+  "type": "server_news",
+  "nations": [],
+  "summary": "EarthMC's lead developer announced that an API key will be required on all API endpoints from Thursday 19 November 2026, that keys are free and generated in game with /api key create, that rate limits are unchanged, and that the change is intended to curb scraping by automated and AI clients and to permit revocation of keys held by banned players.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-03T22:51:29Z",
+  "tags_from_source": ["nation"],
+  "sources": [
+    {
+      "message_id": "1567310277958045887",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567310277958045887",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_message_id": "1567310277958045887",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-03T22:51:29Z",
+      "attachment": "intel/attachments/1567310277958045887-image_2026-11-04_085030110.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Discord screenshot of a developer announcement by the server's lead developer (single message block, tightly cropped, 1268 x 156 px)",
+    "issuing_authority": "Fix, EarthMC lead developer, carrying the server's EMC staff badge and verified mark",
+    "key_text": "Starting Thursday November 19, we will require api keys for all api endpoints. Keys are free to generate using in-game command `/api key create`. Rate limits have not changed. This is introduced to combat abuse by scrapers/ai bots and also allows us to revoke keys for banned players. Read more about the api and api keys here: https://earthmc.net/docs/api#api-keys || Discuss here: [Official EarthMC API Discussion] (edited)",
+    "trigger": "Abuse of the public API by scraping clients, described as scrapers and AI bots; a second stated purpose is the ability to revoke API access from banned players",
+    "timing": "Effective Thursday 19 November 2026. The message block is stamped \"Yesterday at 20:04\"; the outlet's screenshot file is named image_2026-11-04_085030110, so the announcement is of 3 November 2026 and the screenshot of 4 November in the outlet's local time. 19 November 2026 is itself a Thursday, which corroborates the transcribed date.",
+    "reactions": "28 reactions on the original post, a single custom server emoji; no reactions on the relayed message",
+    "ocr_notes": "Two independent reads of the full frame plus a zoomed read of the body text agree line for line; each read was performed on the same attachment. The sharpest reading points: \"Rate limits have not changed\" appears in the negative, and the linked discussion thread renders as a Discord thread pill whose leading word is clipped in the crop. The Discord caption relayed with the image (\"Changelog for 4th November\", reported by @7hoi) does not appear anywhere in the image, which carries no changelog heading and describes no general November changelog: treat the caption as the outlet's digest label, not as part of the announcement. The phrase \"all api endpoints\" is the developer's own wording and its scope is not further specified.",
+    "full_transcription": "[Avatar: 8-bit pixel art character in a blue cap] Fix [EMC badge] [verified] Yesterday at 20:04\n\nStarting Thursday November 19, we will require api keys for all api endpoints. Keys are free to generate using in-game command `/api key create`. Rate limits have not changed. This is introduced to combat abuse by scrapers/ai bots and also allows us to revoke keys for banned players. Read more about the api and api keys here: https://earthmc.net/docs/api#api-keys\n\nDiscuss here: [Official EarthMC API Discussion] (edited)\n\n[Custom emoji] 28"
+  },
+  "analyst_notes": "Claim versus knowledge: this is a first-party announcement by the server's own lead developer, published with staff insignia and a documentation link, so the fact of the policy change is not in doubt — it is announced_officially, high confidence. What is not yet known is the operational scope: \"all api endpoints\" is unqualified, and no distinction is drawn between the documented public API and map tile or feed endpoints. The announced change bears directly on the Kingdom's own collection: server/finance.js and server/keyed.js call api.earthmc.net/v4 and server/server.js reads map.earthmc.net/tiles/players.json, none of them with a key today, so if the requirement reaches those endpoints the finance and player feeds stop on 19 November. The remedy the announcement itself gives is cheap and in game (/api key create), and rate limits are unchanged, so the practical exposure is procedural rather than a loss of capability; the sting is that a key is tied to a player account and can be revoked administratively, which converts an unattributed read of the server's data into an attributable one. The second stated purpose, revocation for banned players, is worth reading plainly: the server is separating access to its data from the ability of a nation or an individual to be expelled from the game, and access now follows standing. Discarded framing: the outlet's own caption files the item under tag `nation` and as a \"Changelog for 4th November\", but the image contains no changelog and names no nation; the outlet is republishing developer news, not reporting on any nation's affairs. Watch next: whether the key requirement is confined to api.earthmc.net or extends to the map tile feeds, and whether a key can be generated by a player on behalf of a town or nation rather than an individual account. Checks that would settle it: the documentation page linked in the announcement; the first request attempted after 19 November with and without a key; the EarthMC map feed's response headers before and after that date.",
+  "why_it_matters": "A mandatory, revocable API key on the server's data endpoints from 19 November is a platform-wide change to how every nation — this Kingdom included — reads EarthMC data, and it lands on the scanners' own upstream feeds.",
+  "links_to_scan_data": []
+}

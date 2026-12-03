@@ -1,0 +1,11 @@
+{
+  "message_id": "1569120179810607135",
+  "discarded_at": "2026-11-08T23:16:35Z",
+  "channel": "#chat-a",
+  "origin": "The Golden Globe #golden-globe📰",
+  "origin_message_id": "1569120179810607135",
+  "posted_at": "2026-11-08T22:43:23.710000+00:00",
+  "reason_code": "deleted_stub",
+  "reason": "Tombstone - the post was deleted in The Golden Globe's own channel before the relay could read it, and the message carries only the text [Original Message Deleted] with no attachment: no content and no image survive, so there is nothing to analyse.",
+  "attachments": 0
+}

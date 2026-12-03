@@ -1,0 +1,35 @@
+{
+ "message_id": "1573257037746540569",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-20T08:49:57.459Z",
+ "posted_at": "2026-11-20T08:41:47.501000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Amazon denounces Alabama**\n\nTags: `nation, conflict`\nReported by: @melix16 (Credit: @lakefish19)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573257037746540569",
+ "attachments": [
+  {
+   "filename": "image.webp",
+   "size": 50222,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573256711999856671/image.webp?ex=6b0158fd&is=6b00077d&hm=1e6629caaf9cc7b616ef81fd11a3da8124b9b8caaa2e415137789f1d86173a5a&",
+   "saved": "intel/attachments/1573257037746540569-image.webp"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1571323016334282905",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T01:39:30.337Z",
+ "posted_at": "2026-11-15T00:36:40.864000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **America announces its election results**\n\nTags: `governance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571323016334282905",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-14_193327.png",
+   "size": 193039,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571322537407684739/Screenshot_2026-11-14_193327.png?ex=6afa4fa6&is=6af8fe26&hm=1afa83406f06c67a5dc2fae04e12f4dc1bad3b15e58de68290d43fb7bfe5a08c&",
+   "saved": "intel/attachments/1571323016334282905-Screenshot_2026-11-14_193327.png"
+  }
+ ],
+ "reactions": 0
+}

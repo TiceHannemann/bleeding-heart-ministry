@@ -1,0 +1,41 @@
+{
+ "message_id": "1570914586272469114",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-13T22:13:28.251Z",
+ "posted_at": "2026-11-13T21:33:43.549000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Armenia and Chechnya sign the Treaty of Yerevan**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @agnesyatta)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570914586272469114",
+ "attachments": [
+  {
+   "filename": "yerevan.png",
+   "size": 167664,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570914227558817792/yerevan.png?ex=6af8d362&is=6af781e2&hm=cc3c2105d55d5b2cdb1e6e36c65303152d84a450061f782c39d1dfd1e67026e9&",
+   "saved": "intel/attachments/1570914586272469114-yerevan.png"
+  },
+  {
+   "filename": "Treaty_of_Yerevan.png",
+   "size": 463704,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570914227873382482/Treaty_of_Yerevan.png?ex=6af8d362&is=6af781e2&hm=ca24bde5f06efd8b6559548a36e0636d149765f957fb27683849833143880337&",
+   "saved": "intel/attachments/1570914586272469114-Treaty_of_Yerevan.png"
+  }
+ ],
+ "reactions": 0
+}

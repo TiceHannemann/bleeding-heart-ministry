@@ -1,0 +1,35 @@
+{
+ "message_id": "1571604068986785873",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T19:32:32.779Z",
+ "posted_at": "2026-11-15T19:13:29.038000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Algeria and European Union sign an NAP**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @chef_stokes)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571604068986785873",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 901621,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571603820025217129/image.png?ex=6afb559d&is=6afa041d&hm=6aa75e038d1782dc39096957a2d3404ee30b4418367fbb5a2c72356a9a82a7cf&",
+   "saved": "intel/attachments/1571604068986785873-image.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1576268636279279900",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-28T16:11:18.141Z",
+ "posted_at": "2026-11-28T16:08:48.544000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Hungary, Qing, and Newfoundland form Cosa Nostra**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @nf_miracle.)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576268636279279900",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-28_110358.png",
+   "size": 186077,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576267864409641201/Screenshot_2026-11-28_110358.png?ex=6b0c4d58&is=6b0afbd8&hm=8e4e92496da0dd0682fe9dce57ad7d649750e9d677a1ec3d57461ba27170367d&",
+   "saved": "intel/attachments/1576268636279279900-Screenshot_2026-11-28_110358.png"
+  }
+ ],
+ "reactions": 0
+}

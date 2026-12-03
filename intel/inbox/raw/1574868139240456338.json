@@ -1,0 +1,35 @@
+{
+ "message_id": "1574868139240456338",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-24T19:44:09.803Z",
+ "posted_at": "2026-11-24T19:23:44.030000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mlecz is the new leader of Namibia**\n\nTags: `nation`\nReported by: @melix16 (Credit: @mlecznysernik)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574868139240456338",
+ "attachments": [
+  {
+   "filename": "image.webp",
+   "size": 241334,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574867770590371850/image.webp?ex=6b073568&is=6b05e3e8&hm=3f8b8307993089857c64377afab10f18b3cdc639b5c599da98a0102ec7da9a1d&",
+   "saved": "intel/attachments/1574868139240456338-image.webp"
+  }
+ ],
+ "reactions": 0
+}

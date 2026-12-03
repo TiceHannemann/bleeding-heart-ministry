@@ -1,0 +1,35 @@
+{
+ "message_id": "1572843547512537110",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-19T05:18:54.868Z",
+ "posted_at": "2026-11-19T05:18:43.747000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Gulf Union Renames to Alabama**\n\nTags: `nation`\nReported by: @7hoi (Credit: @archimedes_099)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572843547512537110",
+ "attachments": [
+  {
+   "filename": "image_2026-11-19_151714221.png",
+   "size": 123484,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572843209900425376/image_2026-11-19_151714221.png?ex=6affd7e3&is=6afe8663&hm=6d244ba56a44cf6c582396659b9980b6b22cfd2f05f14b0dbaf9f168b905c1df&",
+   "saved": "intel/attachments/1572843547512537110-image_2026-11-19_151714221.png"
+  }
+ ],
+ "reactions": 0
+}

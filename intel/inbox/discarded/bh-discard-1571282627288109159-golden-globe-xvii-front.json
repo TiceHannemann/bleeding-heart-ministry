@@ -1,0 +1,13 @@
+{
+  "message_id": "1571282627288109159",
+  "discarded_at": "2026-11-14T22:30:38Z",
+  "channel": "#chat-a",
+  "origin": "The Golden Globe #golden-globe",
+  "origin_guild_id": "1542903014224953514",
+  "origin_channel_id": "1542923408956858408",
+  "origin_message_id": "1571282627288109159",
+  "posted_at": "2026-11-14T21:56:11.365000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "Front page of The Golden Globe, Issue XVII, carrying no in-game event that is not already on this relay's record. Its lead, 'Yugoslavia merges into Germany, sparking uproar', restates the disbandment and merger already itemised (bh-20261113-1570915333139734581-yugoslavia-merges-into-germany) and the renaming of Ragusa to Yugoslavia already itemised (bh-20261114-1570981644041715804-ragusa-renames-to-yugoslavia); its added material is the former leader kwk's counter-account of the sale and ttym's declaration that 'our return is inevitable', both of which the merger item's own evidence already carries. Its boxed second story, 'Deids elected president as Acadia announces new government', reprints the same Acadian announcement analysed from this batch as an item in its own right. Neither adds a document, a figure or an act the record lacks.",
+  "attachments": 1
+}

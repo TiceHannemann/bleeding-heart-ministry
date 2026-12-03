@@ -1,0 +1,35 @@
+{
+ "message_id": "1572472823266418795",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T05:05:51.876Z",
+ "posted_at": "2026-11-18T04:45:36.199000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Texas Declares War on Gulf Union**\n\nTags: `conflict`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572472823266418795",
+ "attachments": [
+  {
+   "filename": "image_2026-11-18_144328364.png",
+   "size": 50428,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572472314757517412/image_2026-11-18_144328364.png?ex=6afe7e76&is=6afd2cf6&hm=82bd79e1e154cf481a1c2042fe288406d00603b340d336b7d1070f23067426f5&",
+   "saved": "intel/attachments/1572472823266418795-image_2026-11-18_144328364.png"
+  }
+ ],
+ "reactions": 0
+}

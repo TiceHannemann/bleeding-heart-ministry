@@ -1,0 +1,35 @@
+{
+ "message_id": "1567214886000529521",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-03T16:47:02.815Z",
+ "posted_at": "2026-11-03T16:32:26.267000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Russian Republic denounces Sumer**\n\nTags: `conflict`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567214886000529521",
+ "attachments": [
+  {
+   "filename": "IMG_8838.png",
+   "size": 811896,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567214601337045063/IMG_8838.png?ex=6aeb5dd6&is=6aea0c56&hm=3fdb206bcbce44f33f98decf9aad85f5c6b3b450af4ba302f2f3618e892ca23a&",
+   "saved": "intel/attachments/1567214886000529521-IMG_8838.png"
+  }
+ ],
+ "reactions": 0
+}

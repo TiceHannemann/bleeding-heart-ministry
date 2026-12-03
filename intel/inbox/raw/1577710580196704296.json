@@ -1,0 +1,35 @@
+{
+ "message_id": "1577710580196704296",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-02T15:53:28.248Z",
+ "posted_at": "2026-12-02T15:38:34.764000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Niger joins the International Defence Alliance**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577710580196704296",
+ "attachments": [
+  {
+   "filename": "IMG_9030.png",
+   "size": 368788,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577710399745429554/IMG_9030.png?ex=6b118ccf&is=6b103b4f&hm=fa58288a025d63bd423aa2a4721f2e62f789acd463cd4c0d2ed961557ac5a114&",
+   "saved": "intel/attachments/1577710580196704296-IMG_9030.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1577802291816435854",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-02T22:09:29.512Z",
+ "posted_at": "2026-12-02T21:43:00.518000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577802291816435854",
+ "attachments": [
+  {
+   "filename": "Around_the_World.png",
+   "size": 913361,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1577802255745290281/Around_the_World.png?ex=6b11e25b&is=6b1090db&hm=ab3e60788c41522eb60d6f3bcb8504f8dad189abe43203cb4b0f1480e50d8b0d&",
+   "saved": "intel/attachments/1577802291816435854-Around_the_World.png"
+  }
+ ],
+ "reactions": 0
+}

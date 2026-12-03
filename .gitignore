@@ -2,3 +2,5 @@ node_modules/
 server/data/
 tests/*.pdf
 tests/*.png
+intel/attachments/
+.claude/

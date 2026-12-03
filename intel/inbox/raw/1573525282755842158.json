@@ -1,0 +1,35 @@
+{
+ "message_id": "1573525282755842158",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-21T02:37:59.461Z",
+ "posted_at": "2026-11-21T02:27:42.095000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Royal News \n\nWas personally getting chummy with Norway; and now we're chums together!\n\nMay this diplomatic relationship between the two countries soar above the clouds!\n\n:sumer: Pax Sumeria!\n🇳🇴 Ja vi elsker dette landet jesus elsker deg !",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573525282755842158",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 55906,
+   "url": "https://cdn.discordapp.com/attachments/1549454775391752212/1573525175054368788/image.png?ex=6b025304&is=6b010184&hm=19624e1bad14e978125a6e6c08b3fd68dc41e6f669ee6fb7270b012c838602d7&",
+   "saved": "intel/attachments/1573525282755842158-image.png"
+  }
+ ],
+ "reactions": 0
+}

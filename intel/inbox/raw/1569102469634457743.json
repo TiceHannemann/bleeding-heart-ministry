@@ -1,0 +1,28 @@
+{
+ "message_id": "1569102469634457743",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-08T22:02:15.529Z",
+ "posted_at": "2026-11-08T21:33:01.275000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1565229942265086132",
+  "channel_id": "1565231514256548021",
+  "label": "Mexico (EMC)",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567141912161292349",
+  "name": "Mexico (EMC) #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "im locked out of national announcements",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569102469634457743",
+ "attachments": [],
+ "reactions": 0
+}

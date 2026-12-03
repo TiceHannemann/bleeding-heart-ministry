@@ -1,0 +1,35 @@
+{
+ "message_id": "1568978765000740999",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-08T13:32:14.410Z",
+ "posted_at": "2026-11-08T13:21:27.792000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Japan and Sumatra signs an NAP**\n\nTags: `alliance`\nReported by: @limao_mao (Credit: @mr_azores)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568978765000740999",
+ "attachments": [
+  {
+   "filename": "Screenshot_20261108-061929.png",
+   "size": 1502160,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1568978546133565521/Screenshot_20261108-061929.png?ex=6af1c8a3&is=6af07723&hm=457f35e194fc7c886e532bdef52af2b722b517cbeab06794e89820a5730884da&",
+   "saved": "intel/attachments/1568978765000740999-Screenshot_20261108-061929.png"
+  }
+ ],
+ "reactions": 0
+}

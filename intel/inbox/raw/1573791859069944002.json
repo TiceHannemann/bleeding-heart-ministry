@@ -1,0 +1,41 @@
+{
+ "message_id": "1573791859069944002",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-21T23:02:04.052Z",
+ "posted_at": "2026-11-21T20:06:58.841000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Norway and SPQR sign an NAP**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573791859069944002",
+ "attachments": [
+  {
+   "filename": "IMG_1405.png",
+   "size": 588269,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573791187192512512/IMG_1405.png?ex=6b034ac2&is=6b01f942&hm=a471844709e519726c7bc10ea88fc4753e0511e68df62792a0d8babe9d33afaf&",
+   "saved": "intel/attachments/1573791859069944002-IMG_1405.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 110258,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573791187561873498/image.png?ex=6b034ac2&is=6b01f942&hm=63e3bf92658fe267b8175e1d94fe24f093275924eceaa124eb7fd9a2409cf709&",
+   "saved": "intel/attachments/1573791859069944002-image.png"
+  }
+ ],
+ "reactions": 0
+}

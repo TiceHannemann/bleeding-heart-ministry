@@ -1,0 +1,35 @@
+{
+ "message_id": "1571740996780429398",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-16T05:16:33.495Z",
+ "posted_at": "2026-11-16T04:17:35.168000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Zion leaves the APP**\n\nTags: `alliance, nation`\nReported by: @melix16 (Credit: @cyproheptadine)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571740996780429398",
+ "attachments": [
+  {
+   "filename": "image-17.png",
+   "size": 33280,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571740618458402816/image-17.png?ex=6afbd504&is=6afa8384&hm=367777e813a634d96dd64d2022ef693acabfe881015b5c0fbffc975e11d18105&",
+   "saved": "intel/attachments/1571740996780429398-image-17.png"
+  }
+ ],
+ "reactions": 0
+}

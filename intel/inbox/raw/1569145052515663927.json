@@ -1,0 +1,35 @@
+{
+ "message_id": "1569145052515663927",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-09T00:24:16.226Z",
+ "posted_at": "2026-11-09T00:22:13.825000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Australia announces their new government**\n\nTags: `nation, governance`\nReported by: @gray_space1",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569145052515663927",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-08_182000.png",
+   "size": 192318,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569144691964772422/Screenshot_2026-11-08_182000.png?ex=6af2635f&is=6af111df&hm=321e82dd1520f5edd58743290e6b041010f1fb55c2d7f631f25b512c5304665a&",
+   "saved": "intel/attachments/1569145052515663927-Screenshot_2026-11-08_182000.png"
+  }
+ ],
+ "reactions": 0
+}

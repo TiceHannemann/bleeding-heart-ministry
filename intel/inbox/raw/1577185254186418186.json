@@ -1,0 +1,35 @@
+{
+ "message_id": "1577185254186418186",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T05:27:24.766Z",
+ "posted_at": "2026-12-01T04:51:07.283000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sumatra condemns Liao**\n\nTags: `conflict`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577185254186418186",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-30_234928.png",
+   "size": 63293,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577185026448166972/Screenshot_2026-11-30_234928.png?ex=6b0fa384&is=6b0e5204&hm=f4f15233f6e741e3560e64abc821474741d8dedb878b5b0899492b9b33f2e065&",
+   "saved": "intel/attachments/1577185254186418186-Screenshot_2026-11-30_234928.png"
+  }
+ ],
+ "reactions": 0
+}

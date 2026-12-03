@@ -1,0 +1,39 @@
+{
+  "item_id": "bh-20261103-1567218191732580374-byzantium-government",
+  "captured_at": "2026-11-03T16:50:10Z",
+  "type": "leadership_or_internal",
+  "nations": ["Byzantium"],
+  "summary": "Byzantium presented its November–December government, with Thanamos as Basileus, Adrl_20 and Estal1nak as co-emperors and _lengyel as Megas Logothetes, heading seven named ministries each with its own officeholder and, in most cases, a deputy.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-03T16:33:00Z",
+  "tags_from_source": ["governance"],
+  "sources": [
+    {
+      "message_id": "1567218191732580374",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567218191732580374",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-03T16:45:34.415Z",
+      "attachment": "intel/attachments/1567218191732580374-Screenshot_2026-11-03_114313.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Cabinet announcement posted in Byzantium's own Discord by the head of state, relayed to the outlet as a screenshot",
+    "issuing_authority": "Thanamos, Basileus of Byzantium (posted as Thanamos | Constantinople)",
+    "key_text": "\"November - December government\" — \"I hereby present the government of Byzantium for the next elections\" — Basileus: Thanamos; Symbasileus: Adrl_20 | Pamphylia and Estal1nak | Heraklion; Megas Logothetes (Prime Minister): _lengyel | Karditsa; Logothetes — Internal affairs: Longest Man | Morea, deputy Cosner1777 | Kemer; Diplomatic: Sinelin | Ioannina, deputy dka33 | Halkis; Architecture: Isaak__ | Plovdiv; War: Dominicus_L. | Kotyaion; Network: Adrl_20 | Pamphylia, deputy sumeitideas | Isthmia; Justice: Ripherrr | Serdica, deputy sumeitideas | Isthmia; Finances: Estal1nak | Heraklion, deputy Jakbaj | Port-Marnea. Closing slogan: \"Save the East\".",
+    "trigger": "The opening of a new two-month term of government, presented by the head of state.",
+    "timing": "Posted at 11:33 AM on the capturing client's clock on 3 November 2026, which is 16:33 UTC if that client ran on UTC−5 as its screenshot filenames suggest; the outlet relayed it to the collection server at 16:45 UTC.",
+    "reactions": "Ten distinct reactions at capture, including a run of regional-indicator letters spelling out LENGY (two each) for the incoming prime minister, a double-headed eagle, a saluting face, a check mark and a couple of emoji actions with four and five reactions. Modest but real engagement, and the LENGY run is the only item of substance in it.",
+    "ocr_notes": "Handles Adrl_20 and Estal1nak may render with a capital I in place of the l, and Dominicus_L. carries a trailing full stop; these are OCR reads on a small screenshot and should be treated as near-misses rather than exact handles. The town tags are the most useful part of the document and the most exposed to OCR error: Kotyaion, Port-Marnea, Karditsa and Isthmia in particular should be checked against the scan archive before being used, since the middle of a town name is where a misread hides. The phrase 'for the next elections' is ambiguous — it may mean the slate presented is standing in an election yet to be held, or that the term runs until the next election — and no result or vote count is given, so it is not evidence that an election has taken place. Nine of the offices carry a named town, giving roughly a dozen distinct towns across the cabinet if every read is correct.",
+    "full_transcription": "Thanamos | Constantinople 11:33 AM\n\nNovember - December government\n\nI hereby present the government of Byzantium for the next elections :\n\n@[crown] — Basileus : Thanamos\n@[crown] — Symbasileus : @Adrl_20 | Pamphylia @Estal1nak | Heraklion\n@[crown] — Megas Logothetes (Prime Minister) : @_lengyel | Karditsa\n@[crown] — Logothetes :\n• Internal affairs : @Longest Man | Morea with @Cosner1777 | Kemer as deputy\n• Diplomatic : @Sinelin | Ioannina with @dka33 | Halkis as deputy\n• Architecture : @Isaak__ | Plovdiv\n• War : @Dominicus_L. | Kotyaion\n• Network : @Adrl_20 | Pamphylia with @sumeitideas | Isthmia as deputy\n• Justice : @Ripherrr | Serdica with @sumeitideas | Isthmia as deputy\n• Finances : @Estal1nak | Heraklion with @Jakbaj | Port-Marnea as deputy\n\nSave the East\n@everyone (edited)\n\n[reactions: yellow scroll 4, gold ingot 5, check 3, L 2, E 2, N 2, G 2, Y 2, double-headed eagle 1, saluting face 1]"
+  },
+  "analyst_notes": "A routine term change, and its value is the contact register rather than the news: it names, in one document, who speaks for Byzantium on internal affairs, diplomacy, architecture, war, railway, justice and finance, with deputies, which is exactly the list the Kingdom needs when it has to approach Byzantium on a specific subject. Two details are worth carrying forward. First, the use of Byzantine imperial titles with a glossed modern equivalent — Basileus, Symbasileus, and a Megas Logothetes explicitly marked 'Prime Minister' — means the site should read the second-ranked and third-ranked titles as head of state, co-head of state and head of government, not as ceremonial honours, or Byzantium will be filed as having three rulers. Second, the town tags attached to the officeholders suggest a nation spanning a dozen or so towns, with the war and network portfolios filled by named individuals rather than left open; if that count is accurate, Byzantium is a settled and organised state, not a new foundation, and the composition of its cabinet is worth more than the announcement itself. Nothing here indicates a change of foreign policy, and no alignment is stated, so no assessment of Byzantium's stance should move on this document alone. The only check worth running is a scan lookup on the named towns to confirm the nation's size and to place its capital, which the announcement leaves unnamed.",
+  "why_it_matters": "A settled nation's government is now on record with named officeholders for every portfolio, which is a cheap and durable addition to the contact register.",
+  "links_to_scan_data": ["Byzantium", "Constantinople", "Thanamos", "Pamphylia", "Heraklion", "Karditsa", "Morea", "Kemer", "Ioannina", "Halkis", "Plovdiv", "Kotyaion", "Isthmia", "Serdica", "Port-Marnea"],
+  "contact": "Thanamos (in-game), Basileus of Byzantium; _lengyel (in-game), Megas Logothetes"
+}

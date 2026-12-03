@@ -1,0 +1,52 @@
+{
+  "item_id": "bh-20261114-1571279544726593670-arizona-leaves-app",
+  "captured_at": "2026-11-14T22:30:38Z",
+  "type": "alliance",
+  "nations": [
+    "Arizona"
+  ],
+  "summary": "Arizona withdrew from the American Protection Pact on 14 November 2026, its Governor declaring the pact unable to fulfil its own obligations after months of inactivity and stating that Arizona would instead strengthen its position within AEGIS alongside Texas and Mexico.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-14T21:43:56.425000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "ended",
+  "sources": [
+    {
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "message_id": "1571279544726593670",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571279544726593670",
+      "posted_at": "2026-11-14T21:43:56.425000+00:00",
+      "extraction": "vision-ocr",
+      "attachment": "intel/attachments/1571279544726593670-Screenshot_2026-11-14_164229.png"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a formal government communiqué posted in an Arizona Discord channel, headed 'ON THE STATUS OF ARIZONA WITHIN THE AMERICAN PROTECTION PACT', written in the first person and signed by a named governor, with an AEGIS server invite embedded beneath it.",
+    "issuing_authority": "The office of the Governor of Arizona; the post is made by the account 'Governor GangweedMLG' and the document is subscribed 'Diamondboy600, Governor of Arizona'.",
+    "key_text": "\"For months, the APP has accomplished nothing of consequence. It has neither protected its members nor resolved their differences, and communication with signatories has all but ceased.\" / \"I cannot accept that Arizona should continue to maintain obligations toward an organization that has shown itself incapable of fulfilling its own. Therefore, the government of Arizona has opted to withdraw from the American Protection Pact.\" / \"Arizona shall strengthen its position within AEGIS, the organization founded some months ago with Texas and Mexico, whose cooperation we consider of far greater practical importance.\" / \"I wish to make it understood that this decision implies no hostility toward the remaining signatories of the APP.\"",
+    "trigger": "The pact's inactivity: California's collapse and the establishment of the Pacific Republic, the passing of responsibility for the pact to Canada, and Canada's attention to the ATO instead, none of which produced protection or coordination among the signatories.",
+    "timing": "The Discord message carries the local timestamp 4:11 PM; the relay staged it from a Nostra Times News post of 21:43:56 UTC on 14 November 2026.",
+    "reactions": "None on the relayed copy in the collection server.",
+    "ocr_notes": "No legibility problems. The document names two structures that are not themselves nations, the American Protection Pact (APP) and the successor framework the ATO, and one instrument rather than a state, the Treaty of Phoenix; all three are kept out of the nations list. A player name, 'ExplosiveFirewrk', is given as California's representative at the Treaty of Phoenix.",
+    "full_transcription": "Governor GangweedMLG 4:11 PM\n\n# ON THE STATUS OF ARIZONA WITHIN THE AMERICAN PROTECTION PACT\n\nDuring Arizona's war of independence, ExplosiveFirewrk, then representing California, acknowledged that Arizonan independence was inevitable and proposed the Treaty of Phoenix as a means of ending hostilities between our nations. From this agreement was to emerge a much larger organization, intended to cement positive relations and cooperation between signatories and establish a lasting peace throughout the western continent. Arizona signed the American Protection Pact in good faith, believing that these purposes might be realized; however, the subsequent trajectory of the pact has given us little reason to maintain that belief.\n\nI do not deny that the American Protection Pact was conceived with reasonable intentions. The Treaty of Phoenix had brought an end to hostilities and offered the prospect of a wider settlement between the nations of the continent, but the value of an alliance must ultimately be judged by what it accomplishes, not by the declarations made at its foundation. For months, the APP has accomplished nothing of consequence. It has neither protected its members nor resolved their differences, and communication with signatories has all but ceased. Following the collapse of California and the establishment of the Pacific Republic, responsibility for the organization passed to Canada. Canada has since devoted its attention to the creation of the ATO, while the APP has been allowed to fall into complete inactivity. I cannot accept that Arizona should continue to maintain obligations toward an organization that has shown itself incapable of fulfilling its own. Therefore, the government of Arizona has opted to withdraw from the American Protection Pact.\n\nOur foreign policy shall continue to rest upon agreements that retain both purpose and substance: in particular, Arizona shall strengthen its position within AEGIS, the organization founded some months ago with Texas and Mexico, whose cooperation we consider of far greater practical importance. I wish to make it understood that this decision implies no hostility toward the remaining signatories of the APP. Arizona maintains its willingness to cooperate with those nations individually, but we shall not continue to lend our name to an alliance whose existence has become little more than a formality.\n\nhttps://discord.gg/eVkfsMe5KK\n\nDiamondboy600\nGovernor of Arizona\n\n[AEGIS server invite embed: AEGIS - 10 Online - 19 Members - Est. Jun 2026 - Join]"
+  },
+  "analyst_notes": "Known from the Arizona government's own signed communiqué: Arizona has formally withdrawn from the American Protection Pact, so the source is high confidence for the fact of the withdrawal. What is not established from this document alone: that the pact's other signatories accept the reading, what the pact's own instruments say about exit, and whether Canada or the remaining members will answer. The reasoning is Arizona's own and is stated as a claim about another party's conduct, that the pact has 'accomplished nothing' and that Canada has attended to the ATO 'instead', which a check of the pact's surviving membership and of Canada's role in it would settle. The substance for the assessments is that a western bloc built on the Treaty of Phoenix is being abandoned by one of its founders in favour of AEGIS, the Texas-Mexico-Arizona organisation, a real shift of Arizona's weight from a dormant pact to a live one. Arizona is simultaneously a party to a border treaty with Zion concluded on 11 November, so its alignment is consolidating in the American southwest while the older continental framework decays. The pact and the ATO are kept out of the nations field because neither is an EarthMC nation.",
+  "why_it_matters": "A founder of the western American alliance has walked out of it for a rival organisation, confirming that the continent's oldest pact is hollow and shifting Arizona's weight behind AEGIS with Texas and Mexico.",
+  "links_to_scan_data": [
+    "Arizona",
+    "AEGIS",
+    "Texas",
+    "Mexico",
+    "Canada",
+    "California",
+    "Pacific Republic",
+    "Zion"
+  ]
+}

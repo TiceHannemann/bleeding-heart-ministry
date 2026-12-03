@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261114-1571270520580743340-france-hostile-eu-embargo",
+  "captured_at": "2026-11-14T21:29:06Z",
+  "type": "war_or_hostility",
+  "nations": ["France", "European Union"],
+  "summary": "France declared the nation of European Union an enemy and placed it under embargo on 14 November 2026, announcing the measure in its own government channel and stating that it would ask its allies to do the same.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-14T21:08:04.901000+00:00",
+  "tags_from_source": [],
+  "relation": "hostile",
+  "sources": [
+    {
+      "message_id": "1571270520580743340",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571270520580743340",
+      "origin": "𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍] #📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬",
+      "origin_guild_id": "1456404580429463632",
+      "origin_channel_id": "1462516434222715184",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-14T21:08:04.901000+00:00",
+      "extraction": "text-only"
+    }
+  ],
+  "evidence": {
+    "document_type": "A text announcement posted in the French nation server's announcements channel (the channel rendered in French as '𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬'), headed 'ANNONCE', carrying the French tricolour emoji and a bilingual French-and-English statement. No image was attached.",
+    "issuing_authority": "The French nation's own announcements channel, relayed to the collection server by channel-follow as the webhook author '𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍] #📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬'. The post is a government-to-citizen announcement; no individual name or office is subscribed to it.",
+    "key_text": "\"🇫🇷 je ping pas parce que c'est pas assez important; les guignolitos de \\\"European Union\\\" sont mis en n enemy et embargo évidement, et on demandera a nos alliés de faire de même\" — \"🇬🇧 I'm not pinging because it's not important enough; the clowns in \\\"European Union\\\" are being set to n enemy and placed under embargo, ofc and we'll ask our allies to do the same.\"",
+    "trigger": "Not stated. The announcement gives no quarrel, no incident and no demand, and does not itself frame the measure as a response to any named act; the tone ('not important enough', 'the clowns') is dismissive rather than adversarial in detail. It follows the founding of European Union by the player Martinoudu62, relayed in the same batch (bh-20261114-1571268444366704723-european-union-founded), by a little over a day in post time if the French text is read as immediate — but the announcement names no cause, so the link to the founding is a temporal one only.",
+    "timing": "Posted 21:08:04 UTC on 14 November 2026 in the French announcements channel and relayed to the collection server the same minute. It is the same day as the France-Japan economic alliance carried by the same channel at 16:52 UTC, in which France undertook with Japan to designate hostile nations and impose embargoes jointly after consultation.",
+    "reactions": "None on the relayed copy in the collection server.",
+    "ocr_notes": "No image, so no OCR. The French original contains the obvious typo 'mis en n enemy' (for 'mis en enemy'); the English gloss beneath is the announcement's own translation and is used for the terms. 'European Union' appears in scare quotes in the original, marking the name as one the author disdains, not as an unknown entity.",
+    "full_transcription": "## ANNONCE\n\n🇫🇷 je ping pas parce que c'est pas assez important; les guignolitos de \"European Union\" sont mis en n enemy et embargo évidement, et on demandera a nos alliés de faire de même\n> 🇬🇧 I'm not pinging because it's not important enough; the clowns in \"European Union\" are being set to n enemy and placed under embargo, ofc and we'll ask our allies to do the same."
+  },
+  "analyst_notes": "Claim against knowledge. What is established: the French government's own announcements channel states that European Union has been set to enemy status and placed under embargo, and that France will ask its allies to follow — an official French position, so high confidence in the source even though the measure is modest in weight. What is not established: that any ally has complied or been asked in terms; that the in-game enemy flag or trade embargo has actually been applied on the registry (this relay has taken no registry read of France's enemy list or European Union's market access since the announcement); and any cause for the measure, which the announcement pointedly does not give. The dismissive register ('not important enough to ping', 'the clowns') suggests a minor spat rather than a war footing, and no mobilisation, claim, or act of force is mentioned. It should be read alongside the European Union founding item relayed in the same batch and alongside the France-Japan treaty of the same afternoon, whose article on jointly designating hostile nations and imposing embargoes is the instrument this announcement appears to be putting to use. The checks that would settle the claim are a registry read of France's enemy list and of any embargo, and any allied government's matching announcement. Watch next for allied announcements adopting the same measure, for a European Union reply, and for the enemy flag appearing on the registry.",
+  "why_it_matters": "France, a major power and the Kingdom's watch subject, has formally marked a newly founded nation an enemy and embargoed it, and has declared it will press its allies to do the same — the opening of a fresh hostility in which the Kingdom's own network may be asked to take a side.",
+  "links_to_scan_data": ["France", "European Union", "Japan", "Martinoudu62"]
+}

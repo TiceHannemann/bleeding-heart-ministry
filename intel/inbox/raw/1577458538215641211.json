@@ -1,0 +1,35 @@
+{
+ "message_id": "1577458538215641211",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T23:17:27.710Z",
+ "posted_at": "2026-12-01T22:57:03.273000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Soviet Union denounces Sumatra**\n\nTags: `conflict`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577458538215641211",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-01_175443.png",
+   "size": 137801,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577458265522966760/Screenshot_2026-12-01_175443.png?ex=6b10a1fe&is=6b0f507e&hm=c5623a586363afb181496eb3645d73fe9a891558b7a831f96363b5eaac343712&",
+   "saved": "intel/attachments/1577458538215641211-Screenshot_2026-12-01_175443.png"
+  }
+ ],
+ "reactions": 0
+}

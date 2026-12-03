@@ -1,0 +1,47 @@
+{
+ "message_id": "1576104921546362891",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-28T05:40:17.306Z",
+ "posted_at": "2026-11-28T05:18:15.910000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Vinland and the Civic Commonwealth sign an alliance**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576104921546362891",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-28_000140.png",
+   "size": 166940,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576104544847401060/Screenshot_2026-11-28_000140.png?ex=6b0bb53e&is=6b0a63be&hm=1268ac3c2978e5272eaf75024e30353838d9d97e1a337fd6a5cbe4f50d4e42bf&",
+   "saved": "intel/attachments/1576104921546362891-Screenshot_2026-11-28_000140.png"
+  },
+  {
+   "filename": "Screenshot_2026-11-27_at_9.13.18_PM.png",
+   "size": 443182,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576104545187135518/Screenshot_2026-11-27_at_9.13.18_PM.png?ex=6b0bb53e&is=6b0a63be&hm=7eb54baf9d82ec57bb1d6bf7ee63c8aab399ef63b95f45e5a63c196598e63128&",
+   "saved": "intel/attachments/1576104921546362891-Screenshot_2026-11-27_at_9.13.18_PM.png"
+  },
+  {
+   "filename": "Screenshot_2026-11-27_at_9.15.58_PM.png",
+   "size": 287094,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576104545678000148/Screenshot_2026-11-27_at_9.15.58_PM.png?ex=6b0bb53e&is=6b0a63be&hm=936aab6f3451df802a5252adce9ba118e3a598065b708f2354833abd297cd68a&",
+   "saved": "intel/attachments/1576104921546362891-Screenshot_2026-11-27_at_9.15.58_PM.png"
+  }
+ ],
+ "reactions": 0
+}

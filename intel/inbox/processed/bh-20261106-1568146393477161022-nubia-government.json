@@ -1,0 +1,39 @@
+{
+  "item_id": "bh-20261106-1568146393477161022-nubia-government",
+  "captured_at": "2026-11-06T07:14:32Z",
+  "type": "leadership_or_internal",
+  "nations": ["Nubia"],
+  "summary": "The November government of Nubia was announced in six ministerial appointments, with Avesa Vulpe for Development and Transit, FORDaLoZ for Defence, Andakira for Culture, Omariuss for Internal Herds, Mine_Bee for New Calves and Crimeanguyy for the Pasture.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-06T06:13:54.956Z",
+  "tags_from_source": ["alliance"],
+  "sources": [
+    {
+      "message_id": "1568146393477161022",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568146393477161022",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-06T06:13:54.956Z",
+      "attachment": "intel/attachments/1568146393477161022-IMG_8868.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a single Discord message in the game's dark-mode client, not a document: no letterhead, seal, preamble or signature block. The body is set in a monospace block under the line 'The November government for Nubia is as presented,' and the post carries the client's '(edited)' marker, so the list was amended after it first went up.",
+    "issuing_authority": "The message is posted by the Discord user MrPickle26, whose role badge reads a fire emoji and 'EGY'. No office is claimed for the poster in the text and no channel header is visible, so the announcer is identifying himself as the government's voice rather than as a named office-holder. The nation is named in the text as Nubia; the game's own registry, read at 07:20 UTC today, carries the nation under exactly that name (king twomoo1119, capital Napata, 285 residents in 101 towns), and the formal style 'The Grand Pasture of Nubia' that appears in Nubian instruments this relay has handled earlier is not used in this message. The outlet that relayed it, The Nostra Times News, is a player-run newspaper and not a party to the event.",
+    "key_text": "\"The November government for Nubia is as presented,\" — \"Minister of Development & Transit: Avesa Vulpe\" — \"Minister of Defense: FORDaLoZ\" — \"Minister of Culture: Andakira\" — \"Minister of Internal Herds: Omariuss\" — \"Minister of New Calves: Mine_Bee\" — \"Minister of the Pasture: Crimeanguyy\"",
+    "trigger": "Not stated. The message gives no reason for the reshuffle and does not name the outgoing government or say whether any post changed hands.",
+    "timing": "The client clock on the message reads 03:54 under the date header '6 November 2026', and the post is marked as edited; The Nostra Times relayed it at 06:13:54Z the same day and the relay staged it at 07:11Z. The client clock carries no timezone, so 03:54 is local to the poster and cannot be fixed against the relay timestamp beyond placing the original post on 6 November.",
+    "reactions": "Four check-mark reactions on the announced post; the relayed copy in the collection server carries none.",
+    "ocr_notes": "Read twice independently (full frame and a zoom on the list block) with identical wording on the six names, so the appointments are not in doubt. Four things are worth recording. First, the office titles are half conventional and half pastoral: Development & Transit, Defence and Culture sit beside Internal Herds, New Calves and the Pasture, which is the bovine wordplay the Nubian nation uses of itself ('The Grand Pasture'). A reader should not take 'Ministry of Internal Herds' as a ministry of livestock; on present evidence it is a themed internal-affairs portfolio. Second, the crop shows only the message block, so the channel it was posted in is not visible and the announcing channel is unidentified. Third, the poster's badge reads EGY, which is consistent with the same user's appearance on the Algerian African Union welcome this relay recorded on 5 November, where the badge also read EGY; the badge is a server or nation role and is not proof of Egyptian government authorship. Fourth, the name 'Andakira' in the Culture post is spelled exactly as the head of state of Sumer is spelled in the game registry and in the Ethiopian–Sumer pact this relay recorded on 5 November; the match is on the name alone.",
+    "full_transcription": "6 November 2026\n\nMrPickle26 [fire emoji] EGY  03:54\n\nThe November government for Nubia is as presented,\n\n> Minister of Development & Transit: Avesa Vulpe\n> Minister of Defense: FORDaLoZ\n> Minister of Culture: Andakira\n> Minister of Internal Herds: Omariuss\n> Minister of New Calves: Mine_Bee\n> Minister of the Pasture: Crimeanguyy\n\n(edited)\n[check-mark] 4"
+  },
+  "analyst_notes": "The announcement is a personnel list and nothing more: no policy, no treaty, no territorial change and no break with anyone. What lifts it above a routine reshuffle is the composition, and one name in it. Andakira is the Culture minister here and is separately the king of Sumer — the game registry read today gives Sumer's king as Andakira, and the head of state who signed the Ethiopian–Sumer pact on 5 November signed as 'Andakira, King of Sumer'. If that is one player holding both the Sumerian crown and a Nubian ministry, it is the clearest single piece of evidence yet that the 'Fourth Nubian Empire' this relay has seen described in Sumer's own lore is a real chain of command and not rhetoric: Nubia's ally and pact lists already carry Sumer (Nubia's active pacts run to Songhai, Egypt, Arabia and Sumer, and Sumer's declared allies include Nubia), Sumer's king is named in Nubia's cabinet, and this relay recorded on 3 November that Nubia also holds a one-way protection treaty over Algeria. The identification rests on a name match and is not confirmed by a source that says the Sumerian crown and the Nubian portfolio are the same person, so it should be treated as a strong lead rather than a fact; the check that settles it is the EarthMC player record for Andakira, or a Sumerian announcement naming its own cabinet. The second feature is structural rather than personal: Defence is a standing portfolio in this government, as it was in the Nubian cabinet business this relay already holds, and it is held by FORDaLoZ, who is also the crediting reporter on the Nubian material The Nostra Times has been publishing — so the defence minister is, at least in part, the one briefing the press. The office list divides internally, which is what one expects of a government whose public face is a pasture. No Spanish or Algerian reaction to this announcement appears anywhere in this relay's holdings; the Spanish denunciation of Nubia that fell twenty-seven minutes later (item bh-20261106-1568153061644574732-spain-nubia) concerns Algeria and is unconnected to this reshuffle on the evidence held. Contact value: MrPickle26 is the recurring voice of Nubian public business in this relay's record, having also posted the Algerian African Union welcome on 5 November, and he is the natural approach for any Kingdom question that goes through Nubia's announcements; that name belongs in Kingdom-eyes-only material and never in a releasable report.",
+  "why_it_matters": "The government of one of the largest nations in this world has been named, and its Culture minister appears to be the sitting king of Sumer — the strongest indication yet that Nubia's 'empire' is a working hierarchy rather than a style.",
+  "links_to_scan_data": ["Nubia", "Sumer", "Egypt", "Andakira", "MrPickle26", "FORDaLoZ", "twomoo1119", "Algeria"],
+  "contact": "MrPickle26 (Discord, announces Nubian government business; role badge 'EGY'); FORDaLoZ is named Minister of Defense."
+}

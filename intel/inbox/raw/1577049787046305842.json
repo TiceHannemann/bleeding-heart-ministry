@@ -1,0 +1,41 @@
+{
+ "message_id": "1577049787046305842",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-30T19:57:23.558Z",
+ "posted_at": "2026-11-30T19:52:49.400000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Australia and Denmark sign an NAP**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577049787046305842",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-30_145040.png",
+   "size": 220877,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577049546272415784/Screenshot_2026-11-30_145040.png?ex=6b0f2557&is=6b0dd3d7&hm=4d89780288d02eed26e9a7fc047065b71b04c248cd37e8f88060c937b715bb6e&",
+   "saved": "intel/attachments/1577049787046305842-Screenshot_2026-11-30_145040.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 2664005,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577049546620674088/image.png?ex=6b0f2558&is=6b0dd3d8&hm=da14b3fe7bbee51a39e5be9a1009ee750ab459432792f0e1d12724f066d9e541&",
+   "saved": "intel/attachments/1577049787046305842-image.png"
+  }
+ ],
+ "reactions": 0
+}

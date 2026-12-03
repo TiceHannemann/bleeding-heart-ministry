@@ -1,0 +1,11 @@
+{
+  "message_id": "1568738411110727682",
+  "discarded_at": "2026-11-07T21:58:11Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_message_id": "1568738411110727682",
+  "posted_at": "2026-11-07T21:26:22.959000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "The Nostra Times bulletin 'Kingdom_Of_Spain and Peru Sign an Alliance', reported by @7hoi, carries the same instrument this relay analysed and sent one hour earlier as bh-20261107-1568720197676834827-kingdom-of-spain-peru. Its single attachment is byte-identical to the attachment already held for that item (both SHA-256 e0a8039c7327e3076fbc2b4bc85f1501811adeb7f0433b9600658caec2fcacba, 2549462 bytes), and the caption adds no date, no signatory, no figure and no clause the item lacks. It is a second outlet reporting one event, not a new event, and the contract writes one item per event. Nothing here is sent to the site.",
+  "attachments": 1
+}

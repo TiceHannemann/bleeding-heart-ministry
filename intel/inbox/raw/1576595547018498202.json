@@ -1,0 +1,35 @@
+{
+ "message_id": "1576595547018498202",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-29T14:09:20.497Z",
+ "posted_at": "2026-11-29T13:47:50.138000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Liao downgrades its membership of the Communist International to an observer state**\n\nTags: `nation, alliance`\nReported by: @spacewonder6",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576595547018498202",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 95572,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576595011695419623/image.png?ex=6b0d7e06&is=6b0c2c86&hm=bedb8b340e97d53e80459a5f2753db3dbcaa5bc3607f5114e50e26dc51565151&",
+   "saved": "intel/attachments/1576595547018498202-image.png"
+  }
+ ],
+ "reactions": 0
+}

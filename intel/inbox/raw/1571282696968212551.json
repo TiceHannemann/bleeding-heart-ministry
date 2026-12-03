@@ -1,0 +1,35 @@
+{
+ "message_id": "1571282696968212551",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T22:29:30.696Z",
+ "posted_at": "2026-11-14T21:56:27.978000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571282696968212551",
+ "attachments": [
+  {
+   "filename": "Francais__Japan_-_American_election.png",
+   "size": 407717,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1571282615258980415/Francais__Japan_-_American_election.png?ex=6afa2a78&is=6af8d8f8&hm=df7c68b77763145ab2b67d3ca5a6346729096d26941404bd6a26451ecdb67c0e&",
+   "saved": "intel/attachments/1571282696968212551-Francais__Japan_-_American_election.png"
+  }
+ ],
+ "reactions": 0
+}

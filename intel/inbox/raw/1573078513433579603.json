@@ -1,0 +1,35 @@
+{
+ "message_id": "1573078513433579603",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-19T21:13:56.073Z",
+ "posted_at": "2026-11-19T20:52:23.988000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mexico declares war on Alabama**\n\nTags: `conflict`\nReported by: @yergiπ (Credit: @joejoe.77)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573078513433579603",
+ "attachments": [
+  {
+   "filename": "image.jpeg",
+   "size": 261019,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573078352875626566/image.jpeg?ex=6b00b2e1&is=6aff6161&hm=2d123701a9be90986f2d75942ca93799dcd5d56ca62c34f3d0683700a5f46f49&",
+   "saved": "intel/attachments/1573078513433579603-image.jpeg"
+  }
+ ],
+ "reactions": 0
+}

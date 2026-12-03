@@ -1,0 +1,35 @@
+{
+ "message_id": "1572442992290168942",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T02:48:52.001Z",
+ "posted_at": "2026-11-18T02:47:03.940000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Soviet Union denounces and declares war on Gulf Union**\n\nTags: `conflict`\nReported by: @yergiπ (Credit: @rfbb1t)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572442992290168942",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 38409,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572442657735839764/image.png?ex=6afe62d8&is=6afd1158&hm=471800dd719b767d760159a13a9e40ed92fc4d224d669c356270ed90e0879cfc&",
+   "saved": "intel/attachments/1572442992290168942-image.png"
+  }
+ ],
+ "reactions": 0
+}

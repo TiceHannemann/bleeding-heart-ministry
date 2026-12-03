@@ -1,0 +1,35 @@
+{
+ "message_id": "1575714905003139104",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-27T03:30:14.380Z",
+ "posted_at": "2026-11-27T03:28:28.720000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **European Union and Bagratid sign an alliance**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @chef_stokes)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575714905003139104",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-27_at_3.01.00_am.png",
+   "size": 1953813,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1575714715072462848/Screenshot_2026-11-27_at_3.01.00_am.png?ex=6b0a4a2f&is=6b08f8af&hm=731b80d00442c3cb5454d7cc9e4b64275ce47817d7cfd0606a884729c8082cf9&",
+   "saved": "intel/attachments/1575714905003139104-Screenshot_2026-11-27_at_3.01.00_am.png"
+  }
+ ],
+ "reactions": 0
+}

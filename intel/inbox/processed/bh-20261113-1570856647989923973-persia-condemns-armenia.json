@@ -1,0 +1,61 @@
+{
+  "item_id": "bh-20261113-1570856647989923973-persia-condemns-armenia",
+  "captured_at": "2026-11-13T18:08:29Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "Persia",
+    "Armenia"
+  ],
+  "summary": "The Shah of Persia published a public condemnation of Armenia's declaration of war on Bagratid on 13 November 2026, accusing Armenia of lying for land gains and stating that Persia would not involve itself in the quarrel; the game registry records Persia and Bagratid as mutual allies, shows no declared enmity between Persia and Armenia, and lists Persia's only enemy as Sumer, so the condemnation has not yet entered the formal diplomatic record.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-13T17:43:29.986Z",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "relation": "hostile",
+  "sources": [
+    {
+      "message_id": "1570856647989923973",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570856647989923973",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1570856647989923973",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-13T17:43:29.986000+00:00",
+      "attachment": "intel/attachments/1570856647989923973-IMG_8918.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A message from the collection server carrying one image, roughly one megabyte, 1282 by 1462 pixels, read whole and again in crops of the header line, the body text and the reaction bar. The image is a dark-theme Discord screenshot of a single post: a date divider reading '13 November 2026', a circular avatar, a display name reading 'nacho' with a server role tag reading 'GYM', a clock reading '17:22', a server-wide @everyone ping, a short block of plain prose written in lower case and with no punctuation beyond full stops, then two attached personal photographs side by side, and beneath them a reaction bar of eight. There is no letterhead, seal, heading or signature of any kind, and no formal element at all; the only marks of office are the author's display name and the role tag.",
+    "issuing_authority": "The post is written in the first person by an author whose display name reads 'nacho'. The live EarthMC registry, read at 18:08Z on 13 November 2026, makes nachoman267 the king of Persia and mayor of the capital town Tahran, holding the in-game title 'Shah' on an account registered in August 2021; no other registered head of state takes a name beginning 'nacho', and the outlet The Nostra Times News itself headed the relayed screenshot 'Persia condemns Armenia'. The identification of 'nacho' with nachoman267, king of Persia, is therefore probable rather than exact - the display name is a shortened form of the account name and the framing agrees - and the statement is treated here as the Persian crown's. The outlet is the relay, not a party to the statement.",
+    "key_text": "\"I condemn the nation of Armenians declaration of war on Bagratid Im not getting involved. But I want it to be known they are lying for land gains tldigi hunts hunters. they are salty. Tldigi is backed by yaman power\" - preceded by a server-wide @everyone ping. 'Tldigi' is the in-game name of Bagratid's king; 'yaman power' is not a registered nation, town or player name.",
+    "trigger": "The stated cause is Armenia's declaration of war on Bagratid the previous day. The author demands nothing, threatens nothing and proposes no mediation: he condemns Armenia, calls its stated reasons a lie told for land, and in the same breath says Persia is not getting involved. The closing reference to Bagratid's king being 'backed by yaman power' is an aside whose referent the registry does not resolve.",
+    "timing": "The relayed post carries a client clock of 17:22 in a zone nowhere stated and a date divider of 13 November 2026, and the outlet carried the screenshot to the collection server at 17:43:29Z that day; the raw record was captured at 18:06:27Z. Armenia's declaration of war on Bagratid was relayed the previous day, so the condemnation follows it by roughly one day.",
+    "reactions": "The raw record logs zero reactions on the relayed copy, but the screenshot carries the original post's reaction bar: eight in all - a Star of David, individual letter reactions spelling 'YAMAN', an 'ON!' badge, an up-arrow 'TOP' badge and a thumbs-down recorded as an active choice. The bar is domestic in character and reads as support from the author's own server rather than as a foreign verdict.",
+    "ocr_notes": "The image was read whole and again in crops of the header, the prose and the reaction bar; the prose is short and was legible in full on every pass, though it is written without punctuation and two passages are ambiguous. First, 'tldigi hunts hunters' may be read either as a statement that Bagratid's king hunts hunters or as a broken clause, and 'they are salty' plainly refers to the Armenians; the sense carried is that Armenia is aggrieved and dishonest, but the sentence is not clean enough to quote as an exact accusation and is given here as read. Second, 'Tldigi is backed by yaman power' names no registry entity: no nation, town or player registered in Terra Nostra is called 'Yaman' (Yemen is a separate nation of two residents), and the reaction bar spells 'YAMAN' as a joke, so the phrase is more probably a mocking reference to an outside backer than a claim about a registered power, and it is recorded as ambiguous. Third, the author's role tag was read as 'GYM' on every pass and its meaning is not known. Fourth, and deliberately, the two attached photographs are personal photographs of real people - the left one watermarked 'using droidcam', the right showing a person in uniform - appended as a personal jab at a named player; they carry no in-game intelligence, they concern real-world identity and politics, and their content is not transcribed into this record. The attachment is noted here only so that a later reader does not mistake it for part of a document.",
+    "full_transcription": "13 November 2026\n\nnacho [GYM]  17:22\n\n@everyone I condemn the nation of Armenians declaration of war on Bagratid Im not getting involved. But I want it to be known they are lying for land gains tldigi hunts hunters. they are salty. Tldigi is backed by yaman power\n\n[Two attached personal photographs of real people, appended as a personal jab; no in-game content, not transcribed]\n\n[Reactions] Star of David 1   letter Y 1   letter A 1   letter M 1   letter A 1   letter N 1   ON! badge 1   TOP up-arrow 1   thumbs-down 1   (add-reaction)\n\n[Outlet caption, relayed via #chat-a]\n:emoji: **Persia condemns Armenia**\n\nTags: `conflict`\nReported by: @fordaloz"
+  },
+  "analyst_notes": "What is established and what is claimed. That a head of state posting under the name 'nacho' published this text on 13 November 2026 is established by the image; that the author is Persia's shah rests on a probable, not exact, identification - the display name is a shortening of nachoman267, that account is Persia's king and mayor of Tahran, and the outlet headed the screenshot 'Persia condemns Armenia'. Nothing in the image itself names Persia, so the attribution should be held as strong but not proven. Everything about Armenia is a claim: 'lying for land gains' is an allegation of motive with no evidence attached, and the reference to Bagratid's king being 'backed by yaman power' names nothing the registry can settle. Confidence is high in the act and in its authorship, low in any of the underlying allegations.\n\nThe significance lies in its direction. The Bagratid quarrel - Armenia's denunciation of 9 November, Byzantium's the same night, Georgia's on the 11th, Nunavut's on the 12th, and Armenia's formal declaration of war on the 12th - has so far produced a queue of states denouncing Bagratid. Persia is the first to condemn the other side, and it is the more notable for who is speaking: the live registry read at 18:08Z on 13 November 2026 lists Persia among Bagratid's two allies and lists Armenia as Bagratid's enemy, while Persia's own enemies list holds only Sumer and records no enmity toward Armenia. So a declared ally of the accused has publicly sided with the accused against the accuser - but in the weakest available form, an @everyone post that says in terms that Persia is not getting involved, with no ultimatum, no sanction and no pledge of support. The reaction bar, which spells a private joke and rests on a thumbs-down, argues that the author's own audience read it as posturing.\n\nThe check that would settle the attribution is a Persian government channel's own copy of the statement, or the registry's enemies lists moving to show Armenia and Persia as mutual enemies; neither is present. The check that would settle the substance is the scan archive's kill, raid and outlaw records near Armenia's and Bagratid's towns, which this relay does not hold. The registry weighs the parties very unevenly: Persia 96 residents and 23 towns, Armenia 118 residents and 31 towns, Bagratid 25 residents and 5 towns - a quarrel whose loudest voices, Byzantium at 373 residents and Georgia at 195, are now being joined by a small ally of the smallest party.",
+  "why_it_matters": "An ally of Bagratid has become the first state in the quarrel to publicly condemn Armenia rather than Bagratid, while expressly declining to involve itself - a diplomatic alignment signal that costs Persia nothing but breaks the one-sided pattern of the week.",
+  "links_to_scan_data": [
+    "Persia",
+    "Armenia",
+    "Bagratid",
+    "Sumer",
+    "Georgia",
+    "Byzantium",
+    "Nunavut",
+    "Chechnya",
+    "Tahran",
+    "Manzikert",
+    "Gyumri",
+    "Tldigi",
+    "nachoman267",
+    "Illmenia"
+  ],
+  "contact": "nachoman267 (in-game; Shah and king of Persia, mayor of its capital town Tahran, the probable author of the condemnation)"
+}

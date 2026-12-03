@@ -1,0 +1,35 @@
+{
+ "message_id": "1576931946410541097",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-30T12:42:22.847Z",
+ "posted_at": "2026-11-30T12:04:34.003000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Soviet Union declares war on Japan**\n\nTags: `nation, conflict`\nReported by: @melix16 (Credit: @kahirelitosunpasha)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576931946410541097",
+ "attachments": [
+  {
+   "filename": "image-28.png",
+   "size": 140568,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576931521376551073/image-28.png?ex=6b0eb76c&is=6b0d65ec&hm=0e55fcfcbf6e09a0d1afc316ca97fb56773a45adb9416feb5ad56c54285ceb3e&",
+   "saved": "intel/attachments/1576931946410541097-image-28.png"
+  }
+ ],
+ "reactions": 0
+}

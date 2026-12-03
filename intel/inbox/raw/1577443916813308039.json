@@ -1,0 +1,35 @@
+{
+ "message_id": "1577443916813308039",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T22:13:26.400Z",
+ "posted_at": "2026-12-01T21:58:57.259000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Songhai announces its new government**\n\nTags: `nation`\nReported by: @sgtfelix",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577443916813308039",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-01_at_7.18.27_pm.png",
+   "size": 1425302,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577443564164612219/Screenshot_2026-12-01_at_7.18.27_pm.png?ex=6b10944d&is=6b0f42cd&hm=2f5641e32cfdabb994bffc41015030ae88847e5751dacc03fe244e9e4a2a3276&",
+   "saved": "intel/attachments/1577443916813308039-Screenshot_2026-12-01_at_7.18.27_pm.png"
+  }
+ ],
+ "reactions": 0
+}

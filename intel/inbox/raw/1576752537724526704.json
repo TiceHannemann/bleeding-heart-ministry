@@ -1,0 +1,35 @@
+{
+ "message_id": "1576752537724526704",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-30T00:24:21.922Z",
+ "posted_at": "2026-11-30T00:11:39.639000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1425139628410671326",
+  "channel_id": "1489358506745139410",
+  "label": "Empire of Brazil | EMC",
+  "channel": "📢・announcements"
+ },
+ "author": {
+  "id": "1567141739213488209",
+  "name": "Empire of Brazil | EMC #📢・announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "# **:coatofarms: Alliance with Panama**\n\nPanama has recently decided to go their own way and form their own meganation. In light of this, both parties have decided to sign an alliance treaty to reaffirm our commitment and friendship with each other. Panama has been, and remains one of our closest strategic partners in the region.\n\nFriends forever ❤️\n\n**Long live Brazil! :flag_bre:**\n\n||@everyone||",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576752537724526704",
+ "attachments": [
+  {
+   "filename": "Ilovebrazil.png",
+   "size": 1231859,
+   "url": "https://cdn.discordapp.com/attachments/1489358506745139410/1576752481990479932/Ilovebrazil.png?ex=6b0e10ae&is=6b0cbf2e&hm=0fee4336f1b45f9237a3334555ea837d26b9548a7058f8c8de171de4c04dafe9&",
+   "saved": "intel/attachments/1576752537724526704-Ilovebrazil.png"
+  }
+ ],
+ "reactions": 0
+}

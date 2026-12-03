@@ -1,0 +1,35 @@
+{
+ "message_id": "1571603928980656239",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T19:32:32.467Z",
+ "posted_at": "2026-11-15T19:12:55.658000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Newfoundland and Hungary sign an alliance**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571603928980656239",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-15_122453.png",
+   "size": 70212,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571603634276536401/Screenshot_2026-11-15_122453.png?ex=6afb5571&is=6afa03f1&hm=a0a9a47a7c363468c2bc38a46150db31c4d9af46670ae13133a6ccc8c5753159&",
+   "saved": "intel/attachments/1571603928980656239-Screenshot_2026-11-15_122453.png"
+  }
+ ],
+ "reactions": 0
+}

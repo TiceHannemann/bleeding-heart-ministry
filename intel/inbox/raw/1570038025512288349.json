@@ -1,0 +1,35 @@
+{
+ "message_id": "1570038025512288349",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T12:21:21.981Z",
+ "posted_at": "2026-11-11T11:30:35.178000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **AC is Created by Dan_Sher**\n\nTags: `nation`\nReported by: @7hoi (Credit: @hatuqay)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570038025512288349",
+ "attachments": [
+  {
+   "filename": "image_2026-11-11_212934378.png",
+   "size": 31182,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570037843605192794/image_2026-11-11_212934378.png?ex=6af5a32f&is=6af451af&hm=c89e15357d78a9b41ced010275a439c96f21f4042284cf4393016d974828aa21&",
+   "saved": "intel/attachments/1570038025512288349-image_2026-11-11_212934378.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1572431827149389864",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T02:48:51.913Z",
+ "posted_at": "2026-11-18T02:02:41.963000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":nt: **The nation of Bosnia was founded.**",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572431827149389864",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 7408,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572431159504146573/image.png?ex=6afe5822&is=6afd06a2&hm=cee0df7a74b793d18fbded0833e9fd908493778fd5f7b2b18006d21a9325b38c&",
+   "saved": "intel/attachments/1572431827149389864-image.png"
+  }
+ ],
+ "reactions": 0
+}

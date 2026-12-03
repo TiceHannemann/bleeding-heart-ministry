@@ -1,0 +1,35 @@
+{
+ "message_id": "1569143691052974094",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-09T00:24:16.124Z",
+ "posted_at": "2026-11-09T00:16:49.227000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Uruguay joins the Australian Meganation**\n\nTags: `nation`\nReported by: @gray_space1",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569143691052974094",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-08_181459.png",
+   "size": 36043,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569143459087130755/Screenshot_2026-11-08_181459.png?ex=6af26239&is=6af110b9&hm=e0ac6f857d08dabbd0e67e49e655d5007020986e3c24c6a19e3cd463e29b8496&",
+   "saved": "intel/attachments/1569143691052974094-Screenshot_2026-11-08_181459.png"
+  }
+ ],
+ "reactions": 0
+}

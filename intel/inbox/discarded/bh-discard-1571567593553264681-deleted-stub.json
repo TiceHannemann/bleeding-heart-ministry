@@ -1,0 +1,11 @@
+{
+  "message_id": "1571567593553264681",
+  "discarded_at": "2026-11-15T17:34:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_message_id": "1571567593553264681",
+  "posted_at": "2026-11-15T16:48:32.617000+00:00",
+  "reason_code": "deleted_stub",
+  "reason": "Relayed post whose original was deleted before the relay read it; the record carries only '[Original Message Deleted]', no text, no attachment and no embed, so nothing survives to analyse.",
+  "attachments": 0
+}

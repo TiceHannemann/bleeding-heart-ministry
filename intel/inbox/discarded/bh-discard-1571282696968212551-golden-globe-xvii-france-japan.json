@@ -1,0 +1,13 @@
+{
+  "message_id": "1571282696968212551",
+  "discarded_at": "2026-11-14T22:30:38Z",
+  "channel": "#chat-a",
+  "origin": "The Golden Globe #golden-globe",
+  "origin_guild_id": "1542903014224953514",
+  "origin_channel_id": "1542923408956858408",
+  "origin_message_id": "1571282696968212551",
+  "posted_at": "2026-11-14T21:56:27.978000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "Second page of The Golden Globe, Issue XVII, again with no new in-game event. Its top article, 'France and Japan seal economic alliance', reports the same treaty already itemised from France's own channel (bh-20261114-1571206208445087784-france-japan-economic-alliance) and adds nothing to the terms already extracted: mutual recognition, coordinated embargoes and joint designation of hostile nations, embassies, and seven days' notice to withdraw. Its lower article, 'Candidates share final remarks as America awaits election results', is a follow-on to the American presidential race already itemised (bh-20261111-1570196155866108099-america-presidential-race) and reports no result, only closing statements and a candidate's aside ('If I lose Jan 6 is coming'), which is neither an act of America's government nor a commitment. Its one novel element, that results were expected within hours, is not an event.",
+  "attachments": 1
+}

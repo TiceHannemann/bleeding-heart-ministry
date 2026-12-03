@@ -1,0 +1,28 @@
+{
+ "message_id": "1568032699635998824",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-05T23:03:08.281Z",
+ "posted_at": "2026-11-05T22:42:08.232000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "||@Movienight ||\n# Our next movie will be Project Hail Mary!\nThis time I'd like to get a better idea of everyone's schedules. To do so, we will be doing a when2meet. Simply put your name and timezone, then select any times you'll be available next week. We will then determine the best time to do the watch party.\nhttps://www.when2meet.com/?39718963-uQXux\n\nNote: If you wish to be pinged for these, go to <#1512336649198239825> and react with the popcorn emoji",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568032699635998824",
+ "attachments": [],
+ "reactions": 0
+}

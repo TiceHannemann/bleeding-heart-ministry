@@ -1,0 +1,35 @@
+{
+ "message_id": "1572730008047190106",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T22:53:54.380Z",
+ "posted_at": "2026-11-18T21:47:33.829000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572730008047190106",
+ "attachments": [
+  {
+   "filename": "Spain_1.png",
+   "size": 331636,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1572729684318224494/Spain_1.png?ex=6aff6e28&is=6afe1ca8&hm=a242f6ae18112be5c09b5d2188c0b87dcc1dad1772af929f4ee6b9a8e4d17163&",
+   "saved": "intel/attachments/1572730008047190106-Spain_1.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1577325861336514643",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T14:52:25.523Z",
+ "posted_at": "2026-12-01T14:09:50.640000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Katanga Announces its New Government**\n\nTags: `governance`\nReported by: @7hoi (Credit: @lemon_pot_)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577325861336514643",
+ "attachments": [
+  {
+   "filename": "IMG_8276.webp",
+   "size": 41464,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577325497661263872/IMG_8276.webp?ex=6b102657&is=6b0ed4d7&hm=630d82cdbed2983c922c4d8af45d4340eb37a4a06166df5ebd0bb27bbf92d972&",
+   "saved": "intel/attachments/1577325861336514643-IMG_8276.webp"
+  }
+ ],
+ "reactions": 0
+}

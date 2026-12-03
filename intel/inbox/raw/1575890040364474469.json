@@ -1,0 +1,35 @@
+{
+ "message_id": "1575890040364474469",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-27T15:59:15.763Z",
+ "posted_at": "2026-11-27T15:04:24.244000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Russian Republic and Finland sign an NAP and border agreement**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @therealsaltiestspinach)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575890040364474469",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 269492,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1575889276724580563/image.png?ex=6b0aecc2&is=6b099b42&hm=9d6fff0090afde1c5b5d95d76ec0cf18312590a44884314dd8b8ae1c96c8dcc1&",
+   "saved": "intel/attachments/1575890040364474469-image.png"
+  }
+ ],
+ "reactions": 0
+}

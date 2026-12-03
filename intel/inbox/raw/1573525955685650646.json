@@ -1,0 +1,41 @@
+{
+ "message_id": "1573525955685650646",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-21T02:37:59.670Z",
+ "posted_at": "2026-11-21T02:30:22.534000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sumer and Norway sign an NAP**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573525955685650646",
+ "attachments": [
+  {
+   "filename": "IMG_1400.png",
+   "size": 1004432,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573525612763684987/IMG_1400.png?ex=6b02536c&is=6b0101ec&hm=0ef7a20704e556b5b701543ddbe8a4c5b62f90db65b4520958208bd5a9505ae7&",
+   "saved": "intel/attachments/1573525955685650646-IMG_1400.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 76470,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573525612990300160/image.png?ex=6b02536c&is=6b0101ec&hm=eca2be6c97882ebf4333e9787bfd35b374acdaa1b4d7b0d0696edb5a137cc06c&",
+   "saved": "intel/attachments/1573525955685650646-image.png"
+  }
+ ],
+ "reactions": 0
+}

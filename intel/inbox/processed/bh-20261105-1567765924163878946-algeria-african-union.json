@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261105-1567765924163878946-algeria-african-union",
+  "captured_at": "2026-11-05T05:12:00Z",
+  "type": "alliance",
+  "nations": ["Algeria"],
+  "summary": "Algeria was welcomed into the African Union in a public announcement carrying an Egyptian role badge, two days after it signed its protection and non-aggression treaty with Nubia and two days after the independence from Spain that the same outlets reported.",
+  "confidence": "moderate",
+  "status": "reported",
+  "importance": 2,
+  "at": "2026-11-05T05:02:04.003000+00:00",
+  "tags_from_source": ["alliance"],
+  "sources": [
+    {
+      "message_id": "1567765924163878946",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567765924163878946",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_message_id": "1567765924163878946",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-05T05:02:04.003000+00:00",
+      "attachment": "intel/attachments/1567765924163878946-image_2026-11-05_150030159.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A single screenshot of one Discord message — not a treaty, communiqué or announcement document. The outlet relaying it supplied a headline ('Algeria Joins the African Union'), its own tag `alliance` and the credit 'Reported by: @7hoi'; the image itself contains only the chat line and its reactions.",
+    "issuing_authority": "The message is posted by the Discord user MrPickle26, whose role badge reads a fire emoji and 'EGY'. No government, nation or organisation is named as the author, and the channel it was posted in is not visible in the crop, so the announcing authority is unidentified. The outlet that relayed it, The Nostra Times News, is a player-run newspaper and not a party to the event.",
+    "key_text": "Welcome the nation of Algeria to the African Union 🇩🇿🥳😎😍",
+    "trigger": "Not stated. No reason is given for the accession, and no instrument of accession, condition or term is mentioned.",
+    "timing": "The message's own timestamp reads 08:18 with no date. The Nostra Times republished the screenshot at 05:02:04Z on 5 November 2026 and the relay staged it at 05:06Z, so the underlying post falls on or before the morning of 5 November; whether it is from that morning or an earlier day cannot be fixed from the crop, and 08:18 read as a local clock is consistent with the same morning.",
+    "reactions": "The original message carries six fire reactions and one Algerian-flag reaction, which is a live reception rather than a formality. The relayed copy in the collection server carries none.",
+    "ocr_notes": "The crop measures roughly 504 by 76 pixels and contains nothing but the message block: no server name, channel name, channel topic, date stamp, avatar tooltip or quoted message. Read twice independently (full frame and a repeat pass) with identical wording. The role badge is a fire emoji followed by the letters EGY, which is a nation or server role and is not proof of Egyptian government authorship. The Algerian flag and the party, sunglasses and heart-eyes emoji are unambiguous. Because the channel is cropped out, whether this was posted in the African Union's own server, in an Egyptian server, or in a third channel cannot be determined from the image.",
+    "full_transcription": "MrPickle26 [fire emoji] EGY — 08:18 — Welcome the nation of Algeria to the African Union 🇩🇿🥳😎😍 — [fire] 6  [Algeria flag] 1  [+]"
+  },
+  "analyst_notes": "An accession to a bloc is a real in-game event and worth a record, but the claim here is thin and should be read as an alignment signal rather than as a signed instrument. What is known: someone with an Egyptian role badge publicly welcomed Algeria into a body called the African Union, and at least six other users reacted approvingly. What is not known: who the African Union admits members, on what terms, whether any document was signed or any vote taken, and whether the welcome was an official act of that body or a member's goodwill. No government statement accompanies it, no instrument is reproduced, and the announcing user is not identified with any office. The check that would move this from reported to confirmed is the African Union's own membership register or charter, or a matching announcement from the Algerian side; neither is on this relay's record. Two verifications were run against the game's own registry on 5 November 2026, and both are worth stating plainly. First, the African Union is not an EarthMC nation: it is absent from the nation and town registries, so it is a Discord-level grouping or compact and not a state, and its name has deliberately been kept out of `nations`. Second, the accession has produced no change in the registered alliance lists — Algeria's formal allies remain only Mauretania, Spain and Portugal, and Nubia, whose treaty with Algeria this relay recorded on 3 November, lists none of them back. The bloc the African Union most resembles in the registry is a dense East-African and Egyptian clique bound by bilateral alliances — Egypt, Nubia, Angola, Songhai, Mali, Katanga, Gaza, Sumer, Arabia, Mauretania, Lake_Victoria and Somali — in which Egypt is much the largest member (235 residents in 41 towns, king qql) and Nubia is the most widely allied (Somali, Arabia, Egypt, Katanga, Songhai, Sumer, Gaza, Angola, Mali, with Sudan as its only declared enemy). So the plausible reading is that Algeria, having taken Nubian protection two days earlier, has been drawn into that same orbit at the social and diplomatic level, which is where such blocs begin before the registry catches up. There is a discrepancy in the record worth carrying forward rather than resolving here: the nation named Algeria has been registered since 2 May 2026, six months before the 'recent independence from Spain' that the Nubian announcement of 3 November asserted and this relay recorded as item bh-20261103-1567285009037922314-algeria-independence; and Spain, the supposed former overlord, is today one of Algeria's three formal allies, alongside Mauretania and Portugal. Either the November 'independence' describes a change of alignment rather than the creation of a state, or it was a town-level event, or the announcer's phrasing overstated it. The registry decides only that question and is silent on bloc politics, so it cannot corroborate the accession itself. Watch next: whether an African Union charter, flag or member list appears; whether Egypt, Nubia or Angola acknowledge the accession in their own channels; and whether Algeria's ally list grows toward the Egyptian clique, which would be the registry confirming what the chat only announced.",
+  "why_it_matters": "A five-day-old diplomatic story in the Maghreb has acquired a second patron — Algeria now sits inside the same African bloc as its Nubian protector and the largest power on the continent's eastern side.",
+  "links_to_scan_data": ["Algeria", "Egypt", "Nubia", "Mauretania"]
+}

@@ -1,0 +1,13 @@
+{
+  "message_id": "1576326944767737923",
+  "discarded_at": "2026-11-28T20:28:42Z",
+  "channel": "#chat-a",
+  "origin": "Kingdom of Sumer #announcements",
+  "origin_guild_id": "1512334178094678137",
+  "origin_channel_id": "1549454775391752212",
+  "origin_message_id": "1576326944767737923",
+  "posted_at": "2026-11-28T20:00:30.371000+00:00",
+  "reason_code": "event_logistics",
+  "reason": "A single line carried into #chat-a by channel-follow from the Kingdom of Sumer's own announcements channel at 20:00:30Z on 28 November 2026, reading in full 'all quiet on the western front is playing' behind a ping to the @Movienight role, with no message text beyond that, no attachment of any kind and no reactions. It is a community film-night roll-call in Sumer's own server, not a government act: there is no instrument, no signatory, no office, no date, no nation other than Sumer itself and no second party, and the words name a film rather than any state of affairs on the map - 'all quiet on the western front' is the title of the picture being screened, not a report on a front. Nothing in it bears on a treaty, a war, a town, a cabinet or a relationship between nations, and none of the item types in the relay contract fits it; the reference to a western front is a film title and must not be read as a military fact by any later reader of this register. It is discarded as event logistics and no item is written, the raw record staying in intel/inbox/raw/1576326944767737923.json.",
+  "attachments": 0
+}

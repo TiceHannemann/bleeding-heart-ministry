@@ -1,0 +1,41 @@
+{
+ "message_id": "1569408978079842385",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-09T18:12:18.451Z",
+ "posted_at": "2026-11-09T17:50:58.583000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Western Cape and Madagascar sign a friendship treaty**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569408978079842385",
+ "attachments": [
+  {
+   "filename": "IMG_3047.png",
+   "size": 1875286,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569408781224513706/IMG_3047.png?ex=6af35953&is=6af207d3&hm=97f16521747460d24745734c225875e2674ca2db839b3aa7c2a82838883a97ef&",
+   "saved": "intel/attachments/1569408978079842385-IMG_3047.png"
+  },
+  {
+   "filename": "Screenshot_2026-11-09_at_5.49.20_pm.png",
+   "size": 891462,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569408781698343062/Screenshot_2026-11-09_at_5.49.20_pm.png?ex=6af35953&is=6af207d3&hm=01769219c49908a23ed966b0503601c218252ac1d476118138fa0a56ea983883&",
+   "saved": "intel/attachments/1569408978079842385-Screenshot_2026-11-09_at_5.49.20_pm.png"
+  }
+ ],
+ "reactions": 0
+}

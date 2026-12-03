@@ -1,0 +1,35 @@
+{
+ "message_id": "1577753468431507617",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-02T19:03:28.386Z",
+ "posted_at": "2026-12-02T18:29:00.116000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sumer joins the International Defence Alliance**\n\nTags: `alliance`\nReported by: @fordaloz (Credit: @therealsaltiestspinach)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577753468431507617",
+ "attachments": [
+  {
+   "filename": "image0.jpg",
+   "size": 84410,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577753076050165950/image0.jpg?ex=6b11b48e&is=6b10630e&hm=e4ccdc3cf24aa7962112c76da0c15d36a7e63cdb882dd9f68e046f0c30958ae0&",
+   "saved": "intel/attachments/1577753468431507617-image0.jpg"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,13 @@
+{
+  "message_id": "1573380318486859939",
+  "discarded_at": "2026-11-20T17:21:48Z",
+  "channel": "#chat-b",
+  "origin": "[EMC] Holy Catholic Church #episcopal-announcements",
+  "origin_guild_id": "688590442157178901",
+  "origin_channel_id": "1077048649353277510",
+  "origin_message_id": "1573380318486859939",
+  "posted_at": "2026-11-20T16:51:39.920000+00:00",
+  "reason_code": "pastoral_bulletin",
+  "reason": "Pastoral letter of the Bishop of Salzburg, posted through the Holy Catholic Church's episcopal-announcements announcement webhook at 16:51:39Z on 20 November 2026, about forty seconds after the diocese's monthly report, and mirrored into #chat-b by channel-follow. It records the granting of permission to the Institute of Christ the King Sovereign Priest to exercise its faculties within the Diocese of Salzburg and welcomes 'Deacon Heitor', who with his friends founded a city within the diocese and has begun designing a church and evangelising there; it closes with a request for prayers, 'May the Blessed Virgin Mary, Mother of the Church, be with us under her maternal care', and the subscription '+ His Excellency Most Reverend TikTak, ICRSS, Bishop of Salzburg / Ministare non Ministrari'. It is not an act between nations: no treaty, pact, embargo, territorial change, town transfer, hostility or state office, and no EarthMC nation is named. The one territorial fact in it - that a city was founded within the diocese - cannot be written as a town_transfer, because neither the town nor the nation it joined is named and the contract forbids inventing either; it is recorded here and not itemised. No attachment and no embed (imgs=0), so nothing was withheld and no image was to be OCR'd; the message body is the whole document, preserved in intel/inbox/raw/1573380318486859939.json. Names were settled against the game's own registry through the Ministry archive read at 17:20Z on 20 November 2026 (last successful scan 2026-11-19T06:05:22Z): the signer 'TikTak' resolves to the account TikTakMine1992, a resident of the nation Hungary (last online 18 November 2026) and of no Salzburg, there being no nation so named; 'Deacon Heitor' resolves to the account Deacon_Heitor, a resident of the nation European_Union; and the see is the German town SalzBurg. 'ICRSS' is the styling of a religious order, the Institute of Christ the King Sovereign Priest, and is not a registry field. Third message of this class discarded, after the service schedule of 7 November (bh-discard-1568644603513544864) and the ordination notice of 19 November (bh-discard-1573086081203708027), and for the same reason: a pastoral letter with no act between nations and no state office to register. No item.",
+  "attachments": 0
+}

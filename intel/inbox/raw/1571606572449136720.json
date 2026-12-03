@@ -1,0 +1,35 @@
+{
+ "message_id": "1571606572449136720",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T19:32:32.993Z",
+ "posted_at": "2026-11-15T19:23:25.910000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1425139628410671326",
+  "channel_id": "1489358506745139410",
+  "label": "Empire of Brazil | EMC",
+  "channel": "📢・announcements"
+ },
+ "author": {
+  "id": "1567141739213488209",
+  "name": "Empire of Brazil | EMC #📢・announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571606572449136720",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 18572,
+   "url": "https://cdn.discordapp.com/attachments/1489358506745139410/1571606538307510394/image.png?ex=6afb5825&is=6afa06a5&hm=be2009c755be513aa514f827694d181e6492deb2f20d2a74fcc9e3aa4abeaddf&",
+   "saved": "intel/attachments/1571606572449136720-image.png"
+  }
+ ],
+ "reactions": 0
+}

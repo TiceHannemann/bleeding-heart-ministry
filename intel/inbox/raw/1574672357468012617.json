@@ -1,0 +1,35 @@
+{
+ "message_id": "1574672357468012617",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-24T06:59:07.151Z",
+ "posted_at": "2026-11-24T06:25:46.018000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The International Defence Alliance is formed\n-# Aba, Arabia, Arizona, Cuba, Georgia, Greece, Mojave, Papua New Guinea, Philippines, Russian Republic and Vym also join the alliance**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574672357468012617",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 141835,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574672186667569152/image.png?ex=6b067f41&is=6b052dc1&hm=d3d203bc6ad90deae4edebd2938861c1ef7a00eaa3111db80c6738339d1eb6a8&",
+   "saved": "intel/attachments/1574672357468012617-image.png"
+  }
+ ],
+ "reactions": 0
+}

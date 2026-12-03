@@ -1,0 +1,41 @@
+{
+ "message_id": "1571206208445087784",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T17:16:29.870Z",
+ "posted_at": "2026-11-14T16:52:31.693000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1456404580429463632",
+  "channel_id": "1462516434222715184",
+  "label": "𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍]",
+  "channel": "📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬"
+ },
+ "author": {
+  "id": "1567142328358142044",
+  "name": "𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍] #📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "**📯 Treaty Announcement**\n\nFrance is happy to announce our new Economic Alliance with our friend of Japan.\n\nLa France est heureuse d'annoncer son Alliance Économique avec ses amis du Japon.\n\nVive la France\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571206208445087784",
+ "attachments": [
+  {
+   "filename": "Vinland_20261114_111107_0000.png",
+   "size": 520222,
+   "url": "https://cdn.discordapp.com/attachments/1462516434222715184/1571206143798284299/Vinland_20261114_111107_0000.png?ex=6af9e340&is=6af891c0&hm=76df86c5beea1fb87feb759dc8f32583c32f636c92407018a7222ba1f1ead89a&",
+   "saved": "intel/attachments/1571206208445087784-Vinland_20261114_111107_0000.png"
+  },
+  {
+   "filename": "Vinland_20261114_111107_0001.png",
+   "size": 554744,
+   "url": "https://cdn.discordapp.com/attachments/1462516434222715184/1571206144339214468/Vinland_20261114_111107_0001.png?ex=6af9e340&is=6af891c0&hm=a120e533ab73b1a4a8f869137a5fb665274f06c82b1c0bb5609d5fe91536f5d0&",
+   "saved": "intel/attachments/1571206208445087784-Vinland_20261114_111107_0001.png"
+  }
+ ],
+ "reactions": 0
+}

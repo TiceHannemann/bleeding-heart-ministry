@@ -1,0 +1,35 @@
+{
+ "message_id": "1569106260853399727",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-08T22:02:15.531Z",
+ "posted_at": "2026-11-08T21:48:05.172000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sumatra announces its new government**\n\nTags: `governance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569106260853399727",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 193732,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569106113595445338/image.png?ex=6af23f72&is=6af0edf2&hm=f1b35506ac87fa597ebf919b55302236a4cd09d6265da5cc01c6c17c7a2c2971&",
+   "saved": "intel/attachments/1569106260853399727-image.png"
+  }
+ ],
+ "reactions": 0
+}

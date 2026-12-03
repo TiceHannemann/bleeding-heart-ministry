@@ -1,0 +1,35 @@
+{
+ "message_id": "1572036262385291427",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T11:33:51.079Z",
+ "posted_at": "2026-11-16T23:50:51.974000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Cuba condemns Gulf Union**\n\nTags: `conflict`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572036262385291427",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-16_184918.png",
+   "size": 45414,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572036019484762232/Screenshot_2026-11-16_184918.png?ex=6afce822&is=6afb96a2&hm=cd8438abe2819ec4fd9863199e1e0837fe5387c3a4629d2e0eb70fa16a43aec1&",
+   "saved": "intel/attachments/1572036262385291427-Screenshot_2026-11-16_184918.png"
+  }
+ ],
+ "reactions": 0
+}

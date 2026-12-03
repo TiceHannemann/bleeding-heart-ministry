@@ -1,0 +1,35 @@
+{
+ "message_id": "1574969227348021270",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T02:30:11.964Z",
+ "posted_at": "2026-11-25T02:05:25.313000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Australia Condemns Germany**\n\nTags: `conflict, nation`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574969227348021270",
+ "attachments": [
+  {
+   "filename": "image_2026-11-25_120229088.png",
+   "size": 156372,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574968527679520778/image_2026-11-25_120229088.png?ex=6b07933e&is=6b0641be&hm=c88a8a0bc1cf2d0b88224a2be18505739df66c7c18a57d1e76937a7de2dce25f&",
+   "saved": "intel/attachments/1574969227348021270-image_2026-11-25_120229088.png"
+  }
+ ],
+ "reactions": 0
+}

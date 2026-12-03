@@ -1,0 +1,35 @@
+{
+ "message_id": "1572762042123817041",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-19T00:02:54.619Z",
+ "posted_at": "2026-11-18T23:54:51.348000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Australia withdraws from the United Nations**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572762042123817041",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-18_184900.png",
+   "size": 62449,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572761768269324308/Screenshot_2026-11-18_184900.png?ex=6aff8c0a&is=6afe3a8a&hm=8f51f9050a2fa10836ac53792158ddbc0008386fdc7a2352b3e260e684d8efcf&",
+   "saved": "intel/attachments/1572762042123817041-Screenshot_2026-11-18_184900.png"
+  }
+ ],
+ "reactions": 0
+}

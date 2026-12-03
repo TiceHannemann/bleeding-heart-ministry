@@ -1,0 +1,11 @@
+{
+  "message_id": "1568196591880241234",
+  "discarded_at": "2026-11-06T10:26:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_message_id": "1568196591880241234",
+  "posted_at": "2026-11-06T09:33:23.188000+00:00",
+  "reason_code": "deleted_stub",
+  "reason": "Tombstone — the original post was deleted in the source channel before the relay could read it. The message carries only the text '[Original Message Deleted]' and no attachment, so no content and no image survive; nothing to analyse.",
+  "attachments": 0
+}

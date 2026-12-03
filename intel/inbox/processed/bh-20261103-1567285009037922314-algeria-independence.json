@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261103-1567285009037922314-algeria-independence",
+  "captured_at": "2026-11-03T21:58:00Z",
+  "type": "merger_or_annexation",
+  "nations": ["Algeria", "Spain"],
+  "summary": "Algeria was announced to have recently gained its independence from Spain and now stands as a sovereign nation, a status recognised in a treaty signed the same day with Nubia.",
+  "confidence": "moderate",
+  "status": "reported",
+  "importance": 3,
+  "at": "2026-11-03T21:11:04.902Z",
+  "tags_from_source": ["alliance"],
+  "relation": "ended",
+  "sources": [
+    {
+      "message_id": "1567285009037922314",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567285009037922314",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-03T21:11:04.902Z",
+      "attachment": "intel/attachments/1567285009037922314-Screenshot_2026-11-03_at_9.09.19_pm.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Two independent statements inside one announced post: a congratulatory line by the Nubian announcer, and the recognition clause of a signed treaty.",
+    "issuing_authority": "Nubian announcements channel (Discord user twomoo1119), corroborated by article 6 of the Nubia-Algeria treaty",
+    "key_text": "Please congratulate them on their recent independence from Spain. :)  /  6. Independence and Sovereignty: Both nations recognize Algeria as an independent and sovereign nation and agree to respect its independence.",
+    "trigger": "Not stated. No cause is given for the separation, and no Spanish statement is cited.",
+    "timing": "Described as 'recent' and treated as already accomplished on 3 November 2026; no date of independence is given anywhere in the source.",
+    "reactions": "The post carrying it drew four fire and three thumbs-up reactions; the Algeria [TN] server invite shows the server was established in November 2026, consistent with a state formed within the past days or weeks.",
+    "ocr_notes": "Read twice independently with identical results. The only statement of the fact is a passing line in a third party's announcement; the treaty corroborates that Algeria is independent but says nothing about Spain. Both statements are carried by the same screenshot, so they are not independent witnesses.",
+    "full_transcription": "Please congratulate them on their recent independence from Spain. :) — and, in the treaty it forwards: 6. Independence and Sovereignty — Both nations recognize Algeria as an independent and sovereign nation and agree to respect its independence."
+  },
+  "analyst_notes": "Recorded separately from the treaty because a nation changing hands is a map event, not a diplomatic one, and the site tracks territory independently of alliances. The claim is a claim, not knowledge: the sole source is the Nubian announcer congratulating Algeria, and the only corroboration within the document is Nubia's own recognition clause. Spain's side is not represented, and the wording leaves open whether Algeria was a Spanish town or a nation in Spain's realm that declared independence. Neither the manner of the separation (declaration, negotiated release, or a town simply changing hands) nor its date is given, so the strongest defensible statement is that Algeria is now an independent nation and Spain no longer holds it. The check that settles the details is the scan archive's town and nation fields for Spain across the frames immediately before and after 3 November 2026, read together with the EarthMC API for Algeria's founding date. Confidence is moderate rather than high because the fact is asserted by one interested party about another nation, not stated by either principal; nothing contradicts it, but nothing outside the document supports it either.",
+  "why_it_matters": "A new sovereign nation has appeared on the map at Spain's expense, and it acquired an outside protector within the same announcement — the two facts together are a territorial change, not merely a diplomatic one.",
+  "links_to_scan_data": ["Algeria", "Spain"]
+}

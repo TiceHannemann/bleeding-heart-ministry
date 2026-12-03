@@ -1,0 +1,35 @@
+{
+ "message_id": "1572001063790448651",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T11:33:50.864Z",
+ "posted_at": "2026-11-16T21:30:59.975000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Pacific announces its election results**\n\nTags: `governance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572001063790448651",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-16_162853.png",
+   "size": 121224,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572000821850152960/Screenshot_2026-11-16_162853.png?ex=6afd701a&is=6afc1e9a&hm=7379e56653407064f41cd21eff99dc269fe1199884c18daad686126b0fe782af&",
+   "saved": "intel/attachments/1572001063790448651-Screenshot_2026-11-16_162853.png"
+  }
+ ],
+ "reactions": 0
+}

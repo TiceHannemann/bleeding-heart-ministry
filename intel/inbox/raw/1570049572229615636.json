@@ -1,0 +1,35 @@
+{
+ "message_id": "1570049572229615636",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T12:21:22.199Z",
+ "posted_at": "2026-11-11T12:16:28.130000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Czech Republic rejects Poland’s declaration of war**\n\nTags: `conflict`\nReported by: @yergiπ (Credit: @theegolden)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570049572229615636",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 153486,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570049338418266112/image.png?ex=6af5ade4&is=6af45c64&hm=22ae5181d4baca28a99f46232408f97df4303ea8b144b79afb9deb7c4d2887bd&",
+   "saved": "intel/attachments/1570049572229615636-image.png"
+  }
+ ],
+ "reactions": 0
+}

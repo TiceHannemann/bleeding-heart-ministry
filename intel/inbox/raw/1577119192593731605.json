@@ -1,0 +1,35 @@
+{
+ "message_id": "1577119192593731605",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T01:12:24.155Z",
+ "posted_at": "2026-12-01T00:28:36.972000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada declares war on PRC and all associated nations**\n\nTags: `conflict`\nReported by: @yerg_9347 (Credit: @henryhuligan)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577119192593731605",
+ "attachments": [
+  {
+   "filename": "canada.png",
+   "size": 21981,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577118376806064148/canada.png?ex=6b0f6572&is=6b0e13f2&hm=27d8e26b1f733e067eb8ce7abf42c2ba8de32c8097dda935b56f2067158faef7&",
+   "saved": "intel/attachments/1577119192593731605-canada.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1571979321684262962",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T11:33:50.650Z",
+ "posted_at": "2026-11-16T20:04:36.253000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **FoxClient, memexcx, Lueeeh, Superjosh0, aegea__, and TrapDane have been promoted to helpers**\n\nTags: `server`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571979321684262962",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-16_150051.png",
+   "size": 20169,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571979068553822412/Screenshot_2026-11-16_150051.png?ex=6afd5bd7&is=6afc0a57&hm=34b583ff6105f473eccd69a4505a6cad08ad979766e378eab705a2d7a1bae9e6&",
+   "saved": "intel/attachments/1571979321684262962-Screenshot_2026-11-16_150051.png"
+  }
+ ],
+ "reactions": 0
+}

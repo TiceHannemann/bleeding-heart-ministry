@@ -1,0 +1,35 @@
+{
+ "message_id": "1568738411110727682",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-07T21:52:12.898Z",
+ "posted_at": "2026-11-07T21:26:22.959000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Kingdom_Of_Spain and Peru Sign an Alliance**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1568738411110727682",
+ "attachments": [
+  {
+   "filename": "IMG_8022.png",
+   "size": 2549462,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1568738208139972770/IMG_8022.png?ex=6af0e8ce&is=6aef974e&hm=4c8457b549245ab73e1ba71eefcf5ee21d1efb150a1c0284656cfcc845d331ae&",
+   "saved": "intel/attachments/1568738411110727682-IMG_8022.png"
+  }
+ ],
+ "reactions": 0
+}

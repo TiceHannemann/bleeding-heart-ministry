@@ -1,0 +1,35 @@
+{
+ "message_id": "1576437428040761487",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-29T03:48:19.432Z",
+ "posted_at": "2026-11-29T03:19:31.636000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **king_of_portugal is the new PM of Sumatra**\n\nTags: `governance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576437428040761487",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-28_221754.png",
+   "size": 62991,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576437198050562250/Screenshot_2026-11-28_221754.png?ex=6b0ceb0c&is=6b0b998c&hm=109c7c69747722b247e49817fc47016d3ad997114a89f14518c476617388c803&",
+   "saved": "intel/attachments/1576437428040761487-Screenshot_2026-11-28_221754.png"
+  }
+ ],
+ "reactions": 0
+}

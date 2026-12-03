@@ -1,0 +1,35 @@
+{
+ "message_id": "1572725056990089228",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T21:45:54.580Z",
+ "posted_at": "2026-11-18T21:27:53.405000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Netherlands joins the Accordo Treaty Organisation**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572725056990089228",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-18_162557.png",
+   "size": 48564,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572724763028357191/Screenshot_2026-11-18_162557.png?ex=6aff6993&is=6afe1813&hm=785d757f1eb032bbfb9b288e2a421373bbb2f5c8c2d0b804ac257d020e6b0b98&",
+   "saved": "intel/attachments/1572725056990089228-Screenshot_2026-11-18_162557.png"
+  }
+ ],
+ "reactions": 0
+}

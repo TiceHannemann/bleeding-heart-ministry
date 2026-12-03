@@ -1,0 +1,52 @@
+{
+  "item_id": "bh-20261201-1577129621219053650-cariboo-new-leader-cargoxyz",
+  "captured_at": "2026-12-01T01:17:33Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Cariboo"
+  ],
+  "summary": "The Kingdom of Cariboo has a new leader, cargoxyz, in the place of RIP1C, as shown in an in-game Towny nation panel for the 'Kingdom of Cariboo' carried by The Nostra Times News on 1 December 2026, the panel displaying 'Leader: King cargoxyz' beside the capital Ponderosa and the nation board 'One with Nature'.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-01T01:10:03.350Z",
+  "tags_from_source": [
+    "nation"
+  ],
+  "sources": [
+    {
+      "message_id": "1577129621219053650",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577129621219053650",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-01T01:10:03.350000+00:00",
+      "attachment": "intel/attachments/1577129621219053650-caritwo.png",
+      "extraction": "vision-ocr + Ministry archive cross-check"
+    }
+  ],
+  "evidence": {
+    "document_type": "One screenshot, 486,713 bytes of PNG, named caritwo.png. Unlike the other items in this batch it is not a Discord announcement but a capture of the game's own interface: an in-game chat frame over the Minecraft world, in which the Towny plugin prints the nation-information screen for the Kingdom of Cariboo - a timestamped header in gold, a status line, a board and foundation line, a bank, home coordinate and leader line, a capital line, and a row of clickable navigation buttons. It is the game's own readout and therefore the strongest form of evidence for a change of leader: it is not a party's claim but the server's state as rendered to a player. It carries no seal, no prose, no date of its own beyond the game clock, and no author.",
+    "issuing_authority": "The image has no issuing authority: it is an in-game panel, not an announcement. What it records is the game's own nation record for the Kingdom of Cariboo, headed '[ Kingdom of Cariboo (Nation) ]' with the status markers '(Open) (Public) (Peaceful)' and the line 'Leader: King cargoxyz'. The Ministry archive read of 19 November 2026, twelve days earlier, still carries the crown of Cariboo as RIP1C (king of Cariboo and mayor and founder of its capital Ponderosa) with a near-identical nation board, 'One with Nature'; so the panel records a change of leader made after that read. cargoxyz resolves against the same read to a Cariboo player - a resident of the capital Ponderosa and the founder of the Cariboo town OBLOCKFENTGANG - so the office has passed to an established hand inside Cariboo's own capital town rather than to a newcomer or an outside appointment.",
+    "key_text": "\"[ Kingdom of Cariboo (Nation) ]\" - \"(Open) (Public) (Peaceful)\" - \"Board: One with Nature  Founded: May 5 2026\" - \"Bank: 5G  [Home: -2745, -833]  Leader: King cargoxyz\" - \"Capital: Ponderosa (Village)\" - navigation row '[Rank List] [Towns] [Allies] [Sanctioned Towns] [Pacts] [Stats] [Embargoes] [Discord]'. Two things in the readout carry the judgement: the leader line, naming cargoxyz as King, and the capital line, naming Ponderosa - so the crown and the seat are shown in the game's own rendering. The board 'One with Nature' and the capital Ponderosa match the registry's record for Cariboo, which is what confirms the panel is Cariboo's and not another nation's.",
+    "trigger": "None is recited and none is evident from the panel. The interface records a state, not a cause; no reason, election, resignation or abdication appears, and no instrument or announcement accompanies it. The sequence this relay holds is that the panel was carried to the Ministry on the same evening as Cariboo's admission to the Civic Commonwealth, about two minutes later and three days after the underlying admission announcement - recorded as sequence and not as cause. The check that would settle a contested succession - Cariboo's own announcement channel - is not followed by this relay.",
+    "timing": "The outlet carried the image into the collection server at 01:10:03.350Z on 1 December 2026 and the relay staged it the same minute, minutes after the Civic Commonwealth admission. The frame's own game clock reads [17:44:39] on the header line and shows no calendar date; the game clock carries no weight against the relay's own timestamp and none is claimed here. The registry read behind every identification is the Ministry archive's last successful scan of 2026-11-19T06:05:22.380Z (253 nations, 5,900 towns), which carries RIP1C as king of Cariboo and so brackets the change to a date after 19 November. No term and no date of effect is given by the panel.",
+    "reactions": "None, and none expected: the image is an in-game interface capture and not a Discord message, so it carries no reaction row. The relay's forwarding record, which is of the outlet's message, logs zero reactions, a followed channel not carrying its counters through.",
+    "ocr_notes": "The image was read whole and again in crops of the header and of the leader, capital and navigation lines, and the fields were legible and identical on every pass and are recorded as settled. Four points belong on the record. First, the leader line is read as 'Leader: King cargoxyz', with a small player-head or crown device before the name; the spelling cargoxyz resolves against the registry to a Cariboo player, which corroborates the reading. Second, the board line is read as 'Board: One with Nature', and the registry's nationDetails for Cariboo gives the identical board, 'One with Nature', which is what fixes the panel as Cariboo's. Third, the foundation line reads 'Founded: May 5 2026', and the registry's nationDetails for Cariboo carry its registration at the corresponding date, so the two agree; the capital reads 'Ponderosa (Village)', where the registry carries Ponderosa as a Cariboo town. Fourth, the game clock [17:44:39] and the bank balance '5G' are recorded as printed; the bank balance also matches the registry's figure for Cariboo. The banner emoji and the navigation-button brackets are the game's own renderings. Nothing in the image carries a token, a link or a credential.",
+    "full_transcription": "[17:44:39] .o0o.___________.[ Kingdom of Cariboo (Nation) ].___________.o0o.\n.][.                  (Open) (Public) (Peaceful)                  .][.\nBoard: One with Nature   Founded: May 5 2026\nBank: 5G   [Home: -2745, -833]   Leader: King cargoxyz\nCapital: Ponderosa (Village)\n[Rank List] [Towns] [Allies] [Sanctioned Towns] [Pacts]\n[Stats] [Embargoes] [Discord]"
+  },
+  "analyst_notes": "What is established. The game's own nation panel for the Kingdom of Cariboo, carried to this Ministry on 1 December 2026, shows cargoxyz as King, against a registry read of 19 November that still carries RIP1C as king - so a change of leader has been made in the interval. The evidence is of the best order short of the crown's own announcement: an in-game readout cannot be framing or exaggeration, and its board ('One with Nature'), capital (Ponderosa) and balance (5G) all match the registry's record for Cariboo, which fixes the panel as Cariboo's and not another nation's. Claim and knowledge, kept apart. The panel is the game's state and is taken as knowledge for the fact of the change; the cause of the change - whether by election, resignation or abdication - is not carried anywhere, and the panel gives none. What the registry adds is who the new king is: cargoxyz is a Cariboo player, a resident of the capital Ponderosa and the founder of the Cariboo town OBLOCKFENTGANG, so the crown has moved within Cariboo's own capital circle and not to an outside hand; RIP1C, the man replaced, was the mayor and founder of Ponderosa and so the same circle. The pairing of this with the Civic Commonwealth admission of the same evening is the batch's quiet point: a nation that had just announced it was joining a New York-led grouping changed its king at the same time, and the two events should be read together without either being taken as the cause of the other. This is a leadership item of moderate interest on its own; its weight comes from the join.",
+  "why_it_matters": "Cariboo's crown has passed from RIP1C to cargoxyz, an established Ponderosa hand - the nation that announced its entry into the New York-led Civic Commonwealth the same evening did so under a king who does not appear in the register of 19 November, so the nation now answers to a new leader.",
+  "links_to_scan_data": [
+    "Cariboo",
+    "Ponderosa",
+    "RIP1C",
+    "cargoxyz",
+    "OBLOCKFENTGANG",
+    "New_York",
+    "Civic_Commonwealth",
+    "Cascadia"
+  ],
+  "contact": "cargoxyz (in-game; the new King of Cariboo per the game's own panel, a resident of the capital town Ponderosa and founder of the Cariboo town OBLOCKFENTGANG at the registry read of 19 November 2026, last online 2026-11-18T22:57:27.221Z) is the point of contact for Cariboo under the new crown. The previous crown, still shown at the registry's last read, is RIP1C (in-game; king of Cariboo and mayor and founder of its capital Ponderosa), the hand this relay recorded signing Cariboo into the Civic Commonwealth the same evening."
+}

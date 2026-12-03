@@ -1,0 +1,62 @@
+{
+  "item_id": "bh-20261201-1577129116266930278-cariboo-joins-civic-commonwealth",
+  "captured_at": "2026-12-01T01:17:33Z",
+  "type": "alliance",
+  "nations": [
+    "Cariboo",
+    "New_York"
+  ],
+  "summary": "The Commonwealth of Cariboo was admitted to the body styling itself the Civic Commonwealth, in an announcement published on 28 November 2026 and carried by The Nostra Times News on 1 December, posted from the Discord account displaying as 'C, xoxo' with a New York seal badge and the town tag 'NYC', which welcomes Cariboo into the Civic Commonwealth and invokes the two parties' shared Cascadian heritage; the body has no registry existence, a treaty of 27 November defining 'Civic Commonwealth' as the nation New_York together with the town Micoua and the city of Chicago, so the admission binds Cariboo to the New York-led grouping.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-01T01:08:02.960Z",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1577129116266930278",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577129116266930278",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-01T01:08:02.960000+00:00",
+      "attachment": "intel/attachments/1577129116266930278-cariboo.jpg",
+      "extraction": "vision-ocr + Ministry archive cross-check"
+    }
+  ],
+  "evidence": {
+    "document_type": "One screenshot, 279,043 bytes of JPEG, named cariboo.jpg. It is a Discord message in dark theme: at the left an avatar, beside it the display name 'C, xoxo' with a badge showing the seal of the State of New York and the word 'NYC', then a stamp reading 11/28/26, 17:06; below that a server-wide ping, a headline bracketed by two emblems and two flags, a body of two paragraphs, a line of names thanked, an aside in italics, a Discord server address, and beneath the message an embedded server-invite card headed '[CC] Cariboo | Terra Nostra'. No server name or channel header appears above the message, so the channel is taken from the outlet's attribution; it is an announcement in prose and not an instrument, with no article, article-heading, seal, signature block, place or term.",
+    "issuing_authority": "The message is posted, in the frame's own showing, by the display name 'C, xoxo', carrying a badge showing the seal of the State of New York and the letters 'NYC'. This is the same hand this relay recorded on 16 November 2026 in the Civic Commonwealth's denouncement of the Gulf Union (bh-20261117-1572000588097527949-civic-commonwealth-denounces-gulf-union), where the poster was read as 'C_xoxo' with a New York device - so the announcing account is the Commonwealth's own standing hand, and the identification is made on that earlier item and on the badge printed in this frame. The body names five hands it thanks, of whom two - RIP1C and cargoxyz - resolve against the Ministry archive read of 19 November 2026 to Cariboo players. The outlet that relayed it, The Nostra Times News, is a news report of the announcement and not a party to it.",
+    "key_text": "\"[Emblem] [Flag] The Commonwealth of Cariboo is admitted to the Civic Commonwealth [Flag] [Emblem]\" - \"I am pleased to announce the admission of the Commonwealth of Cariboo to the Civic Commonwealth. We are very excited to welcome our brothers and sisters from across the continent into our community as we continue to grow and build together. We are reminded of our shared Cascadian heritage with Cariboo, and could not be more happy they have chosen to join forces with us.\" - names thanked: '@[CC] RIP1C | Cariboo', '@ProKarb56[COMMS OPEN]', '@cargoxyz | Cariboo', '@ShadowTresses | Cariboo', '@The_Last_Comment' - \"Did this photoshoot take an hour? Yes.\" - and an invitation to the server '[CC] Cariboo | Terra Nostra'. Two things in the text carry the judgement: that the actor is Cariboo and the object the body styling itself the Civic Commonwealth; and that the ground given is goodwill and a shared Cascadian heritage, with no condition, article or obligation recited.",
+    "trigger": "None stated, and none is evident. The announcement gives only welcome and a claimed common heritage; it names no grievance, no disputed claim and no adversary, and recites no article, term or obligation. The registry confirms the setting and cannot confirm the tie. This relay's own record supplies the body's identity from the other direction: its item of 28 November 2026 (bh-20261128-1576104921546362891-civic-commonwealth-vinland-alliance) holds the instrument by which Vinland allied to the Civic Commonwealth, whose definitions clause states that 'Civic Commonwealth' represents the in-game State & City of New York, the City of Micoua and the State & City of Chicago - that is, the nation New_York, a town inside it and the capital of Chicagoland - so the grouping that admits Cariboo is the New York-led one. The registry carries no nation named for 'Civic' or 'Commonwealth', and it carries Cariboo's relation to the Commonwealth nowhere: at its read of 19 November 2026 Cariboo's only registered ally is Yucatan.",
+    "timing": "The outlet carried the message into the collection server at 01:08:02.960Z on 1 December 2026 and the relay staged it the same minute. The frame's own stamp reads 11/28/26, 17:06, so the underlying announcement was posted on 28 November 2026, three days before the outlet carried it; the frame's stamp is recorded as printed and the relay's stamp as the capture time. The registry read behind every identification is the Ministry archive's last successful scan of 2026-11-19T06:05:22.380Z (253 nations, 5,900 towns), nine days before the underlying announcement. No term and no date of effect is given; the admission is announced as done.",
+    "reactions": "No reaction row appears beneath the message as cropped, and the relay's forwarding copy logs zero reactions, a followed channel not carrying its counters through. No public-interest signal is available and none is inferred; the '@everyone' ping is a channel convention and not a measure of interest.",
+    "ocr_notes": "The image was read whole and again in crops of the header strip, the body and the invite card. The headline, both body paragraphs, the names thanked, the aside and the invite card were legible and identical on every pass and are recorded as settled. Four points belong on the record. First, the poster's name and badge: the frame prints 'C, xoxo' with a badge bearing the seal of the State of New York and the letters 'NYC'; the name is recorded as displayed and the badge as read, and the identification with this relay's earlier 'C_xoxo' rests on the badge and on the outlet's attribution. Second, the town tag on the thanked names: 'RIP1C' and 'cargoxyz' are each suffixed '| Cariboo', which is what places the two as Cariboo players independently of the registry. Third, the emblems and flags bracketing the headline are recorded as printed and not identified; they are the announcer's own renderings. Fourth, the invite card is read as headed '[CC] Cariboo | Terra Nostra', showing '48 Online', '162 Members' and 'Est. Dec 2025' with a 'Go to Server' button; it is the Cariboo community's own server advertisement and not part of the announcement. The message is in English throughout. Nothing in the image carries a token, a link or a credential.",
+    "full_transcription": "C, xoxo  [badge: seal of the State of New York + 'NYC']  11/28/26, 17:06\n@everyone\n\n[emblem] [flag] **The Commonwealth of Cariboo is admitted to the Civic Commonwealth** [flag] [emblem]\n\nI am pleased to announce the admission of the Commonwealth of Cariboo to the Civic Commonwealth. We are very excited to welcome our brothers and sisters from across the continent into our community as we continue to grow and build together. We are reminded of our shared Cascadian heritage with Cariboo, and could not be more happy they have chosen to join forces with us.\n\nThank you to @[CC] RIP1C | Cariboo, @ProKarb56[COMMS OPEN], @cargoxyz | Cariboo, @ShadowTresses | Cariboo, @The_Last_Comment and welcome to the Civic Commonwealth!!\n\nDid this photoshoot take an hour? Yes.\n\nhttps://discord.gg/gGM5Um8ztf\n\n[Embedded server invite] [CC] Cariboo | Terra Nostra  -  48 Online  162 Members  -  Est. Dec 2025  -  [Go to Server]"
+  },
+  "analyst_notes": "What is established. On 28 November 2026 the account displaying as 'C, xoxo' with a New York device announced the admission of the Commonwealth of Cariboo to the Civic Commonwealth, and The Nostra Times News carried the announcement to this Ministry on 1 December. Confidence is high in the document and in the identity of the grouping, the latter fixed by this relay's own item of 28 November, whose Vinland instrument defines 'Civic Commonwealth' as the nation New_York together with the town Micoua and the city of Chicago. Claim and knowledge, kept apart. The admission itself is the announcer's own act and is high confidence as a publication. The 'shared Cascadian heritage' the announcer invokes is the announcer's characterisation: the register carries a nation Cascadia (king EmpressCorgo, capital Victoria), allied to New_York, but it carries no institutional tie between Cascadia and Cariboo, and the phrase is best read as the grouping's framing of why a north-western nation belongs with it. What is not established is the depth of the tie: the announcement recites no article, term or obligation, so whether Cariboo enters as a member on the Vinland model - with its mutual-defence and intelligence clauses - or as a looser associate cannot be read from this frame, and the checks that would settle it are the Commonwealth's own charter and Cariboo's own announcement channel. The registry cannot yet carry it: at the 19 November read Cariboo's only ally is Yucatan and the Commonwealth has no registry existence. That the admission comes two days before Cariboo's own crown changed hands (below, item bh-20261201-1577129621219053650-cariboo-new-leader-cargoxyz) is recorded as sequence, not as cause.",
+  "why_it_matters": "Cariboo, an eighty-one-resident nation of the Pacific north-west, has joined the New York-led Civic Commonwealth, tying itself to the eastern establishment - and doing so two days before its own crown passed to a new king, so a nation already being pulled into the North American camp changed hands at the same moment.",
+  "links_to_scan_data": [
+    "Cariboo",
+    "New_York",
+    "Civic_Commonwealth",
+    "Chicagoland",
+    "Micoua",
+    "Cascadia",
+    "Vinland",
+    "Yucatan",
+    "Ponderosa",
+    "RIP1C",
+    "cargoxyz",
+    "ShadowTresses",
+    "wishful_",
+    "EmpressCorgo",
+    "gray_space",
+    "Poopypoop112"
+  ],
+  "contact": "wishful_ (in-game; king of New_York and mayor of its capital New_York_City, registered 24 April 2026) is the standing hand of the Civic Commonwealth, first constituent named in its own definitions clause and the principal who would confirm the terms of Cariboo's admission. The same account style, 'C, xoxo' on a New York device, is this relay's recorded hand for the Commonwealth. For Cariboo, the announcing message names RIP1C (in-game; king of Cariboo and mayor and founder of its capital Ponderosa at the registry read of 19 November 2026) and cargoxyz (in-game; a Cariboo player, resident of Ponderosa) among the hands thanked."
+}

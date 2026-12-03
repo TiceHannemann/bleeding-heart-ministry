@@ -1,0 +1,35 @@
+{
+ "message_id": "1567199349921026150",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-03T15:45:02.610Z",
+ "posted_at": "2026-11-03T15:30:42.177000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Nunavut announces its new government**\n\nTags: `governance`\nReported by: @yergemite (Credit: @aetherous_pulse)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567199349921026150",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-03_102835.png",
+   "size": 72456,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567199090159128588/Screenshot_2026-11-03_102835.png?ex=6aeb4f64&is=6ae9fde4&hm=a8447140abfba6f30a07f33ddeff44f2c02e50c9588692025089b39805d41d84&",
+   "saved": "intel/attachments/1567199349921026150-Screenshot_2026-11-03_102835.png"
+  }
+ ],
+ "reactions": 0
+}

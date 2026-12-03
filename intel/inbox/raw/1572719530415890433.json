@@ -1,0 +1,35 @@
+{
+ "message_id": "1572719530415890433",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T21:45:54.393Z",
+ "posted_at": "2026-11-18T21:05:55.767000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Ukraine denounces Bagratid**\n\nTags: `conflict`\nReported by: @yergiπ (Credit: @dismantion)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572719530415890433",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 71488,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572718834043854878/image.png?ex=6aff640d&is=6afe128d&hm=b1a735d55c0dc7f9de15d10694318217d7a9f32d69fa422c388c656ab80a50a4&",
+   "saved": "intel/attachments/1572719530415890433-image.png"
+  }
+ ],
+ "reactions": 0
+}

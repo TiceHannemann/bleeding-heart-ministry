@@ -1,0 +1,35 @@
+{
+ "message_id": "1574909114939871246",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-24T23:02:09.995Z",
+ "posted_at": "2026-11-24T22:06:33.398000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The nation of Alabama merges with America**\n\nTags: `nation`\nReported by: @sgtfelix",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574909114939871246",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-24_220315.png",
+   "size": 47462,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574908478885990490/Screenshot_2026-11-24_220315.png?ex=6b075b51&is=6b0609d1&hm=42b7769b30ce3e4801de0641f86e8d88ee2f4ea753093389426522b4f36bffb8&",
+   "saved": "intel/attachments/1574909114939871246-Screenshot_2026-11-24_220315.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,41 @@
+{
+ "message_id": "1570117761634668586",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T17:39:22.621Z",
+ "posted_at": "2026-11-11T16:47:25.751000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Bavaria and Lower Saxony sign an NAP**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @mikhikioui)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570117761634668586",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 193250,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570117274889887876/image.png?ex=6af5ed29&is=6af49ba9&hm=ea17c71d46df7bda38e4fd17ef1a0d164a14bbcc8642d940c7d28c26f7457fb8&",
+   "saved": "intel/attachments/1570117761634668586-image.png"
+  },
+  {
+   "filename": "pact_nov11.png",
+   "size": 452837,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570117275325825095/pact_nov11.png?ex=6af5ed29&is=6af49ba9&hm=14f38c70e29b6a14886df7ade87e09d5196deed4aca7eac4723e44f0b38d88e0&",
+   "saved": "intel/attachments/1570117761634668586-pact_nov11.png"
+  }
+ ],
+ "reactions": 0
+}

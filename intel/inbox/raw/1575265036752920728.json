@@ -1,0 +1,35 @@
+{
+ "message_id": "1575265036752920728",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T22:41:11.805Z",
+ "posted_at": "2026-11-25T21:40:51.771000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Korea and Netherlands Sign an NAP**\n\nTags: `alliance`\nReported by: @7hoi (Credit: @yerg_9347)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575265036752920728",
+ "attachments": [
+  {
+   "filename": "IMG_8158.webp",
+   "size": 403448,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1575264795006075000/IMG_8158.webp?ex=6b08a72a&is=6b0755aa&hm=c32bb04f7233eb605c1b907b4e25c05d095a8907437263b653f988756b30386e&",
+   "saved": "intel/attachments/1575265036752920728-IMG_8158.webp"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,71 @@
+{
+  "item_id": "bh-20261111-1570140871565775013-canada-condemns-comoros",
+  "captured_at": "2026-11-11T18:56:40Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "Canada",
+    "Comoros"
+  ],
+  "summary": "A Chancellor of Canada published on 11 November 2026 an official condemnation of Comoros, stating that Comoros had robbed Canada's ally Australia and giving twenty-four hours' notice of unspecified reprisal, naming no Comorian party, making no demand and imposing no sanction or embargo.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-11T18:19:15.588Z",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "relation": "hostile",
+  "sources": [
+    {
+      "message_id": "1570140871565775013",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570140871565775013",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1570140871565775013",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-11T18:19:15.588000+00:00",
+      "attachment": "intel/attachments/1570140871565775013-Screenshot_2026-11-11_at_6.16.38_pm.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A message from the collection server carrying one image, 102 KB and 2532 by 268 pixels, read whole and again in crops of the message text and of the closing sentence. The image is a dark-theme Discord screenshot of a single post, cropped to a single band: a vertical amber bar down the left edge marking a server-wide ping, a circular avatar with a decoration, the display name with a town tag and a skull-and-letters role badge, a clock reading 5:13 pm, three short sentences of plain prose with an @everyone ping in front of the first, and beneath the message a reaction bar of twelve. There is no letterhead, no seal, no signature and no heading; the only formal element is the server-wide ping. The prose is written partly in the third person for the state - 'They robbed our allies australia' - and partly in the first person as a joke threat.",
+    "issuing_authority": "The post is headed 'Canada condemns cormoros' and speaks for the state in the first person plural, but it is not published by the crown. Its display name reads 'George | Calgary' with a skull-and-SEAF role badge, the town suffix being the form EarthMC players use to show where they live. The registry read at 18:54Z on 11 November 2026 holds no account named George, and the only registered account of that name in the town is its founder and mayor, CookiesByGeorge (registered 19 April 2026, first resident of eighteen); the town is Canadian and its nation payload names CookiesByGeorge the same day as one of Canada's three Chancellors, the others being RoomyBuffalo and Vicky151. Canada's crown is a different account: PaNd0Ra__b0X, king and mayor of the capital Vancouver. The posting is therefore a national officeholder's and not a private member's, but it is a Chancellor's, not the king's. The Nostra Times News carried the screenshot to the collection server and reports it as 'Reported by: @fordaloz', the account of the king of Songhai; the outlet is the relay, not a party.",
+    "key_text": "\"@everyone Canada condemns cormoros\" - the header, with the nation name misspelt. \"They robbed our allies australia. Thankyou for your attention to this matter. Patriots are in control. 24 hours before I disproportionally represent their race in the justice system.\" Not one Comorian player, town or account is named anywhere in the post, and the word 'rob' carries no figure, no town, no shop and no date. The closing sentence is a joke built on a meme of domestic American politics rather than on any military or economic measure available on the server.",
+    "trigger": "The stated cause is a robbery attributed to Comoros and suffered by Australia, which the registry confirms is Canada's ally and has been since a pact created on 19 April 2026, the day both nations were founded. Nothing else is offered: no incident is described, no sum is named, no town is named, no restitution is demanded, and no blockade, embargo, war declaration or killing is threatened in plain terms. The '24 hours' is attached to a joke sentence, not to a demand.",
+    "timing": "The relayed copy was created in the collection server at 18:19:15Z on 11 November 2026 and captured at 18:50:22Z. The post's own client clock reads 5:13 pm in a zone nowhere stated, and the screenshot file is named for a capture at 6.16.38 pm; on the relay's own convention, which put the previous evening's Australia post within about five minutes of its clock, the announcement was made at roughly 17:13Z and the outlet carried it about an hour later. It follows the Australian condemnation of Comoros carried in the same channel at 17:10:45Z, so the two great-power statements against Comoros were published within about an hour of one another, and this one refers to the Australian grievance as already public.",
+    "reactions": "The raw record logs zero reactions on the relayed copy, but the screenshot carries the original post's reaction bar: twelve in all - a wilted flower and a red heart at three each, a skull and a flame at two each, and a nerd face and a question mark at one each. The question mark and the nerd face are the pair that matter: they read as doubt and mockery rather than as support, and they sit in the same bar as the two warm reactions.",
+    "ocr_notes": "The image was read whole and again in crops of the message text and of the sentence beginning 'Patriots'. The text is short and was legible in full on every pass; four points belong on the record. First, the nation name is misspelt in the header as 'cormoros' and the ally's name is in lower case as 'australia', while the Discord caption filed by the outlet spells both correctly; the quotes here preserve the post's own spelling. Second, the sender's display name was read as 'George | Calgary' on every pass; the registry read at 18:54Z accepts exact names on its player endpoint but returned no object for the string George, for the string CookiesByGeorge or for the mayor's uuid given in the town payload, so that endpoint could not by itself confirm the account behind the nickname, and the identification rests on the town: Calgary is a Canadian town of eighteen residents whose founder and mayor is CookiesByGeorge, and Canada's nation payload lists CookiesByGeorge as a Chancellor. Third, the role badge beside the name was read as a skull and the letters SEAF; it is a Discord role in the source server and carries no in-game meaning. Fourth, the closing meme and the phrase 'disproportionally represent their race in the justice system' are reproduced verbatim, including the misspelling of disproportionality; they are the author's own joke and are not a statement of server policy.",
+    "full_transcription": "George | Calgary [skull] SEAF  5:13 pm\n\n@everyone **Canada condemns cormoros**\n\nThey robbed our allies australia. Thankyou for your attention to this matter. Patriots are in control. 24 hours before I disproportionally represent their race in the justice system.\n\n[Reactions] [wilted flower] 3   [red heart] 3   [skull] 2   [flame] 2   [nerd face] 1   [question mark] 1\n\n[Outlet caption, relayed via #chat-a]\n:emoji: **Canada condemns Comoros**\n\nTags: `conflict`\nReported by: @fordaloz"
+  },
+  "analyst_notes": "What is established and what is claimed. That a Canadian national officeholder published a public condemnation of Comoros on the evening of 11 November 2026 is established: the town in the display name is a registered Canadian town, its mayor and founder is a registered Chancellor of Canada, no other account in that town bears the nickname, and the post sits in an announcement channel under a server-wide ping. That Comoros robbed Australia is a claim resting on the same evening's earlier Australian statement and on nothing else in this document; neither post names a Comorian party, names a sum, names a town or produces a ledger, and Comoros's treasury stands at zero gold in the registry, which does not corroborate a gain of two thousand. That Australia is Canada's ally is confirmed by the registry twice over: each lists the other as an ally, and an active Canada-to-Australia pact has stood since 19 April 2026, the founding day of both nations.\n\nThe framing argues against reading this as the opening of a Canada-Comoros quarrel. The registry shows Canada has not moved: Comoros is not on Canada's seven-name enemy list (Namibia, James_Bay, Ming, PRC, FengTian, Earth and ROC), Canada has no embargo against Comoros, and Canada is not among Comoros's enemies because Comoros has none. The author is a Chancellor and not the crown, the threat of reprisal is attached to a joke sentence, and a reaction bar of twelve in which the question mark and the nerd face are prominent reads as doubt. This is an ally-amplification post: it repeats the Australian grievance to an audience, in the language of the state, without committing the Canadian state to anything the registry can see.\n\nThe check that would settle the underlying claim is the shop data behind Australia's nation shop - the per-shop sales and balance record - together with Comoros's own bank history, which the registry exposes; this relay holds neither. The check that would settle the author is a player lookup by token, which the public player endpoint is currently refusing for this town's accounts.\n\nThe pattern is the finding. Two of the server's larger nations, Australia at 597 residents and Canada at 470, condemned a thirteen-resident neutral nation within about an hour of one another on the evening of 11 November, on a theft neither can evidence and whose only named party in either document is a townsman of the complainant's own nation. Comoros has no enemies, sits neutral, holds no gold, and its capital is overclaimed; its four allies - Madagascar, Kerguelen, Rhodesia and Katanga - are the Indian Ocean and southern African group, none of which appears on either complainant's enemy list. What to watch next: whether Comoros enters Canada's enemy list or an embargo appears, which would turn a broadcast into a position; whether Australia's own list changes; and whether the third- and fourth-largest of Australia's ten allies follow Canada's lead.",
+  "why_it_matters": "A second great power, Canada, has now publicly condemned Comoros within an hour of Australia doing so, on an unevidenced theft, which reads as ally-amplification rather than a new front - but two of the server's largest nations speaking against one small neutral one in an evening is how a bloc position starts.",
+  "links_to_scan_data": [
+    "Canada",
+    "Comoros",
+    "Australia",
+    "Calgary",
+    "Vancouver",
+    "Moroni",
+    "CookiesByGeorge",
+    "PaNd0Ra__b0X",
+    "NathMN_",
+    "Panth_r",
+    "Vicky151",
+    "RoomyBuffalo",
+    "Madagascar",
+    "Kerguelen",
+    "Rhodesia",
+    "Katanga",
+    "Namibia",
+    "Sumatra",
+    "Zion",
+    "Baja",
+    "Texas",
+    "New_York",
+    "Vinland",
+    "Florida"
+  ],
+  "contact": "CookiesByGeorge (in-game; Chancellor of Canada and mayor of Calgary, the author of the condemnation)"
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1572997936428621937",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-19T15:52:55.634Z",
+ "posted_at": "2026-11-19T15:32:12.933000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Macedon joins the Georgian Empire**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572997936428621937",
+ "attachments": [
+  {
+   "filename": "IMG_8962.png",
+   "size": 192044,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572997629699428402/IMG_8962.png?ex=6b0067b3&is=6aff1633&hm=00d715b4297025a3d28f14b4bc3f13707ad988c990701d6654a7f79087290a30&",
+   "saved": "intel/attachments/1572997936428621937-IMG_8962.png"
+  }
+ ],
+ "reactions": 0
+}

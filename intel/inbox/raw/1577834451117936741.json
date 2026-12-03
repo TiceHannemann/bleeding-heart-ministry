@@ -1,0 +1,35 @@
+{
+ "message_id": "1577834451117936741",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-03T00:12:28.940Z",
+ "posted_at": "2026-12-02T23:50:47.893000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **St Kilda has been created**\n\nTags: `nation`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577834451117936741",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-02_184847.png",
+   "size": 7274,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577834146145902692/Screenshot_2026-12-02_184847.png?ex=6b12000f&is=6b10ae8f&hm=37acb55c048c927256d76f608cd30bfae8b718fd331b6459246ce1d3e208e4f3&",
+   "saved": "intel/attachments/1577834451117936741-Screenshot_2026-12-02_184847.png"
+  }
+ ],
+ "reactions": 0
+}

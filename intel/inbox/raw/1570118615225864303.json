@@ -1,0 +1,35 @@
+{
+ "message_id": "1570118615225864303",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T17:39:23.045Z",
+ "posted_at": "2026-11-11T16:50:49.263000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Georgia denounces Bagratid**\n\nTags: `conflict`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570118615225864303",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-11_at_4.45.34_pm.png",
+   "size": 848578,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570118375647084674/Screenshot_2026-11-11_at_4.45.34_pm.png?ex=6af5ee30&is=6af49cb0&hm=e8d4257952d45d5df2ee4f39de5c2244542d73e5ddb04ad4f31c83929c4e20f4&",
+   "saved": "intel/attachments/1570118615225864303-Screenshot_2026-11-11_at_4.45.34_pm.png"
+  }
+ ],
+ "reactions": 0
+}

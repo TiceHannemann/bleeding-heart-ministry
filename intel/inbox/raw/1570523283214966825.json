@@ -1,0 +1,35 @@
+{
+ "message_id": "1570523283214966825",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-12T20:24:25.258Z",
+ "posted_at": "2026-11-12T19:38:49.630000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sumatra joins Japan’s meganation**\n\nTags: `nation, alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570523283214966825",
+ "attachments": [
+  {
+   "filename": "IMG_1379.png",
+   "size": 537832,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570523089685577758/IMG_1379.png?ex=6af7671b&is=6af6159b&hm=52481804469ad6e3904934c01cc8607581cf4a7e64c9ec1b7c94e5fafb7de226&",
+   "saved": "intel/attachments/1570523283214966825-IMG_1379.png"
+  }
+ ],
+ "reactions": 0
+}

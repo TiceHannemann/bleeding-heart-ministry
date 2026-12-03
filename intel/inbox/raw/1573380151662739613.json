@@ -1,0 +1,28 @@
+{
+ "message_id": "1573380151662739613",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-11-20T17:17:58.235Z",
+ "posted_at": "2026-11-20T16:51:00.146000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "1077048649353277510",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "episcopal-announcements"
+ },
+ "author": {
+  "id": "1567143187661725706",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #episcopal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":DIocese_Salzburg:  | @Diocese of Salzburg \n🇩🇪  | **Monthly report**\n\nLaudetur Iesus Christus et Maria semper Virgo,\nDear brothers and sisters in Christ,\n\nAs I have finally found some time in between my exams, I thought it was time to give an update on the development of our Diocese of Salzburg. Over the past few weeks, several initiatives and projects have been undertaken.\nShortly after the Diocese was established, I talked with the leaders of various nations across Germany. I was particularly grateful for the warmth and kindness with which some of them welcomed their new Bishop and the Church.\n\nAnother project that has been undertaken is the design of a chapel and the gathering of materials for its construction in the main city of our Diocese. Many people, including Sazinom and Moaterowy, whom I would like to sincerely thank for their work and dedication, have greatly contributed to its design. The chapel will hopefully be completed and consecrated in the coming weeks.\nUnfortunately, due to limited time and gold, the construction of the Cathedral has been postponed until further notice. Nevertheless, it remains an important project for the future development of the Diocese, and I hope to resume it once circumstances permit.",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1573380151662739613",
+ "attachments": [],
+ "reactions": 0
+}

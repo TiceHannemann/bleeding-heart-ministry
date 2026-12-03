@@ -1,0 +1,35 @@
+{
+ "message_id": "1571299253299585095",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T23:32:30.720Z",
+ "posted_at": "2026-11-14T23:02:15.315000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Spain condemns European_Union**\n\nTags: `conflict`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571299253299585095",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-14_175929.png",
+   "size": 85404,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571298800625258516/Screenshot_2026-11-14_175929.png?ex=6afa398b&is=6af8e80b&hm=118113f7300efc745823e960279566eba72a394a09f6a4646ae87a26276e14df&",
+   "saved": "intel/attachments/1571299253299585095-Screenshot_2026-11-14_175929.png"
+  }
+ ],
+ "reactions": 0
+}

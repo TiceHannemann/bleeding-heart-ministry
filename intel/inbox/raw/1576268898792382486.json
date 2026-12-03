@@ -1,0 +1,35 @@
+{
+ "message_id": "1576268898792382486",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-28T16:11:18.362Z",
+ "posted_at": "2026-11-28T16:09:51.132000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Libya and Turkiye sign a treaty**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @hasanhasa)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576268898792382486",
+ "attachments": [
+  {
+   "filename": "t-l.png",
+   "size": 1441774,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576268188650307584/t-l.png?ex=6b0c4da5&is=6b0afc25&hm=05c4fb832db8f5cf50f97cbbfe5d8081359476135585f9d370c660d6120e868d&",
+   "saved": "intel/attachments/1576268898792382486-t-l.png"
+  }
+ ],
+ "reactions": 0
+}

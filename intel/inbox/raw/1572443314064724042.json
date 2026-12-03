@@ -1,0 +1,41 @@
+{
+ "message_id": "1572443314064724042",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-18T02:48:52.090Z",
+ "posted_at": "2026-11-18T02:48:20.657000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Russian Republic and Florida sign an alliance and declare war on Gulf Union**\n\nTags: `alliance, conflict`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572443314064724042",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-17_214234.png",
+   "size": 192732,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572443076667117588/Screenshot_2026-11-17_214234.png?ex=6afe633c&is=6afd11bc&hm=a6b354fcb4beaa7e37aca86b8eba09ae906b1b288b6127f719d0ab4eeda1bfa9&",
+   "saved": "intel/attachments/1572443314064724042-Screenshot_2026-11-17_214234.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 254500,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572443076943675492/image.png?ex=6afe633c&is=6afd11bc&hm=157a4a8e0bf9e55da4c176aea856652e6e3a13084bf82e80b9871bbdc8d18966&",
+   "saved": "intel/attachments/1572443314064724042-image.png"
+  }
+ ],
+ "reactions": 0
+}

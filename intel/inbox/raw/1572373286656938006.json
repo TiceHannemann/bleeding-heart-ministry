@@ -1,0 +1,35 @@
+{
+ "message_id": "1572373286656938006",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T22:32:52.108Z",
+ "posted_at": "2026-11-17T22:10:04.822000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Newfoundland and Brazil sign an alliance**\n\nTags: `alliance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572373286656938006",
+ "attachments": [
+  {
+   "filename": "IMG_1390.png",
+   "size": 536630,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572373087977209966/IMG_1390.png?ex=6afe220d&is=6afcd08d&hm=a3c2400046868a1e57aa028c6ed8a9ba6e80ab98386c8c0700184e9d5ed5f77f&",
+   "saved": "intel/attachments/1572373286656938006-IMG_1390.png"
+  }
+ ],
+ "reactions": 0
+}

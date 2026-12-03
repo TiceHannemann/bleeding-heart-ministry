@@ -1,0 +1,39 @@
+{
+  "item_id": "bh-20261114-1571268444366704723-european-union-founded",
+  "captured_at": "2026-11-14T21:29:06Z",
+  "type": "server_news",
+  "nations": ["European Union"],
+  "summary": "The nation of European Union was founded on 14 November 2026 by the player Martinoudu62, the establishment carried by the server's own Towny broadcast and reported the same evening by The Nostra Times.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-14T20:59:49.893000+00:00",
+  "tags_from_source": ["server"],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1571268444366704723",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571268444366704723",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-14T20:59:49.893000+00:00",
+      "attachment": "intel/attachments/1571268444366704723-Screenshot_20261114_155604.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A cropped screenshot of the Minecraft in-game chat, taken from the server's Towny plugin broadcast, on the default dark chat overlay with wooden-plank blocks visible behind it. The line carries the player's head icon and the gold [Towny] tag ahead of cyan broadcast text.",
+    "issuing_authority": "The EarthMC server itself: the line is the Towny plugin's automated nationwide broadcast, not a player statement. The Nostra Times News, a player-run newspaper, relayed it as a report credited to @fordaloz.",
+    "key_text": "\"[Towny] Martinoudu62 created a new nation called European Union\"",
+    "trigger": "Not stated. A nation founding is a registry event; the broadcast gives no reason, no territory and no prior nation named as a parent.",
+    "timing": "The broadcast is the event. The newspaper relayed it at 20:59:49 UTC on 14 November 2026; the screenshot's own client clock reads 15:56:04.",
+    "reactions": "None on the relayed copy in the collection server.",
+    "ocr_notes": "The screenshot is small (23 KB) and the chat text wraps after 'European', with 'Union' on the second line; the reading is unambiguous on every pass. The founder's name is rendered in Minecraft's bitmap font and reads plainly as Martinoudu62. No nation tag, town name, population or claim size appears in the crop, so the item records only the founding.",
+    "full_transcription": "[Towny] Martinoudu62 created a new nation called European Union\n\nOutlet caption, as relayed: The nation of European Union was established by Martinoudu62 — Tags: server — Reported by: @fordaloz"
+  },
+  "analyst_notes": "What is established: the server's own Towny plugin broadcast the founding of a nation named European Union by the player Martinoudu62 on 14 November 2026, and a player-run newspaper relayed it the same evening. What is not established: the nation's capital, town count, population, location or government, none of which appears in the crop; nor Martinoudu62's prior nation or standing. This item is recorded chiefly because a French announcement relayed in the same batch (bh-20261114-1571270520580743340-france-hostile-eu-embargo) declares this same nation an enemy and embargoes it within about ten minutes of the founding broadcast — the founding and the French reaction are the same day's events and should be read together. The check that would settle the nation's substance is a registry read of European Union's town count, capital and founder, which this relay has not yet taken. Watch next for a European Union announcement channel joining this relay's follows, and for any European in-game statement answering France.",
+  "why_it_matters": "A new nation named European Union has entered the world and been placed under French enmity and embargo in the same hour, so its founding is the first fact of a live dispute rather than a neutral registry entry.",
+  "links_to_scan_data": ["European Union", "France", "Martinoudu62"]
+}

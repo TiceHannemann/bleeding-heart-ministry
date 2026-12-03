@@ -1,0 +1,35 @@
+{
+ "message_id": "1569125327907590267",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-08T23:07:20.361Z",
+ "posted_at": "2026-11-08T23:03:51.112000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569125327907590267",
+ "attachments": [
+  {
+   "filename": "Florida__Zion.png",
+   "size": 382829,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1569125277265695000/Florida__Zion.png?ex=6af2514b&is=6af0ffcb&hm=ac9b2b0f541d508f47dbab72a041c9aef87d557d5ac3c9cca80bee16771670b0&",
+   "saved": "intel/attachments/1569125327907590267-Florida__Zion.png"
+  }
+ ],
+ "reactions": 0
+}

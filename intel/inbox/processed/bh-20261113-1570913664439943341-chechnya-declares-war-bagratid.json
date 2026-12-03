@@ -1,0 +1,59 @@
+{
+  "item_id": "bh-20261113-1570913664439943341-chechnya-declares-war-bagratid",
+  "captured_at": "2026-11-13T22:21:00Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "Chechnya",
+    "Bagratid"
+  ],
+  "summary": "The Chechen Republic of Ichkeria declared a state of war on Bagratid on 13 November 2026, saying its armed forces were mobilised immediately in support of Armenia, and the live registry read at 22:19Z that day already lists Chechnya among Bagratid's declared enemies while Chechnya's own enemies list remains empty and shows no war recorded in return.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-13T21:30:03.767Z",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "relation": "hostile",
+  "sources": [
+    {
+      "message_id": "1570913664439943341",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570913664439943341",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1570913664439943341",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-13T21:30:03.767000+00:00",
+      "attachment": "intel/attachments/1570913664439943341-Screenshot_2026-11-13_162246.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A dark-theme Discord screenshot of one post in a nation channel, forty-six kilobytes and wide in format, read whole and again in crops of the header, the prose and the reaction bar. There is no letterhead, seal or signature: the marks of office are the bold centred heading 'OFFICIAL DECLARATION OF WAR', a server-wide @everyone ping, and the author's display name. The body is four short paragraphs of plain prose, the last of which is written in a script-like display font. Beneath the message sits a reaction bar spelling 'BASED' in individual letter-block reactions with a fire emoji.",
+    "issuing_authority": "The post is written in the first person plural by an author whose display name reads 'Sayfoulpe', shown in green. The live EarthMC registry, read at 22:19Z on 13 November 2026, records Chechnya's king as Sayfoulpe and the mayor of its capital town Groznyi as Sayfoulpe - the same spelling in both places - and the outlet The Nostra Times News itself headed the relayed screenshot 'Chechnya declares war on Bagratid'. The identification of the author with Chechnya's head of state is therefore accepted, though with one caution recorded: the registry's player endpoint would not resolve the name 'Sayfoulpe' on a direct query even though the name appears in the registry's own full player list, so the identification rests on the nation and town records rather than on a player record, and the account behind it is not otherwise confirmed. The outlet is the relay, not a party to the declaration.",
+    "key_text": "\"OFFICIAL DECLARATION OF WAR / Following the declaration of war between Armenia and Bagratid, Chechnya hereby declares a state of war with the nation of Bagratid. / With Bagratid citizens hunting Armenians, we could not sit by and watch. / Following this declaration, effective immediately, All armed forces of Chechnya shall be mobilized to aid in the war against Bagratid.\" - preceded by a server-wide @everyone ping.",
+    "trigger": "The stated cause is Armenia's declaration of war on Bagratid the previous day, and a claim of active predation: the text says Bagratid's citizens are hunting Armenians and that Chechnya could not stand aside. No ultimatum, demand, territorial claim or condition of withdrawal is attached; the declaration is unconditional and asserts immediate mobilisation.",
+    "timing": "The screenshot carries a client clock of 2:38 PM in a zone nowhere stated and no date divider; the file was captured by its author at 16:22:46 by its own name. The outlet carried the screenshot to the collection server at 21:30:03Z on 13 November 2026 and the raw record was captured at 22:13:28Z that day. Armenia's declaration of war on Bagratid was relayed on 12 November, so this follows it by roughly one day.",
+    "reactions": "The relayed copy logs zero reactions, but the screenshot carries the original post's own bar: individual letter-block reactions spelling 'BASED' and a fire emoji, each standing at two. The counts are low and the sentiment domestic - the author's own audience applauding the declaration - and carry no independent weight.",
+    "ocr_notes": "The image was read whole and again in crops of the header, the prose and the reaction bar; the prose is short, clean and was legible in full on every pass. Four points are recorded rather than smoothed over. First, no date divider or channel name is present in the crop, so the post is dated only by the outlet's relay time and the client clock. Second, the closing paragraph is set in a decorative script face that was read as 'All armed forces of Chechnya shall be mobilized to aid in the war against Bagratid'; the lettering is legible and the reading is confident, but it is not a standard face and the wording is given as read. Third, the author's green display name carries no readable role tag, so the office is inferred from the registry and the outlet's heading alone. Fourth, the declaration names no ally other than Armenia and quotes no treaty; the link to Armenia rests on the same day's Treaty of Yerevan, recorded separately, and on the registry, which lists Chechnya and Byzantium as mutual allies and Byzantium as a declared enemy of Bagratid.",
+    "full_transcription": "Sayfoulpe  [2:38 PM]\n\n@everyone\n\n**OFFICIAL DECLARATION OF WAR**\n\nFollowing the declaration of war between Armenia and Bagratid, Chechnya hereby declares a state of war with the nation of Bagratid.\n\nWith Bagratid citizens hunting Armenians, we could not sit by and watch.\n\nFollowing this declaration, effective immediately, All armed forces of Chechnya shall be mobilized to aid in the war against Bagratid.\n\n[Reactions] B 2   A 2   S 2   E 2   D 2   fire 2   (add-reaction)\n\n[Outlet caption, relayed via #chat-a]\n:emoji: **Chechnya declares war on Bagratid**\n\nTags: `conflict`\nReported by: @yergiπ"
+  },
+  "analyst_notes": "What is established and what is claimed. That this text was published on 13 November 2026 by an author signing as Sayfoulpe is established by the image. That the author is Chechnya's head of state rests on the registry's nation and town records, both of which spell the name identically, and on the outlet's heading; it is strong but not corroborated by a player record, and should be held as such. The whole substantive claim in the document - that Bagratid's citizens are hunting Armenians - is an assertion by a belligerent with no evidence attached, and is exactly the class of statement the contract requires be separated from knowledge. Confidence is high in the act of declaring war, low in the fact it asserts.\n\nThe military weight is small and the political weight is not. The registry read at 22:19Z on 13 November 2026 makes Chechnya a nation of thirteen residents in three towns, against Bagratid's twenty-eight residents in five; Chechnya cannot threaten Bagratid's heartland on its own, and Chechnya's own enemies list is empty, so the game itself has not recorded a state of war in return. What the declaration does is open a second front in a quarrel that had been one of words: Armenia declared war on the 12th, and Chechnya has now joined it in arms. Chechnya is in any case already inside the same hostile network - the registry lists Byzantium as a mutual ally of both Chechnya and Armenia and as a declared enemy of Bagratid, alongside Katanga - so the declaration makes public a division that the allies lists already implied.\n\nChecks that would settle the open questions: whether Chechnya's enemies list or Bagratid's allies list moves to record the war formally; whether any Chechen town is actually raided, which would turn the declaration into a fact of arms; and whether the Georgian or Byzantine crowns, both of which condemned Bagratid this week, endorse the Chechen declaration or distance themselves from it.",
+  "why_it_matters": "A second state has entered the Bagratid quarrel in arms rather than in print, giving Armenia a declared co-belligerent one day after its own declaration of war - a small nation, but the first ally to commit forces rather than issue a denunciation.",
+  "links_to_scan_data": [
+    "Chechnya",
+    "Bagratid",
+    "Armenia",
+    "Byzantium",
+    "Katanga",
+    "Groznyi",
+    "Gyumri",
+    "Tahran",
+    "Manzikert",
+    "Sayfoulpe",
+    "Tldigi",
+    "Illmenia"
+  ],
+  "contact": "Sayfoulpe (in-game; king of Chechnya and mayor of its capital town Groznyi, the probable author of the declaration of war)"
+}

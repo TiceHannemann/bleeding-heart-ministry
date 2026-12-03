@@ -1,0 +1,35 @@
+{
+ "message_id": "1575280048926236734",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T22:41:12.317Z",
+ "posted_at": "2026-11-25T22:40:30.952000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## The Golden Globe, ISSUE XIX (late but GREAT)!\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575280048926236734",
+ "attachments": [
+  {
+   "filename": "america_nato.png",
+   "size": 872513,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1575279998791585812/america_nato.png?ex=6b08b552&is=6b0763d2&hm=d47bc9d97df28aaf5457828abab7a8742b82286e4d963a33d43614374c35bb27&",
+   "saved": "intel/attachments/1575280048926236734-america_nato.png"
+  }
+ ],
+ "reactions": 0
+}

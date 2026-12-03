@@ -1,0 +1,35 @@
+{
+ "message_id": "1571312286285435075",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T00:36:30.869Z",
+ "posted_at": "2026-11-14T23:54:02.621000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **France embargoes European_Union**\n\nTags: `conflict`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571312286285435075",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-14_185157.png",
+   "size": 42958,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571312104189853806/Screenshot_2026-11-14_185157.png?ex=6afa45ef&is=6af8f46f&hm=f96e1649ac293e1c8283550b52ebad27f8aec51f7ecd62c5bd57795a2f01331b&",
+   "saved": "intel/attachments/1571312286285435075-Screenshot_2026-11-14_185157.png"
+  }
+ ],
+ "reactions": 0
+}

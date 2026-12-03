@@ -1,0 +1,28 @@
+{
+ "message_id": "1577750516107055107",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-02T19:03:28.384Z",
+ "posted_at": "2026-12-02T18:17:16.227000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Royal News \nSumer has joined the IDA.",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577750516107055107",
+ "attachments": [],
+ "reactions": 0
+}

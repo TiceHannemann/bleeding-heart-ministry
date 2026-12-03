@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261105-1567830843458719805-sumer-vizier",
+  "captured_at": "2026-11-05T10:32:00Z",
+  "type": "leadership_or_internal",
+  "nations": ["Sumer"],
+  "summary": "Sumer promoted Oscario, the mayor of New_Reykjavik, to the office of Vizier, a minister-level post in the Kingdom's patrimonial government, in a one-line notice carried by the nation's own announcements channel.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-05T09:20:01.969Z",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1567830843458719805",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567830843458719805",
+      "origin": "Kingdom of Sumer #announcements",
+      "origin_guild_id": "1512334178094678137",
+      "origin_channel_id": "1549454775391752212",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-05T09:20:01.969Z",
+      "extraction": "text-only — no image on the message; the text is the whole document"
+    }
+  ],
+  "evidence": {
+    "document_type": "One-line promotion notice posted by the Kingdom of Sumer in its own announcements channel, mirrored into the collection server by channel-follow rather than relayed by the news outlet",
+    "issuing_authority": "The Kingdom of Sumer — posted through the announcements-channel webhook, so the individual author is not shown",
+    "key_text": "\"Promotion alert ⚠️\" — \"@Oscario | NR --> Vizier\"",
+    "trigger": "None stated. The notice names the man, the office and nothing else; no portfolio, no reason, no ceremony.",
+    "timing": "Posted at 09:20:01 UTC on 5 November 2026 and staged by the relay the same morning, one hour and three minutes later. It falls two days after the nation's wiki was last edited and on the same morning that Sumer's own quarrel with Persia is still live in the game registry.",
+    "reactions": "None at capture. The post was under an hour old when mirrored, so this is latency rather than indifference.",
+    "ocr_notes": "No image was attached, so there was nothing to OCR and no transcription risk on the document side; the uncertainty sits in two names rather than in glyphs. First, '@Oscario' is matched to the in-game account Oscario01 — mayor of New_Reykjavik in Sumer, the only close match in the game registry — but the notice does not give an in-game name and the identification is by name and town tag together, not stated. Second, 'NR' is not one of Sumer's government titles. The display-name convention in this community is 'name | town' (Salty | Arkhangelsk, Mine_bee | Babylon, Adrl_20 | Pamphylia), and New Reykjavik abbreviates to NR, so 'NR' is almost certainly the town tag and the notice reads as 'Oscario of New Reykjavik, promoted to Vizier'. It could conceivably be a junior office or a Discord role, but the announcement does not gloss it and no title of that shape is recorded elsewhere for Sumer.",
+    "full_transcription": "Promotion alert ⚠️\n\n@Oscario | NR --> Vizier"
+  },
+  "analyst_notes": "The notice is a single line with no portfolio, no ceremony and no statement of policy, so its worth is the contact register rather than the news: it names a new minister-level officer of a nation the Kingdom is currently watching, and it dates the appointment to the morning of 5 November. Three things about the office can be settled from outside the announcement. First, Vizier is a real Sumerian government title and not a Discord honour: the nation's own wiki, last edited on 3 November, lists Mine_bee as Grand Vizier and Legate of the West, Avesa_Vulpe as Vizier of Foreign Affairs, Threnodie as Vizier of the Community and Arsonixum as Vizier of Agrabah, all serving a patrimonial monarchy under Andakira as King and Sonion of Agrabah. Second, the title carries no in-game rank: the same wiki glosses the Grand Vizier's office as Chancellor, which is a Towny nation rank, and the game registry read at 10:26 UTC today lists only Andariyen and Mine_bee as Sumer's Chancellors while Avesa_Vulpe — a Vizier by the wiki — sits at the default nation rank of Colonist. The promotion recorded here is therefore a government appointment, and no movement should be expected in Sumer's in-game rank list; a later scan still showing Oscario01 as a Colonist is consistent with this document, not a contradiction of it. Third, the likeliest occasion for the appointment is a vacancy: the wiki records Sumer's Eastern Province as led by '[VACANT]' and places New Reykjavik inside that province, so the promotion of the town's mayor follows the vacancy by two days and may fill it. That reading is the analyst's and not the announcement's, and it is the thing to watch — if the next Sumerian notices style him Vizier of the East or governor of the province, the vacancy has been closed; if another name appears in that post, the promotion is a general one. Two smaller observations. The promoted man is new to the nation and rising quickly: the registry shows the account joining New Reykjavik on 27 October, eight days before the promotion, though the account itself was registered in April 2023, owns a five-resident town founded on 23 October and carries a fief-style Icelandic title, so this is a veteran player advancing fast in a kingdom he entered last week. And the appointment should not be stretched into a change of foreign policy: the foreign affairs portfolio at Sumer lies with Avesa_Vulpe, no portfolio is stated here, and no stance is announced, so the quarrel with Persia is untouched by it. For context on that quarrel, the same registry read shows Sumer allied to Nubia, Songhai, Narmada, Egypt, Angola, Lake_Victoria and Mali with a single declared enemy, Saudi_Arabia — not Persia — while Persia lists Sumer as its only enemy, so the enmity remains one-directional in the game's own record and this domestic appointment does not bear on it either way. The heavier reading of the item is deliberately resisted: one line of promotion is not evidence of a reorganisation, and the check that would change that judgement — a fuller list of Sumer's government, or a name for the Eastern Province — has not yet been posted.",
+  "why_it_matters": "Sumer has named a new minister-level officer, adding another reachable officeholder to the contact register for a nation the Kingdom is watching while its quarrel with Persia runs.",
+  "links_to_scan_data": ["Sumer", "New_Reykjavik", "Oscario01", "Agrabah", "Babylon", "Andakira", "Andariyen", "Mine_bee", "Avesa_Vulpe", "Threnodie", "Arsonixum"],
+  "contact": "Oscario01 (in-game), Vizier of Sumer and mayor of New_Reykjavik"
+}

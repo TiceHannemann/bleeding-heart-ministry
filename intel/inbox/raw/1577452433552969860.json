@@ -1,0 +1,41 @@
+{
+ "message_id": "1577452433552969860",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T23:17:26.653Z",
+ "posted_at": "2026-12-01T22:32:47.808000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Narmada and Soviet Union sign an NAP**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577452433552969860",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-01_172933.png",
+   "size": 238513,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577452117222883509/Screenshot_2026-12-01_172933.png?ex=6b109c44&is=6b0f4ac4&hm=5ebaa4114a9da1bc191c148c554429cdea7159b512b40d563fe388c5a23cefbd&",
+   "saved": "intel/attachments/1577452433552969860-Screenshot_2026-12-01_172933.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 2795203,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577452117658968096/image.png?ex=6b109c44&is=6b0f4ac4&hm=719d1040ac8cba824eedc001d9f937c5a4e7d756900c67a9c305912656210604&",
+   "saved": "intel/attachments/1577452433552969860-image.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,11 @@
+{
+  "message_id": "1577465877643661404",
+  "discarded_at": "2026-12-02T00:30:00Z",
+  "channel": "#chat-a",
+  "origin": "Kingdom of Sumer #announcements",
+  "origin_message_id": "1577465877643661404",
+  "posted_at": "2026-12-01T23:26:13.129000+00:00",
+  "reason_code": "real_world",
+  "reason": "One-line message on a real-world figure's death, no in-game event and no attachment; real-world news, not EarthMC intelligence.",
+  "attachments": 0
+}

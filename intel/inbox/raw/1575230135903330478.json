@@ -1,0 +1,28 @@
+{
+ "message_id": "1575230135903330478",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T19:32:11.709Z",
+ "posted_at": "2026-11-25T19:22:10.760000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "706710184638021673",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "papal-announcements"
+ },
+ "author": {
+  "id": "1567143164257632306",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #papal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Archdiocese of Gniezno \n:Holy_See: **| Episcopal Elevation**\n\nThe Diocese of Gniezno is elevated to Metropolitan Archdiocese.\n\nI hereby elevate His Excellency, @Archbishop CatchOx, OSB to Metropolitan Archbishop of Gniezno.\n\n*Dominus conservet eum, et vivificet eum, et beatum faciat eum in terra.*\n*Pod Twoją obronę Królowo Polski*\n\nBenedictvs P. P. XVIII",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1575230135903330478",
+ "attachments": [],
+ "reactions": 0
+}

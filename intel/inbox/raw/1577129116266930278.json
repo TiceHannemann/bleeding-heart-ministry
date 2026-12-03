@@ -1,0 +1,35 @@
+{
+ "message_id": "1577129116266930278",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T01:12:24.563Z",
+ "posted_at": "2026-12-01T01:08:02.960000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Cariboo joins the Civic Commonwealth**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @sizzlingcheetah)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577129116266930278",
+ "attachments": [
+  {
+   "filename": "cariboo.jpg",
+   "size": 279043,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577128870346236035/cariboo.jpg?ex=6b0f6f38&is=6b0e1db8&hm=fc534adcd57f4d09bdf508904bd53d2fe36d0c02d586d61ccaee707f1b082da2&",
+   "saved": "intel/attachments/1577129116266930278-cariboo.jpg"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1570155431299391560",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T19:57:23.020Z",
+ "posted_at": "2026-11-11T19:17:06.899000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Newfoundland announces their government**\n\nTags: `governance`\nReported by: @yergiπ (Credit: @loganslair1)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570155431299391560",
+ "attachments": [
+  {
+   "filename": "IMG_3182.png",
+   "size": 148995,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570154928217915483/IMG_3182.png?ex=6af6103a&is=6af4beba&hm=a5d978c35bb1aa5b1f14d6b41968224e8b8a22cd107449d8ba8561a64de0f688&",
+   "saved": "intel/attachments/1570155431299391560-IMG_3182.png"
+  }
+ ],
+ "reactions": 0
+}

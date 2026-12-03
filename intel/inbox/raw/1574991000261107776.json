@@ -1,0 +1,35 @@
+{
+ "message_id": "1574991000261107776",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-25T03:37:09.786Z",
+ "posted_at": "2026-11-25T03:31:56.380000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mojave Declares Victory over Alabama**\n\nTags: `conflict`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1574991000261107776",
+ "attachments": [
+  {
+   "filename": "image_2026-11-25_133007649.png",
+   "size": 45874,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1574990574254297088/image_2026-11-25_133007649.png?ex=6b07a7c6&is=6b065646&hm=b51d0d47e8771607818dbbb62604558a2303c3b3559914a376053580c929e5e9&",
+   "saved": "intel/attachments/1574991000261107776-image_2026-11-25_133007649.png"
+  }
+ ],
+ "reactions": 0
+}

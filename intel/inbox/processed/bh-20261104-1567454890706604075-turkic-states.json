@@ -1,0 +1,39 @@
+{
+  "item_id": "bh-20261104-1567454890706604075-turkic-states",
+  "captured_at": "2026-11-04T09:15:22Z",
+  "type": "alliance",
+  "nations": ["Sicily", "Uzbekistan", "Soviet_Union", "Libya"],
+  "summary": "Sicily, Uzbekistan, Soviet_Union and Libya created the Organisation of Turkic States, a four-nation alliance registered in game as a pact, comprising 149 towns and 623 residents.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-04T08:26:07.848Z",
+  "tags_from_source": ["alliance"],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1567454890706604075",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567454890706604075",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-04T08:26:07.848Z",
+      "attachment": "intel/attachments/1567454890706604075-IMG_8013.webp",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Screenshot of a Discord announcement by the Sicilian representative, written bilingually in Turkish and English and carrying an @Verified Member ping, followed by the EarthMC Stats bot's alliance-registration embed for the same alliance. The outlet relayed it with the one-line caption naming the four nations and its own tag, alliance, crediting omerpasa1 via the reporter 7hoi.",
+    "issuing_authority": "ÖmerPaşa | Sicily [SITH] (Discord), the announcement's author and the organising party; the EarthMC Stats bot embed records the alliance's Discord representative as omerpasa1. No head of state, government or foreign ministry of any of the four nations is cited as having issued the text.",
+    "key_text": "Türk Devletler Teşkilatı resmi olarak oluşturulmuştur. Hayırlara vesile olsun. ☪️🐺🏹 / The Organisation of Turkic States has been officially established. May it lead to good outcomes. ☪️🐺🏹 — Successfully created alliance: Alliance Info | Organisation of Turkic States. Leader(s): None. Discord Representative: omerpasa1. Towns: 149. Nations: 4. Residents: 623. Size: 13,346 (Valued At 220,688). Type: Pact. Colours: No colours set. Registered: 4 Kasım 2026 06:55. Last Updated: 4 Kasım 2026 06:55. Nations [4]: Libya, Sicily, Soviet_Union, Uzbekistan.",
+    "trigger": "Not stated in the announcement, which carries no founding declaration, no treaty text and no list of aims beyond the establishment itself. The in-game registry entry was created at the same moment the announcement was posted, and the announcement was edited shortly afterwards (the client's edited marker), so the visible text is not necessarily the first wording.",
+    "timing": "The registry embed is stamped 4 Kasım 2026 06:55 and the announcement 07:20, in the Turkish locale of the screenshot (UTC+3), so the two are twenty-five minutes apart within the founding hour. The relayed post that carried the screenshot into the collection server is stamped 2026-11-04T08:26:07.848Z. The image gives no unambiguous UTC instant for the founding itself — read the in-image times as local, not UTC.",
+    "reactions": "No reactions recorded on the relayed post in the collection server.",
+    "ocr_notes": "Read twice, once on the full frame and once on the embed card alone, with identical results for every figure. The screenshot's interface and both displayed timestamps are in Turkish; the alliance name is spelt Organisation (British s) by the stats bot and no alternative spelling appears in the image. The alliance type renders as Pact — that is EarthMC's registry category for the alliance, not evidence of a separate non-aggression instrument — and no colours are set. The Leader(s) field genuinely reads None; no name is truncated or obscured there. Resident count carries a person glyph and size carries a shield glyph; neither affects the figures. Custom server emoji in the announcement body (crescent, wolf, bow) do not encode further meaning.",
+    "full_transcription": "ÖmerPaşa | Sicily [SITH] — 07:20 — Türk Devletler Teşkilatı resmi olarak oluşturulmuştur. Hayırlara vesile olsun. ☪️🐺🏹 / The Organisation of Turkic States has been officially established. May it lead to good outcomes. ☪️🐺🏹 @Verified Member (edited).\n\nEarthMC Stats — 06:55 — Successfully created alliance:\nAlliance Info | Organisation of Turkic States\nLeader(s): None\nDiscord Representative: omerpasa1\nStats — Towns: 149 | Colours: No colours set. | Type: Pact\nNations: 4\nResidents: 623\nSize: 13,346 (Valued At 220,688)\nRegistered: 4 Kasım 2026 06:55 — Last Updated: 4 Kasım 2026 06:55 — 22 dakika önce\nNations [4]: Libya, Sicily, Soviet_Union, Uzbekistan\nEMCS is open source on GitHub. PRs welcome!\n\nNostra Times caption: Sicily, Uzbekistan, Soviet_Union, and Libya Create the Organisation of Turkic States — Tags: alliance — Reported by 7hoi (Credit: omerpasa1)."
+  },
+  "analyst_notes": "The founding is a fact, not a claim: two independent parts of the same screenshot agree — the announcement and the game's own registry entry, created twenty-five minutes earlier and naming the same four nations. The framing is where the claim lies. Nothing in the image states a purpose, a duration, an obligation, a war aim or a target, and the tag 'alliance' is the outlet's classification matching the registry's own category (Pact), so the substance of the instrument is unknown beyond its existence and size. The 'Turkic' name is a cultural and linguistic banner rather than a geographic one: Uzbekistan and Soviet_Union fit it, Sicily and Libya do not, and the organising voice is a Turkish-speaking Sicilian player, which makes this look like a language-community bloc organised through Discord rather than a contiguous territorial alliance — the kind of bloc that forms fast and can be renamed or absorbed with equal speed. Note also what is absent: the Leader(s) field reads None, so no head of the alliance has been set, which is unusual for a bloc of this size and suggests either a deliberately loose pact or a founding that has not finished. Three questions would settle its weight: whether a leader is appointed in the coming days; whether the pact is upgraded to a military alliance; and whether the four act together — the first joint foreign-policy act, not the registration, is the real signal. Corroboration is available and cheap: the Emirate of Libya's announcements channel is already mirrored by this relay (see intel/follows.json), so the Libyan side of the pact should confirm or contradict the Sicilian framing independently, and Sicily's own server would be the place to look for the founding document that has not been published. On relations to the Kingdom: none of the four nations appears anywhere in the current scan archive — the single case-insensitive hit for Libya in the scanner file is a base64 coincidence, not a charted nation — so this bloc sits entirely outside the area the site currently models and its relevance is indirect for now. If any of the four later acquires towns near the Kingdom's sphere, that would change; nothing here does. Kingdom-eyes-only: the alliance's Discord representative, omerpasa1, is the correct channel for any future approach, and the reporter credit places the outlet's 7hoi as the route to the Sicilian side.",
+  "why_it_matters": "A four-nation bloc of 149 towns and 623 residents — one of the largest formations recorded since this relay began — has entered the game's registry without a published treaty, and no current briefing tracks Sicily, Libya, Soviet_Union or Uzbekistan at all.",
+  "links_to_scan_data": ["Sicily", "Uzbekistan", "Soviet_Union", "Libya"],
+  "contact": "omerpasa1 (Discord; recorded by the EarthMC Stats bot as the alliance's Discord representative)"
+}

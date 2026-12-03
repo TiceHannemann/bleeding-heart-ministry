@@ -1,0 +1,35 @@
+{
+ "message_id": "1571432456266063934",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T07:58:31.297Z",
+ "posted_at": "2026-11-15T07:51:33.377000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada Denounces Pacific**\n\nTags: `conflict, nation`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571432456266063934",
+ "attachments": [
+  {
+   "filename": "image_2026-11-15_175001270.png",
+   "size": 30250,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571432096621137961/image_2026-11-15_175001270.png?ex=6afab5af&is=6af9642f&hm=137bcd626966ec47abdb313af1acc0b865a38a0822bd2c1c77b318f98efb2a6d&",
+   "saved": "intel/attachments/1571432456266063934-image_2026-11-15_175001270.png"
+  }
+ ],
+ "reactions": 0
+}

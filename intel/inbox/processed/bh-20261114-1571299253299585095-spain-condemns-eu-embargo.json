@@ -1,0 +1,50 @@
+{
+  "item_id": "bh-20261114-1571299253299585095-spain-condemns-eu-embargo",
+  "captured_at": "2026-11-14T23:35:10Z",
+  "type": "sanctions_or_trade",
+  "nations": [
+    "Spain",
+    "European Union"
+  ],
+  "summary": "Spain condemned the nation of European Union and imposed an embargo on the rebel town of Roman_Empire on 14 November 2026, the Council of State announcing the measure in a bilingual communiqué in diplomatic support of France against its founder, Martinoudu62.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-14T23:02:15.315000+00:00",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "relation": "hostile",
+  "sources": [
+    {
+      "message_id": "1571299253299585095",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571299253299585095",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-14T23:02:15.315000+00:00",
+      "attachment": "intel/attachments/1571299253299585095-Screenshot_2026-11-14_175929.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a bilingual Spanish-and-English official communiqué posted in a Spanish nation Discord server, headed 'COMUNICADO OFICIAL — Condena y Embargo a \"European_Union\"', carrying the Spanish, French and European Union flag emoji and pinging the server's national-announcements role.",
+    "issuing_authority": "The Council of State of the Kingdom ('el Consejo de Estado del Reino'), posted from the account styled 'Alejandro I de España' with a crown emoji — the Spanish crown account, which speaks for the Spanish nation. Reached the collection server by channel-follow through the outlet The Nostra Times News; the outlet's own caption ('Spain condemns European_Union', tag `conflict`) is metadata, not the finding.",
+    "key_text": "\"🇪🇸 Tras los recientes acontecimientos en el norte de Francia, donde el alcalde Martinoudu62 y la localidad de Roman_Empire han declarado su independencia de forma unilateral, el Consejo de Estado del Reino ha decidido condenar e imponer un embargo a la ciudad rebelde, en respaldo diplomático al Imperio Francés.\" — \"🇬🇧 Following the recent events in northern France, where Mayor Martinoudu62 and the town of Roman_Empire have unilaterally declared their independence, the Council of State of the Kingdom has decided to condemn and impose an embargo on the rebel city, in diplomatic support of the French Empire.\"",
+    "trigger": "The unilateral declaration of independence of the town of Roman_Empire in northern France, whose mayor Martinoudu62 is the player who founded the nation European Union the same afternoon — the same break from France that the French announcements channel answered by setting European Union to enemy and embargo at 21:08 UTC and that Byzantium answered by declaring war at 21:38 UTC. The Spanish statement names the act and the pair by name and frames the measure explicitly as diplomatic support for France.",
+    "timing": "The screenshot carries the Discord date separator 'November 14, 2026' and the local clock time 5:45 PM against the author's name; the relay staged the message from a Nostra Times News post of 23:02:15 UTC on 14 November 2026. It is therefore the third power's measure against European Union on the same evening, following France's at 21:08 UTC and Byzantium's at 21:38 UTC, and it comes before the cycle of Discord announcements closed for the day.",
+    "reactions": "None on the relayed copy in the collection server. The screenshot shows the original carrying eleven reactions in the source server (Spanish flag 5, red heart 3, French flag 3, and one further emoji 1) — modest, but wholly approving: no dissent reaction is visible.",
+    "ocr_notes": "Clean dark-mode screenshot of a two-language post; both halves were read without difficulty and agree with each other. Name spellings preserved as written: the nation appears as 'European_Union' with underscores in the headline and with the European Union flag emoji beside it, while France's own announcements channel and the relay's earlier items spell it 'European Union'; the town appears as 'Roman_Empire' and its mayor as 'Martinoudu62'. The state the statement supports is called 'the French Empire' / 'el Imperio Francés', whereas the relay's earlier items name that nation 'France' — the registry spelling was not re-read here, and 'France' is used in `nations` for continuity with the existing items while the source's styling is recorded in the transcription. A first pass over the whole image read the date separator's year as 2023 and then 2028; a zoomed crop resolved it as 2026, and the message's own 14 November 2026 post time agrees. The fourth reaction glyph is ambiguous between a house and a school building at this resolution.",
+    "full_transcription": "Alejandro I de España 👑  5:45 PM\n\n🇪🇸 🇫🇷 COMUNICADO OFICIAL — Condena y Embargo a \"European_Union\" 🇪🇺\n🇪🇸 Tras los recientes acontecimientos en el norte de Francia, donde el alcalde Martinoudu62 y la localidad de Roman_Empire han declarado su independencia de forma unilateral, el Consejo de Estado del Reino ha decidido condenar e imponer un embargo a la ciudad rebelde, en respaldo diplomático al Imperio Francés.\n\n🇪🇸 🇫🇷 OFFICIAL STATEMENT — Condemnation and Embargo on \"European_Union\" 🇪🇺\n🇬🇧 Following the recent events in northern France, where Mayor Martinoudu62 and the town of Roman_Empire have unilaterally declared their independence, the Council of State of the Kingdom has decided to condemn and impose an embargo on the rebel city, in diplomatic support of the French Empire.\n\n@national announcements\n🇪🇸 5   ❤️ 3   🇫🇷 3   [house/school emoji] 1   (add-reaction button)"
+  },
+  "analyst_notes": "What is established: a Spanish government statement, issued in the name of the Council of State and published in the nation's own announcement channel, publicly condemns the nation of European Union and declares an embargo on the rebel town of Roman_Empire. It is an official communiqué, so confidence in the source is high although the measure itself is light. What is not established: that the in-game enemy flag, embargo or town-level sanction has actually been applied on the registry — this relay has taken no registry read of Spain's enemy list or of European Union's trade access since the communiqué; that the town named, Roman_Empire, is in fact European Union's capital town, which the statement implies by condemning the nation and embargoing its rebel city in the same sentence but never states; and any Spanish interest in the affair beyond the phrase 'diplomatic support of the French Empire', which the statement offers as its whole motive. The two checks that would settle the first point are a registry read of Spain's enemy and embargo lists and of European Union's town membership; the second point is settled by a registry read of European Union's towns. On classification: the act is a condemnation and an embargo, not a declaration of war — no force, war aim, claim or demand appears — so the item is typed as a sanction rather than a hostility, with the relation set to hostile so the site treats the pair as adverse while the Spanish lists may still show nothing. Read with the same evening's items, this is the second power after Byzantium to answer France's declared intention of pressing its allies into the same measure against European Union, and the first to do so without going to war; it shows France's call being honoured across its network and leaves European Union, founded the same day, ringed by three governments' instruments within four hours of its birth. Watch next for further French allies adopting the measure, for any Spanish or French statement naming a trade effect, for a European Union reply, and for the registry catching up with the announcements.",
+  "why_it_matters": "A second power has moved against the newly founded European Union on France's side within hours of its founding, and the first to act by embargo rather than war — evidence that France's call on its allies is being honoured and that a same-day grievance is hardening into a coalition position.",
+  "links_to_scan_data": [
+    "Spain",
+    "European Union",
+    "France",
+    "Roman_Empire",
+    "Martinoudu62"
+  ]
+}

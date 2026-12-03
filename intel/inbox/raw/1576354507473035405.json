@@ -1,0 +1,35 @@
+{
+ "message_id": "1576354507473035405",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-28T22:30:19.015Z",
+ "posted_at": "2026-11-28T21:50:01.832000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Acadia and Vinland Sign the Treaty of Ungava**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576354507473035405",
+ "attachments": [
+  {
+   "filename": "IMG_8192.jpeg",
+   "size": 147789,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576354242904457377/IMG_8192.jpeg?ex=6b0c9dca&is=6b0b4c4a&hm=7d7478b367a7d7cf0a629ffd5f54c7236ea14140ea661939bfa26b203d181437&",
+   "saved": "intel/attachments/1576354507473035405-IMG_8192.jpeg"
+  }
+ ],
+ "reactions": 0
+}

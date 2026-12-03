@@ -1,0 +1,28 @@
+{
+ "message_id": "1571155435405316179",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T14:05:31.061Z",
+ "posted_at": "2026-11-14T13:30:46.457000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "706710184638021673",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "papal-announcements"
+ },
+ "author": {
+  "id": "1567143164257632306",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #papal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Faithful \n:Holy_See: **| Reforms of the Roman Curia**\n\nDear Brothers and Sisters in Christ,\n\nI hereby announce the following reforms of the Roman Curia and changes to the various Congregations and Dicasteries:\n\n@Secretariat of State - @Cardinal Arcanum \n@Section for the Foreign Affairs - @Cardinal Arcanum \n@Section for the Economy - @Bishop Turo, OFM \n@Section for the Communication - @Bishop PotatoGamble, OSB assisted by @Bishop Primate 1lum1nat1, ICRSS \n@Section for the Architecture and Culture - @Bishop Atti, OFM \n------------------------------------\n\n@Congregation for the Doctrine of the Faith - @Cardinal Albani \n@Section for the Doctrine - @Father Ghiro03 O.P. \n@Section for the Discipline  - @Bishop Mask3D_WOLF, OFM \n@Section for the Divine Worship  - @Cardinal Omega \n@Section for the Eastern Rite  - @Bishop Mar Element, OSB \n------------------------------------\n\n@Congregation for the Clergy - @Cardinal Randov \n\n@Prefect of the Papal Household - @Archbishop Navy_1979, OFM \n\n@Papal Theologian - @Father Ghiro03 O.P. \n\n @Vatican Archivist - @Cardinal Albani \n\n@Colonel of the Pontifical Guard - @Bishop Orange \n\nSince this announcement will change the composition of the Roman Curia, the specific section of canon law regarding the Roman Curia will be amended so as to better define the functions of each body within the Curia and the roles and responsibilities of each member of the Curia.\n\nBenedictvs P. P. XVIII",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1571155435405316179",
+ "attachments": [],
+ "reactions": 0
+}

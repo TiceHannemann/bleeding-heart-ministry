@@ -1,0 +1,35 @@
+{
+ "message_id": "1569473948272562296",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-09T22:18:18.126Z",
+ "posted_at": "2026-11-09T22:09:08.684000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **America denounces the Gulf Union**\n\nTags: `conflict`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569473948272562296",
+ "attachments": [
+  {
+   "filename": "IMG_6235.png",
+   "size": 1243469,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569473629891076216/IMG_6235.png?ex=6af395b8&is=6af24438&hm=67ce01bb4e5642800c5f10800c27f1abe7174e725ec5d2aff57490f0324fcefd&",
+   "saved": "intel/attachments/1569473948272562296-IMG_6235.png"
+  }
+ ],
+ "reactions": 0
+}

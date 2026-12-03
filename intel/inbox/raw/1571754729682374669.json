@@ -1,0 +1,35 @@
+{
+ "message_id": "1571754729682374669",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-16T05:16:33.901Z",
+ "posted_at": "2026-11-16T05:12:09.347000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Florida leaves the APP and denounces Pacifica**\n\nTags: `nation, alliance, conflict`\nReported by: @melix16 (Credit: @senpaisoup)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571754729682374669",
+ "attachments": [
+  {
+   "filename": "image.webp",
+   "size": 33820,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571754550036013128/image.webp?ex=6afbe1fe&is=6afa907e&hm=7e5a55002b25e4166d08c41b0ef88ba9ee96cfbc0cb4e86156cc9af06ed88da8&",
+   "saved": "intel/attachments/1571754729682374669-image.webp"
+  }
+ ],
+ "reactions": 0
+}

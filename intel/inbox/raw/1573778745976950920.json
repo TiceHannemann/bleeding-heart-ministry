@@ -1,0 +1,41 @@
+{
+ "message_id": "1573778745976950920",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-21T23:02:03.857Z",
+ "posted_at": "2026-11-21T19:14:52.436000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Nusantara and Sumatra sign an NAP**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @kennz5820)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1573778745976950920",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-21_231134.png",
+   "size": 185247,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573778503323877596/Screenshot_2026-11-21_231134.png?ex=6b033ef2&is=6b01ed72&hm=b3fb6321f15301b9d3ac4e0ff5fda4bc98a3bff0e0dc530d466d30b914069264&",
+   "saved": "intel/attachments/1573778745976950920-Screenshot_2026-11-21_231134.png"
+  },
+  {
+   "filename": "NAP_Nusantara-Sumatra_page-0001.jpg",
+   "size": 136163,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1573778503558500392/NAP_Nusantara-Sumatra_page-0001.jpg?ex=6b033ef2&is=6b01ed72&hm=29ca469b45d76e3a9d2be96ae40279cf02b657a2f58f9dcd4b9b5a3a821ad9eb&",
+   "saved": "intel/attachments/1573778745976950920-NAP_Nusantara-Sumatra_page-0001.jpg"
+  }
+ ],
+ "reactions": 0
+}

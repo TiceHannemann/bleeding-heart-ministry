@@ -150,11 +150,23 @@ where they record a later change of their own.
 - **Separate claim from knowledge.** An adversary's statement about another nation's inactivity is a
   claim. Say so in `analyst_notes`, and name the check that would settle it.
 - **Discard, loudly.** Memes, greetings, small talk, giveaways, real-world politics and
-  follow-notification stubs produce no item. Returning nothing for a batch is the normal case.
+  follow-notification stubs produce no item. Returning nothing for a batch is the normal case. Record
+  the decision anyway: write a notice into `intel/inbox/discarded/` (see below) so the message is not
+  re-analysed on every subsequent run.
 - **Preserve the transcription.** `full_transcription` is the evidence of record — the image itself
   may be deleted from Discord later.
 - **`confidence` is about the source, not the importance.** An official government communiqué is
   `high` confidence even when it is a minor matter; a rumour is `low` however consequential.
+
+## `discarded/` — the discard register
+
+One small JSON per message the analysis half read and deliberately threw away, named
+`bh-discard-<message_id>-<slug>.json`, carrying `message_id`, `discarded_at`, `channel`, `origin`,
+`posted_at`, `reason_code` (e.g. `small_talk`, `event_logistics`, `deleted_stub`) and a one-line
+`reason`. It is a register, not intelligence: nothing in it is ever sent to the site or quoted in a
+report, and the raw record stays in `raw/`. Its jobs are to stop a discarded message being re-analysed
+on every run — the queue reporter counts an id found in `discarded/` as accounted for, exactly as it
+does one in `items/` or `processed/` — and to leave the judgement on the record.
 
 ## What the implementing agent does
 
@@ -178,9 +190,15 @@ where they record a later change of their own.
 
 ## Housekeeping
 
-- `intel/attachments/` holds binary evidence and will grow. It is committed on purpose — the images
-  are the primary source and Discord CDN links expire. Prune anything older than 90 days whose item
-  has been processed.
+- `intel/attachments/` holds the binary evidence and **stays out of git**. It reached 106 MB across
+  282 files in a month and grows with every run; committing it would make the repository slow to
+  clone and impossible to shrink afterwards, because git history is permanent. Every item carries
+  `full_transcription` under `evidence`, so the text record survives without the image. Keep the
+  images on disk as the primary source, and prune anything older than 90 days whose item has been
+  processed.
+- `intel/inbox/discarded/` is a register of judgements, not evidence: it may be pruned freely once a
+  message is old enough that no one will ask why it produced nothing. `intel/inbox/raw/` keeps every
+  staged message regardless, so a discard notice never destroys the source.
 - `intel/state.json` is a cursor, not a record. It is safe to delete to force a re-read.
 - Never commit `intel/` material into a repository that is **public** unless the owner has accepted
   that named players, accusations and screenshots become public. See `intel/README.md`.

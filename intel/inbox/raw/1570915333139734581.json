@@ -1,0 +1,41 @@
+{
+ "message_id": "1570915333139734581",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-13T22:13:28.572Z",
+ "posted_at": "2026-11-13T21:36:41.616000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Yugoslavia merges with Germany**\n\nTags: `nation`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570915333139734581",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-13_163403.png",
+   "size": 81353,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570915089492484237/Screenshot_2026-11-13_163403.png?ex=6af8d42f&is=6af782af&hm=3c99e0f471e98db17ac7592674ac3e1e4bb83fa509fb91209eae65bdbfa858b2&",
+   "saved": "intel/attachments/1570915333139734581-Screenshot_2026-11-13_163403.png"
+  },
+  {
+   "filename": "yugoslavia_disbandment.png",
+   "size": 13561,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570915089849257984/yugoslavia_disbandment.png?ex=6af8d42f&is=6af782af&hm=4b56d6185b136d9afd9e1561e2cb11c662ec49589f3ab222be854f1c679123a7&",
+   "saved": "intel/attachments/1570915333139734581-yugoslavia_disbandment.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1571195466815766749",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T16:14:30.147Z",
+ "posted_at": "2026-11-14T16:09:50.689000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Royal News Fishing event is live! Do /warp fishing everyone!",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571195466815766749",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 872645,
+   "url": "https://cdn.discordapp.com/attachments/1549454775391752212/1571195265376063559/image.png?ex=6af9d91e&is=6af8879e&hm=bf344eefd4df4a0c2234a50e0212486832ba056dd2524434ce7de57fda2a86c8&",
+   "saved": "intel/attachments/1571195466815766749-image.png"
+  }
+ ],
+ "reactions": 0
+}

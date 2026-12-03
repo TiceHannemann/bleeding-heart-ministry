@@ -1,0 +1,35 @@
+{
+ "message_id": "1570856647989923973",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-13T18:06:27.623Z",
+ "posted_at": "2026-11-13T17:43:29.986000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Persia condemns Armenia**\n\nTags: `conflict`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570856647989923973",
+ "attachments": [
+  {
+   "filename": "IMG_8918.png",
+   "size": 1023806,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570856318703509584/IMG_8918.png?ex=6af89d73&is=6af74bf3&hm=287ca6d3eab581f4cc483c19008b6801023d76a3e34b77ead508ed8be55e8697&",
+   "saved": "intel/attachments/1570856647989923973-IMG_8918.png"
+  }
+ ],
+ "reactions": 0
+}

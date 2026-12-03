@@ -1,0 +1,35 @@
+{
+ "message_id": "1576042195851550782",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-28T01:23:16.700Z",
+ "posted_at": "2026-11-28T01:09:00.939000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Nubia and Newfoundland sign an alliance**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @loganslair1)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576042195851550782",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 419173,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1576041898525593620/image.png?ex=6b0b7ae6&is=6b0a2966&hm=a3676bf20f18e8b88da0d28178f09f03d11d21d94ef3ce120ad6e6955a8e32dc&",
+   "saved": "intel/attachments/1576042195851550782-image.png"
+  }
+ ],
+ "reactions": 0
+}

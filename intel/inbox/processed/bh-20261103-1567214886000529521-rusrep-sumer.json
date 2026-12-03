@@ -1,0 +1,51 @@
+{
+  "item_id": "bh-20261103-1567214886000529521-rusrep-sumer",
+  "captured_at": "2026-11-03T16:50:10Z",
+  "type": "war_or_hostility",
+  "nations": ["Russian Republic", "Sumer"],
+  "summary": "The Russian Republic publicly denounced Sumer over its conduct towards Persia, taking Persia's side in the dispute and stating that it would settle the matter before it developed into a major conflict.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-03T16:19:00Z",
+  "tags_from_source": ["conflict"],
+  "sources": [
+    {
+      "message_id": "1567214886000529521",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567214886000529521",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-03T16:32:26.267Z",
+      "attachment": "intel/attachments/1567214886000529521-IMG_8838.png",
+      "extraction": "vision-ocr"
+    },
+    {
+      "message_id": "1567218380191301804",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567218380191301804",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-03T16:46:19.347Z",
+      "attachment": "intel/attachments/1567218380191301804-Screenshot_2026-11-03_114433.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Official denouncement posted as a Discord announcement and relayed to the outlet as a screenshot; the same document was relayed twice, by two different reporters, and the two images are of the one message rather than two statements.",
+    "issuing_authority": "The Russian Republic, posted by Salty | Arkhangelsk; the second relay credits @therealsaltiestspinach, which is consistent with the same author supplying his own screenshot",
+    "key_text": "\"Official denouncement of Sumer\" — \"The Russian Republic denounces Sumer for it's actions against Persia, and believe that Sumer is NOT justified in these actions. During the time of the 'poaching' of a Persian government members town, the leader of Sumer, Andakira was bragging about stealing towns from his allies.\" — \"Before the Persian siege town, Nachoman (leader of Persia) allegedly reached out to Andakira first. His reply: 'don't slide your willy in me.'\" — \"Although he made a claimblock town, Persia is justified for wanting to have some action done because of Sumer's unprofessionalism towards allies.\" — \"We WILL sort this out, and will not be turned into a major conflict.\"",
+    "trigger": "The Sumer–Persia dispute already on record: Persia's claimblock town against Sumer and Sumer's alleged poaching of a Persian government member's town. The Russian Republic intervenes rhetorically on Persia's side, framing its own role as that of a third party keeping the quarrel from escalating.",
+    "timing": "The announcement shows 16:19 on the capture carrying the date divider 3 November 2026, and 11:19 AM on the second capture, which is the same instant rendered on a UTC−5 client; the post is therefore placed at about 16:19 UTC on 3 November 2026. The outlet relayed it to the collection server at 16:32 and again at 16:46 UTC.",
+    "reactions": "None on the first capture; one thumbs-down and one cross on the second. Two reactions is not a public-interest signal either way.",
+    "ocr_notes": "Both images carry the identical message text and the identical author, so they are one document, not two denouncements; the only differences are the client clock (16:19 against 11:19 AM) and the reaction row. The outlet's two captions differ slightly in wording ('Russian Republic denounces Sumer' and 'The Russian Republic denounces Sumer'). The nation is named in the document only as 'The Russian Republic'; the in-game spelling may be 'Russia' or 'Russian Republic' and should be confirmed against the scan archive before the name is relied on. Andakira and Nachoman are named as leaders of Sumer and Persia respectively; both are given without a town tag. The author's display name is a town tag convention (Salty | Arkhangelsk) and his nation role is not visible in the capture. The crude quotation is preserved verbatim, misspelling 'it's' as the poster wrote it; it is an allegation about a private exchange and is uncorroborated.",
+    "full_transcription": "Salty | Arkhangelsk 16:19\n[date divider: 3 November 2026]\n*Official denouncement of Sumer*\n\nThe Russian Republic denounces Sumer for it's actions against Persia, and believe that Sumer is NOT justified in these actions. During the time of the \"poaching\" of a Persian government members town, the leader of Sumer, Andakira was bragging about stealing towns from his allies. Before the Persian siege town, Nachoman (leader of Persia) allegedly reached out to Andakira first. His reply: \"don't slide your willy in me.\" Although he made a claimblock town, Persia is justified for wanting to have some action done because of Sumer's unprofessionalism towards allies.\n\nWe WILL sort this out, and will not be turned into a major conflict.\n\n@everyone\n\n[second capture: same text, timestamp 11:19 AM, reactions: thumbs-down 1, cross 1]"
+  },
+  "analyst_notes": "This is a third-party intervention in the Sumer–Persia quarrel already reported, not a new dispute: the Russian Republic is siding with Persia, and it names Sumer as the party at fault. Two things matter for reading it correctly. First, most of the document is hearsay about a private exchange and about bragging that no one else witnessed — 'allegedly' is the poster's own word — so the substantive claim, that Sumer poached towns from allies, rests on the earlier Sumer and Parthia statements and should be treated as contested. Second, the closing line is de-escalatory in tone ('will not be turned into a major conflict') while the body is a public accusation against a named leader; the likely purpose is to be seen taking a side and to stake a claim to brokering the outcome, rather than to threaten war. Nothing here says the Russian Republic holds a treaty with Sumer that is now void, so no alliance should be cancelled on the strength of it: the check that would settle the relationship is whether the scan archive or the site's lists show a Russian–Sumerian pact or alliance. Nor is any peace or truce claimed, so the Sumer–Persia dyad stays hostile. Watch for a Sumerian reply, for the Russian Republic naming an ultimatum or a deadline, and for whether Russia's own towns move towards the Persian side of the map. The overlap with the Kingdom's interests is indirect: any arrangement that ends the Sumer–Persia quarrel in Persia's favour, brokered by a third power, is a precedent for third-party arbitration in the region, which is worth knowing about before it is invoked in a matter of our own.",
+  "why_it_matters": "A third power has publicly entered the Sumer–Persia dispute on Persia's side, which widens a regional quarrel beyond the two nations already on record.",
+  "links_to_scan_data": ["Russian Republic", "Sumer", "Persia", "Arkhangelsk", "Parthia", "Andakira", "Nachoman"],
+  "relation": "hostile",
+  "contact": "Salty | Arkhangelsk (in-game), Russian Republic"
+}

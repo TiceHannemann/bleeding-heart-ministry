@@ -1,0 +1,28 @@
+{
+ "message_id": "1576731158740209745",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-29T23:22:21.794Z",
+ "posted_at": "2026-11-29T22:46:42.492000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1482499831774839027",
+  "label": "The Nostra Times News",
+  "channel": "articles-newspaper"
+ },
+ "author": {
+  "id": "1567141078069674104",
+  "name": "The Nostra Times News #articles-newspaper",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Articles\n\n**New EarthMC East Asian War History by @181cm**",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576731158740209745",
+ "attachments": [],
+ "reactions": 0
+}

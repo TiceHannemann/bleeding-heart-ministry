@@ -1,0 +1,51 @@
+{
+  "item_id": "bh-20261104-1567650030599278748-rusrep-plc-withdrawal",
+  "captured_at": "2026-11-04T21:52:15Z",
+  "type": "peace_or_truce",
+  "nations": [
+    "Russian_Republic",
+    "PLC"
+  ],
+  "summary": "The Russian Republic withdrew the denouncement it had issued against the PLC, ordering its citizens to cease all disfavourable conduct towards the PLC at once and to return to friendly or neutral relations.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-04T21:21:32.824Z",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "relation": "peace",
+  "sources": [
+    {
+      "message_id": "1567650030599278748",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567650030599278748",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-04T21:21:32.824000+00:00",
+      "attachment": "intel/attachments/1567650030599278748-Screenshot_2026-11-04_161659.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Screenshot of a short Discord announcement, tightly cropped to the single message block with an @everyone ping. It is an administrative notice, not an instrument: no heading, no treaty, no signature block. Relayed by The Nostra Times News under the one-line caption 'The Russian Republic retracts their denouncement of PLC' with the outlet's own tag, conflict.",
+    "issuing_authority": "The account Salty | Arkhangelsk, posting with an @everyone ping, that is with the standing to address the whole nation; the same display name and town tag authored the Russian Republic's denouncement of Sumer on 3 November, and the game's registry gives the Russian Republic's king as Saltiestspinach with the nation's capital at Arkhangelsk, so the issuing hand is consistent with the head of state though the crop shows no role badge.",
+    "key_text": "\"We now withdraw the denouncement on PLC and commemorate the peaceful ending of these events.\" — \"Any disfavoring towards PLC should immediately stop within the nation, and we will go back to being friendly/neutral!!\" — \"W russian republic\"",
+    "trigger": "Not stated beyond 'the peaceful ending of these events'; the document names no negotiation, no mediator and no counterparty official, and does not say what the events were. It names only the PLC.",
+    "timing": "The outlet relayed it at 21:21:32Z on 4 November 2026, eighty-eight seconds after the PLC's own recantation and two minutes before the Northern Alliance announcement, so the outlet carried the three together. The message is stamped 4:10 PM and the screenshot file is named Screenshot_2026-11-04_161659, seven minutes later on the same unknown clock; no date divider is visible in the crop, which by Discord's own rendering implies the message was posted the same day as the capture. Best reading of the clock places the post within an hour of the relay, but the exact instant is not recoverable from the image.",
+    "reactions": "Four reactions on the original in the client's rendering — a shrugging or gesturing figure two, a thinking face four, a skull two and a seal two — which read as mockery rather than approval. None on the relayed post in the collection server.",
+    "ocr_notes": "The image is a very tight crop (1564 x 131 px) of one message: the avatar, the display name in a coloured role font, the timestamp, two lines of body text and the reaction row. There is no date divider, no channel header and no role badge, so the poster's nation and standing rest on the display name and on the earlier document signed with the same name. The phrase 'within the nation' is the poster's own and shows he is addressing the Russian Republic's members, not foreigners. The closing 'W russian republic' is a slogan. One reaction glyph is not identifiable at this resolution and is described by shape only.",
+    "full_transcription": "[Avatar: black-and-white dog in a tiled room] Salty | Arkhangelsk  4:10 PM\n\n@everyone We now withdraw the denouncement on PLC and commemorate the peaceful ending of these events. Any disfavoring towards PLC should immediately stop within the nation, and we will go back to being friendly/neutral!!\nW russian republic\n\n[Reaction row: gesturing figure 2, thinking face 4, skull 2, seal 2]\n\nOutlet caption: The Russian Republic retracts their denouncement of PLC — Tags: conflict — Reported by @yergemite."
+  },
+  "analyst_notes": "This is the second half of a stand-down and should be read with the PLC item of the same evening rather than on its own: the Polish-Lithuanian Commonwealth recanted its denouncement of the Soviet Union at 21:20Z, and the Russian Republic withdrew its denouncement of the PLC at 21:21Z, both relayed by the same outlet. Read together they close a quarrel that had been public on both sides. Read alone, the document is thin — two lines, no instrument, no named counterparty, no terms — and much of its interest is in what it does not say. An independent check against the game's own registry (EarthMC API v4, read 4 November 2026) again settles the relationship: the Russian Republic's declared allies are Russia, FE, Iran, Sumatra, Uzbekistan, Uruguay, Vym and Yucatan, and the PLC is not among them; PLC's allies do not include the Russian Republic. As with the Soviet Union, therefore, no alliance is created and none is cancelled, and the withdrawal is a de-escalation — type peace or truce, relation peace. The asymmetry is the point worth watching. The PLC's recantation named the Soviet Union and said nothing about the Russian Republic; the Russian Republic's withdrawal likewise names only the PLC and no Soviet party. The two documents are therefore not a mirrored pair of acknowledgements between the same two governments but two separate retractions that happen to overlap, and neither confirms the other's account of what the quarrel was. The scale is modest on this side — the Russian Republic is 23 towns and 101 residents against the PLC's 159 and 667 — which is why the importance is a two and not a three. Note also that the Russian Republic is allied to Russia, Iran, Uzbekistan and Sumatra, and that the Soviet Union, its apparent partner in this episode, is separately allied to Finland, PRC, Cuba and Hungary: the eastern side of this quarrel is a cluster of small and medium nations whose alignments reach into Central Asia and into the Northern Alliance that announced itself two minutes later. The check that would settle the stand-down is a PLC statement addressed to the Russian Republic rather than to the Soviet Union, or a change in either nation's registry entry; the check that would reopen it is a fresh denouncement.",
+  "why_it_matters": "A nation that had publicly denounced the PLC has stood its own citizens down and returned to neutrality towards it, closing the eastern side of a quarrel the PLC closed on its own side a minute earlier.",
+  "links_to_scan_data": [
+    "Russian_Republic",
+    "PLC",
+    "Arkhangelsk",
+    "Moscow",
+    "Saltiestspinach"
+  ],
+  "contact": "Salty | Arkhangelsk (in-game display name, Russian Republic)"
+}

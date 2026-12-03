@@ -1,0 +1,35 @@
+{
+ "message_id": "1576364639904727151",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-28T22:30:19.929Z",
+ "posted_at": "2026-11-28T22:30:17.592000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## The Golden Globe, ISSUE XX (20 issues!) (sorry for double ping, technical difficulties, you deserve it though)\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1576364639904727151",
+ "attachments": [
+  {
+   "filename": "ATLAS_EMC.png",
+   "size": 876964,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1576364615200280636/ATLAS_EMC.png?ex=6b0ca773&is=6b0b55f3&hm=4e7a6c80965de86c2ddbc0d2c83dfbf0bf6d82e681191964171f45b53d7c9bea&",
+   "saved": "intel/attachments/1576364639904727151-ATLAS_EMC.png"
+  }
+ ],
+ "reactions": 0
+}

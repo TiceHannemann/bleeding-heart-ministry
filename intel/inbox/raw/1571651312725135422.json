@@ -1,0 +1,35 @@
+{
+ "message_id": "1571651312725135422",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T22:57:34.341Z",
+ "posted_at": "2026-11-15T22:21:12.823000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Kingdom Of Spain and Taiwan Sign an Alliance**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571651312725135422",
+ "attachments": [
+  {
+   "filename": "IMG_8081.jpeg",
+   "size": 267164,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571650061526634587/IMG_8081.jpeg?ex=6afb80ae&is=6afa2f2e&hm=5bbb4d266e652eeb2980bb358a0fce272036f2e63987658a0f73226ad7d0658a&",
+   "saved": "intel/attachments/1571651312725135422-IMG_8081.jpeg"
+  }
+ ],
+ "reactions": 0
+}

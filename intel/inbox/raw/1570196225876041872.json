@@ -1,0 +1,35 @@
+{
+ "message_id": "1570196225876041872",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T22:06:24.949Z",
+ "posted_at": "2026-11-11T21:59:13.084000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570196225876041872",
+ "attachments": [
+  {
+   "filename": "Condemnation_and_NT_Partnership.png",
+   "size": 439368,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1570196209274982671/Condemnation_and_NT_Partnership.png?ex=6af636ad&is=6af4e52d&hm=ffccc1e667df5a4edd347f63a954b325fa9523a53a2af0fc7cf91cd55a9f38d7&",
+   "saved": "intel/attachments/1570196225876041872-Condemnation_and_NT_Partnership.png"
+  }
+ ],
+ "reactions": 0
+}

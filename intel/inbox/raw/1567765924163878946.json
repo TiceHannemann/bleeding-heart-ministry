@@ -1,0 +1,35 @@
+{
+ "message_id": "1567765924163878946",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-05T05:06:06.207Z",
+ "posted_at": "2026-11-05T05:02:04.003000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Algeria Joins the African Union**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567765924163878946",
+ "attachments": [
+  {
+   "filename": "image_2026-11-05_150030159.png",
+   "size": 12014,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567765557246431272/image_2026-11-05_150030159.png?ex=6aed5ef4&is=6aec0d74&hm=d27e37daf25aec0b3ff539f3ed2ad6c780eb24e480d7029e2b057c904293d944&",
+   "saved": "intel/attachments/1567765924163878946-image_2026-11-05_150030159.png"
+  }
+ ],
+ "reactions": 0
+}

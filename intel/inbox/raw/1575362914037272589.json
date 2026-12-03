@@ -1,0 +1,41 @@
+{
+ "message_id": "1575362914037272589",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-26T04:56:12.334Z",
+ "posted_at": "2026-11-26T04:09:47.534000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Greenland and Cascadia sign an NAP**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1575362914037272589",
+ "attachments": [
+  {
+   "filename": "IMG_1452.png",
+   "size": 1115889,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1575362365128577054/IMG_1452.png?ex=6b090208&is=6b07b088&hm=9f312d25a61d650d6bcaf4158d988c1c5c980e91dadb6a33ebfc8569ee4e6eca&",
+   "saved": "intel/attachments/1575362914037272589-IMG_1452.png"
+  },
+  {
+   "filename": "Greenland_-_Cascadia.png",
+   "size": 964175,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1575362365476569169/Greenland_-_Cascadia.png?ex=6b090208&is=6b07b088&hm=f784bfaedec1174d6f9c1932eee3fa5b08e3bdc901a4b99091e060c5f10d31b4&",
+   "saved": "intel/attachments/1575362914037272589-Greenland_-_Cascadia.png"
+  }
+ ],
+ "reactions": 0
+}

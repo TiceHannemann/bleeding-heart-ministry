@@ -1,0 +1,56 @@
+{
+  "item_id": "bh-20261108-1569111400175902801-mojave-founded",
+  "captured_at": "2026-11-08T23:16:35Z",
+  "type": "server_news",
+  "nations": [
+    "Mojave"
+  ],
+  "summary": "A new nation named Mojave was created and registered by the server at 05:36:36Z on 8 November 2026, its own board announcing the Mojave Development Union and its founder MikW02 installed as leader of a two-town nation of sixty-two residents whose capital is the pre-existing fifty-nine-resident town of Osasco, with Vym its single ally.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-11-08T22:08:30.482Z",
+  "tags_from_source": [
+    "nation"
+  ],
+  "sources": [
+    {
+      "message_id": "1569111400175902801",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569111400175902801",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-08T22:08:30.482Z",
+      "attachment": "intel/attachments/1569111400175902801-image-15.webp",
+      "extraction": "vision-ocr + EarthMC API v4 cross-check"
+    }
+  ],
+  "evidence": {
+    "document_type": "An image attachment, 91 KB webp, relayed by The Nostra Times under the caption \"The nation of Mojave was created.\", tagged nation and credited \"Reported by: @limao_mao (Credit: @mikw)\". The image is not a Discord screenshot but a capture of the game's own /nation information panel - the server's Towny-generated summary of a nation - headed \".o0o.___________.[ Kingdom of Mojave (Nation) ]___________.o0o.\" with \"(Open) (Public)\" beneath, then the board, the bank and home coordinates, the leader, the capital and the clickable [Towns] [Allies] [Pacts] [Embargoes] [Stats] row. It is the server's own record, generated in answer to a command, and not a player's proclamation.",
+    "issuing_authority": "The EarthMC server itself: the panel is produced by the Towny plugin, and the nation's registry record (EarthMC API v4, read at 23:15Z on 8 November 2026) independently returns Mojave with MikW02 as king and Osasco as capital. The outlet that relayed the panel is a player-run newspaper and is not a party to any of it.",
+    "key_text": "\".o0o.___________.[ Kingdom of Mojave (Nation) ]___________.o0o.\" - \"(Open) (Public)\" - \"Board: The Mojave Development Union Founded Nov 8 2026\" - \"Bank: 0G  [Home: -2605, -828]\" - \"Leader: Mojave Founder MikW02\" - \"Capital: Osasco (Metropolis)\"",
+    "trigger": "None stated, and none is possible: the panel is a state readout rather than an act. The registry dates the nation's registration to 05:36:36Z on 8 November 2026 and the board's own line, \"Founded Nov 8 2026\", agrees to the day.",
+    "timing": "The panel was captured on the nation's first day and relayed by The Nostra Times at 22:08:30Z on 8 November 2026, roughly sixteen and a half hours after the registry's registration stamp of 05:36:36Z the same morning; the relay staged it at 23:07Z and read the registry at 23:15Z.",
+    "reactions": "None recorded - the raw record logs zero reactions on the relayed post in the collection server, a followed channel's counts not being carried through.",
+    "ocr_notes": "The panel is a clean monospaced capture and reads identically on the whole-image pass and on a second crop of the header block; nothing in the body is uncertain. Two details are recorded to prevent a later false discrepancy. First, the panel's home coordinates, (-2605, -828), are the nation's /nation home point while the registry reports a nation spawn of (-41672, -5240); the two fields are different things and their disagreement is not an error. Second, the panel was taken within a day of the founding and the registry was read sixteen hours later, so the figures are not simultaneous: the panel shows the capital as Osasco (Metropolis) while the registry now returns two towns, the second being Truckee with three residents, which may have joined between the two readings. The panel gives no town count and no resident count, so no conflict is asserted on those.",
+    "full_transcription": "GAME PANEL (screenshot of the server's /nation output)\n\n.o0o.___________.[ Kingdom of Mojave (Nation) ]___________.o0o.\n .]|[.                   (Open) (Public)                   .]|[.\nBoard: The Mojave Development Union Founded Nov 8 2026\nBank: 0G  [Home: -2605, -828]\nLeader:  Mojave Founder  MikW02\nCapital: Osasco (Metropolis)\n[Towns] [Allies] [Pacts] [Embargoes] [Stats]\n\nOUTLET CAPTION: The nation of Mojave was created.  -  Tags: nation  -  Reported by: @limao_mao (Credit: @mikw)"
+  },
+  "analyst_notes": "What is established is small and precise: a nation named Mojave existed from 05:36:36Z on 8 November 2026 with MikW02 as its king, the Mojave Development Union on its board, and Osasco as its capital, public and open but not neutral. The registry confirms all of it independently of the screenshot, and one further detail shows the screenshot is the founder's own view rather than a third party's: MikW02's registry title is the colour-coded string \"Mojave Founder\", which is exactly how the panel renders his name.\n\nThe shape of the founding is what makes it worth an item. Mojave was created with sixty-two residents standing in two towns, of which the capital, Osasco, holds fifty-nine on its own; Osasco is a Metropolis - the game's largest town size - and its board, \"Grand Osasco. Capital of The Mojave Development Union, a Cyberpunk 2077 inspired city. Giving plots for Big buildings\", is the notice of a town older than the nation it now heads, advertising plots to builders. Truckee, the second town, is a three-resident settlement, over-claimed, whose board reads \"We reserve the right to bear arms\". A nation does not acquire fifty-nine residents on the morning of its first day; it acquires them by taking an existing town out of an existing nation, so the likeliest reading is a secession or a migration of one large town and one small one rather than a settlement of virgin ground. The API records no town history, so where Osasco's residents stood on 7 November is not answerable from this evidence; the check that settles it is the scan archive's nation field for Osasco in the frames either side of 8 November.\n\nThe ally deserves a line, because a nation registered that morning is already allied. Mojave's single ally at the read is Vym, itself a young nation registered on 15 October 2026 with seven towns, twenty-five residents and king rowdycroc, and Vym's own list runs Gulf_Union, Australia, Russian_Republic and Mojave. One of those, Gulf_Union, spent the same evening under a final warning from Florida and a denunciation from Zion; another, Australia, is one of the three signatories of the Aegis Treaty Organisation recorded on 6 November. Whether Mojave's alliance to Vym pre-dated its own registration - which is possible if the towns moved with an understanding already in hand - or was concluded during the day cannot be told from the registry, which carries the relationship but not its date.\n\nClaims to be careful with. The caption is the outlet's and the board is the nation's, and both agree with the registry, so nothing here is contested. What is not evidence is the impression the name gives: Mojave is a Californian desert and Truckee a Californian town, but the registry places the nation's spawn at roughly (-41672, -5240) and the panel's home at (-2605, -828), neither of which this relay can turn into a geography without the map; the item therefore says nothing about where Mojave sits. Watch next: whether Osasco's residents are shown in the scans as new arrivals or as a transferred town; whether Truckee grows past its three residents or remains a claim; whether the nation adds a second ally; and whether the board's promised wiki page and flag appear.",
+  "why_it_matters": "A nation of sixty-two residents - larger than three fifths of the server at the read - has appeared on the strength of two pre-existing towns, which a new name does not by itself explain: it is more probably a secession or a migration than a settlement, and the scans rather than this panel will show which.",
+  "links_to_scan_data": [
+    "Mojave",
+    "Osasco",
+    "Truckee",
+    "MikW02",
+    "synchopated",
+    "Vym",
+    "rowdycroc",
+    "Gulf_Union",
+    "Australia",
+    "Russian_Republic",
+    "California",
+    "Nevada"
+  ],
+  "contact": "MikW02 (in-game; registered king of Mojave, mayor of Osasco and holder of the self-styled title \"Mojave Founder\") - the founder and head of state. Truckee's mayor is synchopated, a separate account and the only other town's point of contact."
+}

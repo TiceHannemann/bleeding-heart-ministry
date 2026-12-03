@@ -1,0 +1,82 @@
+{
+  "item_id": "bh-20261119-1572836188832665625-arabia-severs-ties-gulf-union",
+  "captured_at": "2026-11-19T05:24:00Z",
+  "type": "alliance",
+  "nations": [
+    "Arabia",
+    "Alabama"
+  ],
+  "summary": "Arabia announced on 19 November 2026 that it was severing all ties with the Gulf Union - the state the registry now returns as Alabama - effective immediately and with its alliance 'cut', on the stated ground that that nation's actions towards Florida and others in North America were 'indicative of what Arabia has been through before'; the registry read in the same hour carries no alliance between the two on either nation's own list.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-11-19T04:49:29.301Z",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "sources": [
+    {
+      "message_id": "1572836188832665625",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572836188832665625",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": "1572836188832665625",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-11-19T04:49:29.301000+00:00",
+      "attachment": "intel/attachments/1572836188832665625-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "One message carried to the collection server from The Nostra Times News, holding one image, forty-four kilobytes, 1235 by 252 pixels, read whole and again in a crop of its lower half; both passes agree character for character on every word that can be parsed. The image is a Discord screenshot cropped inside the message pane: the sender's avatar, a display name set in gold, a clock reading 14:41, a role ping reading '@Arab News', a bold headline under a red square glyph, an italic reference line naming a channel, four lines of body and the sign-off 'Thank you!'. There is no letterhead, no seal, no date line, no place of issue and no signature block. The document is a state announcement republished by the outlet and not an outlet's own report: the heading, the first-person voice of Arabia and the sign-off are the government's, and the outlet's own contribution is the caption above it.",
+    "issuing_authority": "The act is Arabia's own and it is written in the state's voice ('Arabia effective immediately severs all ties', 'our alliance is cut'). The relayed message carries the credit line 'Reported by: @yergi\u03c0 (Credit: @36hoi)' and the screenshot's sender is displayed as 'Crown Prince hoi' under the role ping '@Arab News', so the announcement comes from an Arabian royal account which passed the text to the outlet. The registry read at 05:21-05:24Z on 19 November 2026 returns exactly one nation named Arabia - king Omariuss, registry title 'King', mayor of its capital Mecca, 154 residents in 35 towns, eight allies (Georgia, Nubia, Lake_Victoria, Ethiopia, Rashidun, Katanga, Palestine, Songhai) and one declared enemy, Saudi_Arabia - and no account named 36hoi exists in the player register, so the sender is identified from this relay's own record and not from the game: the government roster Arabia published on 17 November 2026 (item bh-20261117-1572249712789291075-arabia-government) styles two royals, the crowned King Omariuss and a second named 36hoi. The sender is therefore probably that second royal, styled Crown Prince, and the head of state is not the sender. The outlet The Nostra Times News carried the image to the collection server and is the relay, not a party.",
+    "key_text": "\"Arabia Severs Ties with the Gulf Union/Alabama\" - the headline. \"Reference to Alliance Post:\" followed by a channel link to a 'public-announcements' feed - the second line. The body: \"Arabia effective immediately severs all ties with the Gulf Union, our former citizens in Arabia as part of the town Jubail. Although they were a close ally throughout our alliance's duration, their actions as a nation towards Florida and others in North America is indicative of what Arabia has been through before, and we will not stand for that and therefore our alliance is cut. Thank you!\" The outlet's caption: \":emoji: **Arabia cuts ties with Gulf Union** / Tags: `alliance` / Reported by: @yergi\u03c0 (Credit: @36hoi)\".",
+    "trigger": "Arabia gives its ground in the document itself: the Gulf Union 'were a close ally throughout our alliance's duration', but 'their actions as a nation towards Florida and others in North America is indicative of what Arabia has been through before'. The registry read in the same hour shows that conduct on the books from the other side: the state Arabia names - Alabama, until this day registered as Gulf_Union - carries Florida, Zion, America, Cuba and Pacific on its enemy list, and Florida carries it as its sole registered enemy, so the North American war this relay has held under declaration since 17-18 November 2026 is what Arabia points to. Arabia's own enemy list holds only Saudi_Arabia, so no quarrel of Arabia's own with the Gulf Union is registered; the severance is made on Florida's quarrel and on Arabia's recollection of its own.",
+    "timing": "The outlet carried the message at 04:49:29Z on 19 November 2026 and the relay captured the file at 05:18:54Z. The sender's clock inside the screenshot reads 14:41, which is inconsistent with the same outlet's next message of the same batch whose sender clock reads 15:17; the screenshot clock is therefore the source server's and no closer time can be read from it. Arabia's own frame of reference already carried both names: its text reads 'the Gulf Union/Alabama', twenty-nine minutes before the outlet carried the rename announcement that is the third message of this batch.",
+    "reactions": "The relayed copy logs zero reactions. The image is a cropped message pane and carries no reaction bar of its own.",
+    "ocr_notes": "Read whole and in a crop of the lower half; the two passes agree on every word that can be parsed. Five points are recorded. First, the headline reads 'the Gulf Union/Alabama' while the body then says only 'the Gulf Union': there is no second nation. The registry read returns exactly one nation answering to that record - Alabama, capital Montgomery, king Hoffywin9999, board 'Sweet home Alabama', registered 28 August 2026, 137 residents in 30 towns - and no nation named Gulf_Union at all, while this relay's own record of 8 November 2026 has Florida's ultimatum stating plainly that 'Alabama has renamed itself the Gulf Union'. The two names are one state and the item uses the registry name. Second, the clause naming Jubail cannot be parsed: both passes give 'severs all ties with the Gulf Union, our former citizens in Arabia as part of the town Jubail', a clause with no verb and no clear referent, and no weight is placed on it. The registry carries a town named Jubail in the nation Saudi_Arabia (mayor Mr_Smicha, founder nasser271, seven residents) and no town of that name in Arabia or in Alabama, though nasser271, Jubail's founder, is presently a mayor in Alabama at the town Water_Consumer. Third, the reference line is a bare channel mention - 'public-announcements' - with no server name inside the crop, so which server's announcement feed held the alliance post cannot be read from the image. Fourth, the credit line's second handle was read as 36hoi on both passes; the leading glyph is a numeral in the client's font, and no account of that name exists in the player register, so it is a Discord handle and not a game name. Fifth, the outlet's tag `alliance` is its own classification, preserved here only as such and not treated as evidence.",
+    "full_transcription": "--- Message as carried to the collection server ---\n:emoji: **Arabia cuts ties with Gulf Union**\n\nTags: `alliance`\nReported by: @yergi\u03c0 (Credit: @36hoi)\n\n--- Screenshot, as displayed ---\nCrown Prince hoi    14:41\n@Arab News\n\n\u25aa\ufe0f | Arabia Severs Ties with the Gulf Union/Alabama\n\nReference to Alliance Post:   \ud83d\udce2 \u2022 public-announcements \u203a \ud83d\udcac\n\nArabia effective immediately severs all ties with the Gulf Union, our former citizens in Arabia\nas part of the town Jubail. Although they were a close ally throughout our alliance's duration,\ntheir actions as a nation towards Florida and others in North America is indicative of what\nArabia has been through before, and we will not stand for that and therefore our alliance is cut.\n\nThank you!\n\n--- Registry read-back, 05:21-05:24Z on 19 November 2026 ---\nNation Arabia (uuid e244591a-9275-4d40-b75d-3fead5e62399), registered 2026-05-28T05:51:16Z; king Omariuss (title 'King'), mayor of Mecca; board 'Insert Sand Noises Here'; status isPublic true, isOpen true, isNeutral true; 154 residents in 35 towns (Mecca, Jeddah, Riyadh, Riyad, Jubail is not among them; Hois_Pool, Rafha, Muscat, Doha_Qatar, Kuwait_City and others); 2,083 town blocks; 48 outlaws; balance 8; eight allies Georgia, Nubia, Lake_Victoria, Ethiopia, Rashidun, Katanga, Palestine and Songhai, none of them Alabama or Gulf_Union; one enemy, Saudi_Arabia.\nNation Alabama (uuid c88d8692-5dc8-4f6f-bf1b-424f9e00af9c), registered 2026-08-28T02:19:51Z; king Hoffywin9999 (mayor of Montgomery); board 'Sweet home Alabama'; status isPublic true, isOpen true, isNeutral true; 137 residents in 30 towns (Montgomery, Ardmore, Auburn_AL, Daphne, Decatur, Florence_AL, Opelika, Oxford_MS, Water_Consumer and others); 1,625 town blocks; 26 outlaws; balance 0; spawn x -31306.5, z -3713.5; seven allies Mindanao, USA, Nicaragua, Tamaulipas, Vym, SA and USSR; five enemies Florida, Zion, America, Cuba and Pacific.\nNo nation named Gulf_Union returns from the registry; a query for it is silently dropped. Nation Saudi_Arabia still stands and holds the town Jubail (seven residents, mayor Mr_Smicha, founder nasser271); it is Arabia's sole registered enemy."
+  },
+  "analyst_notes": "What is established, and what is only read. Established: Arabia, through an account of its own royal house, announced on 19 November 2026 that it severs all ties with the Gulf Union and that its alliance is cut; the nation is settled by the register (one nation named Arabia, king Omariuss, 154 residents, eight allies, one enemy) and so is the state it names (one nation answering to that record, now named Alabama). Established also, and this is the point to hold: the registry read minutes after the post carries no alliance between Arabia and Alabama on either nation's list. Arabia's eight allies are Georgia, Nubia, Lake_Victoria, Ethiopia, Rashidun, Katanga, Palestine and Songhai, and Alabama's seven are Mindanao, USA, Nicaragua, Tamaulipas, Vym, SA and USSR; neither names the other, and Alabama names Arabia nowhere at all. Whatever was cut, it was not a registered pact at the hour of the cut.\n\nTwo readings follow and the document does not settle between them. The first is that the tie was a published diplomatic alliance and never a registered one, in which case the registry's silence is what one would expect and proves nothing either way: Arabia's own reference line points to a 'public-announcements' post, which is where a diplomatic announcement would live, and this relay holds no earlier Arabia-Gulf_Union alliance item on its record of the past fortnight. The second is that a registered alliance existed and has already been dropped from both lists, which the register cannot show, because it exposes only present allies and carries no date on any tie. The check that would settle it is the scan archive's ally list for either nation on a date between 3 and 18 November 2026, or the alliance post Arabia's reference line names; neither is in this relay's hands, and until one is, the earlier existence of the pact is a well-supported claim and not a fact of record. What is not in doubt is the severance itself, which is announced in the state's own voice.\n\nThe naming is the second thing to hold, and it bears on every record this relay has written for a fortnight. The state Arabia is cutting is the one this relay has reported as Gulf_Union since 3 November 2026 - the same crown (Hoffywin9999), the same capital (Montgomery), the same board ('Sweet home Alabama') and the same register entry of 28 August 2026 that today returns the name Alabama. Today's outlet carried the rename as its own news item (the third message of this batch), and Arabia's own text already wrote both names together, 'the Gulf Union/Alabama', twenty-nine minutes before that item landed. The practical consequence for the site is that the belligerent in the North American war must be matched under both names: earlier items and the scan archive hold it as Gulf_Union, the registry now holds Alabama, and a site that matches on one name alone will read two states where there is one.\n\nWho benefits from the framing. Arabia carries no material commitment in this document: it names no force, no sanction, no embargo, no new ally and no term, and it puts Alabama on no list. What it does is fix Arabia's position publicly on the side of Florida's coalition in the quarrel of another region, and it does so in the register of one recalling its own wrongs - the towns founded inside its claims, the Saudi ultimatum of 8 November - which is a claim about motive rather than a reading of the Gulf Union's conduct. The audience is domestic and wider: it tells Arabia's own eight allies, spread across East Africa, the Gulf and the Indian Ocean, where the crown stands, at no cost.\n\nWhat to watch next. Whether Alabama reciprocates at all, and whether Arabia appears on Alabama's enemy list, which would move the severance from words to the registers; whether an alliance post answering Arabia's reference line appears from either side, which would date the tie that was cut; whether Arabia's eight allies follow it, since a single severance is a statement and three would be a bloc; and Arabia's own business with Saudi_Arabia, its sole declared enemy, which stood ten days after the ultimatum that set out to absorb it and which still holds Jubail.",
+  "why_it_matters": "A 154-resident nation with eight allies has publicly taken Florida's side against the Gulf Union/Alabama, cutting a published alliance on another region's quarrel rather than its own, and doing it in the week a North American coalition is at war with that state.",
+  "links_to_scan_data": [
+    "Arabia",
+    "Alabama",
+    "Gulf_Union",
+    "Florida",
+    "Saudi_Arabia",
+    "Jubail",
+    "Mecca",
+    "Montgomery",
+    "Water_Consumer",
+    "Georgia",
+    "Nubia",
+    "Lake_Victoria",
+    "Ethiopia",
+    "Rashidun",
+    "Katanga",
+    "Palestine",
+    "Songhai",
+    "Mindanao",
+    "USA",
+    "Nicaragua",
+    "Tamaulipas",
+    "Vym",
+    "SA",
+    "USSR",
+    "Zion",
+    "America",
+    "Cuba",
+    "Pacific",
+    "Hois_Pool",
+    "Rafha",
+    "Omariuss",
+    "36hoi",
+    "Hoffywin9999",
+    "Mr_Smicha",
+    "nasser271"
+  ],
+  "relation": "ended",
+  "contact": "36hoi (Discord; the account the outlet credits and the probable sender of the announcement, styled Crown Prince of Arabia and named as the nation's second royal in the government roster of 17 November 2026; no account of that name exists in the game register). The reachable in-game channel for Arabia is Ruwaym (in-game; mayor of the Arabian town Al_Samad, named Minister of Foreign Affairs in that roster). On the other side the head of state is Hoffywin9999 (in-game; king of Alabama and mayor of Montgomery)."
+}

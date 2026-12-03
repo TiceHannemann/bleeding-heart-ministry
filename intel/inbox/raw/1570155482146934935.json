@@ -1,0 +1,35 @@
+{
+ "message_id": "1570155482146934935",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-11T19:57:23.232Z",
+ "posted_at": "2026-11-11T19:17:19.022000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sumatra and Lanfang sign an alliance**\n\nTags: `alliance`\nReported by: @yergiπ (Credit: @mr.nuggem)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570155482146934935",
+ "attachments": [
+  {
+   "filename": "IMG_0133.png",
+   "size": 799827,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570155304304513165/IMG_0133.png?ex=6af61094&is=6af4bf14&hm=c49b0353f9c7f1a4f64f30c11b5cfce5af7713c853be158aa562563d86c76a65&",
+   "saved": "intel/attachments/1570155482146934935-IMG_0133.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1577119074830258179",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T01:12:23.946Z",
+ "posted_at": "2026-12-01T00:28:08.895000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Soviet Union condemns Canada**\n\nTags: `conflict`\nReported by: @yerg_9347 (Credit: @kahirelitosunpasha)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577119074830258179",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-30_145613.png",
+   "size": 34709,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577118661469274242/Screenshot_2026-11-30_145613.png?ex=6b0f65b6&is=6b0e1436&hm=4f338e13b230823a55319956fbfd6bef92e72e96a7ef90cf10eb14144d5f119e&",
+   "saved": "intel/attachments/1577119074830258179-Screenshot_2026-11-30_145613.png"
+  }
+ ],
+ "reactions": 0
+}

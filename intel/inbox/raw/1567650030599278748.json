@@ -1,0 +1,35 @@
+{
+ "message_id": "1567650030599278748",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-04T21:45:06.231Z",
+ "posted_at": "2026-11-04T21:21:32.824000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The Russian Republic retracts their denouncement of PLC**\n\nTags: `conflict`\nReported by: @yergemite",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567650030599278748",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-04_161659.png",
+   "size": 31599,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567649544307736586/Screenshot_2026-11-04_161659.png?ex=6aecf2e8&is=6aeba168&hm=49cf76e2ca78cf174580575db1fedceadf57fd76e033c1e2218c47eeef431b99&",
+   "saved": "intel/attachments/1567650030599278748-Screenshot_2026-11-04_161659.png"
+  }
+ ],
+ "reactions": 0
+}

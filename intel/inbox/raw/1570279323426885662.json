@@ -1,0 +1,35 @@
+{
+ "message_id": "1570279323426885662",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-12T03:37:23.730Z",
+ "posted_at": "2026-11-12T03:29:25.084000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Newfoundland withdraws from its alliance with Gulf Union**\n\nTags: `nation`\nReported by: @yergiπ (Credit: @loganslair1)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570279323426885662",
+ "attachments": [
+  {
+   "filename": "IMG_1369.png",
+   "size": 386992,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570279141381509171/IMG_1369.png?ex=6af683e9&is=6af53269&hm=cdb7cf0034c603bf865a4fee60a917330af8a2d2ff75f8def17aeb77e1e733b3&",
+   "saved": "intel/attachments/1570279323426885662-IMG_1369.png"
+  }
+ ],
+ "reactions": 0
+}

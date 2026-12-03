@@ -1,0 +1,35 @@
+{
+ "message_id": "1570981644041715804",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T02:28:28.126Z",
+ "posted_at": "2026-11-14T02:00:11.367000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Ragusa renames to Yugoslavia**\n\nTags: `nation`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1570981644041715804",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-13_205719.png",
+   "size": 73491,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1570981465561505812/Screenshot_2026-11-13_205719.png?ex=6af91200&is=6af7c080&hm=0f246e0fa955b72437554321cede77388e9fc8a85fde7edb80ed6014873cb051&",
+   "saved": "intel/attachments/1570981644041715804-Screenshot_2026-11-13_205719.png"
+  }
+ ],
+ "reactions": 0
+}

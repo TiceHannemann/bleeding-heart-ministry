@@ -1,0 +1,35 @@
+{
+ "message_id": "1572249712789291075",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T14:57:49.848Z",
+ "posted_at": "2026-11-17T13:59:02.516000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Arabia announces its government**\n\nTags: `governance`\nReported by: @yergiπ",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572249712789291075",
+ "attachments": [
+  {
+   "filename": "IMG_1388.png",
+   "size": 639682,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572249443686940805/IMG_1388.png?ex=6afdaee6&is=6afc5d66&hm=4904f0ca698c93713ec0ddb79cd4d846d8d17aa7de6d1a116e09accf02fc3e85&",
+   "saved": "intel/attachments/1572249712789291075-IMG_1388.png"
+  }
+ ],
+ "reactions": 0
+}

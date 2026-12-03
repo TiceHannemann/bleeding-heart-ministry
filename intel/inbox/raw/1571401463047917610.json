@@ -1,0 +1,35 @@
+{
+ "message_id": "1571401463047917610",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T05:49:31.283Z",
+ "posted_at": "2026-11-15T05:48:24.018000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Zion Denounces Pacific**\n\nTags: `conflict, nation`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571401463047917610",
+ "attachments": [
+  {
+   "filename": "image_2026-11-15_154719183.png",
+   "size": 254321,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571401221485498428/image_2026-11-15_154719183.png?ex=6afa98ee&is=6af9476e&hm=9a25a303ae845cdc40c17cfc677bc3afe818b5a5634170341c915140f9cd6b59&",
+   "saved": "intel/attachments/1571401463047917610-image_2026-11-15_154719183.png"
+  }
+ ],
+ "reactions": 0
+}

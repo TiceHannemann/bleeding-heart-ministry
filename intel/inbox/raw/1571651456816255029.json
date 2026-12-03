@@ -1,0 +1,35 @@
+{
+ "message_id": "1571651456816255029",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-15T22:57:34.654Z",
+ "posted_at": "2026-11-15T22:21:47.177000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Algeria and Angola Sign an Alliance**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571651456816255029",
+ "attachments": [
+  {
+   "filename": "IMG_8083.webp",
+   "size": 107512,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1571650668362727465/IMG_8083.webp?ex=6afb813f&is=6afa2fbf&hm=f6a90fa081f932abc267b8ff70c3cc2c3b77865d681613bfbfb279d475f29d5e&",
+   "saved": "intel/attachments/1571651456816255029-IMG_8083.webp"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1569488729096065176",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-09T23:25:18.208Z",
+ "posted_at": "2026-11-09T23:07:52.707000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Royal News Realm Status",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569488729096065176",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 73400,
+   "url": "https://cdn.discordapp.com/attachments/1549454775391752212/1569488629976408254/image.png?ex=6af3a3b1&is=6af25231&hm=1b4fd1f0b04b8d3a088f4ecd06f7eb4b43beda4af0025502a81307e6f2fa8c8e&",
+   "saved": "intel/attachments/1569488729096065176-image.png"
+  }
+ ],
+ "reactions": 0
+}

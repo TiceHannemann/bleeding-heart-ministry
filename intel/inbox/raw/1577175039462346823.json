@@ -1,0 +1,35 @@
+{
+ "message_id": "1577175039462346823",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-01T04:23:24.627Z",
+ "posted_at": "2026-12-01T04:10:31.903000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Liao condemns Sumatra**\n\nTags: `conflict`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1577175039462346823",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-30_230803.png",
+   "size": 39592,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1577174723912138905/Screenshot_2026-11-30_230803.png?ex=6b0f99ec&is=6b0e486c&hm=bd55e110db0d9f496367220b1fd2d0e1a910a7999b0798f528be406a8b59cf59&",
+   "saved": "intel/attachments/1577175039462346823-Screenshot_2026-11-30_230803.png"
+  }
+ ],
+ "reactions": 0
+}

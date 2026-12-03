@@ -1,0 +1,35 @@
+{
+ "message_id": "1567232612425011210",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-03T17:51:05.311Z",
+ "posted_at": "2026-11-03T17:42:52.576000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Greece announces its temporary government**\n\nTags: `governance`\nReported by: @yergemite",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1567232612425011210",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-11-03_124133.png",
+   "size": 191239,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1567232414189621248/Screenshot_2026-11-03_124133.png?ex=6aeb6e6d&is=6aea1ced&hm=d03eae34d255861c9196620d90c4b152f25d0d323ed143f60365313310197003&",
+   "saved": "intel/attachments/1567232612425011210-Screenshot_2026-11-03_124133.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1569211774421438464",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-09T05:48:16.391Z",
+ "posted_at": "2026-11-09T04:47:21.567000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sumatra And Korea Sign a Friendship Treaty**\n\nTags: `alliance`\nReported by: @7hoi (Credit: @mr.nuggem)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1569211774421438464",
+ "attachments": [
+  {
+   "filename": "image_2026-11-09_144617095.png",
+   "size": 371832,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1569211539863376003/image_2026-11-09_144617095.png?ex=6af2a1a1&is=6af15021&hm=91b7609c2d185c81b1ae0fd5bccedcc6d65a0785c1c0f9b73fe8b86eda8e92a1&",
+   "saved": "intel/attachments/1569211774421438464-image_2026-11-09_144617095.png"
+  }
+ ],
+ "reactions": 0
+}

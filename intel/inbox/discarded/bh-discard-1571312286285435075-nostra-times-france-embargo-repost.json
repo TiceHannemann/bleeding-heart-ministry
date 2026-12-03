@@ -1,0 +1,13 @@
+{
+  "message_id": "1571312286285435075",
+  "discarded_at": "2026-11-15T00:38:10Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1464009020963557542",
+  "origin_message_id": "1571312286285435075",
+  "posted_at": "2026-11-14T23:54:02.621000+00:00",
+  "reason_code": "duplicate_relay",
+  "reason": "The Nostra Times News reposts at 23:54:02Z on 14 November 2026 a screenshot of the French government's announcement that European Union had been set to enemy and embargoed. The screenshot is the same document already itemised from the French announcement channel as bh-20261114-1571270520580743340-france-hostile-eu-embargo (posted 21:08:04Z the same day): its text is verbatim identical — \"je ping pas parce que c'est pas assez important; les guignolitos de \"European Union\" sont mis en n enemy et embargo évidement, et on demandera a nos alliés de faire de même\", with the same English gloss beneath it — and the on-screen timestamp of 4:07 PM matches the 21:08Z post read in a UTC-5 display. The relaying outlet's caption (\"France embargoes European_Union\", tag `conflict`) adds no fact of its own. Writing a fresh item would restate an event already carried into the briefings, which the contract forbids. The one detail the image holds that the earlier text-only source could not: the author line, rendered 'SMI Pelle d'Orléans | Paris' with a France role tag and a crown, i.e. a named imperial account rather than the unattributed channel webhook. Recorded here for the register only, as a pointer should the implementing agent wish to attribute the existing France-embargo item to a named poster; it is not sent to the site.",
+  "attachments": 1
+}

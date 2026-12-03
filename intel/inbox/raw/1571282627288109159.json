@@ -1,0 +1,35 @@
+{
+ "message_id": "1571282627288109159",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-14T22:29:30.594Z",
+ "posted_at": "2026-11-14T21:56:11.365000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## The Golden Globe, ISSUE XVII!\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1571282627288109159",
+ "attachments": [
+  {
+   "filename": "Yugo.png",
+   "size": 537122,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1571282574272241775/Yugo.png?ex=6afa2a6e&is=6af8d8ee&hm=f9e977ccdbc3fbcbec4a3cf2f37448b6b869ea2a6cba81781246f32cc0a0afbe&",
+   "saved": "intel/attachments/1571282627288109159-Yugo.png"
+  }
+ ],
+ "reactions": 0
+}

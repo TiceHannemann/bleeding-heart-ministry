@@ -1,0 +1,35 @@
+{
+ "message_id": "1572366556174753979",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-11-17T22:32:51.813Z",
+ "posted_at": "2026-11-17T21:43:20.150000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Qing and Liao Sign an NAP**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1572366556174753979",
+ "attachments": [
+  {
+   "filename": "IMG_8091.webp",
+   "size": 723392,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1572366241476124682/IMG_8091.webp?ex=6afe1bad&is=6afcca2d&hm=ded6100cfc9a18a30944449db218735e7f9227f0862b9091788ddca2c5e958e9&",
+   "saved": "intel/attachments/1572366556174753979-IMG_8091.webp"
+  }
+ ],
+ "reactions": 0
+}
