@@ -4,3 +4,10 @@ tests/*.pdf
 tests/*.png
 intel/attachments/
 .claude/
+# local dev runtime data: a Playwright profile, caches, scans. Never public.
+dev/local-data/
+# optional real-data inputs for dev/run-local.js, copied in by hand
+dev/live-data/
+dev/kills.json
+# stray screenshot in the repo root
+holo.png
