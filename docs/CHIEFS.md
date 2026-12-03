@@ -85,6 +85,41 @@ Use what the modules already expose. Do not add scans.
 - **Cheap.** The route must answer in well under a second and must not touch the network.
 - **Read-only.** No mutation of any store, no `collector.refresh()`.
 
+## Home when the Kingdom is a free town, not a nation
+
+`HOME_NATION` names a nation and drives `sides()` — allies, enemies, and the `tie()` weighting that
+decides what matters. **The Kingdom currently has no nation.** Ivory_Bay is a free town: three
+residents, 36 of 36 claim blocks, no nation bonus, and no other town within three chunks. Setting
+`HOME_NATION=Ivory_Bay` would not work — it is a town name, it will match no nation, and the brief
+would keep reporting `known: false` while looking configured.
+
+So the brief needs a second, weaker notion of home:
+
+```
+HOME_TOWN=Ivory_Bay        # env, alongside HOME_NATION; either or both may be set
+```
+
+When `HOME_NATION` is unset and `HOME_TOWN` is set, build the brief around the town:
+
+- **Relevance by proximity, not alliance.** A town's `coordinates.homeBlock` is in chunks (16 blocks
+  each). Treat a town as *near* when its homeBlock is within **24 chunks** (about 384 blocks) of
+  Ivory_Bay's, and *regional* within 96 chunks. Rank `changed` by that distance first, then by
+  importance.
+- **`tie()` must degrade honestly.** With no nation there are no allies or enemies; do not invent
+  them, do not treat everyone as neutral-and-irrelevant either. Weight a near town's event above a
+  distant one, and say nothing about alliances at all.
+- **Ivory_Bay's own exposure is the headline when it moves.** From its town object report:
+  `status.isOverClaimed`, `status.isRuined`, `stats.numTownBlocks` against `stats.maxTownBlocks`
+  (full is 36/36 — there is no headroom), `stats.numResidents`, and `timestamps.lastOnline` for the
+  residents. A resident going quiet for 42 days is the ruin clock starting.
+- **Watch the empty region.** Towns appearing, growing or dying inside the 24-chunk radius is the
+  only territorial news that concerns a free town. The rest of the world is context.
+- **`unknowns` says it once, plainly:** "The Kingdom holds no nation, so there are no allies or
+  enemies to weigh." Do not repeat it on every item.
+
+Nothing else changes: same response shape, same 3,000-byte cap, same no-model rule, same
+fail-closed auth.
+
 ## Failure behaviour
 
 | Situation | Response |
