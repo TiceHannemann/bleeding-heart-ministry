@@ -145,6 +145,12 @@ global.__collectorRoutes = async ctx => {
   const runs = fs.readdirSync(path.join(process.env.DATA_DIR, 'runs'));
   const files = fs.readdirSync(path.join(process.env.DATA_DIR, 'runs', runs[0]));
   console.log('run files:', files.join(', '));
+  // the chiefs' briefs: closed while CHIEF_READ_TOKEN is unset, then every ministry within 3,000 bytes, read from this server's real data
+  const chief = (m, tok) => fetch('http://127.0.0.1:8799/api/chief/' + m, { headers:tok ? { 'x-chief-token':tok } : {} });
+  const unset = (await chief('intel', 'x')).status; process.env.CHIEF_READ_TOKEN = 'chief-test-token';
+  const briefs = await Promise.all(['intel', 'attack', 'finance', 'population'].map(async m => { const r = await chief(m, 'chief-test-token'), t = await r.text(); return `${m} ${r.status} ${Buffer.byteLength(t)}B "${JSON.parse(t).headline}"`; }));
+  console.log('chief briefs: unset token', unset, '| wrong token', (await chief('intel', 'chief-test-tokeX')).status, '|', briefs.join(' | '));
+  delete process.env.CHIEF_READ_TOKEN;
 
   const b = await chromium.launch(process.env.BROWSER_CHANNEL ? { channel:process.env.BROWSER_CHANNEL } : {}), p = await (await b.newContext()).newPage(), errs = [];
   p.on('pageerror', e => errs.push(e.message));

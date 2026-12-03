@@ -170,6 +170,18 @@ The key is `WARROOM_KEY` if you set it, otherwise `CHAT_UPLOAD_TOKEN`. Give offi
 echo 'WARROOM_KEY=choose-a-long-random-string' >> /root/bh.env
 ```
 
+## Chief briefs
+
+The four ministry chiefs (Intelligence, Attack, Finance, Population), which run on the owner's own machine, each read a brief of at most 3,000 bytes from `GET /api/chief/<ministry>`, where the ministry is `intel`, `attack`, `finance` or `population`. The brief is computed from what the server already holds, with no EarthMC requests and no model, and carries no sources or methods; the specification is `docs/CHIEFS.md`.
+
+The only way in is the header `x-chief-token`, which must match **`CHIEF_READ_TOKEN`**. A signed-in session does not open it. While `CHIEF_READ_TOKEN` is unset the route answers `503` and says the read token is not configured; a missing or wrong token gets `403`. Set it in `/root/bh.env` (it is a secret, like the others, and stays out of this repository):
+
+```bash
+echo "CHIEF_READ_TOKEN=$(openssl rand -hex 32)" >> /root/bh.env
+```
+
+`docker-compose.yml` passes it into the container; a copy of the compose file made before December 2026 needs the line `CHIEF_READ_TOKEN: ${CHIEF_READ_TOKEN:-}` added under `environment:`. Rebuild, then put the same value in the chiefs' own `.env` on the owner's machine.
+
 ## What allies receive
 
 Every report comes in two copies, Kingdom eyes only and Releasable to allies. The releasable copy keeps the picture of the server and the threats facing the alliance, and adds a section on the risks facing each ally. It leaves out:

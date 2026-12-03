@@ -25,6 +25,8 @@ services:
       EMC_PLAYER: ${EMC_PLAYER:-}
       # the key officers enter to change the War Room's plan (falls back to CHAT_UPLOAD_TOKEN)
       WARROOM_KEY: ${WARROOM_KEY:-}
+      # the read token for the ministry chiefs' briefs (/api/chief/...; docs/CHIEFS.md). Unset, the briefs answer 503
+      CHIEF_READ_TOKEN: ${CHIEF_READ_TOKEN:-}
       # how hard the server works: minutes between scans (minimum 15), and hours between the full player and property scans.
       # Raise them in /root/bh.env if the VPS is being throttled.
       SCAN_EVERY_MINUTES: ${SCAN_EVERY_MINUTES:-60}

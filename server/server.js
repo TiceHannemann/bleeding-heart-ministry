@@ -228,6 +228,12 @@ app.get("/scans", needLogin, (req, res) => {
 });
 app.get("/api/scans", needLogin, (req, res) => res.json(collector.scans().slice(0, Math.max(1, +req.query.limit || 500))));
 
+// the ministry chiefs' briefs (docs/CHIEFS.md): read-only facts, at most 3,000 bytes each. The CHIEF_READ_TOKEN header is
+// the only way in: no password session, and with the token unset the route answers 503 rather than opening
+const CHIEFS = require("./chiefs").create({ collector, signals:SIG, finance:require("./finance"), keyed:require("./keyed"), population:require("./population"),
+  combat:COMBAT, warroom:WAR, runsDir:RUNS, archive:path.join(DATA, "archive.json.gz") });
+app.get("/api/chief/:ministry", (req, res) => CHIEFS.handler(req, res).catch(e => res.status(500).json({ error:String(e.message || e).slice(0, 200) })));
+
 app.use((req, res) => res.status(404).type("text").send("Not found."));
 
 app.listen(PORT, () => {
