@@ -34,6 +34,17 @@ into the site's briefings, then move processed items to `intel/inbox/processed/`
 
 Full specification: **`intel/RELAY-CONTRACT.md`**. Read it before touching anything in `intel/`.
 
+## The ministry chiefs
+
+The owner runs four "chiefs" — Intelligence, Attack, Finance, Population — as separate hourly jobs on
+his own machine, each with a persona, talking to him on Telegram. They are **not** part of this
+repository. What this repository must provide is a compact, read-only brief per ministry so they have
+something truthful to talk about.
+
+Specification: **`docs/CHIEFS.md`**. Read it before adding anything under `/api/chief`. The hard part
+is not the route — it is the 3,000-byte cap and the rule that the server computes facts while the
+persona, which lives elsewhere, supplies the voice. Do not add model calls to this server.
+
 ## Rules that are not negotiable
 
 - **Never commit a token or key.** Not in `intel/`, not in the HTML, not in the archive, not in
