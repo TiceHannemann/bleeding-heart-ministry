@@ -1,0 +1,35 @@
+{
+ "message_id": "1578027650449145899",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-03T13:05:44.623Z",
+ "posted_at": "2026-12-03T12:38:30.203000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Arabia Declares Victory over Saudi Arabia**\n\nTags: `conflict`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578027650449145899",
+ "attachments": [
+  {
+   "filename": "IMG_8329.jpeg",
+   "size": 153963,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1578027062667776010/IMG_8329.jpeg?ex=6b12b3ba&is=6b11623a&hm=1f08faf6ea32c201f97f17fa7914c59c9d430971cc9a7e6903feb65df61cf3fd&",
+   "saved": "intel/attachments/1578027650449145899-IMG_8329.jpeg"
+  }
+ ],
+ "reactions": 0
+}
