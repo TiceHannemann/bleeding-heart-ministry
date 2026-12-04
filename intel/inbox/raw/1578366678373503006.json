@@ -1,0 +1,35 @@
+{
+ "message_id": "1578366678373503006",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-04T12:02:32.965Z",
+ "posted_at": "2026-12-04T11:05:40.759000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Beringia Joins the IDA**\n\nTags: `alliance`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578366678373503006",
+ "attachments": [
+  {
+   "filename": "IMG_8350.jpeg",
+   "size": 72509,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1578366413478035556/IMG_8350.jpeg?ex=6b13efc5&is=6b129e45&hm=3debdd8aadb3cf167ec946187d3c7e0aa2f480a05b61e06cfe0c4d8333fc8295&",
+   "saved": "intel/attachments/1578366678373503006-IMG_8350.jpeg"
+  }
+ ],
+ "reactions": 0
+}
