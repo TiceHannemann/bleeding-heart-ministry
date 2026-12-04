@@ -1,0 +1,10 @@
+{
+  "message_id": "1578504450388132072",
+  "discarded_at": "2026-12-04T20:30:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "posted_at": "2026-12-04T20:13:08.167000+00:00",
+  "reason_code": "duplicate_event",
+  "reason": "The Nostra Times bulletin 'Libya and Arabia sign an NAP', carried at 20:13:08Z on 4 December 2026 and reported by @yerg_9347, is the same act already filed and sent this morning as bh-20261204-1578390136377311264-arabia-libya-nap from Arabia's own public-announcements post of 12:38:53Z. Its single attachment, la.png, is byte-for-byte the image already held for that item (832 by 1282, SHA-256 98544bfd51d3d32c1dd7394087c8b2e60e17c77fd068e68242e48297e9c709e8), so there is no second reading to make: the four articles, the two offices and the absent date are identical, and the only thing the repost adds is third-party reproduction of the same sheet eight hours on. A second item would double-count the pact in the signals store.",
+  "related_item": "bh-20261204-1578390136377311264-arabia-libya-nap"
+}

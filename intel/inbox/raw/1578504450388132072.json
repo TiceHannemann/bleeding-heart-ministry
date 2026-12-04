@@ -1,0 +1,35 @@
+{
+ "message_id": "1578504450388132072",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-04T20:22:34.211Z",
+ "posted_at": "2026-12-04T20:13:08.167000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Libya and Arabia sign an NAP**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578504450388132072",
+ "attachments": [
+  {
+   "filename": "la.png",
+   "size": 606935,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1578504126591930419/la.png?ex=6b147006&is=6b131e86&hm=0980a7f282df5c3377d3f3232cc692e56feaf37c18508f2ac8441c4d4925c081&",
+   "saved": "intel/attachments/1578504450388132072-la.png"
+  }
+ ],
+ "reactions": 0
+}
