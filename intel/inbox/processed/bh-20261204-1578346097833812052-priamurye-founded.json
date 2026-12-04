@@ -1,0 +1,39 @@
+{
+  "item_id": "bh-20261204-1578346097833812052-priamurye-founded",
+  "captured_at": "2026-12-04T10:00:00Z",
+  "type": "server_news",
+  "nations": ["Priamurye"],
+  "summary": "The player light7766 founded a new nation called Priamurye on 4 December 2026, announced by the server's own Towny broadcast and reported the same morning by The Nostra Times under its nation tag, and the founding is almost certainly the elevation of his seven-resident town Arteria in the Amur basin, which stood without a nation at the Ministry scan two hours earlier.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-04T09:43:53.976Z",
+  "tags_from_source": ["nation"],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1578346097833812052",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578346097833812052",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-04T09:43:53.976000+00:00",
+      "attachment": "intel/attachments/1578346097833812052-Screenshot_2026-12-04_151040.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a strip of in-game server chat, 1,134 by 58 pixels and 17,788 bytes, relayed by The Nostra Times under the caption '**The nation of Priamurye has been established**' with the outlet's tag 'nation' and the credit 'Reported by: @melix16'. The strip holds three partial lines of Minecraft chat: a death message cut off at the top, the gold [Towny] system broadcast read in full, and a player chat line cut off at the bottom. It is a system broadcast, not a document: no letterhead, no signature, no map, no town list, no resident count.",
+    "issuing_authority": "The Towny plugin on the Terra Nostra server, speaking in its own system voice. The account named in the line, light7766, is the founder as the plugin records him; no office, title or prior nation is shown in the frame.",
+    "key_text": "\"[Towny] light7766 created a new nation called Priamurye\"",
+    "trigger": "A player's creation of a new nation through the game's founding procedure, in this case from a town that held no nation. No parent nation, sponsor, treaty or cause is stated; the registry record settles the capital but not the motive.",
+    "timing": "The outlet posted at 09:43:53.976Z on 4 December 2026, which is taken as the item's `at`; the plugin line itself carries no timestamp, so the founding may be minutes earlier. The Ministry archive snapshot was taken at 08:05:20.670Z the same morning, so it predates the founding by about an hour and a half and cannot show the new nation.",
+    "reactions": "The relay's raw record logs zero reactions on the newspaper's copy, a followed channel's counts not being carried through; nothing registers public response.",
+    "ocr_notes": "The strip is only fifty-eight pixels tall and both outer lines are clipped: the death message above is legible only as '... was killed by ...', and the player chat line below is cut off at the bottom, so neither its speaker nor its text can be read. The Towny line was read twice and returned identically. The registry spelling of the nation is not confirmed: the frame and the caption both print 'Priamurye', EarthMC registry names generally carry no spaces so this is likely the registry form, but the v4 API is key-gated and refused this run ('No API key specified') and the archive snapshot predates the founding, so the name is recorded as printed rather than as resolved. The identification of Arteria as the founding town rests on the archive, not on the image.",
+    "full_transcription": "[Towny] light7766 created a new nation called Priamurye\n\nPartial line above, clipped: '... was killed by ...'\nPartial line below, clipped: illegible player chat.\n\nOutlet caption, as relayed via #chat-a: :emoji: **The nation of Priamurye has been established** - Tags: `nation` - Reported by: @melix16\n\nNo date, no coordinates, no town name, no resident count in frame."
+  },
+  "analyst_notes": "What the image establishes is narrow: the server announced that an account displaying as light7766 founded a nation named Priamurye on 4 December 2026. A plugin broadcast cannot be spin, which is why confidence is high, but it carries no size, place or alignment. The archive fills in the size and the place. At the 08:05Z scan, light7766 was mayor of exactly one town, Arteria, holding 27 claimed blocks of a 112-block cap, seven residents and a balance of 5,085 gold, and that town's nation field was null with no recorded joining date; no nation named Priamurye existed anywhere in the scan. The natural reading is that Arteria was elevated to a nation with itself as capital, but that step is inference from the record rather than a line in the document. Arteria sits at map block 46,404 east and 11,422 north, in the Amur basin of the Russian Far East where the borders of Qing, PRC and Bokkai meet: Hawkins of Bokkai is twenty-eight chunks away, Heilongjiang of PRC forty-one, Heihei of Qing forty-nine, Amur of Qing sixty-six. That is the point of interest. PRC is a 244-resident, 139-town power and Qing an 84-resident one, both with towns of one or two residents standing in the same valley; a seven-resident town that was previously outside every nation has just taken a nation of its own in that seam, which changes who answers for its claims. Whether Priamurye is a client of one of them, a buffer the others tolerate, or an independent venture cannot be read from a chat line. To check next: the registry record for Priamurye once the API key is restored - king, capital, allies and enemies - and a diff of the 4 December frames against tomorrow's scan to see whether Arteria's neighbours move, which would show whether the founding was welcomed or contested. The outlet's credit to @melix16 is a reporting byline, not a participant in the event, and the reporter's own nation is not shown.",
+  "why_it_matters": "A small but real new nation has appeared in the Amur seam between Qing, PRC and Bokkai, and a town that answered to nobody has just become a claim the great powers around it must now treat with.",
+  "links_to_scan_data": ["Priamurye", "Arteria", "light7766", "Bokkai", "PRC", "Qing"]
+}

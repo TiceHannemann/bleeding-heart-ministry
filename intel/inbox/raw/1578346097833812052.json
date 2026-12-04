@@ -1,0 +1,35 @@
+{
+ "message_id": "1578346097833812052",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-04T09:58:32.685Z",
+ "posted_at": "2026-12-04T09:43:53.976000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The nation of Priamurye has been established**\n\nTags: `nation`\nReported by: @melix16",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578346097833812052",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-04_151040.png",
+   "size": 17788,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1578345736746045540/Screenshot_2026-12-04_151040.png?ex=6b13dc83&is=6b128b03&hm=4c6723e01ec06bc2c81a107eb057d58fd8797a7e866c71608f79832c2f1310df&",
+   "saved": "intel/attachments/1578346097833812052-Screenshot_2026-12-04_151040.png"
+  }
+ ],
+ "reactions": 0
+}
