@@ -1,5 +1,6 @@
-// Who kills whom. EarthMC's in-game chat bridge posts every player kill to Discord as "☠ Victim was killed by Killer".
-// Kills arrive from Discord exports: tools/discord-kills.js reads exports of any size on your own computer and sends the
+// Who kills whom. With an EarthMC API key the event stream reports every PvP kill as it happens (server/keyed.js), so
+// kills arrive by themselves. EarthMC's in-game chat bridge also posts every player kill to Discord as "☠ Victim was killed
+// by Killer", which fills in the time before the key, and kills arrive from Discord exports too: tools/discord-kills.js reads exports of any size on your own computer and sends the
 // kills here, and any chat export uploaded for the briefings is searched for them too. Each kill keeps its time, killer
 // and victim. Nations are each player's nation at the latest player scan (server/population.js), which for old kills
 // may not be the nation they fought for then.
@@ -22,6 +23,14 @@ const state = Object.assign({ kills:[] }, readJSON(STATE) || {});
 const save = () => writeJSON(STATE, state);
 const keyOf = k => k[3] || `${k[0]}|${k[1]}|${k[2]}`;
 let seen = new Set(state.kills.map(keyOf));
+// the same kill can come twice, from the event stream and from the chat bridge, with different times and ids: a kill of
+// the same victim by the same killer within three minutes of one already on record is taken to be that one
+const SAME = 3 * 6e4;
+let pairs = new Map();
+const pairOf = k => `${k[1]}|${k[2]}`.toLowerCase();
+const indexPairs = () => { pairs = new Map(); for (const k of state.kills) { const p = pairOf(k); (pairs.get(p) || pairs.set(p, []).get(p)).push(k[0]); } };
+indexPairs();
+const twice = row => (pairs.get(pairOf(row)) || []).some(t => Math.abs(t - row[0]) < SAME);
 // a DiscordChatExporter export (already parsed): the kills in it
 function fromExport(j) {
   const out = [];
@@ -38,12 +47,13 @@ function add(list) {
   for (const k of list || []) {
     if (!Array.isArray(k) || !(k[0] > 0) || !NAME.test(k[1] || "") || !NAME.test(k[2] || "")) continue;
     const row = [+k[0], k[1], k[2], k[3] ? String(k[3]) : null], key = keyOf(row);
-    if (seen.has(key)) continue;
+    if (seen.has(key) || twice(row)) continue;
     seen.add(key); state.kills.push(row); added++;
+    const p = pairOf(row); (pairs.get(p) || pairs.set(p, []).get(p)).push(row[0]);
   }
   if (added) {
     state.kills.sort((a, b) => a[0] - b[0]);
-    if (state.kills.length > MAX_KILLS) { state.kills = state.kills.slice(-MAX_KILLS); seen = new Set(state.kills.map(keyOf)); }
+    if (state.kills.length > MAX_KILLS) { state.kills = state.kills.slice(-MAX_KILLS); seen = new Set(state.kills.map(keyOf)); indexPairs(); }
     save();
   }
   return { added, total:state.kills.length };

@@ -67,7 +67,10 @@ function start(o) {
   finance.start({ busy:() => S.running, after:refresh, onPlayers:(recs, at, prev) => { const r = population.ingest(recs, at, prev); console.log(`population: ${r.players} players, ${r.moves} moved between nations`); } });
   // with an EarthMC API key: leaderboards, pursuits and the event stream. Towns fall at the new day, so a scan
   // follows a few minutes after it, once nothing else is running, and fresh ruins show straight away.
-  keyed.start({ busy:() => S.running || finance.status().running, onNewDay:() => {
+  keyed.start({ busy:() => S.running || finance.status().running,
+    // every PvP kill on the server, live from the event stream, joins the combat picture (it reaches the page at the next scan)
+    onKill:list => combat.add(list),
+    onNewDay:() => {
     const t0 = Date.now(), DELAY = (+process.env.NEWDAY_DELAY_S || 180) * 1000;
     const go = () => { if (S.running || finance.status().running) { if (Date.now() - t0 < 30 * 6e4) setTimeout(go, 3e4); return; }
       console.log("collector: new day; scanning for fresh ruins"); S.newDayScan = Date.now(); S.nextIsNewDay = true; runSoon(); };

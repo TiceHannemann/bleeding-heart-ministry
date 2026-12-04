@@ -5752,12 +5752,23 @@ function renderMarkets() {
 const qRow = q => `<tr data-finx="${q.x ?? ""}" data-finz="${q.z ?? ""}" style="cursor:pointer"><td>${esc(q.name)}<div class="fin-dim">${esc((q.type || "").toLowerCase())}${q.owner ? ` · ${esc(q.owner)}` : ""}</div></td><td>${esc(q.town || "—")}<div>${natChip(q.nation)}</div></td><td class="num">${gk(q.price)}</td><td class="num">${q.vol ? q.vol.toLocaleString() : "—"}</td><td class="num">${q.ref == null ? "—" : gk(q.ref)}</td><td class="num">${q.ratio == null ? "—" : q.ratio <= 0.5 ? `<span class="fin-steal">saves ${gk(q.ref - q.price)}</span>` : q.ratio < 1 ? `<span class="fin-up">${Math.round((1 - q.ratio) * 100)}% under</span>` : `<span class="fin-dim">${Math.round((q.ratio - 1) * 100)}% over</span>`}</td></tr>`;
 // "Similar sell for": the median asking price of listings of about the same size in the same nation (or server-wide)
 const qCols = [["Quarter"], ["Where"], ["Price", 1], ["Blocks", 1], ["Similar sell for", 1], ["Against similar", 1]];
+// the towns for sale at the last scan, kept up to date by the event stream: a town taken off sale since is dropped, one
+// put up for sale since is added (marked new), and each shows when it was listed if the stream saw it happen
+function townsForSaleNow(P) {
+  const live = KEYED?.forSale || {}, scanAt = FIN?.at || 0, out = [];
+  for (const t of P.townsForSale) { const l = live[t.n]; if (l?.off && l.off > scanAt && !(l.at > l.off)) continue; out.push({ ...t, since:l && !l.off ? l.at : null, price:l && !l.off && l.at > scanAt ? l.price : t.price }); }
+  for (const [n, l] of Object.entries(live)) if (!l.off && l.at > scanAt && !out.some(t => t.n === n)) {
+    const tw = towns.find(t => t.name === n);
+    out.unshift({ n, nation:tw?.nation || null, price:l.price, bank:tw?.balance ?? null, res:tw?.residents ?? null, since:l.at, fresh:true });
+  }
+  return out;
+}
 function renderProperty() {
   if (!FIN) { $("propSteals").innerHTML = `<p class="fin-empty">${finNoData()}</p>`; for (const id of ["propTowns", "propNews", "propNations", "propAll"]) $(id).innerHTML = ""; return; }
   const P = FIN.property;
   $("propSteals").innerHTML = finTable(qCols, P.steals.slice(0, 40).map(qRow), "None right now.");
-  $("propTowns").innerHTML = finTable([["Town"], ["Nation"], ["Price", 1], ["Bank", 1], ["Residents", 1]],
-    P.townsForSale.slice(0, 40).map(t => `<tr data-fintown="${esc(t.n)}" style="cursor:pointer"><td>${esc(t.n)}${t.bank >= t.price ? ` <span class="fin-steal">bank covers it</span>` : ""}</td><td>${natChip(t.nation)}</td><td class="num">${gk(t.price)}</td><td class="num">${gk(t.bank)}</td><td class="num">${t.res}</td></tr>`),
+  $("propTowns").innerHTML = finTable([["Town"], ["Nation"], ["Price", 1], ["Bank", 1], ["Residents", 1], ["Listed", 1]],
+    townsForSaleNow(P).slice(0, 40).map(t => `<tr data-fintown="${esc(t.n)}" style="cursor:pointer"><td>${esc(t.n)}${t.bank >= t.price ? ` <span class="fin-steal">bank covers it</span>` : ""}${t.fresh ? ` <span class="fin-steal">new</span>` : ""}</td><td>${natChip(t.nation)}</td><td class="num">${gk(t.price)}</td><td class="num">${t.bank == null ? "—" : gk(t.bank)}</td><td class="num">${t.res ?? "—"}</td><td class="num fin-dim">${t.since ? timeShort(t.since) : "—"}</td></tr>`),
     "No towns are for sale.");
   $("propNews").innerHTML = finTable([["Quarter"], ["Where"], ["Price", 1], ["Was", 1]],
     [...P.cuts.slice(0, 15).map(q => `<tr data-finx="${q.x ?? ""}" data-finz="${q.z ?? ""}" style="cursor:pointer"><td>${esc(q.name)} <span class="fin-steal">cut</span></td><td>${esc(q.town || "—")}</td><td class="num">${gk(q.price)}</td><td class="num fin-dim">${gk(q.prev)}</td></tr>`),
@@ -5887,7 +5898,7 @@ function renderRankings() {
     return `<div><h3 class="rk-h" data-tip="${label}s${b.active ? "" : " · ended"}">${esc(humanize(b.name))}</h3>${finTable([[label], ["Score"]],
       b.top.slice(0, 5).map(([n, s, nat]) => `<tr><td>${K === "NATION" ? natChip(n) : `${K === "PLAYER" ? plBtn(n) : esc(n)}<span class="sub2">${esc(nat || "")}</span>`}</td><td>${vBar(s, mx, "var(--intel)", 80)}<span class="fin-dim">${Math.round(s).toLocaleString()}</span></td></tr>`), "None yet.")}</div>`; }).join("");
 }
-const T_LABEL = { sold:"Sold", bought:"Bought", out_of_stock:"Out of stock", out_of_space:"Full", out_of_gold:"Out of gold" };
+const T_LABEL = { sold:"Sold", bought:"Bought", out_of_stock:"Out of stock", out_of_space:"Full", out_of_gold:"Out of gold", created:"Shop opened", deleted:"Shop closed" };
 function renderLedger() {
   const K = KEYED, linked = !!K?.me, sh = K?.shops?.list || [], wk = (K?.trades || []).filter(t => t.at > Date.now() - 7 * DAY);
   $("lgShops").innerHTML = finTable([["Item"], [""], ["Price", 1], ["Per trade", 1], ["Stock", 1]],
@@ -5898,9 +5909,14 @@ function renderLedger() {
     [...wk].reverse().slice(0, 200).map(t => `<tr><td class="fin-dim">${timeShort(t.at)}</td><td class="${t.k === "sold" ? "fin-up" : trade(t) ? "" : "fin-dn"}">${T_LABEL[t.k] || t.k}${trade(t) && t.amount ? ` ×${t.amount}` : ""}</td><td>${esc(itemName(t.item))}</td><td class="num">${trade(t) ? dS(t.k === "sold" ? t.price : -t.price) : ""}</td><td>${t.who ? esc(t.who) : ""}</td></tr>`),
     "None yet.");
   const books = [K?.bank?.town, K?.bank?.nation].filter(b => b?.entries?.length);
-  $("lgBank").innerHTML = books.length ? books.map(b => `<h3 class="rk-h">${esc(b.name)}${b.bal != null ? ` <span class="fin-dim">${gk(b.bal)}</span>` : ""}</h3>${finTable([["When"], ["Entry"], ["Gold", 1], ["Balance", 1]],
+  // every transaction as it happens, from the event stream (EarthMC sends them to the mayor, councillors and treasurers,
+  // and to the nation's leader, chancellors and treasurers); the bank history below is read once an hour
+  const live = [...(K?.bankLive || [])].reverse(), ends = t => [t.from, t.to].filter(Boolean).map(esc).join(" → ");
+  const liveHtml = live.length ? `<h3 class="rk-h">As it happens <span class="fin-dim">${plural(live.length, "transaction")}</span></h3>${finTable([["When"], ["Bank"], ["Kind"], ["Gold", 1], ["From → to"]],
+      live.slice(0, 150).map(t => `<tr><td class="fin-dim">${timeShort(t.at)}</td><td>${esc(t.book)}</td><td class="fin-dim">${esc(t.type || "")}</td><td class="num">${dS(t.amt)}</td><td class="fin-dim">${ends(t)}</td></tr>`), "")}` : "";
+  $("lgBank").innerHTML = liveHtml + (books.length ? books.map(b => `<h3 class="rk-h">${esc(b.name)}${b.bal != null ? ` <span class="fin-dim">${gk(b.bal)}</span>` : ""}</h3>${finTable([["When"], ["Entry"], ["Gold", 1], ["Balance", 1]],
       [...b.entries].reverse().slice(0, 100).map(e => `<tr><td class="fin-dim">${e.at ? timeShort(e.at) : ""}</td><td>${esc(e.what || "")}</td><td class="num">${e.amt == null ? "" : dS(e.amt)}</td><td class="num">${e.bal == null ? "" : gk(e.bal)}</td></tr>`), "")}`).join("")
-    : `<p class="fin-empty">${linked ? "Only for a town or nation you run." : "Not linked."}</p>`;
+    : live.length ? "" : `<p class="fin-empty">${linked ? "Only for a town or nation you run, or keep the books of." : "Not linked."}</p>`);
   $("lgNotices").innerHTML = finTable([["When"], [""]], [...(K?.notices || [])].reverse().slice(0, 60).map(n => `<tr><td class="fin-dim">${timeShort(n.at)}</td><td>${esc(n.t)}</td></tr>`), "None yet.");
 }
 // the key owner's shops on the map, gold, or red when empty
@@ -6026,7 +6042,7 @@ function combatScore(c, end) {
 function renderCombat() {
   const C = COMBAT, home = homeNation();
   if (!C) {
-    $("cbLead").innerHTML = leadRow([{ k:"Kills", v:"No kills yet", t:"Kills come from the in-game chat bridge in Discord exports: run tools/discord-kills.js, or upload a bridge export." }]);
+    $("cbLead").innerHTML = leadRow([{ k:"Kills", v:"No kills yet", t:"With the server's EarthMC API key, every PvP kill arrives live from the event stream and shows after the next scan. Older kills come from the in-game chat bridge in Discord exports: run tools/discord-kills.js, or upload a bridge export." }]);
     for (const id of ["cbConflicts", "cbPlayers", "cbNations"]) $(id).innerHTML = ""; $("cbWhen").textContent = "";
   } else {
     const conf = [...C.conflicts].sort((a, b) => combatScore(b, C.to) - combatScore(a, C.to)), top = conf[0];

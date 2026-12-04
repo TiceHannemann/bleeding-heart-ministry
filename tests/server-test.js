@@ -37,6 +37,11 @@ require('http').createServer((req, res) => {
       ev('ShopSoldItem', { shop:{ item:'minecraft:diamond', price:40, amount:4, type:'selling', stock:8, location:{ x:-11900, y:64, z:-4400 } }, buyer:'R1_1', timestamp:now() });
       ev('ShopOutOfStock', { action:'out_of_stock', shop:{ item:'OAK_LOG', price:5, amount:64, type:'selling', stock:0, location:{ x:-11950, y:64, z:-4420 } }, timestamp:now() });
       ev('ResidentJoinedTown', { town:{ name:'Town3', uuid:tid(3) }, resident:{ name:'R5_2', uuid:pid(5, 2) }, timestamp:now() });
+      // the newer events: a PvP kill anywhere (sent to everyone), a deposit in the key owner's town bank, a town put up for sale
+      ev('PlayerDeathEvent', { player:{ name:'R2_3', uuid:pid(2, 3) }, killer:{ name:'R1_1', uuid:pid(1, 1) }, timestamp:now() });
+      ev('TownTransactionEvent', { town:{ name:'Town3', uuid:tid(3) }, type:'DEPOSIT', amount:50, sender:'Me', receiver:'town-Town3', timestamp:now() });
+      ev('NationTransactionEvent', { nation:{ name:NAT[3], uuid:'n3' }, type:'TRANSFER', amount:20, sender:'nation-' + NAT[3], receiver:'town-Town11', timestamp:now() });
+      ev('TownSetForSale', { town:{ name:'Town7', uuid:tid(7) }, price:1234, timestamp:now() });
     }, 2000);
     const nd = setTimeout(() => ev('NewDay', { timestamp:now() }), 40000);
     req.on('close', () => { clearInterval(keep); clearTimeout(nd); });
@@ -89,7 +94,7 @@ global.__collectorRoutes = async ctx => {
     const q = JSON.parse(req.postData()).query;
     if (u.endsWith('/nations')) return r.fulfill({ json:q.map(name => ({ name, king:{ name:'R' + NAT.indexOf(name) + '_0' }, capital:{ name:'Town' + NAT.indexOf(name) }, allies:A[name].map(n => ({ name:n })), enemies:E[name].map(n => ({ name:n })), stats:{ balance:1000 } })) });
     if (u.endsWith('/towns')) return r.fulfill({ json:q.map(n => { const k = n === 'Bleeding_Heart' ? 0 : +n.slice(4); const counted = [0, 1, 2, 3].filter(j => off(k, j) < 42).length;
-      return { name:n, mayor:{ name:`R${k}_0` }, nation:{ name:NAT[k % 8] }, residents:[0, 1, 2, 3].map(j => ({ name:`R${k}_${j}` })), stats:{ numTownBlocks:14 + (k % 30), maxTownBlocks:8 + 8 * counted + 10, balance:(k * 37) % 900 },
+      return { name:n, mayor:{ name:`R${k}_0` }, nation:{ name:NAT[k % 8] }, residents:[0, 1, 2, 3].map(j => ({ name:`R${k}_${j}` })), stats:{ numTownBlocks:14 + (k % 30), maxTownBlocks:8 + 8 * counted + 10, balance:(k * 37) % 900, forSalePrice:k === 7 ? 1234 : null },
         status:{ isPublic:k % 5 == 1, isRuined:k % 23 == 0 && k > 0 }, timestamps:{ registered:now - 100 * 864e5 }, coordinates:{ spawn:{ x:(k % 8) * 3500 - 12000, z:((k * 53) % 9000) - 4500 } } }; }) });
     return r.fulfill({ json:q.map(n => { const [k, j] = n.slice(1).split('_').map(Number); return { name:n, timestamps:{ lastOnline:now - off(k, j) * 864e5 } }; }) });
   });
@@ -135,6 +140,13 @@ global.__collectorRoutes = async ctx => {
   const v1 = collector.status().archiveVersion; await collector.refresh();
   for (let i = 0; i < 60 && collector.status().archiveVersion === v1; i++) await new Promise(r => setTimeout(r, 1000));
   const cs = require('../server/combat').snapshot(pop.nationOf);
+  const kst = require('../server/keyed')._state;
+  console.log('live events: kills', kst.liveKills, '| live kill on record:', require('../server/combat')._state.kills.some(k => String(k[3]).startsWith('sse:')),
+    '| bank:', kst.bankLive.map(t => `${t.book} ${t.type} ${t.amt}`).join(', '), '| for sale:', JSON.stringify(Object.keys(kst.forSale)));
+  // the same kill from the chat bridge a minute later is not counted twice
+  const before = require('../server/combat')._state.kills.length;
+  require('../server/combat').add([[Date.now() + 6e4, 'R1_1', 'R2_3', 'bridge-dup']]);
+  console.log('bridge copy of a live kill counted again:', require('../server/combat')._state.kills.length !== before);
   console.log('combat:', `${cs.inWindow} kills`, '| conflicts:', cs.conflicts.slice(0, 2).map(c => `${c.A}-${c.B} ${c.kind} ${c.ab}:${c.ba}`).join(', '), '| hunter:', cs.players.filter(p => p.role === 'hunter').map(p => p.p).join(','));
   // the War Room: changing the plan needs the key (or, with a password, a signed-in officer)
   const wpost = (body, key) => fetch('http://127.0.0.1:8799/api/warroom', { method:'POST', headers:{ 'Content-Type':'application/json', ...(key ? { 'x-war-key':key } : {}) }, body:JSON.stringify(body) });
@@ -213,8 +225,12 @@ global.__collectorRoutes = async ctx => {
   // Ledger: the key owner's shops, trades, books and notices
   await p.evaluate(() => { location.hash = '#ledger'; }); await p.waitForTimeout(1200);
   console.log('ledger icon shown:', await p.isVisible('nav.pages a[href="#ledger"]'), '| shops', await p.locator('#lgShops tr').count() - 1, '| trades:', (await p.textContent('#lgTrades')).replace(/\s+/g, ' ').slice(0, 120));
+  console.log('ledger live bank:', (await p.textContent('#lgBank')).replace(/\s+/g, ' ').slice(0, 160));
   console.log('ledger books:', (await p.textContent('#lgBank')).replace(/\s+/g, ' ').slice(0, 120), '| notices:', (await p.textContent('#lgNotices')).replace(/\s+/g, ' ').slice(0, 80), '| stats:', (await p.textContent('#finStats')).replace(/\s+/g, ' '));
   await shot('ledger');
+  // Property Market: a town put up for sale since the last scan shows, marked new, with when it was listed
+  await p.evaluate(() => { location.hash = '#property'; }); await p.waitForTimeout(1000);
+  console.log('towns for sale:', (await p.textContent('#propTowns')).replace(/\s+/g, ' ').slice(0, 140));
   // the Ministry of Population
   await p.click('.m-switch a[data-m="population"]'); await p.waitForTimeout(1200);
   console.log('population:', await p.evaluate(() => document.body.dataset.m + ' / ' + document.body.dataset.page), '| lead:', (await p.textContent('#ppLead')).replace(/\s+/g, ' ').slice(0, 200));

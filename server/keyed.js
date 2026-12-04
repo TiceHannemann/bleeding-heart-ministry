@@ -2,8 +2,10 @@
 // from the EMC_KEY setting, stays on the server and never reaches a browser or the archive. With it the Ministry reads:
 //   - the mcMMO leaderboards: the top 25 in every skill and in overall power, one board every two minutes
 //   - the pursuits: the server's running competitions for players, towns and nations
-//   - the event stream: the new day as it happens (a scan follows, so fresh ruins show within minutes), and the
-//     key owner's own shop trades and town and nation changes (EarthMC sends those to the owner only)
+//   - the event stream: the new day as it happens (a scan follows, so fresh ruins show within minutes); every PvP kill on
+//     the server, as it happens (to the Ministry of Intelligence's combat picture); towns put up for sale or taken off it;
+//     and, for the key owner, their shop trades, the joins and leaves of the town and nation they help run (EarthMC sends
+//     those to the mayor and councillors, the leader and chancellors) and every transaction in those banks (also to treasurers)
 //   - with EMC_PLAYER (the key owner's name): their shops, their skills, and the bank history of the town and nation they run
 // The result goes to the page as meta "keyed".
 const fs = require("fs");
@@ -22,9 +24,9 @@ const DAY = 864e5;
 const COMBAT = ["SWORDS", "AXES", "ARCHERY", "CROSSBOWS", "MACES", "SPEARS", "TRIDENTS", "UNARMED", "ACROBATICS", "TAMING"];
 const CRAFT = ["MINING", "WOODCUTTING", "HERBALISM", "EXCAVATION", "FISHING", "SMELTING", "ALCHEMY", "REPAIR", "SALVAGE"];
 const BOARDS = ["power", ...COMBAT, ...CRAFT];
-const SHOP_EV = { ShopSoldItem:"sold", ShopBoughtItem:"bought", ShopOutOfStock:"out_of_stock", ShopOutOfSpace:"out_of_space", ShopOutOfGold:"out_of_gold" };
+const SHOP_EV = { ShopSoldItem:"sold", ShopBoughtItem:"bought", ShopOutOfStock:"out_of_stock", ShopOutOfSpace:"out_of_space", ShopOutOfGold:"out_of_gold", ShopCreated:"created", ShopDeleted:"deleted" };
 const EVENTS = ["NewDay", "NationCreated", "NationDeleted", "NationRenamed", "NationKingChanged", "NationMerged", "TownCreated", "TownDeleted", "TownRenamed",
-  "TownMayorChanged", "TownMerged", "TownRuined", "TownReclaimed", "TownJoinedNation", "TownLeftNation", "ResidentJoinedTown", "ResidentLeftTown", ...Object.keys(SHOP_EV)];
+  "TownMayorChanged", "TownMerged", "TownRuined", "TownReclaimed", "TownJoinedNation", "TownLeftNation", "ResidentJoinedTown", "ResidentLeftTown", "TownSetForSale", "TownSetNotForSale", "TownTransactionEvent", "NationTransactionEvent", "PlayerDeathEvent", ...Object.keys(SHOP_EV)];
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const asList = d => Array.isArray(d) ? d : d && typeof d === "object" ? [d] : [];
@@ -32,11 +34,13 @@ const isUuid = s => /^[0-9a-f]{8}-[0-9a-f]{4}-/i.test(String(s));
 const ms = t => t == null ? null : t < 1e12 ? t * 1000 : t; // the API gives unix seconds
 const msg = e => String(e?.message || e).slice(0, 200);
 
-const state = Object.assign({ boards:{}, next:0, pursuits:null, who:{}, names:{}, newDayAt:null, me:null, meAt:0, shops:null, bank:null, trades:[], notices:[], errs:{} }, readJSON(STATE) || {});
+const state = Object.assign({ boards:{}, next:0, pursuits:null, who:{}, names:{}, newDayAt:null, me:null, meAt:0, shops:null, bank:null, trades:[], notices:[], bankLive:[], forSale:{}, liveKills:0, errs:{} }, readJSON(STATE) || {});
 const save = () => {
   const now = Date.now();
   state.trades = state.trades.filter(t => t.at > now - 30 * DAY).slice(-2000);
   state.notices = state.notices.filter(t => t.at > now - 14 * DAY).slice(-300);
+  state.bankLive = state.bankLive.filter(t => t.at > now - 30 * DAY).slice(-3000);
+  for (const [k, v] of Object.entries(state.forSale)) if ((v.off || v.at) < now - 30 * DAY) delete state.forSale[k];
   for (const m of [state.who, state.names]) for (const [k, v] of Object.entries(m)) if (v[2] < now - 7 * DAY) delete m[k];
   writeJSON(STATE, state);
 };
@@ -155,6 +159,25 @@ function onEvent(kind, data) {
   const at = ms(d.timestamp) || Date.now();
   sse.events++;
   if (kind === "NewDay") { state.newDayAt = at; save(); try { hooks.onNewDay?.(at); } catch {} return; }
+  // a PvP kill anywhere on the server: [when, killer, victim, id], to the combat picture
+  if (kind === "PlayerDeathEvent") {
+    if (d.killer?.name && d.player?.name) { state.liveKills++; try { hooks.onKill?.([[at, d.killer.name, d.player.name, `sse:${d.timestamp}:${d.killer.uuid || d.killer.name}:${d.player.uuid || d.player.name}`]]); } catch {} }
+    return; // saved by the combat picture, not here
+  }
+  // a town put up for sale (with its price) or taken off it: kept, so the Property Market knows since when
+  if (kind === "TownSetForSale" || kind === "TownSetNotForSale") {
+    const n = d.town?.name; if (!n) return;
+    state.forSale[n] = kind === "TownSetForSale" ? { at, price:+d.price || 0 } : { ...(state.forSale[n] || { at:null, price:null }), off:at };
+    save(); return;
+  }
+  // a transaction in the bank of the key owner's town or nation: its type, gold, and the accounts at either end
+  if (kind === "TownTransactionEvent" || kind === "NationTransactionEvent") {
+    const town = kind === "TownTransactionEvent", book = N(town ? d.town : d.nation), amt = Math.abs(+d.amount || 0), type = String(d.type || "").toUpperCase();
+    // DEPOSIT and ADD put gold in, WITHDRAW and SUBTRACT take it out; a TRANSFER is in when this bank receives it
+    const into = /DEPOSIT|ADD/.test(type) || (/TRANSFER/.test(type) && d.receiver && String(d.receiver).toLowerCase().includes(book.toLowerCase()));
+    state.bankLive.push({ at, k:town ? "town" : "nation", book, type:type.toLowerCase(), amt:into ? amt : -amt, from:d.sender || null, to:d.receiver || null });
+    save(); return;
+  }
   if (SHOP_EV[kind]) {
     const s = d.shop || {};
     state.trades.push({ at, k:SHOP_EV[kind], item:s.item || null, type:s.type || null, price:+s.price || 0, amount:+s.amount || 0, stock:s.stock ?? null,
@@ -219,9 +242,10 @@ function snapshot() {
     top:b.top.map(([n, lv]) => [n, lv, who(n)[1] || null, who(n)[0] || null, b.prev ? b.prev[n] || 0 : null]) }])); // [player, level, nation, town, previous rank (0: new)]
   const me = state.me ? { name:state.me.name, town:state.me.town, nation:state.me.nation, skills:state.me.skills || null } : null;
   return { at:Date.now(), boards, pursuits:state.pursuits, newDayAt:state.newDayAt, live:sse.on, me, shops:me ? state.shops : null, bank:me ? state.bank : null,
-    trades:state.trades.filter(t => t.at > Date.now() - 30 * DAY), notices:state.notices.slice(-100) };
+    trades:state.trades.filter(t => t.at > Date.now() - 30 * DAY), notices:state.notices.slice(-100),
+    bankLive:me ? state.bankLive.slice(-500) : null, forSale:state.forSale };
 }
 const status = () => ({ on:!!KEY, player:ME || null, boards:Object.keys(state.boards).length, pursuits:state.pursuits?.at || null, live:sse.on, liveSince:sse.since,
-  liveErr:sse.err, events:sse.events, newDayAt:state.newDayAt, errs:state.errs });
+  liveErr:sse.err, events:sse.events, liveKills:state.liveKills, newDayAt:state.newDayAt, errs:state.errs });
 
 module.exports = { start, stop, snapshot, status, pollBoard, pollPursuits, pollMe, ledger, BOARDS, COMBAT, CRAFT, _state:state };
