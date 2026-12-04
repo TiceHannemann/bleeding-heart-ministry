@@ -145,7 +145,8 @@ global.__collectorRoutes = async ctx => {
     '| bank:', kst.bankLive.map(t => `${t.book} ${t.type} ${t.amt}`).join(', '), '| for sale:', JSON.stringify(Object.keys(kst.forSale)));
   // the same kill from the chat bridge a minute later is not counted twice
   const before = require('../server/combat')._state.kills.length;
-  require('../server/combat').add([[Date.now() + 6e4, 'R1_1', 'R2_3', 'bridge-dup']]);
+  const live = require('../server/combat')._state.kills.find(k => String(k[3]).startsWith('sse:'));
+  require('../server/combat').add([[(live ? live[0] : Date.now()) + 6e4, 'R1_1', 'R2_3', 'bridge-dup']]);
   console.log('bridge copy of a live kill counted again:', require('../server/combat')._state.kills.length !== before);
   console.log('combat:', `${cs.inWindow} kills`, '| conflicts:', cs.conflicts.slice(0, 2).map(c => `${c.A}-${c.B} ${c.kind} ${c.ab}:${c.ba}`).join(', '), '| hunter:', cs.players.filter(p => p.role === 'hunter').map(p => p.p).join(','));
   // the War Room: changing the plan needs the key (or, with a password, a signed-in officer)
