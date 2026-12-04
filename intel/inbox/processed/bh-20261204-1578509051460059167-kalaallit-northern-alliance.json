@@ -1,0 +1,56 @@
+{
+  "item_id": "bh-20261204-1578509051460059167-kalaallit-northern-alliance",
+  "captured_at": "2026-12-04T21:32:00Z",
+  "type": "alliance",
+  "nations": [
+    "Kalaallit",
+    "Sweden",
+    "Nordic",
+    "Finland"
+  ],
+  "summary": "The nation Kalaallit acceded to the Northern Alliance on 4 December 2026, signing a five-article alliance agreement of mutual defence, mutual respect, unanimous membership, internal trade preference and common external posture, in an instrument countersigned on the alliance side by a single hand and published by the King of Sweden as an @everyone announcement welcoming Kalaallit to the bloc.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-04T20:31:25.148000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1578509051460059167",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578509051460059167",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-04T20:31:25.148000+00:00",
+      "attachment": "intel/attachments/1578509051460059167-NAK.jpg",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A single-page alliance charter in plain black serif on white, headed ALLIANCE AGREEMENT, with five numbered articles, a RATIFICATION paragraph, and two ruled signature lines printed 'Kalaallit:' and 'Northern Alliance:'. No letterhead, flag, seal, date, place or attestation appears anywhere on the page. The relay carried it twice: the clean document as NAK.jpg, 1284 by 2222, and a cropped Discord screenshot, 98683 bytes, in which Grenv | Sweden posts the document as a forwarded attachment at 3:21 PM with the line 'Today we welcome the nation Kalaallit to the Northern Alliance!!!' above an @everyone pill, reacted to with three Swedish flags, four W marks and three Finnish flags.",
+    "issuing_authority": "No issuing authority is printed. The posting account is Grenv, the registered King of Sweden, writing in his own name and styling rather than from a national announcements channel; the alliance-side signature is a stylised hand that reads VikkeVinter[o]1931, which is the registered name of one of Finland's two Diplomats in the game's registry, not of any of the three founding kings. The Kalaallit side is subscribed in a cursive hand reading Negefu, the registered King of Kalaallit, who took that office on 2 December 2026 when it passed from SunMaa.",
+    "key_text": "\"ALLIANCE AGREEMENT. This agreement establishes the principles and obligations shared by all member nations of the Alliance.\" — Article I, Mutual Defense: \"All member nations agree to defend one another if a member is attacked or has war declared upon it. This obligation applies strictly to defensive conflicts and does not extend to wars initiated by a member nation.\" — Article II, Mutual Respect: \"All members shall treat one another with respect and resolve disagreements through professional and diplomatic discussions.\" — Article III, Membership: \"The admission of new nations or removal of existing members requires unanimous agreement from all current member nations.\" — Article IV, Internal Trade: \"All members agree to prioritize and encourage trade within the Alliance before seeking external markets, with the aim of retaining gold and strengthening the Alliance's collective economy.\" — Article V, Unity: \"All members agree to act as one united Alliance, supporting shared interests, maintaining cooperation, and presenting a unified position in matters affecting the Alliance.\" — \"RATIFICATION. By signing below, each nation formally accepts and commits to upholding the terms of this agreement. Signatures: Kalaallit: [cursive Negefu] / Northern Alliance: [stylised VikkeVinter(o)1931]\" — Caption: \"Today we welcome the nation Kalaallit to the Northern Alliance!!!\"",
+    "trigger": "Not stated. The caption gives accession as a welcome and nothing else: no cause, no negotiation, no prior membership of any other bloc, no reference to the alliance's founding in November or to Vinland, which the founding announcement of 4 November named as its first non-founding member.",
+    "timing": "The outlet relayed at 20:31:25Z on 4 December 2026. The screenshot's own clock reads 3:21 PM, consistent with the relay hour at UTC-5 and with no date divider, so the post is of the same day. Neither the charter nor the caption carries a signing date, so the act of signature cannot be dated more precisely than the day of publication; the registry scan held for comparison was taken at 20:05:15Z, twenty-six minutes before the post, and therefore cannot show the accession either way.",
+    "reactions": "Three Swedish flags, four W marks and three Finnish flags on the original, five reactions in all after the flags are counted once each; none on the relayed copy in the collection server. Ten reactions is ordinary public approval from the two Nordic members' own communities, not an independent signal.",
+    "ocr_notes": "The alliance-side signature was read four times at increasing magnification and gave three variants: 'VikkeVinter1931' on the clean document, 'VikkeVinter1931' at the band crop, and 'Mikkellman071 / Viggo / Grenv' on the first whole-page pass, where the drawn crane and the faint neighbouring flourishes were taken for further signatures. The narrow crop of the 'Northern Alliance:' rule is authoritative: one hand, reading VikkeVinter with a possible narrow 'o' between 'Vinter' and '1931', which is the registry spelling VikkeVintero1931. Recorded as probable, not exact, because the instrument prints no name. The Kalaallit hand was read variously as Nogola, Negelu, Negetu and Negefu; the registry King of Kalaallit is Negefu, and the reading is settled on that. No reading of either hand produced a second member's subscription, and no date, seal or printed name exists to be checked.",
+    "full_transcription": "[Discord screenshot, top band] Grenv | Sweden  3:21 PM  [forwarded arrow] Forwarded\n\nToday we welcome the nation Kalaallit to the Northern Alliance!!!\n\n@everyone\n\n[Reaction row: Swedish flag 3 | W mark 4 | Finnish flag 3 | add reaction]\n\n[Attachment: the following document, full page]\n\nALLIANCE AGREEMENT\n\nThis agreement establishes the principles and obligations shared by all member nations of the Alliance.\n\nArticle I - Mutual Defense\nAll member nations agree to defend one another if a member is attacked or has war declared upon it. This obligation applies strictly to defensive conflicts and does not extend to wars initiated by a member nation.\n\nArticle II - Mutual Respect\nAll members shall treat one another with respect and resolve disagreements through professional and diplomatic discussions.\n\nArticle III - Membership\nThe admission of new nations or removal of existing members requires unanimous agreement from all current member nations.\n\nArticle IV - Internal Trade\nAll members agree to prioritize and encourage trade within the Alliance before seeking external markets, with the aim of retaining gold and strengthening the Alliance's collective economy.\n\nArticle V - Unity\nAll members agree to act as one united Alliance, supporting shared interests, maintaining cooperation, and presenting a unified position in matters affecting the Alliance.\n\nRATIFICATION\nBy signing below, each nation formally accepts and commits to upholding the terms of this agreement.\n\nSignatures:\nKalaallit: ______________________  [cursive: Negefu]\nNorthern Alliance: ______________________  [stylised: VikkeVinter(o)1931, beside a small drawn crane]\n\nOutlet caption: Kalaallit joins the Northern Alliance - Tags: alliance - Reported by @yerg_9347"
+  },
+  "analyst_notes": "The instrument is real and signed, so the accession is a fact; its weight is another matter. Kalaallit in the registry of 20:05:15Z is six residents in two towns, Suzumiya and New_Springfield, with the capital at Suzumiya, a king installed two days earlier, and an ally list empty since it dropped Lanfang on 10 November. Both its towns are over their claim allowance - Suzumiya holds 192 blocks against a ceiling of 64 and New_Springfield 36 against 32 - and both sit near the floor of their treasuries at 28 and 124 gold, so the nation is shedding claims rather than growing. The charter therefore binds the three founding members to defend a two-town state in the far north while the state's own contribution to any war is a claim border: Article I is reciprocal on paper and one-way in practice. Its position is also peripheral to the alliance - Suzumiya's nearest neighbour of any nation is 285 chunks off, in Greenland's town of Nuna - so what the bloc has actually acquired is a distant flag and a name, not a strongpoint. Article III required the unanimous consent of every current member for the admission, yet only one hand subscribed for the alliance; whether Nordic and Sweden's kings consented is asserted by the posting of the document and by nothing in the document itself. The same asymmetry appeared at the founding: Vinland was announced on 4 November as the first non-founding member, and neither Vinland's ally list nor its active-pact store carries Sweden, Nordic or Finland at this scan, nor does the archive's event log contain a single ally_add between Vinland and any of the three - so a month on, the bloc's one previously announced accession has left no registry trace. Kalaallit's accession should be read against that record rather than against the caption, and the check that settles it is the appearance of Kalaallit in the three kings' ally lists or pact stores after 4 December. Note also that this is not Greenland: the registry carries a separate and much larger nation of that name, 76 residents in 16 towns under Lumpeeh, allied by pact to Avannaata and Russia, and untouched by this document.",
+  "why_it_matters": "The Northern Alliance has taken its first member since its founding month - a six-resident, two-town state in the far north - which extends a mutual-defence obligation 285 chunks beyond the bloc's neighbourhood in exchange for a claim border, and is the first accession the bloc has actually published as an instrument.",
+  "links_to_scan_data": [
+    "Kalaallit",
+    "Sweden",
+    "Nordic",
+    "Finland",
+    "Vinland",
+    "Greenland",
+    "Nuna",
+    "Lanfang"
+  ],
+  "contact": "Negefu (in-game; King of Kalaallit, mayor of Suzumiya)"
+}
