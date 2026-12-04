@@ -1,0 +1,35 @@
+{
+ "message_id": "1578390136377311264",
+ "kind": "content",
+ "channel": {
+  "id": "1567145449951989900",
+  "name": "chat-c",
+  "type": 0
+ },
+ "captured_at": "2026-12-04T13:08:33.218Z",
+ "posted_at": "2026-12-04T12:38:53.583000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1303074517517729912",
+  "channel_id": "1494182489738969108",
+  "label": "Kingdom of Arabia | TN",
+  "channel": "📣・public-announcements"
+ },
+ "author": {
+  "id": "1578275602853662751",
+  "name": "Kingdom of Arabia | TN #📣・public-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Citizen @Ally \n:arabia: 🇱🇾 |\n# Treaty with Libya\n\n**Arabia has signed a NAP with Libya,** we look forward to working with @hasanhasa and his nation.",
+ "url": "https://discord.com/channels/1567139487673487441/1567145449951989900/1578390136377311264",
+ "attachments": [
+  {
+   "filename": "96B9B578-6C91-420A-B207-49964C2C2D2D.png",
+   "size": 606935,
+   "url": "https://cdn.discordapp.com/attachments/1494182489738969108/1578387875974877215/96B9B578-6C91-420A-B207-49964C2C2D2D.png?ex=6b1403c2&is=6b12b242&hm=af4743a379b753016e9d6d2190903af46910adc9b3613a778772bdba518c463a&",
+   "saved": "intel/attachments/1578390136377311264-96B9B578-6C91-420A-B207-49964C2C2D2D.png"
+  }
+ ],
+ "reactions": 0
+}
