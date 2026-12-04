@@ -1,0 +1,14 @@
+{
+  "message_id": "1578462244298297501",
+  "discarded_at": "2026-12-04T18:22:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1464009020963557542",
+  "origin_message_id": "1578462244298297501",
+  "posted_at": "2026-12-04T17:25:25.451000+00:00",
+  "reason_code": "duplicate_event",
+  "reason": "The Nostra Times republished the Brazilian accession of Guayas into #chat-a at 17:25:25Z on 4 December 2026, three hours and twenty-two minutes after Brazil's own announcement, under the caption 'Guayas joins the Empire of Brazil', tagged 'alliance' and credited 'Reported by: @fordaloz (Credit: @meshmallow.)'. It is the same act this relay analysed and sent at 14:16Z as bh-20261204-1578411279184298173-guayas-joins-brazil (alliance; Guayas and Brazil; importance 2; relation formed), which is now in intel/inbox/processed/ with the full transcription of both Brazilian messages. The paper adds no instrument and no party: its single attachment, image.png of 963 by 633 pixels and 200,454 bytes, is this time the whole Discord frame of the original post rather than the bare map the first outlet carried - the header 'Emperor Mesh | Rio de Janeiro' over the role tag 'BRZL' and the timestamp '9:01 AM', the four lines of Brazilian prose unchanged word for word, the same web-map crop of Lima_Fujimorista with the identical tooltip (41 claims, founded 6 May 2026, mayor Poggers_2639, public true, PvP false, 59 gold, 2 residents), the same closing offer to negotiate territorial agreements, and the post's reaction bar. Two things are new and neither is a fact about the act. First, the frame photographs the announcement from outside Brazil's server, confirming the identity the filed item could only infer from the registry - that the hand behind 'Emperor Mesh' sits at Rio_De_Janeiro. Second, the reaction counts the filed item recorded as unavailable are legible: seven Brazilian flag reactions, six fire, and two apiece on the letters spelling EMSI and on several custom emoji, i.e. roughly two dozen reactions on the founding post of a new member state - interest from Brazil's own community, no wider market signal. The news value is that a SIGINT-adjacent outlet picked the story up within three hours and led with it, which the item already implies; nothing in the image contradicts, corrects or extends the filed record, and the item's own open questions - a Guayan confirmation, Guayas' appearance in Brazil's allies list, an Amazon statement on those claims - are untouched by a re-publication of Brazil's side. A second item would double-count the same accession in the signals store, so the page is filed whole as duplicate coverage. Nothing was sent to the site and the raw record stays in intel/inbox/raw/1578462244298297501.json.",
+  "related_item": "bh-20261204-1578411279184298173-guayas-joins-brazil",
+  "attachments": 1
+}
