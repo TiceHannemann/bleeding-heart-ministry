@@ -1,0 +1,35 @@
+{
+ "message_id": "1578411279184298173",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-04T14:12:33.062Z",
+ "posted_at": "2026-12-04T14:02:54.421000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1425139628410671326",
+  "channel_id": "1489358506745139410",
+  "label": "Empire of Brazil | EMC",
+  "channel": "📢・announcements"
+ },
+ "author": {
+  "id": "1567141739213488209",
+  "name": "Empire of Brazil | EMC #📢・announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "# :coatofarms: **Guayas joins the Empire of Brazil**\n\nGuayas has joined our meganation! We offer them full protection, and look forward to working with them. 🎉\n\n**Long live Brazil! :flag_bre:**\n**Long live Guayas patriots!**\n\n||@everyone||",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578411279184298173",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 168720,
+   "url": "https://cdn.discordapp.com/attachments/1489358506745139410/1578410997230866532/image.png?ex=6b14194b&is=6b12c7cb&hm=12827396dd25ba089f811fecd4f7c28190585c546511d7ab2bc5320d33b565d9&",
+   "saved": "intel/attachments/1578411279184298173-image.png"
+  }
+ ],
+ "reactions": 0
+}

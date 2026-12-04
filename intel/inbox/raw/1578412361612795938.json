@@ -1,0 +1,28 @@
+{
+ "message_id": "1578412361612795938",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-04T14:12:33.371Z",
+ "posted_at": "2026-12-04T14:07:12.492000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1425139628410671326",
+  "channel_id": "1489358506745139410",
+  "label": "Empire of Brazil | EMC",
+  "channel": "📢・announcements"
+ },
+ "author": {
+  "id": "1567141739213488209",
+  "name": "Empire of Brazil | EMC #📢・announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "Any neighbors that would like to negotiate territorial agreements with them can contact us",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578412361612795938",
+ "attachments": [],
+ "reactions": 0
+}
