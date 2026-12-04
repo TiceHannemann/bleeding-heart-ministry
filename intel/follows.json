@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-06T05:09:10.325Z",
- "count": 40,
+ "updated": "2026-12-04T05:50:34.179Z",
+ "count": 43,
  "follows": {
   "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #curia-announcements": {
    "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
@@ -164,6 +164,15 @@
    "first_seen": "2026-11-03T11:46:25.089000+00:00",
    "notice_id": "1567142906802868267"
   },
+  "Kingdom of Arabia | TN #📣・public-announcements": {
+   "label": "Kingdom of Arabia | TN",
+   "channel": "📣・public-announcements",
+   "guild_id": "1303074517517729912",
+   "channel_id": "1494182489738969108",
+   "relayed_via": "#chat-c",
+   "first_seen": "2026-12-04T05:04:05.365000+00:00",
+   "notice_id": "1578275681295671392"
+  },
   "Kingdom Of Germany 👻 #announcements": {
    "label": "Kingdom Of Germany 👻",
    "channel": "announcements",
@@ -208,6 +217,15 @@
    "relayed_via": "#chat-a",
    "first_seen": "2026-11-03T11:42:28.193000+00:00",
    "notice_id": "1567141913189154928"
+  },
+  "Narmada | TNS #📢│public-announcements": {
+   "label": "Narmada | TNS",
+   "channel": "📢│public-announcements",
+   "guild_id": "1456339373300777084",
+   "channel_id": "1461941495178330122",
+   "relayed_via": "#chat-c",
+   "first_seen": "2026-12-04T05:02:44.196000+00:00",
+   "notice_id": "1578275340848201801"
   },
   "Oceania #📢public-announcements": {
    "label": "Oceania",
@@ -352,6 +370,15 @@
    "relayed_via": "#chat-a",
    "first_seen": "2026-11-03T11:39:08.271000+00:00",
    "notice_id": "1567141074655256649"
+  },
+  "Yugoslavia [TN] | EMC #「📢」ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛꜱ": {
+   "label": "Yugoslavia [TN] | EMC",
+   "channel": "「📢」ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛꜱ",
+   "guild_id": "1473614256334442566",
+   "channel_id": "1473629586070831147",
+   "relayed_via": "#chat-c",
+   "first_seen": "2026-12-04T05:00:37.882000+00:00",
+   "notice_id": "1578274811048755263"
   },
   "スペイン王国 | The Kingdom of Spain【 TNs EMC】 #📢｜notice｜お知らせ": {
    "label": "スペイン王国 | The Kingdom of Spain【 TNs EMC】",
