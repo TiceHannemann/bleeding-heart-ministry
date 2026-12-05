@@ -1,0 +1,35 @@
+{
+ "message_id": "1578797952829235251",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-05T15:58:35.633Z",
+ "posted_at": "2026-12-05T15:39:24.602000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: ****Ocean has been created****\n\nTags: `nation`\nReported by: @fancyroyal (Credit: @ryder00645)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578797952829235251",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-05_103317.png",
+   "size": 11677,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1578797752249491629/Screenshot_2026-12-05_103317.png?ex=6b15817c&is=6b142ffc&hm=27bbc466a3436d871e53dcce37157c1dc8226cca94291ae1dd455f2c187fb4b6&",
+   "saved": "intel/attachments/1578797952829235251-Screenshot_2026-12-05_103317.png"
+  }
+ ],
+ "reactions": 0
+}

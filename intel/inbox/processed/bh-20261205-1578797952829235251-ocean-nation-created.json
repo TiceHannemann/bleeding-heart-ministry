@@ -1,0 +1,61 @@
+{
+  "item_id": "bh-20261205-1578797952829235251-ocean-nation-created",
+  "captured_at": "2026-12-05T16:00:33Z",
+  "type": "server_news",
+  "nations": [
+    "Ocean"
+  ],
+  "summary": "Sepflower created a new nation called Ocean on 5 December 2026, elevated out of the town Herta — three residents, twenty of a possible forty-eight claim blocks, a balance of ten gold and no nation at all when the Ministry's registry scan closed at 14:05Z, thirty-four minutes before the broadcast — which therefore becomes its capital by inference from the record rather than by any line in the document.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 1,
+  "at": "2026-12-05T15:39:24.602000+00:00",
+  "tags_from_source": [
+    "nation"
+  ],
+  "sources": [
+    {
+      "message_id": "1578797952829235251",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578797952829235251",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-05T15:39:24.602000+00:00",
+      "attachment": "intel/attachments/1578797952829235251-Screenshot_2026-12-05_103317.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A single-line crop, 1,395 pixels wide by 43 high, of the Towny broadcast line from an in-game chat, with blurred wood and stone behind it. It carries no letterhead, no seal, no date, no channel name and no second line: the whole document is one sentence emitted by the server's own plugin, and the only editorial matter around it is the outlet's caption, which is metadata and not evidence.",
+    "issuing_authority": "The Terra Nostra server itself, through the Towny plugin, which prints this line when the command creating a nation succeeds. It is not a player's statement, an office-holder's announcement or an outlet's claim: the game reported a command that completed, which is why the account named in it can be matched exactly against the registry. 'Sepflower' is an exact EarthMC account name, not a display name, and the registry's scan returns it as the mayor of the town Herta.",
+    "key_text": "\"[Towny] Sepflower created a new nation called Ocean\" — the whole of the document. Caption: \"Ocean has been created — Tags: nation — Reported by: @fancyroyal (Credit: @ryder00645)\".",
+    "trigger": "Not stated, and none is needed: the line is the plugin's own receipt that the creation command ran. What the record does not say is why — whether Sepflower was refused a nation elsewhere, was invited into one and declined, or simply reached the forty-eight-block ceiling her town had carried since September. The town's board, 'make the herta great again', is the only trace of intent, and it is a joke rather than a programme.",
+    "timing": "The outlet posted at 15:39:24.602Z on 5 December 2026. The Ministry's registry scan closed at 14:05:13.748Z, thirty-four minutes earlier, and still shows Herta with no nation, so the creation falls inside that half-hour window and the scan cannot be used to test the result — only the ground it was made from. Four daily frames from 2 to 5 December show Herta unchanged throughout: twenty blocks, three residents, mayor Sepflower, no nation, not ruined. Nothing in the record foreshadowed the elevation, and nothing in it dates it more precisely than the broadcast.",
+    "reactions": "None on the relayed copy. A nation's birth that drew no reaction in the outlet's own channel is, on this evidence, a notice rather than news.",
+    "ocr_notes": "The strip was read at full width and again in two crops, the left to 700 pixels and the right from 650, because the sentence runs past the half-way mark and the first reading stopped at the word 'created'. 'Sepflower' was then read twice, letter by letter, and is unambiguous. The nation name resolves in the right-hand crop as 'Ocean', lower case after 'called', in the plugin's aqua. Nothing else is legible and nothing else is present: the crop holds one line, no clock, no date and no coordinates, so the town, its size and its position below are the registry's and not the document's, and are marked as such.",
+    "full_transcription": "[In-game chat, Towny broadcast, one line]\n\n[Towny] Sepflower created a new nation called Ocean\n\nOutlet caption: Ocean has been created - Tags: nation - Reported by: @fancyroyal (Credit: @ryder00645)"
+  },
+  "analyst_notes": "What is known is small and solid: the account exists, the command ran, and the nation is on the board. The scan of 14:05:13.748Z is the useful part, because it shows what was elevated. Sepflower holds exactly one town, Herta, founded 15 September 2026, standing on the equator in the eastern Pacific at chunk 3,656 east and 29 south, with three residents — Sepflower, SevenGZ_ and Geezzzzzzz — twenty claim blocks against a ceiling of forty-eight, a balance of ten gold and a board reading 'make the herta great again'. It held no nation at all, so the elevation is a town's promotion and Herta is the capital by inference; the document does not name a capital and the next scan will be the first to confirm it. The three residents have no migration rows in the demographic record, which is consistent with a town that was already nationless rather than a secession from a living nation — there is no parent state here to have lost anything. Two namesake traps are worth closing now. Oceania is a nation of 148 residents in 41 towns under the king kobiKraft, allied to Amazon, Fiji, RSA, Sahul and Australia, with its capital at Darwin on the far side of the same ocean; Atlantic_Ocean is a four-resident remnant of two towns under MortAmos. Ocean is neither, and any later report that confuses them will be wrong by two orders of magnitude. The neighbourhood is empty water: the nearest town of any size is Marineford, a two-resident Micronesian outpost 415 chunks west, with Rota and Guam of the same nation at 433 and 443; Japan's Remuria, Nekoshima and Index lie to the north at 439 to 491. At those distances Ocean has no border to defend and no one to threaten, which is the honest reading of a founding like this — a claim staked in open sea, three residents and twenty blocks, 898 chunks from the Kingdom's own shore. What would change the assessment: an alliance list in the next scan (the registry would carry it, with no date), a Micronesian or Japanese town appearing within a hundred chunks, or the three residents leaving, which at twenty blocks and ten gold would end it inside a fortnight.",
+  "why_it_matters": "A new nation has appeared on the board in an empty stretch of the eastern Pacific — three residents, twenty blocks, no neighbour within four hundred chunks — which is a change of the map's detail rather than of its balance, and matters chiefly because a nation named Ocean now sits beside a nation named Oceania.",
+  "links_to_scan_data": [
+    "Ocean",
+    "Herta",
+    "Sepflower",
+    "SevenGZ_",
+    "Geezzzzzzz",
+    "Oceania",
+    "Atlantic_Ocean",
+    "Micronesia",
+    "Japan",
+    "Papua_New_Guinea",
+    "Solomon_Islands",
+    "Hokkaido",
+    "Marineford",
+    "Rota",
+    "Guam",
+    "Remuria",
+    "Nekoshima"
+  ],
+  "contact": "Sepflower (in-game; mayor of Herta and founder of Ocean, the only office-holder the record shows)"
+}
