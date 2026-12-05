@@ -1,0 +1,35 @@
+{
+ "message_id": "1578841436084903969",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-05T19:03:35.844Z",
+ "posted_at": "2026-12-05T18:32:11.818000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The nation of Austria was disbanded**\n\nTags: `nation`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578841436084903969",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-05_at_6.28.37_pm.png",
+   "size": 10428,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1578840865374470226/Screenshot_2026-12-05_at_6.28.37_pm.png?ex=6b15a9a3&is=6b145823&hm=77ac998b2459adfc7a805ceb72e2a263263272d566e0e5bf229e7f7b452a6a88&",
+   "saved": "intel/attachments/1578841436084903969-Screenshot_2026-12-05_at_6.28.37_pm.png"
+  }
+ ],
+ "reactions": 0
+}
