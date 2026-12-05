@@ -1,0 +1,28 @@
+{
+ "message_id": "1578888551720951819",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-05T22:09:36.356Z",
+ "posted_at": "2026-12-05T21:39:25.061000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1486161413918425210",
+  "channel_id": "1489993735428247602",
+  "label": "𝐈𝐬𝐥𝐚𝐦𝐢𝐜 𝐂𝐚𝐥𝐢𝐩𝐡𝐚𝐭𝐞",
+  "channel": "caliphate-announcements"
+ },
+ "author": {
+  "id": "1567142480724492389",
+  "name": "𝐈𝐬𝐥𝐚𝐦𝐢𝐜 𝐂𝐚𝐥𝐢𝐩𝐡𝐚𝐭𝐞 #caliphate-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "Assalamu Alaykum Warahmatullah!\nToday, I officially announce my retirement from the Caliph's position and congratulate brother @Grand Mufti Ravocy on his new ascension to throne!\nInshallah brother will rule justly, do good for the ummah, and unite us under one flag!\nAmeen.\n||@everyone||",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578888551720951819",
+ "attachments": [],
+ "reactions": 0
+}

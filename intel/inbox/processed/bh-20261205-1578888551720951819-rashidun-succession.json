@@ -1,0 +1,55 @@
+{
+  "item_id": "bh-20261205-1578888551720951819-rashidun-succession",
+  "captured_at": "2026-12-05T22:20:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Rashidun"
+  ],
+  "summary": "The Islamic Caliphate announced the retirement of its Caliph and the accession of the Grand Mufti Ravocy in his place, a succession the registry had not yet recorded at the next scan.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-05T21:39:25.061000Z",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1578888551720951819",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578888551720951819",
+      "origin": "𝐈𝐬𝐥𝐚𝐦𝐢𝐜 𝐂𝐚𝐥𝐢𝐩𝐡𝐚𝐭𝐞 #caliphate-announcements",
+      "origin_guild_id": "1486161413918425210",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-05T21:39:25.061000Z",
+      "extraction": "text (no image attached)"
+    }
+  ],
+  "evidence": {
+    "document_type": "Retirement and succession announcement, posted text-only in the caliphate's own announcements channel",
+    "issuing_authority": "The outgoing Caliph himself, posting under the caliphate's announcements webhook (author displayed as '𝐈𝐬𝐥𝐚𝐦𝐢𝐜 𝐂𝐚𝐥𝐢𝐩𝐡𝐚𝐭𝐞 #caliphate-announcements'); no account name and no signature block appear in the message.",
+    "key_text": "\"Today, I officially announce my retirement from the Caliph's position and congratulate brother @Grand Mufti Ravocy on his new ascension to throne! Inshallah brother will rule justly, do good for the ummah, and unite us under one flag! Ameen.\"",
+    "trigger": "The outgoing Caliph's own retirement, paired with an explicit designation of his successor.",
+    "timing": "Posted 21:39 UTC on 5 December 2026 and relayed within thirty minutes. The registry scan taken at 22:05 UTC, twenty-six minutes after the post, still returns Flingy10 as king of Rashidun, so the in-game transfer had not been executed at that reading.",
+    "reactions": "None at collection, twenty-six minutes after posting.",
+    "ocr_notes": "No image was attached, so there is no OCR and the message text is the document. Two identifications are inferred rather than printed: the community posting as 'Islamic Caliphate' is the nation Rashidun, whose capital town Medina carries the board 'Capital of Islamic Caliphate, May Allah grant Caliph Flingy a long life'; and the Discord display name 'Ravocy' is the account Ravocy_ (uuid 8358d434-edd1-4614-9b39-b0fc2967bdf9), the only account of that stem among the nation's residents. The outgoing Caliph is never named in the text; Flingy10 is read from that town board and from the registry. Both identifications are probable, not exact, and are recorded as such.",
+    "full_transcription": "Assalamu Alaykum Warahmatullah!\nToday, I officially announce my retirement from the Caliph's position and congratulate brother @Grand Mufti Ravocy on his new ascension to throne!\nInshallah brother will rule justly, do good for the ummah, and unite us under one flag!\nAmeen.\n||@everyone||"
+  },
+  "analyst_notes": "What is claimed and what is known. The claim is a victory message from a first-party channel, and it is unusually thin: one sentence of retirement, one of congratulation, no date for the handover, no account of why the Caliph steps down, and no name for the outgoing Caliph at all. What the registry establishes is the size of what changed hands, and it is small: Rashidun held six residents across three towns at the 22:05 scan, with Medina as its capital and Doha and Seabreeze as its only other settlements. A caliphate of six residents is a title and a Discord community before it is a power, so this is a change of figurehead rather than of weight, which is why it carries importance two and not more. The throne nonetheless sits inside a real network: Rashidun's allies list is Persia, Arabia, Hungary, Iran, Afghanistan and France, and its sole enemy is Canada, so whoever holds the title is inside the Arabian bloc's diplomatic circle. The succession also inherits a bill rather than a treasury. Medina stands at 262 chunks against a 64-block allowance, and the nation's balance reads zero, so the capital is carrying an upkeep load far above its claim cap with nothing in the bank; a new Caliph who does not address that will be paying it down or losing ground. On the successor: Ravocy_ is not an outsider but the founding hand behind Medina itself, and a serial founder elsewhere, credited as founder of Niort, Kilis and Vichy, and he held the throne of Turkiye for a single day on 7 November before it returned to Arfa_King. That is the profile of a peripatetic player who starts towns and collects titles, not of a settled ruler, and it is worth watching whether he actually takes the crown in-game or whether the title remains ceremonial inside the Discord. A second caution on names: the styling 'Caliphate' is not unique to this community on Terra Nostra. The nation Umayyad, registered on 9 October 2026 and larger than Rashidun at seventeen residents and five towns, carries the board 'Join the Caliphate today!', calls its capital Kufa 'The Capital of the Caliphate', and lists no allies at all. Nothing in this message or in the scan shows a link between the two, and no rivalry should be asserted from the shared vocabulary alone; but a briefing that says 'the Caliphate' without naming Rashidun will be read by an attentive reader as the larger, newer nation. The check that would settle both questions is a second scan of Rashidun showing whether the crown moved to Ravocy_ and whether its towns and allies held.",
+  "why_it_matters": "A throne inside the Arabian bloc has changed hands, and the successor comes to a six-resident state whose capital is over its claim cap with an empty treasury.",
+  "links_to_scan_data": [
+    "Rashidun",
+    "Medina",
+    "Doha",
+    "Seabreeze",
+    "Flingy10",
+    "Ravocy_",
+    "Umayyad",
+    "Kufa",
+    "Arabia",
+    "Persia",
+    "Hungary",
+    "Iran",
+    "Afghanistan",
+    "France",
+    "Canada"
+  ],
+  "contact": "Ravocy_ (in-game), Caliph-designate"
+}
