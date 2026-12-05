@@ -1,0 +1,59 @@
+{
+  "item_id": "bh-20261205-1578607788844912811-genoa-first-government",
+  "captured_at": "2026-12-05T03:39:19Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Genoa"
+  ],
+  "summary": "The Discord account displaying as 'pawb', named in the announcement itself as one of two consuls and as Capitano del Popolo, published on 5 December 2026 under a server-wide mention the first official government of the Republic of Genoa, distributing four offices — a Doge, two consuls and a chief — over a nation the game's registry counts at forty residents in five towns under the crown of aegea__, mayor of the capital Milano, whose membership roll contains no account bearing the name of the Doge, of either consul or, on its face, of the chief.",
+  "confidence": "moderate",
+  "status": "announced_officially",
+  "importance": 1,
+  "at": "2026-12-05T03:03:45.975000+00:00",
+  "tags_from_source": [
+    "governance"
+  ],
+  "sources": [
+    {
+      "message_id": "1578607788844912811",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578607788844912811",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-05T03:03:45.975000+00:00",
+      "attachment": "intel/attachments/1578607788844912811-image.jpeg",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A cropped Discord screenshot, 1080 by 781 pixels, in the dark theme: one message, four appointments, and a reaction row cut away to its add-reaction button. There is no server name, channel name, channel topic, date divider, letterhead, flag, seal, stamp or signature anywhere in the frame. Each office is printed in plain text and each holder is introduced by a Discord mention pill, so the document's only structure is the list itself; the crop begins inside the message body and carries no header above the sender's own line.",
+    "issuing_authority": "The posting account displays as 'pawb' beneath an illustrated avatar framed in stars, hearts and small animal figures, and addresses the server with an @everyone pill; the account is also one of the appointees, named second of the two consuls and additionally Capitano del Popolo. No nation, server or channel is named in the crop, so the document does not itself show that it was published in Genoa's own space, and its authority over the nation rests on the outlet's caption and on the offices it distributes rather than on any first-party mark. The Nostra Times republished it in its nostra-times channel under the tag 'governance', credited to the reporter @jinvinho.",
+    "key_text": "\"Today we would like to announce the first official government of The Republic of Genoa!\" — \"Doge: @lucent :3\" — \"Consuls: @daniel / @pawb - Also the Capitano del Popolo\" — \"Chiefs: @snow\". Caption: \"Genoa announces its new government — Tags: governance — Reported by: @jinvinho\".",
+    "trigger": "Not stated. The phrase 'first official government' is the only occasion offered: no election, no appointment by a crown, no constitutional change, no predecessor ministry, no date of taking office and no programme are mentioned, and nothing in the frame refers to the nation's standing enmity with France or to any of its four allies.",
+    "timing": "The outlet posted at 03:03:45.975Z on 5 December 2026 and the relay staged it four minutes later at 03:08:25Z. The screenshot's own clock reads 5:02 PM and carries no date; read against a republication at 03:03Z that clock is consistent with a screenshot taken at the moment of posting in a UTC-10 zone, which would place the announcement in Hawaii's time, but a screenshot taken hours earlier in any zone west of UTC cannot be excluded from a frame that carries no date, so the hour of the underlying post is probable rather than established. The registry snapshot used here is the Ministry's scan of 00:05:17Z on 5 December, three hours before the republication and therefore unable to reflect any membership or office change made in the hours immediately around it.",
+    "reactions": "None are legible: the reaction row in the crop holds only the add-reaction button, which means the message carried no reaction at the moment the screenshot was taken. The outlet's relayed copy records a reaction count of zero.",
+    "ocr_notes": "Read twice at full page and once on the body crop offset 60,200, where every handle was taken character by character. Three points belong on the record. First, the display name of the Doge is 'lucent :3' — the ' :3' is part of the account's chosen display name and not punctuation or a stray glyph, so the name to match is 'lucent'. Second, the first whole-page pass read a heading 'Genoa!' above the list; that is the tail of the sentence '...first official government of The Republic of Genoa!' at a crop boundary, not a document title, and the body crop confirms no heading exists. Third, the office of chief is printed in the plural 'Chiefs:' and carries a single name, so the announcement leaves open whether more chiefs exist; it is recorded as printed.",
+    "full_transcription": "[Discord screenshot, dark theme, cropped to the message]\n\npawb  5:02 PM\n\n@everyone Today we would like to announce the first official government of The Republic of Genoa!\n\nDoge: @lucent :3\n\nConsuls:\n@daniel\n@pawb - Also the Capitano del Popolo\n\nChiefs:\n@snow\n\n[Reaction row: add-reaction button only]\n\nOutlet caption: Genoa announces its new government - Tags: governance - Reported by @jinvinho"
+  },
+  "analyst_notes": "What the document establishes is narrow and what it implies is not established at all. Established: that a Discord account displaying as 'pawb' published, at about 03:02Z on 5 December 2026, a four-line roster of offices for the Republic of Genoa, addressing the whole server and reserving a place for itself as consul and Capitano del Popolo; and that the Nostra Times reported it as Genoa's new government. Not established: that any of the four named holders exercises authority in Genoa, because the game's own record does not carry them. The Ministry's scan of 00:05:17Z on 5 December returns Genoa at forty residents in five towns — the capital Milano, and Imperia, Vercelli, Camp_HalfBlood and The_Crusade — with the crown held by aegea__, mayor of Milano, who has held it since the nation's registration on 9 June 2026, a board reading 'Republic of Genoa', four allies (Hawaii, Switzerland, Czech_Republic and Newfoundland), one enemy (France), no active pact in the pact store, a nation treasury empty at zero gold and three outlaws. Its four in-game ranks — Chancellor, Treasurer, Colonist, Diplomat — are all empty, which means the constitution being distributed on Discord has no counterpart in the game's office block at all. Against the forty names of Genoa's membership roll, not one matches the Doge and not one matches either consul; the same roll searched across all 5,904 towns of the snapshot returns no account containing the string 'lucen' and none containing 'pawb' anywhere on the server, while 'daniel' occurs only inside the names of unrelated accounts in Japan, the Philippines, the Papal States and elsewhere, none of them Genoese. Of the four offices, exactly one maps onto a Genoese member: 'snow' answers to snowsoue, mayor of The_Crusade, a one-resident town of two claim blocks and thirty-eight gold whose entire holding is the last plot of a Genoese outpost. Two readings survive. Either the principals are known to their community under display names wholly unlike their game accounts — the ordinary case in nation Discords, and the reason 'lucent' and 'pawb' cannot be called non-players outright — or the Doge and both consuls hold no EarthMC account in Genoa, in which case the republic has acquired a government that exists on Discord alone. The check that settles it is whether these names appear on Genoa's own nation screen or in its membership after 5 December, and whether aegea__'s crown changes hands; neither this relay nor the scan can answer it today. The office block itself is worth noting for its archaism: a Doge, two consuls and a Capitano del Popolo reproduce the magistracies of the medieval Genoese republic rather than any structure the game supports, and an announcement of the 'first official government' arrives six months after the nation's registration, so it formalises a community rather than founding a state. One caution against over-reading: Genoa is not peripheral. It is one of the four allies Newfoundland keeps in the Mediterranean quarter, it is named among the ten partners of Switzerland's non-aggression pact of 28 November, and its enemy list holds France, so a change in who speaks for it touches a bloc this relay holds several instruments for. Recorded as a contact-register entry with that caveat, not as a change of government.",
+  "why_it_matters": "Genoa's first formal government fixes who claims to speak for a forty-resident Mediterranean nation allied to Newfoundland, Hawaii, Switzerland and the Czech Republic, and its Doge and both consuls hold no place in the game's register of Genoa's members, so the announcement creates an interlocutor the registry cannot confirm.",
+  "links_to_scan_data": [
+    "Genoa",
+    "Genova",
+    "aegea__",
+    "Milano",
+    "Imperia",
+    "Vercelli",
+    "Camp_HalfBlood",
+    "The_Crusade",
+    "snowsoue",
+    "Hawaii",
+    "Switzerland",
+    "Czech_Republic",
+    "Newfoundland",
+    "France",
+    "Papal_States"
+  ],
+  "contact": "pawb (Discord handle; consul and Capitano del Popolo, and the only account that speaks in the document); lucent (Discord display name 'lucent :3', styled Doge; no matching EarthMC account found in any town on the server); daniel (Discord handle, consul; no matching Genoese account); snow (Discord handle, styled chief; probably the in-game account snowsoue, mayor of the town The_Crusade in Genoa); aegea__ (in-game; registered head of state of Genoa and mayor of Milano, whose crown the announcement does not mention)."
+}

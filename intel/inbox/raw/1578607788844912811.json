@@ -1,0 +1,35 @@
+{
+ "message_id": "1578607788844912811",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-05T03:08:25.620Z",
+ "posted_at": "2026-12-05T03:03:45.975000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: ****Genoa announces its new government****\n\nTags: `governance`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578607788844912811",
+ "attachments": [
+  {
+   "filename": "image.jpeg",
+   "size": 55751,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1578607569700921374/image.jpeg?ex=6b14d05d&is=6b137edd&hm=40a9822f405c80dc792816e78ee14d7c1637a97be340b91a37eb42c987c8da6d&",
+   "saved": "intel/attachments/1578607788844912811-image.jpeg"
+  }
+ ],
+ "reactions": 0
+}

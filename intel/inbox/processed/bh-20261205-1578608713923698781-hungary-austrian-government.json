@@ -1,0 +1,74 @@
+{
+  "item_id": "bh-20261205-1578608713923698781-hungary-austrian-government",
+  "captured_at": "2026-12-05T03:39:19Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Hungary"
+  ],
+  "summary": "The account displaying as 'PM ixilthicilix | SalzBurg' published on 5 December 2026, addressed to the citizen role of a Hungarian server, a government for the rest of 2026 and early 2027 in which the crown is given as 'Könige von Österreich' to Kaiser Nf_miracle with a prime minister, a chancellor of Hungary and a minister of state beneath it, over a nation the game's registry still records at eight residents in five towns under the king MissAedyn, and in which three of the four office-holders — the prime minister, the Kaiser and the chancellor — are residents or mayors of towns belonging to Germany rather than to Hungary.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-05T03:07:26.531000+00:00",
+  "tags_from_source": [
+    "governance"
+  ],
+  "sources": [
+    {
+      "message_id": "1578608713923698781",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578608713923698781",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-05T03:07:26.531000+00:00",
+      "attachment": "intel/attachments/1578608713923698781-image.jpeg",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a single Discord message, 1080 by 1440 pixels, in dark mode, showing the poster's avatar and display name, a clock reading 06:07, a greeting carrying a citizen role pill and the Hungarian flag, one sentence of announcement, four office lines built from role pills and user pills, a two-line sign-off, and a reaction row holding the Hungarian flag with a count of two. It carries no letterhead, no seal, no date line, no term of office and no instrument: the authority of the document is its role pills, which name offices existing as Discord roles in that server, and the channel it was posted in, which the crop does not show.",
+    "issuing_authority": "The poster is a personal account whose display name reads 'PM ixilthicilix | SalzBurg' with a heart and a French server tag, signing the message in the same form. 'ixilthicilix' is an exact EarthMC account name, and the registry's scan of 00:05:17Z on 5 December returns it as mayor of the town SalzBurg — twelve residents, 270 claim blocks — which belongs to the nation Germany, not to Hungary. The offices themselves are role pills: Citizen, Könige von Österreich, Kaiser, Prime Minister, Chancellor of Hungary and Minister of State all exist as roles in the server the message was posted to, so the document is first-party to that community and to nothing else. Hungary's crown in the game belongs to MissAedyn, whose last log-in the registry's read of 17 November put at 7 November 2026, and no line of the announcement mentions her, any abdication, any election or any regency.",
+    "key_text": "\"Hello @Citizen \\ud83c\\udded\\ud83c\\uddfa! We are happy to announce our new goverment for the rest of 2026 and early 2027!\" — \"@Könige von Österreich \\ud83d\\udc51 - @Kaiser Nf_miracle | Budapest\" — \"@Prime Minister - @PM ixilthicilix | SalzBurg\" — \"@Chancellor of Hungary - @Blazeon1234\" — \"@Minister of State - @Kn69ght\" — \"Long Live Hungary,\" signed \"@PM ixilthicilix | SalzBurg\". Caption: \"Hungary announces its new government — Tags: governance — Reported by: @jinvinho\".",
+    "trigger": "Not stated. The message gives no election, no appointment by a crown, no resignation of a previous ministry and no constitutional act; it announces a government 'for the rest of 2026 and early 2027', which is a term, not a cause. Nothing in it refers to the Cosa Nostra announcement of 28 November, to the Newfoundland alliance claimed on Hungary's behalf on 15 November, or to the inactivity of the registered crown.",
+    "timing": "The outlet posted at 03:07:26.531Z on 5 December 2026, four minutes after the Genoa announcement in the same channel and a minute before the relay staged it. The screenshot's clock reads 06:07 without a date; against a republication at 03:07Z that is consistent with a screenshot taken at the moment of posting in a UTC+3 zone, which would put the posting community in Turkey, Russia or East Africa, though a frame with no date cannot exclude an earlier hour in another zone. It falls eighteen days after the message of 17 November in which the same hand first called itself Hungary's prime minister, seven days after the Cosa Nostra announcement of 28 November, and three hours after the Ministry's registry scan of 00:05:17Z, which is therefore the last record able to test the appointments.",
+    "reactions": "Two reactions, both the Hungarian flag, visible at the foot of the message; the outlet's relayed copy records none. Two flags on a message addressed to Hungary's own citizens is the indifference of a small server rather than a signal of anything.",
+    "ocr_notes": "Read at full page and again on two crops, the office block at offset 120,520 and the header at offset 0,0, with every name taken character by character. The two names that carry the registry match are unambiguous: 'ixilthicilix' in the display name and signature, and 'Nf_miracle' on the Kaiser line. Three points are recorded rather than resolved. First, the display name attaches '| Budapest' to Nf_miracle, but the registry places the account Nf_miracle in the town Venator, also in Germany, whose mayor is Koemi_; the town Budapest in the same scan belongs to Germany too and is held by iDeskoProMax with eighteen residents, so the 'Budapest' in the display name is either a former seat, a claimed title or a claim on a town the account does not hold, and the scan cannot choose between them. Second, the word 'goverment' is misspelled in the original and is reproduced so. Third, the sender's tag glyph was read once as a white heart and once as a purple heart; it is a heart followed by a French server tag 'FR' and has no bearing on the offices, so it is recorded as a heart without a colour claim.",
+    "full_transcription": "[Discord screenshot, dark mode]\n\nPM ixilthicilix | SalzBurg \\u2665 FR   06:07\n\nHello @Citizen \\ud83c\\udded\\ud83c\\uddfa! We are happy to announce our new goverment for the rest of 2026 and early 2027!\n\n@Könige von Österreich \\ud83d\\udc51 - @Kaiser\nNf_miracle | Budapest\n\n@Prime Minister - @PM ixilthicilix | SalzBurg\n\n@Chancellor of Hungary - @Blazeon1234\n\n@Minister of State - @Kn69ght\n\nLong Live Hungary,\n@PM ixilthicilix | SalzBurg\n\n[Reaction row: Hungarian flag 2 | add reaction]\n\nOutlet caption: Hungary announces its new government - Tags: governance - Reported by @jinvinho"
+  },
+  "analyst_notes": "This item closes a question two earlier items left open and opens a larger one. The identification first: on 17 November an account calling itself 'LateNightFix', offering the names 'Ixil or Late', declared itself Hungary's prime minister, and both that item and the Cosa Nostra item of 28 November recorded that no such player existed in a roll of more than twenty thousand names. Today the same office is claimed by an account displaying 'PM ixilthicilix | SalzBurg', and 'ixilthicilix' is an exact registry account, the mayor of the twelve-resident town SalzBurg — so 'LateNightFix' and ixilthicilix are, on the balance of the evidence, one person, and the earlier finding of no such player was the artefact of a display name rather than a fiction. What the identification yields is less comfortable than it looks. SalzBurg is a town of Germany, a nation of 485 residents in 66 towns under the king thebestLung, and its mayor is not a Hungarian resident at all: Hungary's eight residents are D3adlyketchup, MissAedyn, TheJumpiee, MateB3N, Shiku_vok, Kn69ght, Soul_Goidi and appleysause, and ixilthicilix is not among them. The chancellor fares no better — Blazeon1234 is a resident of Blaze_Manor, again in Germany — and the Kaiser is a resident of Venator, likewise German. Of the four offices only the Minister of State, Kn69ght, is a Hungarian, and he is mayor of Kecskemet, a one-resident town of fifteen blocks with an empty treasury. The crown named in the announcement is not Hungary's crown but Austria's: 'Könige von Österreich', with the Kaiser's pill beneath it. That title is doubly unsupported by the record. The nation Austria is a separate state of 57 residents in the single town of Vienna under the king Algil4yici, named nowhere in this document; and the town called Austria, which is again German, is held by PrincessOfDoom_ with six residents. So Nf_miracle is Kaiser of neither. What he is, on the record, is the initials on Hungary's own national board, which reads 'Gott erhalte NF den Kaiser' — the Austrian imperial anthem with 'Franz' replaced by NF — a board this relay has quoted since 17 November without being able to say whose initials they were. That question is now answered, and the answer is that Hungary's board has been honouring the Kaiser this document installs. Read together, the picture is of a rump furnished with an imperial constitution from outside: Hungary has fallen from eleven residents in seven towns on 17 November to eight in five, has lost Litovel altogether and Salisburgum to the Papal States, where its former resident TikTakMine1992 now holds it as a three-resident town, has dropped Sicily from an ally list that still carries Lake_Victoria, Soviet_Union, Switzerland, Turkiye and Rashidun, and holds 42 claim blocks with a nation treasury of one gold piece across five towns, four of which have a single resident each and three of which have no gold at all. Its registered crown, MissAedyn, has not spoken, and on the last read that could time her had not logged in for ten days before the November message. Two cautions. First, the announcement is a Discord act and nothing more: it distributes roles in a server, it does not move the crown, and the scan taken three hours earlier still shows MissAedyn as king, so the government is installed on paper in a place the registry does not read. Second, whether German residents holding Austrian titles over Hungary amounts to annexation, a personal union, roleplay theatre or simply the only people willing to staff a dying nation cannot be settled by one screenshot; the checks that would settle it are the Hungarian board and nation screen after 5 December, any German or Austrian instrument naming Hungary, and whether Hungarian towns begin switching nation. What is settled is that the voice which has spoken for Hungary since 17 November belongs to a German town's mayor, and that it has now placed a Kaiser above itself — which matters because that voice also announced, on 28 November, an alliance called Cosa Nostra with Qing and Newfoundland on Hungary's behalf.",
+  "why_it_matters": "Hungary's government has been announced under an Austrian crown by three office-holders who live in German towns, resolving the anonymous 'LateNightFix' as the mayor of SalzBurg and revealing that the hand speaking for Hungary since 17 November, including its Cosa Nostra announcement, belongs to a foreign resident while the registered crown stays silent.",
+  "links_to_scan_data": [
+    "Hungary",
+    "MissAedyn",
+    "ixilthicilix",
+    "Nf_miracle",
+    "Blazeon1234",
+    "Kn69ght",
+    "SalzBurg",
+    "Budapest",
+    "Venator",
+    "Blaze_Manor",
+    "Kecskemet",
+    "Hallstatt",
+    "Ryu",
+    "Yugoslavia",
+    "Litovel",
+    "Salisburgum",
+    "TikTakMine1992",
+    "Austria",
+    "Germany",
+    "Algil4yici",
+    "thebestLung",
+    "Papal_States",
+    "Lake_Victoria",
+    "Soviet_Union",
+    "Switzerland",
+    "Turkiye",
+    "Rashidun",
+    "Sicily",
+    "Newfoundland",
+    "Qing"
+  ],
+  "contact": "ixilthicilix (in-game; mayor of SalzBurg in Germany, displaying and signing as 'PM ixilthicilix | SalzBurg', Prime Minister of Hungary and the same hand as the 'LateNightFix' posts of 17 and 28 November); Nf_miracle (in-game; resident of Venator in Germany, styled Kaiser and King of Austria, and the initials NF on Hungary's national board); Blazeon1234 (in-game; resident of Blaze_Manor in Germany, Chancellor of Hungary); Kn69ght (in-game; mayor of Kecskemet in Hungary, Minister of State, and the only office-holder who is a Hungarian resident); MissAedyn (in-game; registered king of Hungary, mayor of the capital town Hungary, silent since at least 7 November 2026)."
+}
