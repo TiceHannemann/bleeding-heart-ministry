@@ -1,0 +1,54 @@
+{
+  "item_id": "bh-20261206-1579088799798136985-rashidun-caliph-election-sheikh",
+  "captured_at": "2026-12-06T11:36:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Rashidun"
+  ],
+  "summary": "The Islamic Caliphate announced that Ravocy_ had been returned as Caliph with 82 per cent of the vote in elections held on 4 December, and that he had appointed BaroqueMan to the revived office of Sheikh-ul-Islam.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-06T10:55:07.923000Z",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1579088799798136985",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579088799798136985",
+      "origin": "𝐈𝐬𝐥𝐚𝐦𝐢𝐜 𝐂𝐚𝐥𝐢𝐩𝐡𝐚𝐭𝐞 #caliphate-announcements",
+      "origin_guild_id": "1486161413918425210",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-06T10:55:07.923000Z",
+      "attachment": "intel/attachments/1579088799798136985-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Victory and appointment announcement, posted text-only in the caliphate's announcements channel, illustrated with a screenshot of the Discord poll that decided the election",
+    "issuing_authority": "The Caliph himself, posting under the caliphate's announcements webhook (author displayed as '𝐈𝐬𝐥𝐚𝐦𝐢𝐜 𝐂𝐚𝐥𝐢𝐩𝐡𝐚𝐭𝐞 #caliphate-announcements'); no account name is printed and no signature block appears.",
+    "key_text": "\"having received 82% of the votes in the 3rd Caliphate elections held on December 4, 2026, I have been re-elected as Caliph, and I have appointed @Sheikh-ul-Islam BaroqueMan as my @𝐒𝐡𝐞𝐢𝐤𝐡-𝐮𝐥-𝐢𝐬𝐥𝐚𝐦\" — \"Just as I did during my first term as Caliph, i shall continue to work for my brethren during this term Inshallah!\"",
+    "trigger": "The conclusion of the community's third Caliphate election and the consequent appointment of a chief religious officer.",
+    "timing": "Poll held 4 December 2026; announcement posted 10:55 UTC on 6 December, a little under an hour before collection. The registry scan taken at 11:05 UTC, ten minutes after the post, still returns Flingy10 as king of Rashidun.",
+    "reactions": "None at collection.",
+    "ocr_notes": "The image is a screenshot of a native Discord poll, not a document, so it carries the mechanics of the vote rather than any statement of policy: question 'Who will you vote for in the 3rd Caliph election?', option 'Ravocy_' 18 votes 82 per cent, option 'LuxCaesarSalad' 4 votes 18 per cent, 22 votes in all. The interface is in Turkish — the count is rendered '18 oy 82%' — and the checkmark indicates that whoever took the screenshot had voted for LuxCaesarSalad, that is, against the winner. The poll image itself carries no date and no server name; the date of 4 December and the tally of 82 per cent come from the caption, and the two agree arithmetically (18 of 22 is 81.8 per cent). As on the 5 December record, the identification of the community styling itself 'Islamic Caliphate' with the nation Rashidun is probable rather than printed: it rests on the shared announcements channel, on Medina's town board, and on Ravocy_ being among Rashidun's six residents. 'BaroqueMan' is the only account in the registry with that stem.",
+    "full_transcription": "IMAGE (Discord poll screenshot):\nWho will you vote for in the 3rd Caliph election?\n☪ Ravocy_ — 18 oy 82%\n☪ LuxCaesarSalad — 4 oy 18% ✔\n\nMESSAGE TEXT:\n# Announcement of the  new Caliphate era\n📯 **|** @everyone\n\nI am here to announce that, having received 82% of the votes in the 3rd Caliphate elections held on December 4, 2026, I have been re-elected as Caliph, and I have appointed @Sheikh-ul-Islam BaroqueMan as my @𝐒𝐡𝐞𝐢𝐤𝐡-𝐮𝐥-𝐢𝐬𝐥𝐚𝐦\n\nJust as I did during my first term as Caliph, i shall continue to work for my brethren during this term Inshallah!\n\nMay Allah help us all\nLa Ilaha Illallah Muhammedun Rasullullah\nAmeen."
+  },
+  "analyst_notes": "The single new fact is the appointment, not the crown. Ravocy_'s tenure was recorded on 5 December from the outgoing Caliph's own retirement message; what this post adds is that he has put BaroqueMan into the office of Sheikh-ul-Islam, the senior religious post beneath the Caliph. BaroqueMan is a real account (uuid cbfefb43-fd35-4db5-b2f3-e2e919d55d96) but he is not a resident of Rashidun: at the 11:05 UTC scan he is the founder and sole resident of Valcour, a 43-block town in France registered on 28 November whose board reads 'Capital of Maine Prefecture', with nothing in the bank and no nation office anywhere in the registry's ranks. The appointment is therefore a community and liturgical role inside the caliphate's Discord, not an in-game office, and it hands a title to a one-resident French mayor rather than to anyone who carries weight in the Arabian bloc — which is the pattern of this whole polity. What is claimed against what is known: the announcement says 're-elected' and invokes a 'first term', yet the only preceding record in this file is the outgoing Caliph's message of 5 December congratulating Ravocy on a 'new ascension to throne', with no mention of a poll. The two accounts are not reconcilable as written: either the retirement was a staged endorsement dressed afterwards as an election, or a first term is being counted from the day before, and the decisive 18–4 margin against a rival candidate (LuxCaesarSalad, who is not otherwise known to this file) is thin evidence either way for a community of this size. The check that would settle it is the previous two Caliphate election posts in the same channel. What the registry settles is that nothing has moved in-game: at 11:05 UTC on 6 December, thirteen and a half hours after the 5 December retirement and ten minutes after this post, Flingy10 is still king of Rashidun, the nation still stands at six residents across Medina, Doha and Seabreeze, its balance is still zero and its capital still carries 304 blocks against a 64-block allowance. Rashidun's diplomatic position is unchanged — allies Persia, Arabia, Hungary, Iran, Afghanistan and France, sole enemy Canada — so the appointment does not shift the Arabian bloc in any direction. The office being 'revived' matters only as an internal signal: a six-resident nation that is inventing a hierarchy faster than it is gaining residents is investing in ceremony, and the Sheikh-ul-Islam will need watching only if he starts being named in outward-facing treaties.",
+  "why_it_matters": "The Caliphate has filled its second office and confirmed its Caliph, but the in-game crown of a six-resident nation has still not moved — the title remains a Discord matter.",
+  "links_to_scan_data": [
+    "Rashidun",
+    "Medina",
+    "Doha",
+    "Seabreeze",
+    "Flingy10",
+    "Ravocy_",
+    "BaroqueMan",
+    "Valcour",
+    "France",
+    "Persia",
+    "Arabia",
+    "Canada"
+  ],
+  "relation": "formed",
+  "contact": "BaroqueMan (in-game), Sheikh-ul-Islam"
+}

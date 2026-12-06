@@ -1,0 +1,35 @@
+{
+ "message_id": "1579088799798136985",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-06T11:34:37.953Z",
+ "posted_at": "2026-12-06T10:55:07.923000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1486161413918425210",
+  "channel_id": "1489993735428247602",
+  "label": "𝐈𝐬𝐥𝐚𝐦𝐢𝐜 𝐂𝐚𝐥𝐢𝐩𝐡𝐚𝐭𝐞",
+  "channel": "caliphate-announcements"
+ },
+ "author": {
+  "id": "1567142480724492389",
+  "name": "𝐈𝐬𝐥𝐚𝐦𝐢𝐜 𝐂𝐚𝐥𝐢𝐩𝐡𝐚𝐭𝐞 #caliphate-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "# Announcement of the  new Caliphate era\n📯 **|** @everyone \n\nI am here to announce that, having received 82% of the votes in the 3rd Caliphate elections held on December 4, 2026, I have been re-elected as Caliph, and I have appointed @Sheikh-ul-Islam BaroqueMan  as my @𝐒𝐡𝐞𝐢𝐤𝐡-𝐮𝐥-𝐢𝐬𝐥𝐚𝐦 \n\nJust as I did during my first term as Caliph, i shall continue to work for my brethren during this term Inshallah!\n\nMay Allah help us all\nLa Ilaha Illallah Muhammedun Rasullullah\nameen.",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579088799798136985",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 12164,
+   "url": "https://cdn.discordapp.com/attachments/1489993735428247602/1579088675600343060/image.png?ex=6b16906e&is=6b153eee&hm=eec6ab5c283a2a19a5cbe7607297d01e0a6b64a83d453ca26a9eb3c726c3e01b&",
+   "saved": "intel/attachments/1579088799798136985-image.png"
+  }
+ ],
+ "reactions": 0
+}
