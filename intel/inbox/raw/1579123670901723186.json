@@ -1,0 +1,35 @@
+{
+ "message_id": "1579123670901723186",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-06T13:37:38.037Z",
+ "posted_at": "2026-12-06T13:13:41.842000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **CrimeanGuyy is the new leader of Kush**\n\nTags: `nation`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579123670901723186",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-06_at_1.11.25_pm.png",
+   "size": 29504,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579123411295281294/Screenshot_2026-12-06_at_1.11.25_pm.png?ex=6b16b0c7&is=6b155f47&hm=68355a2432e2d7c4f094af916f5f62d685972883e22f36cc20c82fa60d667ad2&",
+   "saved": "intel/attachments/1579123670901723186-Screenshot_2026-12-06_at_1.11.25_pm.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,48 @@
+{
+  "item_id": "bh-20261206-1579123670901723186-kush-leadership-crimeanguyy",
+  "captured_at": "2026-12-06T13:45:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Kush"
+  ],
+  "summary": "CrimeanGuyy replaced zxgaming123 as leader of Kush, which now displays in game as Land of Kush, with its capital at Aswan still a Hamlet and the national bank empty.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-06T13:13:41.842Z",
+  "tags_from_source": [
+    "nation"
+  ],
+  "sources": [
+    {
+      "message_id": "1579123670901723186",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579123670901723186",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-06T13:13:41.842Z",
+      "attachment": "intel/attachments/1579123670901723186-Screenshot_2026-12-06_at_1.11.25_pm.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Screenshot of the in-game Towny nation screen for Kush, posted with a one-line caption",
+    "issuing_authority": "The EarthMC server's own nation record. No player statement, election or proclamation accompanies it; the only prose is the outlet's caption and the credit 'Reported by: @fordaloz'.",
+    "key_text": "Leader: Leader CrimeanGuyy / Capital: Aswan (Hamlet) / Founded: Sep 13 2026 / Bank: 0G / (Public) (Peaceful)",
+    "trigger": "A change of national leader, credited to @fordaloz and carried by The Nostra Times.",
+    "timing": "Caption posted at 13:13 UTC on 6 December 2026; the screenshot's filename records 1.11.25 pm the same day, so the image was taken about two minutes before posting. The most recent registry frame held locally dates from 17 November and still shows zxgaming123 as king, so the succession fell in the three weeks between.",
+    "reactions": "None at collection.",
+    "ocr_notes": "Two passes disagreed on the header at thumbnail size: the first read 'Land of Nubia', the zoomed second pass reads 'Land of Kush', and 'Kush' is kept because the caption and the November registry both use it. The nation is displayed as 'Land of Kush' while the registry records 'Kush', which may be a displayed title or a rename since the scan. The leader line prints the rank twice, 'Leader: Leader CrimeanGuyy'. A fragment of an earlier chat line is cut off above the header.",
+    "full_transcription": ".o0o.________________[ Land of Kush (Nation) ]________________.o0o.\n.]|[             (Public) (Peaceful)             .]|[\nBoard: /nation set board [msg]   Founded: Sep 13 2026\nBank: 0G   [Home: 744, -27]   Leader: Leader CrimeanGuyy\nCapital: Aswan (Hamlet)"
+  },
+  "analyst_notes": "What is known is narrow: CrimeanGuyy holds the Kush leadership and zxgaming123 does not. What is claimed is only the outlet's caption, 'CrimeanGuyy is the new leader of Kush'; there is no vote, no statement of cause and no ceremony in the record, so handover, purchase and quiet removal cannot be told apart. What is inferred, and belongs in a briefing only as a lead, is that CrimeanGuyy is the 'Crimeanguyy' who held the Pasture portfolio in Nubia's November government — one letter apart in spelling, with no record yet proving the two are one account. If they are, a Nubia officeholder has taken the throne of a two-resident rump state on his own account, which is absorption by personnel rather than by treaty. The 17 November scan put Kush at two members, one of them active in the preceding week, with an empty bank, a Hamlet capital at Aswan and a single ally, Ostafrika, so there was nothing here worth conquering and nothing to defend. zxgaming123 remains a resident of Aswan rather than departing, which reads as an arranged succession inside a personal circle. Watch whether Kush enters Nubia's alliance list, whether Aswan is annexed outright, and whether Ostafrika keeps its one ally. The check that would settle the Nubia link is the next nation frame's rankings for both nations, or a Kush notice in Nubia's announcements channel.",
+  "why_it_matters": "A Nubia cabinet minister now sits on the Kush throne, turning a two-resident rump state on the Nile into a Nubian forward position without a war or a treaty.",
+  "links_to_scan_data": [
+    "Kush",
+    "Nubia",
+    "Ostafrika",
+    "Aswan"
+  ],
+  "contact": "CrimeanGuyy (in-game)"
+}
