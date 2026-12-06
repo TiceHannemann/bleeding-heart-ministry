@@ -1,0 +1,50 @@
+{
+  "item_id": "bh-20261206-1579269591610298450-hungary-constitution",
+  "captured_at": "2026-12-06T23:10:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Hungary"
+  ],
+  "summary": "Hungary promulgated a new constitution dated 6 December 2026 in the name of 'our Emperor Nf_Miracle', announced by the mayor of its town of Vienna and closing with a vow that the Austro-Hungarian Monarchy will exist again, while the registry still crowns MissAedyn as king of a nation of nine residents in six towns and places the named emperor in Budapest, a town held by Germany.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-06T22:53:32.050Z",
+  "tags_from_source": [
+    "nation",
+    "governance"
+  ],
+  "sources": [
+    {
+      "message_id": "1579269591610298450",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579269591610298450",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-06T22:53:32.050Z",
+      "attachment": "intel/attachments/1579269591610298450-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Screenshot of a Discord announcement in the Kingdom of Hungary's own channel, pinging the roles @Citizen HU and @Ally, with a 4.07 MB PDF attached titled 'THE CONSTITUTION OF THE KINGDOM OF HUN...' and a cross in place of an initial letter.",
+    "issuing_authority": "The post is signed by the account Blazeon1234, displayed as 'Blazeon1234 | Vienna', carrying the server's EMC badge; the registry makes blazeon1234 mayor of the Hungarian town of Vienna and one of Hungary's nine residents. The constitution is issued, on the post's own words, 'by the order of our Emperor Nf_Miracle'.",
+    "key_text": "The Hungarian Constitution / 6-12-2026 / By the order of our Emperor Nf_Miracle i present to you our new constitution of the King of the Kingdom of Hungary / Viva la Hungary / Viva la the Emperor / \"A jövendőnek urai vagyunk, az Osztrák–Magyar Monarchia újra lesz.\"",
+    "trigger": "The publication of a written constitution, dated to the day it was posted.",
+    "timing": "Caption posted at 22:53:32 UTC on 6 December 2026, carrying a screenshot of the original post taken at 6:43 PM. The constitution is dated 6-12-2026, read day-month-year, which is the same day.",
+    "reactions": "None recorded at collection.",
+    "ocr_notes": "Read twice; both passes agree on 'Nf_Miracle', on the date '6-12-2026', on 'Blazeon1234 | Vienna' and on the Hungarian sentence, including its closing full stop and the absence of a closing quotation mark. 'Viva la the Emperor' is reproduced as written, not corrected. The lower-case 'i' in 'i present to you' is as written. The PDF's articles could not be read: the relay's stored copy of the link is truncated inside its signature, so only the cover post is in the record, and nothing here should be read as describing what the constitution says. A cross glyph prefixes the attachment title; whether it is a decorative device or a stand-in for a letter is not legible at this resolution.",
+    "full_transcription": "Blazeon1234 | Vienna [💎 EMC] 6:43 PM\n@Citizen HU @Ally 🤝\n\nThe Hungarian Constitution\n\n6-12-2026\nBy the order of our Emperor Nf_Miracle i present to you our new constitution of the King of the Kingdom of Hungary ,\n\nViva la Hungary 🇭🇺\nViva la the Emperor 🇭🇺\n\n\"A jövendőnek urai vagyunk, az Osztrák–Magyar Monarchia újra lesz.\" 🇭🇺 🇦🇹\n\n📄 ✠ THE CONSTITUTION OF THE KINGDOM OF HUN...   4.07 MB"
+  },
+  "analyst_notes": "The act is first-party and beyond doubt; what it means constitutionally is another matter, and the record contradicts it in two places. First, the throne. The registry scan of 20:05:10Z on 6 December gives Hungary nine residents in six towns — Hallstatt, Hungary, Kecskemet, Ryu, Yugoslavia and Vienna — with MissAedyn as king, mayor of the capital town of Hungary and one of the four residents living there. No account named Nf_Miracle holds any crown in the 258-nation scan, and the only Nf_miracle on the board is a resident of Budapest, which the same scan places inside Germany, a nation of 469 residents in 68 towns under thebestLung. The emperor is therefore crowned in absentia, from a town another nation holds, by a document he did not post. Second, the terminology: the post calls Nf_Miracle emperor of the Kingdom of Hungary, which is a claim to a rank the registry does not grant anyone in that nation. The internal evidence that this is not a stray Discord flourish is Hungary's own nation board, which already reads 'Gott erhalte NF den Kaiser' — the opening of the Habsburg anthem, with the emperor's initials in the place of the dynast's name — so the imperial turn has been carried into the game itself. The Hungarian sentence is the standard restoration formula and names the Austro-Hungarian Monarchy outright, which is a claim on territory well beyond the six towns Hungary holds, including on Vienna, which Hungary holds as a single-resident town, and on towns such as Pest and Budapest that others hold. Price the claim against the fact: nine residents cannot enforce a monarchy over central Europe, and Hungary's registered allies are Lake_Victoria, Soviet_Union, Switzerland, Turkiye and Rashidun, none of them a Habsburg power. Read it, then, as a founding document of a roleplay state asserting a claim it cannot press, and watch three things: whether the registry's crown moves from MissAedyn to Nf_miracle, whether Nf_miracle migrates out of Budapest into Hungary, and whether Germany or Yugoslavia answers a constitution that implicitly reaches into their territory. The November record already had an account styling itself prime minister of Hungary announcing that elections were coming; a constitution handed down by an emperor is the end of that thread, and it is worth asking whether the promised elections happened before the constitution that forecloses them.",
+  "why_it_matters": "A nine-resident nation has written a constitution for an empire it does not hold, in the name of an emperor who lives in German-held Budapest and holds no crown in the registry.",
+  "links_to_scan_data": [
+    "Hungary",
+    "Vienna",
+    "Budapest",
+    "Germany",
+    "Yugoslavia"
+  ],
+  "contact": "blazeon1234 (in-game, mayor of Vienna)"
+}

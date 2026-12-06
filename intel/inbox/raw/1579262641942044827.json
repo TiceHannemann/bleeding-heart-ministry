@@ -1,0 +1,35 @@
+{
+ "message_id": "1579262641942044827",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-06T22:51:06.744Z",
+ "posted_at": "2026-12-06T22:25:55.120000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Kush Joins the FNE**\n\nTags: `nation`\nReported by: @7hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579262641942044827",
+ "attachments": [
+  {
+   "filename": "IMG_8367.jpeg",
+   "size": 176557,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579262094128320644/IMG_8367.jpeg?ex=6b1731f0&is=6b15e070&hm=b55046560b9403a587230ede1b818304dea8e40c71bb13acf290833d585e5d5e&",
+   "saved": "intel/attachments/1579262641942044827-IMG_8367.jpeg"
+  }
+ ],
+ "reactions": 0
+}

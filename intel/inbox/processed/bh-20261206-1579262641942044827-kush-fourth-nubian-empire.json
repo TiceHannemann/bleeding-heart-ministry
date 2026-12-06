@@ -1,0 +1,50 @@
+{
+  "item_id": "bh-20261206-1579262641942044827-kush-fourth-nubian-empire",
+  "captured_at": "2026-12-06T23:08:00Z",
+  "type": "merger_or_annexation",
+  "nations": [
+    "Kush",
+    "Nubia"
+  ],
+  "summary": "An announcement posted from a nationless town in the Nile valley declared that Kush has joined a 'Fourth Nubian Empire led by @Crimean', naming as the empire's head the account that the registry crowns as Kush's own king, while Nubia's crown still belongs to twomoo1119 and no Nubian office has said anything.",
+  "confidence": "moderate",
+  "status": "reported",
+  "importance": 2,
+  "at": "2026-12-06T22:25:55.120Z",
+  "tags_from_source": [
+    "nation"
+  ],
+  "sources": [
+    {
+      "message_id": "1579262641942044827",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579262641942044827",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-06T22:25:55.120Z",
+      "attachment": "intel/attachments/1579262641942044827-IMG_8367.jpeg",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Screenshot of a Discord announcement in a nation server, pinging the roles @Citizen and @Ally, relayed by The Nostra Times under its own headline 'Kush Joins the FNE' and its tag 'nation'.",
+    "issuing_authority": "An individual account, MrPickle26, mayor of the town Khartoum, which the registry records as holding no nation. No office of Kush or of Nubia appears on the document.",
+    "key_text": "Happy to announce the nation of Kush joins the Fourth Nubian Empire led by @Crimean ! / We are looking forward to what he does with it! Kush will develop into a BEAUTIFUL nation, 100%",
+    "trigger": "The succession in Kush earlier the same day, which The Nostra Times reported at 13:13 UTC as CrimeanGuyy replacing zxgaming123.",
+    "timing": "Caption posted at 22:25:55 UTC on 6 December 2026, nine hours after the Kush leadership change was reported. The registry scan held by the Ministry, taken at 20:05:10Z the same day, already lists Kush and Nubia among each other's allies, so the tie predates the announcement by at least two and a half hours.",
+    "reactions": "None recorded at collection; the screenshot itself shows roughly twenty reactions on the original post, led by a fire emoji at thirteen and a black-white-brown tricolour at eight.",
+    "ocr_notes": "Read twice, full frame and again for exact strings; the two passes agree on 'Fourth Nubian Empire', on the @Crimean mention and on both paragraphs. The outlet's own headline abbreviates the body to 'FNE', which is consistent with 'Fourth Nubian Empire' and not with any other expansion. The badge beside the poster's name reads 'EGY', a Discord server role; it is not a nation tag and must not be read as Egyptian state authorship. Reaction counts differ slightly between passes and are not treated as evidence.",
+    "full_transcription": "MrPickle26 [🔥 EGY] 06:54\n@Citizen @Ally\n\nHappy to announce the nation of Kush joins the Fourth Nubian Empire led by @Crimean ! 🏴🥳\n\nWe are looking forward to what he does with it! Kush will develop into a BEAUTIFUL nation, 100%"
+  },
+  "analyst_notes": "Claim against knowledge, and the claim is the smaller half of it. What is established: a Discord account styling itself MrPickle26 published, at 06:54 local on 6 December 2026, a post announcing that Kush has joined a 'Fourth Nubian Empire led by @Crimean'; The Nostra Times relayed it at 22:25:55Z under the headline 'Kush Joins the FNE'. What is established from the registry, scanned at 20:05:10Z the same day, is that Kush stands at one resident in one town, Aswan, with CrimeanGuyy as king and mayor, an empty treasury and four allies — Songhai, Sumer, Nubia and Angola — where the November scan recorded a single ally, Ostafrika. Nubia stands at 233 residents in 100 towns under twomoo1119, with Napata as its capital, and its ranks carry Thee_Boss as Chancellor and You_Go_Slavia and Cilantro67 as Colonists; CrimeanGuyy holds no rank there and is not among its residents. So the empire's named head is the king of the nation said to be joining it, and the power whose name the empire borrows has issued nothing at all. That is either a self-coronation by a one-resident state, or the announcement of a body that does not yet exist in any registry field; both readings point the same way, and neither supports writing that Kush joined Nubia. The announcer is the mayor of Khartoum, which the same scan records with no nation, so he speaks with no state's authority either. What would settle it, in order of weight: a Nubian announcement channel notice; CrimeanGuyy's name appearing in Nubia's ranks; Aswan appearing in Nubia's town list, which would make this annexation rather than alliance; or Kush's own nation name changing to carry the imperial style. The Kush alliance list moving from one ally to four inside three weeks is the one hard movement in the record, and it is worth asking whether the other three were made by CrimeanGuyy on the same day. Treat the 'Fourth' in the name as a claim about three predecessors nobody in this archive has yet identified.",
+  "why_it_matters": "A one-resident Kush has been declared the seat of a Nubian empire by its own king, which is a claim on the prestige of a 233-resident power rather than any change to its territory.",
+  "links_to_scan_data": [
+    "Kush",
+    "Nubia",
+    "Aswan",
+    "Khartoum",
+    "Napata"
+  ],
+  "contact": "CrimeanGuyy (in-game)"
+}
