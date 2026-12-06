@@ -1,0 +1,28 @@
+{
+ "message_id": "1579039063166550077",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-12-06T08:30:37.863Z",
+ "posted_at": "2026-12-06T07:37:29.786000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "1077048649353277510",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "episcopal-announcements"
+ },
+ "author": {
+  "id": "1567143187661725706",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #episcopal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":Diocese_of_Ravenna: | @Diocese of Venice   \n🇮🇹 | **Installation Mass of Archbishop Navy**\n\nDear brothers and sisters,\n\nWith deep joy and a spirit of communion, we are pleased to announce a historic moment for our community: the **Installation Mass of Archbishop Navy** in the new Diocese of Venice.\n\nOn this special day, as the Church celebrates the liturgical memorial of **Saint Nicholas of Bari**, a bishop with a generous heart, a tireless defender of the faith, and a protector of the just, we entrust this new beginning to his heavenly intercession. May his example of active charity and wise leadership inspire the pastoral journey of our Archbishop and guide our entire community.\n\nThe ceremony will be held tonight, in the magnificent setting of the Basilica Cathedral of Saint Mark. Everyone is warmly invited to take part in this celebration, to accompany the start of this new journey with your presence and your prayers.\n\nWe look forward to seeing many of you there to share in this moment of grace.\n\nhttps://discord.com/events/688590442157178901/1579036982665809950\n\n/t spawn Venice\n\n*Misericordias Domini Cantabo*\nHis Excellency,\n*+ Archbishop Navy, OFM*\nArchbishop-Bishop of Venice",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1579039063166550077",
+ "attachments": [],
+ "reactions": 0
+}
