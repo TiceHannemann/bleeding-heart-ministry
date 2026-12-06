@@ -1,0 +1,35 @@
+{
+ "message_id": "1579171464777695414",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-06T16:46:38.341Z",
+ "posted_at": "2026-12-06T16:23:36.790000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mali leaves the International Defence Alliance**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579171464777695414",
+ "attachments": [
+  {
+   "filename": "IMG_9073.png",
+   "size": 138146,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579171103518101796/IMG_9073.png?ex=6b16dd32&is=6b158bb2&hm=f5d30676d523469bc016d320fb8e6298fe8aa533bb7d0a5a3fe570b548096a9b&",
+   "saved": "intel/attachments/1579171464777695414-IMG_9073.png"
+  }
+ ],
+ "reactions": 0
+}
