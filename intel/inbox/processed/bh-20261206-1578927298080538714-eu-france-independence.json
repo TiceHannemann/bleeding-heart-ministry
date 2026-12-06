@@ -1,0 +1,60 @@
+{
+  "item_id": "bh-20261206-1578927298080538714-eu-france-independence",
+  "captured_at": "2026-12-06T00:19:00Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "European_Union",
+    "France"
+  ],
+  "summary": "The European Union's king and self-styled President Martinoudu62 gave The Golden Globe an interview published on 6 December 2026 accusing France of breaking an undertaking to respect his community's ambitions in northern France, of intimidating it once it sought independence, and of starting the war, while disputing a French claim to four or five thousand gold in aid and putting the figure at eight hundred at most, France having offered no comment and carrying the Union on its enemies list while the Union carries no enemy at all.",
+  "confidence": "moderate",
+  "status": "reported",
+  "importance": 3,
+  "at": "2026-12-06T00:13:22.913000+00:00",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1578927298080538714",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578927298080538714",
+      "origin": "The Golden Globe #golden-globe📰",
+      "origin_guild_id": "1542903014224953514",
+      "origin_channel_id": "1542923408956858408",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-06T00:13:22.913000+00:00",
+      "attachment": "intel/attachments/1578927298080538714-eu_-_political_endorsement.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "One page of a player newspaper, The Golden Globe, Issue XXII, 'Terra Nostra, Regular Edition', laid out as a lead news story of two columns with a pull heading, the right half of the page given over to a paid political advertisement for an American candidate. The article is headed 'THE EU SPEAKS OUT: ALLEGATIONS AGAINST FRANCE' and is a write-up of an exclusive interview, not a communiqué from either government.",
+    "issuing_authority": "The Golden Globe's editorial board, quoting Martinoudu62, who in the registry is the king of the nation European_Union, mayor of the town European_Union and holder of no office styled President. The piece carries no French statement of any kind: the newspaper prints, in bold italic, that it could not obtain one before going to press.",
+    "key_text": "\"Territorial disputes, alleged intimidation and broken diplomatic agreements have come to light following an extensive interview with the leadership of the European Union.\" - \"France initially agreed to respect his community's territorial ambitions in Northern France. However, disputes surrounding Lille, territorial expansion and insufficient financial assistance allegedly undermined this agreement.\" - \"Martinoudu62 claims that, after France discovered his plans for independence, French officials began pressuring his community to remain within the nation.\" - \"In one screenshot, the respected French leader and friend of TGG, Pelle stated that 'France is undivisable,' alongside threats concerning Martinoudu62's town should he refuse to return.\" - \"The EU President also disputes French claims that his community received between 4,000 and 5,000 gold in financial assistance, estimating the actual figure at approximately 800 gold at most. Furthermore, he maintains that France initiated the war, rejecting accusations that his community was responsible.\" - \"We could not get a comment from the French Government in time for this edition of The Golden Globe, we will follow up next week if we get a response!\"",
+    "trigger": "The Union's own movement toward independence from France, and its president's decision to take that case to a newspaper after French pressure was applied. Nothing in the page dates the beginning of the quarrel beyond 'personal disagreements during Terra Aurora', the previous world.",
+    "timing": "Relayed at 00:13:22Z on 6 December 2026 and staged at 00:14Z; the Ministry's scan closed at 00:05:12Z, seventeen minutes before the newspaper was posted. The piece is written as current, not as history, and promises a French reply in the following week's edition.",
+    "reactions": "None recorded on the relayed copy in the collection server.",
+    "ocr_notes": "The page was read whole and then in crops: the left column from the lead through the Pelle quotation, the right column carrying 'DISPUTED FINANCES AND RESPONSIBILITY', the advertisement, and the footer banner. Two readings are recorded rather than smoothed. First, the quoted French sentence is spelled 'France is undivisable': the word is almost certainly intended as 'indivisible' and the misspelling is reproduced from the screenshot as the newspaper prints it, not corrected here. Second, one crop rendered the interviewee's handle as 'Martingudu62'; the full page and the adjacent crops read 'Martinoudu62', which is the exact registry account and is the reading used. The newspaper's own typography contains at least three errors - 'OPINION PIEECE', 'official participate in the war' on the facing page, and 'undivisable' - which is a mark of amateur production rather than of forgery.",
+    "full_transcription": "THE GOLDEN GLOBE / ISSUE XXII - TERRA NOSTRA - REGULAR EDITION\n\nTHE EU SPEAKS OUT: ALLEGATIONS AGAINST FRANCE\nTerritorial disputes, alleged intimidation and broken diplomatic agreements have come to light following an extensive interview with the leadership of the European Union.\n\nA WAR OF INFORMATION\nSpeaking exclusively to The Golden Globe, EU President Martinoudu62 detailed his community's deteriorating relationship with France, tracing tensions back to personal disagreements during Terra Aurora.\nAccording to Martinoudu62, France initially agreed to respect his community's territorial ambitions in Northern France. However, disputes surrounding Lille, territorial expansion and insufficient financial assistance allegedly undermined this agreement.\n\nALLEGATIONS OF INTIMIDATION\nMartinoudu62 claims that, after France discovered his plans for independence, French officials began pressuring his community to remain within the nation. Screenshots provided to The Golden Globe appear to show hostile exchanges and threats against the emerging nation.\nIn one screenshot, the respected French leader and friend of TGG, Pelle stated that “France is undivisable,” alongside threats concerning Martinoudu62's town should he refuse to return.\n\nDISPUTED FINANCES AND RESPONSIBILITY\nThe EU President also disputes French claims that his community received between 4,000 and 5,000 gold in financial assistance, estimating the actual figure at approximately 800 gold at most. Furthermore, he maintains that France initiated the war, rejecting accusations that his community was responsible. We could not get a comment from the French Government in time for this edition of The Golden Globe, we will follow up next week if we get a response!\n\n“THE RIGHT CHOICE” - POLITICAL AD - EDITORIAL OPINION PIEECE\n“A Founder, entrepreneur and American Business man - TheeGolden is your candidate in the Eastern District of America” - a smart guy\nElected in a special election during November, TGG representative, and the fighter of the free press, TheeGolden is seeking re-election to the House in the upcoming December election. Golden has a record of fighting for P-P rights, (Press & People) condemning acts that endanger the regular citizen and being a critic of the deepstate. Golden is also a receiver of the National G.O.A.T Medal.\n- The Golden Globe's BOD Officially endorses TheeGolden\n\nJOIN THE GOLDEN GLOBE DISCORD SCAN THE QR CODE !"
+  },
+  "analyst_notes": "What the newspaper establishes is narrow: that Martinoudu62 takes this position and is willing to state it publicly, with screenshots he has not published shown to a newspaper. Everything else on the page is his account alone, and the registry can test some of it without settling the quarrel. The Union was registered on 14 November 2026 and stands at 128 residents in 19 towns with a balance of 2,300; 84 of those residents live in the single capital town, also named European_Union, on a map that runs from Amiens and Arras through Normandy, Aquitaine, Provence and Occitanie to Roman_Empire and W_EU - a claim structure spread across the whole of France rather than a corner of it, which is why the French reaction is intelligible whatever the merit of the complaint. France by contrast is 531 residents in 139 towns, a balance of 41,161 and ten allies, and Lille, the town at the centre of the dispute, is French-held with two residents on 116 of 132 blocks. This is a fifth-sized neighbour claiming the territory of a great power, and the newspaper's framing that France is the intimidator and the aggressor should be read with that asymmetry in mind. On the war itself the registry is asymmetric in the precise way that matters: France carries European_Union on its enemies list, and the Union carries no enemy at all. That is consistent with the Union's claim to be the victim of a war it did not declare, and equally consistent with a Union that has not yet raised a standard in the field. It does not prove who began it. This relay recorded France's hostile embargo against the Union on 14 November, the day the Union was founded, so the breach is a fortnight old and this page is the first account from the Union's side rather than a new rupture. The alliance structure cuts both ways: the Union's two allies are Bagratid and Mojave, both drawn into European quarrels of their own, while France's ten include Rashidun, Tuscany, Scotland, Denmark, Spain, Italy and the PLC - a weight of second calls that would make any French campaign against the Union short and one-sided. The next check is whether the Union appears on France's enemies list alone a week from now, whether French troops or claims move on the Union's outlying towns, and whether the promised French reply is printed. A second point of method: the newspaper calls Martinoudu62 'President' and the registry gives him the crown of a kingdom; the styling is the community's own and no office of that name exists in the nation's ranks, whose only populated rank is Chancellor.",
+  "why_it_matters": "The first public account of why France and a three-week-old Union are at war, from the weaker party, with both leaders named and the dispute over Lille and its money put on the record.",
+  "links_to_scan_data": [
+    "European_Union",
+    "France",
+    "Lille",
+    "Martinoudu62",
+    "Pelle_Nomme",
+    "Amiens",
+    "Arras",
+    "Normandy",
+    "Occitanie",
+    "Provence",
+    "Roman_Empire",
+    "W_EU",
+    "Bagratid",
+    "Mojave",
+    "Paris",
+    "Rashidun"
+  ],
+  "relation": "hostile",
+  "contact": "Martinoudu62 (in-game), king of the European Union and mayor of its capital; France's Discord, https://discord.gg/zTTp46Z7yJ, recorded in the registry."
+}

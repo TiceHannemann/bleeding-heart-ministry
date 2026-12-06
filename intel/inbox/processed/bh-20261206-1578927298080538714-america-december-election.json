@@ -1,0 +1,57 @@
+{
+  "item_id": "bh-20261206-1578927298080538714-america-december-election",
+  "captured_at": "2026-12-06T00:19:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "America"
+  ],
+  "summary": "The Golden Globe's board used its Issue XXII of 6 December 2026 to endorse its own representative TheeGolden for re-election to America's House of Representatives in a December election the advertisement leaves undated, while America's town board as read at the 00:05 scan advertises the seventh general election for 14 December 2026 and the certified result of 15 November returns no candidate of that name among the seven Eastern representatives.",
+  "confidence": "moderate",
+  "status": "reported",
+  "importance": 1,
+  "at": "2026-12-06T00:13:22.913000+00:00",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1578927298080538714",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578927298080538714",
+      "origin": "The Golden Globe #golden-globe📰",
+      "origin_guild_id": "1542903014224953514",
+      "origin_channel_id": "1542923408956858408",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-06T00:13:22.913000+00:00",
+      "attachment": "intel/attachments/1578927298080538714-eu_-_political_endorsement.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A paid political advertisement filling the right half of a newspaper page, headed '\"THE RIGHT CHOICE\" - POLITICAL AD - EDITORIAL OPINION PIEECE', with a rendered figure of a Minecraft player in a business suit and a pull quotation attributed to 'a smart guy'. It is the newspaper endorsing its own representative, not an American government notice.",
+    "issuing_authority": "The Golden Globe's board of directors, signing itself '- The Golden Globe's BOD Officially endorses TheeGolden'. No American official, returning officer or congressional record appears in the document.",
+    "key_text": "\"Elected in a special election during November, TGG representative, and the fighter of the free press, TheeGolden is seeking re-election to the House in the upcoming December election. Golden has a record of fighting for P-P rights, (Press & People) condemning acts that endanger the regular citizen and being a critic of the deepstate. Golden is also a receiver of the National G.O.A.T Medal.\" - \"A Founder, entrepreneur and American Business man - TheeGolden is your candidate in the Eastern District of America\" - America's town board at the 00:05 scan: \"The 7th General Election will take place on December 14th, 2026. Apply to run for office anytime before that in the Commonwealth Discord\".",
+    "trigger": "An ordinary election cycle. The advertisement announces no crisis and no vacancy; its only news value is the date of the vote and the newspaper's decision to campaign for its own publisher.",
+    "timing": "Relayed at 00:13:22Z on 6 December 2026. The vote is set by America's own board for 14 December, eight days later; the advertisement names no date at all, saying only 'the upcoming December election'.",
+    "reactions": "None recorded on the relayed copy.",
+    "ocr_notes": "The advertisement was read on the full page and again in two crops and is legible throughout, including the heading's misspelling 'OPINION PIEECE' and the odd byline 'a smart guy', both reproduced as printed. The date is not in the newspaper at all but on America's nation board in the registry, and is quoted from there verbatim rather than inferred. The name TheeGolden is printed in italic bold with the article's own emphasis.",
+    "full_transcription": "“THE RIGHT CHOICE” - POLITICAL AD - EDITORIAL OPINION PIEECE\n“A Founder, entrepreneur and American Business man - TheeGolden is your candidate in the Eastern District of America” - a smart guy\nElected in a special election during November, TGG representative, and the fighter of the free press, TheeGolden is seeking re-election to the House in the upcoming December election. Golden has a record of fighting for P-P rights, (Press & People) condemning acts that endanger the regular citizen and being a critic of the deepstate. Golden is also a receiver of the National G.O.A.T Medal.\n- The Golden Globe's BOD Officially endorses TheeGolden"
+  },
+  "analyst_notes": "Two dates have to be kept apart here, and the record makes them hard to reconcile. America's certified result of 15 November, recorded in this relay's item of that day, declared the seventh general election concluded and WokeBob elected ninth President, and it listed seven Eastern representatives - alktat, yergmite, JoeSheisty, BrickbyBrick46, Artihst, LarryWaiter and CryptoCommie - with only the fourth Great Lakes seat left to a special election. America's town board, read at 00:05 on 6 December, now says the seventh general election will take place on 14 December. Either the nation numbers the presidential and congressional halves of one cycle together and the November result was the presidential count only, or the board has not been updated since before November and is stale text. The board is player-set and carries no date of its own, so it cannot settle which; what can be said is that the advertisement's 'upcoming December election' and the board's 14 December agree, and that a December vote is therefore what the nation itself is advertising. On the candidate, the newspaper's account does not fit the record it is publishing beside: no TheeGolden appears among the seven Eastern representatives certified on 15 November, and the only seat that result left open was in the Great Lakes. A special election could have filled an Eastern vacancy after that date, and the advertisement would then be accurate; equally, the claim of a November special-election win and of a 'National G.O.A.T Medal' are the kind of honours a newspaper invents for its own publisher, and neither can be checked from anything this relay holds. TheeGolden is a real American account, mayor of the town Golden_Globe - two residents, forty of 132 blocks, board 'Only the best is good enough', founded 21 October 2026 - a town named for the newspaper, which makes the publication and the candidacy the same enterprise. America itself is the server's second power: 660 residents in 169 towns, a balance of 6,750, ten allies, and the crown still with TheeHawaiian, so the House contest does not touch the head of state. The check that would settle everything is the certified result of the December vote, or an American House record for a November Eastern special election. Until then this is a newspaper's campaign notice with a date attached, which is why it carries importance one.",
+  "why_it_matters": "America votes for its House on 14 December and the server's loudest newspaper is standing its own publisher for a seat - a small domestic race that will decide whether The Golden Globe has a member as well as a readership.",
+  "links_to_scan_data": [
+    "America",
+    "Golden_Globe",
+    "TheeGolden",
+    "TheeHawaiian",
+    "Milwaukee",
+    "WokeBob",
+    "yergmite",
+    "alktat",
+    "JoeSheisty",
+    "BrickbyBrick46",
+    "Artihst",
+    "LarryWaiter",
+    "CryptoCommie",
+    "CruxyMC",
+    "FaucetFailureXXX"
+  ],
+  "contact": "TheeGolden (in-game), mayor of Golden_Globe in America and candidate for the Eastern District seat."
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1578927175615250462",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-06T00:14:37.054Z",
+ "posted_at": "2026-12-06T00:12:53.715000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578927175615250462",
+ "attachments": [
+  {
+   "filename": "east_asia_2.png",
+   "size": 785873,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1578927137484832918/east_asia_2.png?ex=6b15f9fc&is=6b14a87c&hm=0e9aa8e664797c28eb3ae4e51f1010616a571c885747c3e648cd4713ffb3a312&",
+   "saved": "intel/attachments/1578927175615250462-east_asia_2.png"
+  }
+ ],
+ "reactions": 0
+}

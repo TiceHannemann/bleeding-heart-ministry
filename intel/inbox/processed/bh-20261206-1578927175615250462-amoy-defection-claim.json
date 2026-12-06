@@ -1,0 +1,50 @@
+{
+  "item_id": "bh-20261206-1578927175615250462-amoy-defection-claim",
+  "captured_at": "2026-12-06T00:19:00Z",
+  "type": "other_intel",
+  "nations": [
+    "Heavenly_Kingdom",
+    "Japan"
+  ],
+  "summary": "The Golden Globe reported on 6 December 2026 that Amoy, a predominantly Chinese PvP town, abandoned the Chinese war effort and joined Japan after finding the fighting too boring, a claim the registry does not bear out at the town level: at the 00:05 scan Amoy was the capital of the nation Heavenly_Kingdom, which was registered on 11 July 2026 and carries no alliance with Japan, while the PRC counts Heavenly_Kingdom among its enemies and Japan does not.",
+  "confidence": "moderate",
+  "status": "reported",
+  "importance": 1,
+  "at": "2026-12-06T00:12:53.715000+00:00",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1578927175615250462",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578927175615250462",
+      "origin": "The Golden Globe #golden-globe📰",
+      "origin_guild_id": "1542903014224953514",
+      "origin_channel_id": "1542923408956858408",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-06T00:12:53.715000+00:00",
+      "attachment": "intel/attachments/1578927175615250462-east_asia_2.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "The second and final page of The Golden Globe, Issue XXII's East Asia feature, headed 'THE DARKER SIDE OF THE EAST ASIAN WAR', in two columns. The Amoy passage sits under 'THE CONTROVERSIAL CHINESE PVP CULTURE' and is the newspaper's summary of a passage in the Great Liao State Press history, not its own reporting.",
+    "issuing_authority": "The Golden Globe, summarising 'A Comprehensive History of the EMC East Asian War' published by the Great Liao State Press, an organ of a belligerent in the war it describes. The newspaper states elsewhere on the same page that it could not reach any Chinese official to check the document.",
+    "key_text": "\"One particularly unusual example involves Amoy, a predominantly Chinese PvP town that reportedly abandoned the Chinese war effort and joined Japan after finding fighting against Japan too boring.\"",
+    "trigger": "Nothing separate: a single sentence in a longer review, offered as the publication's most striking example of Chinese PvP culture rather than as a news report of a transfer.",
+    "timing": "Relayed at 00:12:53Z on 6 December 2026. No date is given for the alleged defection; the account covers the whole of the war, which the same page traces back through June and late November, so the event could be months old.",
+    "reactions": "None recorded on the relayed copy.",
+    "ocr_notes": "The sentence was read on the full page and again in a crop of the left column and is unambiguous, including the italicised 'too boring'. The town name is printed 'Amoy' and matches an exact registry town of that name. No other reading of the passage is recorded.",
+    "full_transcription": "THE CONTROVERSIAL CHINESE PVP CULTURE\nInterestingly, the publication does not spare the Chinese community from criticism.\nIt describes a subsection of Chinese PvP culture known as “mozheng,” (translated as “unhinged,”) they’re associated with verbal abuse, doxxing, scamming, alt accounts and hostility towards non pvp players.\nOne particularly unusual example involves Amoy, a predominantly Chinese PvP town that reportedly abandoned the Chinese war effort and joined Japan after finding fighting against Japan too boring.\nThe publication acknowledges that these characteristics do not apply to all Chinese PvPers."
+  },
+  "analyst_notes": "This is a claim, and the registry contradicts the plain reading of it. Amoy is an exact town, founded 1 May 2026, mayor Kuriyamachan, twelve residents on 168 of 192 claim blocks, and its nation field reads Heavenly_Kingdom - a nation registered on 11 July 2026 whose capital is Amoy itself. A nation is normally elevated out of its founding town, so the record is that Amoy has headed its own small state for nearly five months, not that it sits inside Japan. Japan's resident list of 649 does not contain the town, Japan's towns list does not contain Amoy, and Japan carries no ally or enemy connection to Heavenly_Kingdom. The one piece of the claim the record supports is that the town is out of the Chinese camp: the PRC counts Heavenly_Kingdom among its enemies while Japan does not, which is what a defection out of the Chinese coalition would look like from the Chinese side. Three explanations remain open and the scan cannot choose between them: the newspaper or its Liao source garbled a player-level movement - individual Amoy players joining Japanese towns - into a town transfer; the town really did pass through Japan at some point and returned to its own nation; or the sentence is simply wrong. The day's migration record, 500 moves, contains no row from Heavenly_Kingdom to Japan at all, which rules out a movement in the last day and nothing earlier. Two further details are worth having on file: Heavenly_Kingdom has thirteen residents in two towns, a balance of twelve gold, no allies, no enemies, no Discord and no wiki, and its nation board still reads the unedited default text '/nation set board [msg]' - the profile of a small state that has never been administered; and Amoy's own town board reads 'WE ARE THE BEST'. The check that would settle it is a registry snapshot from before July, which this relay does not hold, or a direct question to the town's mayor. Until then a briefing should not repeat that Japan has gained Amoy.",
+  "why_it_matters": "A widely read war newspaper has told the server that Japan gained a Chinese PvP town, and the record says the town has headed its own nation since July - repeating the claim would credit Japan with a town it does not hold.",
+  "links_to_scan_data": [
+    "Amoy",
+    "Heavenly_Kingdom",
+    "Japan",
+    "PRC",
+    "Kuriyamachan",
+    "Ming",
+    "Liao"
+  ],
+  "relation": "hostile"
+}
