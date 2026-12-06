@@ -1,0 +1,35 @@
+{
+ "message_id": "1579156601468751934",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-06T15:42:38.189Z",
+ "posted_at": "2026-12-06T15:24:33.101000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Archimedes_099 is the new Secretary General of the IDA**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @36hoi)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579156601468751934",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 124083,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579156371507511437/image.png?ex=6b16cf7a&is=6b157dfa&hm=b44dd555377a47fadf4accf67994487349178c12ab8b7dbe5bee25339cf35aca&",
+   "saved": "intel/attachments/1579156601468751934-image.png"
+  }
+ ],
+ "reactions": 0
+}
