@@ -1,0 +1,56 @@
+{
+  "item_id": "bh-20261206-1578964644310155285-coa-founded",
+  "captured_at": "2026-12-06T03:32:00Z",
+  "type": "server_news",
+  "nations": [
+    "COA",
+    "America"
+  ],
+  "summary": "The server registered a new nation named COA at 22:26:31Z on 5 December 2026, founded by the account 2r3q out of two towns of Gulf_Union lineage in the American south-east - Fort_Gaines, which had left America for it three days after America took it in, and Trinity, which had been without a nation since leaving Alabama on 2 December - giving the new state eleven residents in two towns and a treasury of nothing, and America added COA to its enemies list within four hours of the founding.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-06T02:41:46.948000+00:00",
+  "tags_from_source": [
+    "nation"
+  ],
+  "sources": [
+    {
+      "message_id": "1578964644310155285",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578964644310155285",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-06T02:41:46.948000+00:00",
+      "attachment": "intel/attachments/1578964644310155285-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A tight crop of one line of in-game chat, 54,608 bytes of PNG, showing the server's own automated broadcast in the standard pixel font: a magenta timestamp, the gold prefix [Towny], a small player-head icon, and the announcement in aqua. Blurred in-game blocks show behind it and the tails of earlier chat lines sit along the top edge. This is the server's system message, not a player's post - the most reliable kind of founding record there is.",
+    "issuing_authority": "The Terra Nostra server itself, through the Towny plugin's nation-creation broadcast. No player wrote the line; the server printed it when the nation was created, so the fact of the founding is not in dispute and needs no source criticism. The caption is The Nostra Times News, which relayed the crop and credited @yerg_9347 with @haydenpersonacomputer as the source of the screenshot.",
+    "key_text": "\"[17:26:28] [Towny] 2r3q created a new nation called COA\" - the whole of the document.",
+    "trigger": "None recited. A founding needs no cause and the server states none. The register supplies the story the crop does not: both towns came out of Gulf_Union, the nation the register has carried as Alabama since its rename of 19 November 2026, and which Canada, Mexico and Florida fought that month.",
+    "timing": "The frame's clock reads 17:26:28 against a registry registration timestamp of 22:26:31.215Z on 5 December 2026 - the same minute, five hours apart, which fits a client set to UTC-5 and confirms the reading rather than complicating it. The newspaper relayed the crop at 02:41:46Z on 6 December, about four hours after the founding. The registry scan behind this item closed at 02:05:04Z, so the founding and the towns' movement into the new nation are inside it.",
+    "claims_vs_facts": "The message asserts only the creation of a nation. The registry corroborates it exactly: COA exists, was registered at 22:26:31Z on 5 December 2026, king 2r3q, capital Fort_Gaines, Chancellor Sykie_Bro, 11 residents in two towns - Fort_Gaines with 3 under mayor 2r3q and Trinity with 8 under mayor BastiGUG5 - a balance of nil, board text 'hello', public, open and neutral, with no allies, no enemies and no pacts recorded against it. America's enemies list in the same scan reads Sumatra, United_Kingdom and COA.",
+    "ocr_notes": "A single line, read whole and then in two crops at higher magnification. The founder's handle is 2r3q and is read identically in both crops and matched exactly in the registry, where 2r3q is the king of COA and mayor of Fort_Gaines. The timestamp digits 17:26:28 are unambiguous. No part of the line was reconstructed from context.",
+    "full_transcription": "[17:26:28] [Towny] [head icon] 2r3q created a new nation called COA"
+  },
+  "analyst_notes": "This is a small nation and a serious piece of news, and the two facts should not be traded against each other. Eleven residents and no gold is nothing on a map of 257 nations; but COA is not a fresh settlement, it is the remnant of the Gulf_Union coming back under a new name, and it has been carved out of America, one of the register's largest states, within four hours of being born. The lineage is exact and worth following town by town. Fort_Gaines was founded on 2 November 2026 inside Gulf_Union; Trinity was ruined on 15 November after Gulf_Union's defeat, refounded on 18 November in the same nation, and both towns moved to Alabama when Gulf_Union was renamed on 19 November. Both left Alabama on 2 December. Fort_Gaines then joined America on 3 December - the register records the town_join - and Trinity stayed nationless for four days. On 6 December at 00:05Z, in the scan that first saw the new nation, Fort_Gaines switched from America to COA and Trinity joined it, producing the nation registered at 22:26:31Z the previous evening. So America held Fort_Gaines for three days and lost it to a secession it did not see coming, and the account 2r3q took his town out of a great power and made himself a king with it. The response was immediate: America added COA to its enemies list, which now reads Sumatra, United_Kingdom and COA. It is worth saying plainly that a two-town, eleven-resident nation is now formally at enmity with a nation of 660 residents in 169 towns holding 6,750 gold - no declaration, no statement, only the enemies list, which is how the register records smaller quarrels. Whether that is the prelude to a raid or the routine marking of a town that walked out cannot be told from the register, and this relay should not guess; the check is whether American towns or claims move on Fort_Gaines' coordinates in the next scan, and whether COA seeks an ally - it has none, and neutrality is written into its status, which for a nation of eleven is a hope rather than a policy. One caution for the implementing agent: the new nation's board is the single word 'hello' and its Discord is null, so there is no instrument of government to read, no founding proclamation and no stated purpose. Nothing beyond the creation should be inferred. It is also worth noting that this is the third fragment of the Gulf_Union war to appear in a fortnight - Alabama's renaming, its losses, and now this - and that the relay has no item recording who, if anyone, still leads Alabama.",
+  "why_it_matters": "A two-town fragment of the defeated Gulf_Union has been carved out of America by secession, and America marked it hostile within four hours - the kind of small border state that starts larger wars.",
+  "links_to_scan_data": [
+    "COA",
+    "America",
+    "Alabama",
+    "Gulf_Union",
+    "Fort_Gaines",
+    "Trinity",
+    "2r3q",
+    "BastiGUG5",
+    "Sykie_Bro",
+    "Sumatra",
+    "United_Kingdom"
+  ],
+  "contact": "2r3q (in-game), king of COA and mayor of Fort_Gaines."
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1578964644310155285",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-06T03:22:37.296Z",
+ "posted_at": "2026-12-06T02:41:46.948000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The nation of COA has been created**\n\nTags: `nation`\nReported by: @yerg_9347 (Credit: @haydenpersonacomputer)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578964644310155285",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 54608,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1578964439745437817/image.png?ex=6b161cba&is=6b14cb3a&hm=a08ec26641db6da46ca39c393385cb9688b915b82cee496a2d3e5d03e421060b&",
+   "saved": "intel/attachments/1578964644310155285-image.png"
+  }
+ ],
+ "reactions": 0
+}

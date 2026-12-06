@@ -1,0 +1,61 @@
+{
+  "item_id": "bh-20261206-1578962593408622696-canada-jamesbay-nap-nullified",
+  "captured_at": "2026-12-06T03:30:00Z",
+  "type": "non_aggression_pact",
+  "nations": [
+    "Canada",
+    "James_Bay"
+  ],
+  "summary": "A Chancellor of Canada publishing under the display name 'George | Calgary' announced on 6 December 2026 that Canada's non-aggression pact with James_Bay is nullified, on the stated grounds that the account he calls 'Micro slop' - the registry's king and sole Chancellor of James_Bay, Micro_Slop - continues to take aggressive action against Canadian mayors and that James_Bay has not kept its end of the pact, while stating explicitly that this is not a declaration of war and closing 'Glory to Canada' and 'Fuck Nazis'.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-12-06T02:33:37.975000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "sources": [
+    {
+      "message_id": "1578962593408622696",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578962593408622696",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-06T02:33:37.975000+00:00",
+      "attachment": "intel/attachments/1578962593408622696-Screenshot_20261206_101034_Discord.jpg",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a Discord message in dark theme, taken inside the client and cropped tight to one message: the sender's decorated avatar, a display name in a gold role colour, a dark role pill reading a skull emblem and 'SEAF', the client clock, three short paragraphs of text, and two rows of reactions. There is no letterhead, seal, title, article number, date line or signature block. It is a proclamation made in chat by an office-holder, not an instrument of state; the only thing that makes it a government act is who posted it and the server-wide mention under it.",
+    "issuing_authority": "The account displaying as 'George | Calgary', carrying the community tag 'SEAF' (the Helldivers-style 'Super Earth Armed Forces' badge, which resolves to no nation, alliance or office in the register). This relay has recorded that display name eight times and identifies it as the Canadian account CookiesByGeorge, mayor and founder of the Canadian town Calgary (uuid 9d1288b9-3633-4799-b1ed-41fca4b62019), whom the Imperium Party's cabinet of 3 November 2026 named Prime Minister and who is now one of nine holders of Canada's crown rank 'Chancellor' in the registry scan of 6 December 2026 at 02:05:04Z. The identification is recorded as probable, the office as certain: the poster is of cabinet rank and speaks for Canada, but whether he is still head of government cannot be settled from the frame.",
+    "key_text": "\"The NAP with James bay is nullified\" - \"Micro slop continues to make aggressive action on our mayors. And I see no reason to continue to attempt positive diplomacy with somone with the mental intelligence of a slum rat from oaklahoma.\" - \"Be advised, this is not a declaration of war. But I'm not going to pretend like the Nazi state of James bay has upheld their end of the pact.\" - \"Glory to Canada\" - \"Fuck Nazis.\" - a server-wide mention.",
+    "trigger": "Stated as continuing aggressive action against Canadian mayors by Micro_Slop, and as James_Bay's failure to honour the pact. No incident, town, date or demand is named. The register supplies a candidate the document does not: the Canadian town Kuweltested passed from Canada to James_Bay in the scan of 3 December 2026 at 00:05Z and had ceased to exist by the scan of 5 December at 22:05Z - a Canadian town taken into James_Bay and then ruined, which is the shape of the grievance described and is consistent with it, though the announcement names nothing.",
+    "timing": "Posted at 02:33:37Z on 6 December 2026 and relayed to the collection server the same minute. The registry scan closed at 02:05:04Z, twenty-eight minutes before the post, so the scan cannot show the announcement's effect; a fresh scan is the check that matters.",
+    "reactions": "Two rows of reactions in the frame: gem 14, Canadian flag 12, heart 11, salute 6, fire 5, thumbs-up 5, smiling 5, UK flag 3, pointing 2. Modest for a server-wide mention in a nation of four hundred residents - the announcement was seen and endorsed rather than cheered.",
+    "ocr_notes": "One image, 283,043 bytes, a JPEG named Screenshot_20261206_101034_Discord.jpg (an Android client export name, the reporter's). Read whole and then in crops. Three points recorded rather than smoothed. First, the client clock in the header reads 03:09 while the relay records the copy at 02:33:37Z; the two are thirty-six minutes apart, the frame carries no date divider, and the relay's timestamp is the one used. Second, 'James bay' appears in lower case in the body and 'James bay' again in the third paragraph; the registry spelling is James_Bay and is used in this record. Third, 'somone', 'oaklahoma' and the missing apostrophe in 'I'm' are reproduced as the poster typed them; 'oaklahoma' is Oklahoma.",
+    "full_transcription": "Header: ɢᴇᴏʀɢᴇ | ᴄᴀʟɢᴀʀʏ  [skull] SEAF  03:09\n\nBody:\nThe NAP with James bay is nullified\nMicro slop continues to make aggressive action on our mayors. And I see no reason to continue to attempt positive diplomacy with somone with the mental intelligence of a slum rat from oaklahoma.\n\nBe advised, this is not a declaration of war. But I'm not going to pretend like the Nazi state of James bay has upheld their end of the pact.\n\nGlory to Canada [flag]\nFuck Nazis.\n@everyone\n\nReactions: [gem] 14  [Canada] 12  [heart] 11  [UK] 3  [salute] 6  /  [fire] 5  [thumbs up] 5  [smiling] 5  [point up] 2  [+]"
+  },
+  "analyst_notes": "What is established is narrow and clear: Canada's government has publicly torn up a non-aggression pact with James_Bay in the name of an office-holder of cabinet rank, on the record, under a server-wide mention. Everything else in the message is claim and invective. The charge that Micro_Slop keeps attacking Canadian mayors is not evidenced in the frame and cannot be settled from the register, which records no combat; the 'Nazi state' line is a rhetorical flourish that the relay should not carry into any briefing as fact, and the pact's breach is asserted by one party only. The register does, however, make the claim plausible in a way the document does not: the Canadian town Kuweltested transferred to James_Bay on 3 December and was gone by 5 December, and Canada's balance has fallen from 2,145 on 19 November to 895 on 6 December while its residents fell from 449 to 398 - a nation paying for a war on several fronts, which is exactly when a border town is lost quietly. The most important registry fact is one the announcement does not mention: neither side's pact list has ever carried a Canada-James_Bay non-aggression pact. Canada's five active pacts are Florida, Zion, New_York, Australia and Vinland; James_Bay carries none at all, active or pending. The NAP being nullified therefore existed between governments and not in the game's own instruments, which is why Canada has been able to list James_Bay among its seven declared enemies - Namibia, James_Bay, Ming, PRC, FengTian, Earth, ROC - throughout, including in the item this relay wrote on 23 November. Formal enmity and a paper non-aggression coexisted; the announcement ends the fiction rather than the fact. The asymmetry of the parties is the second thing to hold: Canada is 398 residents in 163 towns, ranked near the top of the register, with seven allies including Australia, Zion and Florida; James_Bay is 135 residents in eight towns with a balance of four gold, three allies in NWT, Sicily and Ukraine, and five enemies - Rashidun, Ostafrika, Canada, Bagratid, Texas - a nation already fighting in several directions with no money to do it. Micro_Slop, whom the poster mocks, is James_Bay's king, its capital is Fennurthern, and he is the sole holder of its Chancellor rank, having taken the crown from Ashes_of_Spear when the capital moved, which this relay recorded on 8 November as the end of Stella's monarchy. Two observations for the record. The insult 'Micro slop' is a deliberate refusal of the account's name and a small signal that Canada does not intend to negotiate with him again under any style; the register's spelling is Micro_Slop. And Canada's crown changed hands on 2 December 2026 from PaNd0Ra__b0X to Nautical77, the Minister of the Treasury in the Imperium cabinet of 3 November; no document in this relay announces that succession, and it should be read from the scan rather than attributed to any post. What to watch: whether Canada's next post is a declaration of war on James_Bay, whether Canadian towns continue to pass to James_Bay or to ruin along that border, whether NWT, Sicily or Ukraine are drawn in, and whether James_Bay's balance of four gold survives the week at all - a nation that cannot pay upkeep sheds its claims without anyone attacking it.",
+  "why_it_matters": "Canada has formally abandoned the last constraint on a neighbour it already lists as an enemy, days after one of its towns passed to James_Bay and was destroyed - the diplomatic step that precedes a declaration, not a quarrel among equals.",
+  "links_to_scan_data": [
+    "Canada",
+    "James_Bay",
+    "Micro_Slop",
+    "CookiesByGeorge",
+    "Nautical77",
+    "PaNd0Ra__b0X",
+    "Kuweltested",
+    "Fennurthern",
+    "Calgary",
+    "NWT",
+    "Sicily",
+    "Ukraine",
+    "Rashidun",
+    "Texas",
+    "Florida"
+  ],
+  "relation": "ended",
+  "contact": "CookiesByGeorge (in-game), displayed as 'George | Calgary', Chancellor of Canada and mayor of Calgary."
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1578962593408622696",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-06T03:22:37.078Z",
+ "posted_at": "2026-12-06T02:33:37.975000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: ****Canada cancels its NAP with James Bay****\n\nTags: `alliance`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1578962593408622696",
+ "attachments": [
+  {
+   "filename": "Screenshot_20261206_101034_Discord.jpg",
+   "size": 283043,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1578962298570154144/Screenshot_20261206_101034_Discord.jpg?ex=6b161abb&is=6b14c93b&hm=079168b662e3c09a6948047e23ad5b03e7ed8e0a487205ac2cd6509e43cb2d81&",
+   "saved": "intel/attachments/1578962593408622696-Screenshot_20261206_101034_Discord.jpg"
+  }
+ ],
+ "reactions": 0
+}
