@@ -139,6 +139,11 @@ where they record a later change of their own.
   the site can tell where it went.
 - **`contact`** appears only in Kingdom-eyes-only recommendations, never in a releasable report.
   `evidence.contact` is read too.
+- **`nations` must not be empty.** `/api/chat-import` stores an item as an event only if its `nations`
+  array is non-empty (`server/signals.js`, `merge`), and the tool still reports the item as received,
+  so an alliance-level item with no nation is silently lost to the briefings. Key it to the nation that
+  hosts the body concerned — the founder's or the chair's, as when the IDA secretariat is keyed to
+  Arabia — and say plainly in `analyst_notes` that the nation is the seat and not a party.
 
 ### Rules for the analysis half
 
