@@ -1,0 +1,59 @@
+{
+  "item_id": "bh-20261207-1579299824845459530-america-condemns-coa",
+  "captured_at": "2026-12-07T01:07:00Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "America",
+    "COA"
+  ],
+  "summary": "America's head of government, posting as 'President Woke', publicly condemned COA on 7 December 2026 as 'Alabamian terrorists' whom he would not 'legitimize with a ping', in a single sentence carrying no demand, no deadline and no declaration of war, forty-eight minutes after the registry had already entered COA on America's enemies list.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-07T00:53:40.215000+00:00",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "sources": [
+    {
+      "message_id": "1579299824845459530",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579299824845459530",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-07T00:53:40.215000+00:00",
+      "attachment": "intel/attachments/1579299824845459530-IMG_1499.png",
+      "extraction": "vision-ocr + Ministry archive cross-check"
+    }
+  ],
+  "evidence": {
+    "document_type": "A cropped dark-theme Discord screenshot: one user line with an avatar, display name, the 'EMC' badge and a 7:31 PM timestamp, one sentence of text marked '(edited)', and a row of eleven reactions. There is no letterhead, seal, signature, article or resolution number, and no channel name in frame. It is a head of state speaking in a chat client, relayed by a player newspaper under the headline 'America condemns COA', tagged 'conflict', reported by @yerg_9347.",
+    "issuing_authority": "The account displaying as 'President Woke' with the EarthMC badge, whose avatar is a photograph of a former American president in a Santa hat. The Ministry archive's roster of America contains the account WokeBob as a resident and the nation's only Chancellor, and this relay's record of America's certified 15 November result, from the nation's own board, declares WokeBob elected ninth President. The identification of the poster as WokeBob is therefore probable but not exact: the display name gives the office and a familiar form of the account name, not the account name itself. The registry's king of America is TheeHawaiian, so the speaker is the head of government, not the crown.",
+    "key_text": "\"I am not even going to legitimize these terrorists with a ping, fuck COA, fuck the Alabamian terrorists, America hereby condemns COA\" (edited)",
+    "trigger": "COA's founding on 5 December 2026 out of two towns that had left America and Alabama, and America's prior entry of COA on its enemies list. The post states no fresh incident; it gives the epithet and the refusal of normal diplomatic courtesy as its own grounds.",
+    "timing": "Posted at 00:53:40Z on 7 December 2026, fifty-three minutes after the newspaper's previous post and forty-eight minutes after the Ministry archive scan at 00:05:03Z, which already records COA among America's three enemies beside Sumatra and United_Kingdom. The condemnation therefore ratifies a hostility already in the registry rather than opening it.",
+    "reactions": "Eleven in total: three hearts, three of a striped national flag, two salutes, two of a flag bearing 'VIVAT STELLA POLARIS', one pile of poo, one thumbs-down and one cross. The mix is contested - approval and contempt on the same line - but the total is small for a statement by one of the server's largest states.",
+    "ocr_notes": "One image, 295,350 bytes, read whole. The text is short and was identical across passes. Three points belong on the record. First, the message carries an '(edited)' mark, so the frame shows a revised text and not necessarily the words first posted. Second, the timestamp '7:31 PM' carries no time zone, and the newspaper's repost at 00:53:40Z is nine hours later; the item records the relay time, not the client time. Third, 'President Woke' is a display name and not an account name - it does not appear in the registry as such - so the identification with WokeBob rests on office, the common short form, and this relay's own election record, and is marked probable in the analyst's notes rather than asserted.",
+    "full_transcription": "President Woke [EMC] - 7:31 PM\n\nI am not even going to legitimize these terrorists with a ping, fuck COA, fuck the Alabamian terrorists, America hereby condemns COA (edited)\n\n[Reactions: heart x3; striped flag x3; 'VIVAT STELLA POLARIS' flag x2; salute x2; pile of poo x1; thumbs-down x1; cross x1]"
+  },
+  "analyst_notes": "The weight of this item is in who is speaking and what he refuses, not in the epithet. America is the largest state in its hemisphere in the 00:05Z scan - 667 residents, 168 towns, 15,015 claimed blocks and 6,750 gold - against COA's twelve residents, two towns, ninety-four blocks and no gold. A public condemnation from that height is a policy signal, and the phrasing carries the two operative facts: the speaker will not ping, that is, will not extend COA the ordinary courtesy of a direct notice before acting, and he names them terrorists, which in this server's idiom is a licence for any town in the country to treat their residents as outlaws rather than as a neighbouring state's citizens.\n\nWhat is not in the document matters as much. There is no demand, no deadline, no list of grievances, no resolution number and no declaration of war; the post is a sentence of abuse with a formal verb attached. The single certifiable act is that a head of government said it in public. America's enemies list had already carried COA at the scan taken forty-eight minutes earlier, entered within four hours of COA's founding on 5 December, so the denouncement formalises a hostility the registry had recorded before the President spoke - and COA's own enemies list is empty, so the small state has not reciprocated, which is the behaviour of a twelve-resident nation that cannot afford a war and knows it.\n\nThe genealogy behind 'Alabamian' checks out, and it is the reason the insult lands. Trinity and Fort_Gaines were Gulf_Union towns until 2 December, when both switched to Alabama; Alabama dissolved at the same moment, seven hours later the two towns left it nationless, Fort_Gaines joined America on 3 December, and COA was registered at 22:26:31Z on 5 December by 2r3q with both towns. So COA is not a new settlement but the third incarnation of the same two towns in five days, and calling its people Alabamian is accurate in the way that matters to the Americans: these are the towns of a state America had just absorbed and which walked out again with its residents.\n\nThe geography explains the heat. Fort_Gaines sits in the Florida-Alabama corner of the American south-east, at chunk -1912, -237, with forty-three towns within a hundred and twenty chunks: Florida's one- and three-resident holdings interleaved through the same ground, and America's own Montgomery - 85 residents, mayor Hoffywin9999 - forty-seven chunks away. COA's ninety-four claimed blocks are a hole punched in a dense American and Floridan patchwork, and the loudest voice in the room is the mayor of the largest town beside it. That is also the risk the site should register: a great power announcing that a two-town neighbour is composed of terrorists invites its own mayors to act without notice, and the next event in this file is more likely to be a raid on Fort_Gaines than a negotiation.\n\nOne correction to the framing is worth holding. Calling COA 'terrorists' is the speaker's claim, not a finding. Nothing in this relay's record shows COA attacking anyone: the founded item of 6 December recorded no hostile act, the frame history shows only town switches and a single leave-and-rejoin of Trinity, and COA has no outlaws, no allies and no enemies of its own. The one act of aggression in the file is America's, in listing COA as an enemy before any incident is documented.",
+  "why_it_matters": "The largest state in North America has put a twelve-resident secession on its public enemies list in its President's own words and refused it the courtesy of notice, turning a two-town border quarrel into standing policy that any American mayor can now act on.",
+  "links_to_scan_data": [
+    "America",
+    "COA",
+    "Florida",
+    "Alabama",
+    "Gulf_Union",
+    "Fort_Gaines",
+    "Trinity",
+    "Montgomery",
+    "WokeBob",
+    "2r3q",
+    "TheeHawaiian",
+    "Hoffywin9999",
+    "BastiGUG5"
+  ],
+  "relation": "hostile",
+  "contact": "WokeBob (probable), Chancellor of America and ninth President, displaying as 'President Woke'; COA's counterpart is 2r3q, king of COA and mayor of Fort_Gaines."
+}

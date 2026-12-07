@@ -1,0 +1,47 @@
+{
+ "message_id": "1579297418191704126",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-07T01:03:39.237Z",
+ "posted_at": "2026-12-07T00:44:06.424000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Norway and Russian Republic sign an NAP and Border Agreement**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579297418191704126",
+ "attachments": [
+  {
+   "filename": "IMG_1507.png",
+   "size": 1028300,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579297149525692426/IMG_1507.png?ex=6b175296&is=6b160116&hm=80e71cd13ec516827225f8f303d3fb0202c15fb3197b682a85a58352755679a6&",
+   "saved": "intel/attachments/1579297418191704126-IMG_1507.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 190640,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579297149936599102/image.png?ex=6b175296&is=6b160116&hm=5b6f3e0f629abb625c5c104767182429e6dfcf67d82cd7b1e6f9331c91a672c4&",
+   "saved": "intel/attachments/1579297418191704126-image.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 144616,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579297150209232977/image.png?ex=6b175296&is=6b160116&hm=715cf84f7909602cb59021092faf4a42ab5c6017e4f5ae65e5dd39011eb714e9&",
+   "saved": "intel/attachments/1579297418191704126-image.png"
+  }
+ ],
+ "reactions": 0
+}
