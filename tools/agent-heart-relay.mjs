@@ -99,7 +99,11 @@ const textOf = m => {
 };
 
 async function download(att, messageId) {
-  const name = `${messageId}-${att.filename.replace(/[^\w.\-]+/g, "_")}`;
+  // Two attachments on one message are often both named "image.png"; including the
+  // attachment's own CDN id keeps them apart, and keeps a re-run idempotent because the
+  // same URL always yields the same id.
+  const attId = (att.url || "").match(/\/attachments\/\d+\/(\d+)\//)?.[1] || "";
+  const name = `${messageId}-${attId ? attId + "-" : ""}${att.filename.replace(/[^\w.\-]+/g, "_")}`;
   const dest = path.join(ATT, name);
   if (fs.existsSync(dest)) return name;
   if ((att.size || 0) > MAX_IMAGE) { console.warn(`  skip ${att.filename}: ${(att.size / 1048576).toFixed(1)}MB > cap`); return null; }
