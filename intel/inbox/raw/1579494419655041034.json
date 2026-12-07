@@ -1,0 +1,35 @@
+{
+ "message_id": "1579494419655041034",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-07T14:30:40.602Z",
+ "posted_at": "2026-12-07T13:46:55.233000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: ****The nation Prussia was founded****\n\nTags: `nation`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579494419655041034",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 9005,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579494068935729212/image.png?ex=6b1809fb&is=6b16b87b&hm=021b9f26caea17308ef99aa48222b3385418de40eca8665f272ad7c79fc592b7&",
+   "saved": "intel/attachments/1579494419655041034-1579494068935729212-image.png"
+  }
+ ],
+ "reactions": 0
+}

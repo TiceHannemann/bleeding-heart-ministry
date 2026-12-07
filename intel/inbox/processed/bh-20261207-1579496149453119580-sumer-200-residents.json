@@ -1,0 +1,57 @@
+{
+  "item_id": "bh-20261207-1579496149453119580-sumer-200-residents",
+  "captured_at": "2026-12-07T14:36:00Z",
+  "type": "server_news",
+  "nations": [
+    "Sumer"
+  ],
+  "summary": "The Sumer Realm announced on 7 December 2026 that it had reached two hundred members, publishing the nation's own status panel showing two hundred residents, twenty-four towns, 1,876 claimed blocks, a treasury of forty gold and eight allies, together with a tooltip recording eighty-eight of those residents as inactive.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-07T13:53:47.649000+00:00",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1579496149453119580",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579496149453119580",
+      "origin": "Kingdom of Sumer #announcements",
+      "origin_guild_id": "1512334178094678137",
+      "origin_channel_id": "1549454775391752212",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-07T13:53:47.649000+00:00",
+      "attachment": "intel/attachments/1579496149453119580-1579496112358953110-image.png",
+      "extraction": "vision-ocr + Ministry archive cross-check"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of the nation status panel from the game, rendered in a Dutch interface, roughly 930 by 270 pixels: the gold dashed border, the nation's name between the rules, the status tags, and the board, founding date, treasury, leader and capital lines. Superimposed in the centre is the plugin's dark tooltip, opened over the resident count, giving residents, bonus blocks and claim size. Behind it the public chat runs on: an Italian player advertising a spawn, and two crate notifications.",
+    "issuing_authority": "The Kingdom of Sumer's own announcements channel, posted with an @Royal News mention under the caption 'Sumer has reached 200 active members!'. The panel's leader line reads 'Sultan Andakira of Agrabah', and the registry registers Andakira as king of Sumer and mayor of Agrabah, so the account publishing the milestone is the crown's own.",
+    "key_text": "'# Sumer has reached 200 active members!' — panel: '[ The Sumer Realm ]', '(Open) (Publiek) (Vreedzaam)', 'Bord: Pax Sumeria! Opgericht: Jun 19 2026', 'Bank: 40G [Home: 1044, -216]', 'Leider: Sultan Andakira of Agrabah', 'Hoofdstad: Agrabah (Metropolis)' — tooltip: 'Residents: 200 (Inactive: +88) / Bonus: 100 / Size: 1876'",
+    "trigger": "None. The post is a milestone announcement, not a response to any event; the nation's board is 'Pax Sumeria!' and its status tags read open, public and peaceful.",
+    "timing": "Posted at 13:53:47Z on 7 December 2026. The Ministry archive scan closing at 14:05:09Z, eleven minutes later, carries the nation at exactly two hundred residents, twenty-four towns and 1,876 blocks, so the panel and the registry agree to the unit and the figures are current rather than cached.",
+    "reactions": "Zero reactions recorded on the relayed copy in the collection server.",
+    "ocr_notes": "Four readings were taken and three needed settling. First, the nation's name between the dashed rules was read once as 'The Sumer Realm' and twice as a Saharan variant — 'The Sahra Realm', 'The Sahara Realm' — before a fourth pass at full resolution confirmed 'The Sumer Realm'; the registry registers no Saharan nation of Sumer's size and does register Sumer, so the reading stands and the earlier ones are discarded, not averaged. Second, the founding line reads 'Opgericht: Jun 19 2026', which matches the registry's founding stamp of 19 June 2026 exactly. Third, the tooltip's parenthetical was read twice at full resolution as '(Inactive: +88)', and the number matches the registry's outlaw count for Sumer, also eighty-eight; the coincidence is recorded rather than resolved, because the two fields are not the same field and the panel gives no other label. The home coordinates in the panel, 1044,-216, differ from the capital's home block in the registry, 1056,-221, which is expected: the panel prints the nation's own spawn point, not the capital's claim centre. The Dutch interface terms (Bord, Opgericht, Leider, Hoofdstad, Vreedzaam) are the game's own localisation, not the poster's.",
+    "full_transcription": "Discord: @Royal News\n# Sumer has reached 200 active members! :sumer:\n\nNation panel:\n.oo.___________________[ The Sumer Realm ]___________________o0o.\n.][.                 (Open) (Publiek) (Vreedzaam)                 .][.\nBord: Pax Sumeria! Opgericht: Jun 19 2026\nBank: 40G [Home: 1044, -216]\nLeider: Sultan Andakira of Agrabah\nHoofdstad: Agrabah (Metropolis)\n[Rangen] [Bank...] [Sanctioned Towns]\n[Stats] [Pacts] [Wiki] [Discord] [Embargoes]\n\nTooltip: Residents: 200 (Inactive: +88) / Bonus: 100 / Size: 1876\n\nBackground chat: [Italy|Como] itsZcraft heeft [SHOP /N SPAWN ITALY] ... / a player won an item from a bruh box / another received a gold crate /vote"
+  },
+  "analyst_notes": "The number is right and the word in front of it is not. Sumer holds two hundred residents in twenty-four towns, which the registry confirms to the unit at 14:05Z, and it has crossed two hundred for the first time. What it has not done is reach two hundred active members. The banner counts residents, and the panel published with it records eighty-eight of them inactive, which leaves one hundred and twelve at most. The archive's own demography is harsher still: of roughly one hundred and ninety-five members in its window, eighty-nine have logged in within seven days. On any of the three readings Sumer is a nation of about two hundred on paper and around a hundred in practice, and the phrase 'active members' is the sort of claim a chancellery makes to a newspaper rather than a fact a scan will bear out. The demography also explains the round number without flattering it: forty-seven of Sumer's members joined in the last seven days and thirty-six in the last three, so the two-hundredth resident is part of a recent intake rather than a long climb.\n\nThe shape underneath the total is the more useful intelligence. Agrabah holds sixty-six residents, Babylon forty and New Reykjavik twenty-eight; those three towns carry one hundred and thirty-four of the two hundred, and eleven of the remaining twenty-one towns hold exactly one resident each. Sumer is therefore not a broad confederation of settlements but a metropolis with two large satellites and a scatter of one-man flags flying its name — which matters twice over. It means the nation's real strength is concentrated in three mayors who could each take most of its population elsewhere with a single command, and it means its footprint of 1,876 blocks across twenty-four towns is far wider than its manpower can hold if any of the three moves.\n\nThe diplomatic posture is genuinely unusual and worth stating plainly, because it is the opposite of everything else on this board today. Sumer has no enemies at all — zero, in a registry where the powers around it carry two to eight apiece — and eight allies, Nubia, Songhai, Narmada, Egypt, Angola, Mali, Arabia and Kush, unchanged across the last four days, with a peaceful and neutral tag on the panel and 'Pax Sumeria!' on its board. Its treasury holds forty gold, which is poor for a nation of its size and consistent with a state that spends on claims rather than arms. Sumer is running an African and Arabian bloc of small and middle powers, none of them at war with the Kingdom or its neighbours, and it is doing so while the Commonwealth, Italy, France and the Baltic states fight over the north. That is the position to note: a growing, unaligned, entirely unthreatened nation at rank thirty-one, which crossed two hundred residents during a week in which the great powers spent their strength on each other.\n\nWhat to watch. Whether the intake continues now that the milestone is claimed, since forty-seven newcomers in a week is a recruitment operation rather than drift; whether any of the three large towns is given a second chancellor, the rank now held by Andariyen, Mine_bee and Avesa_Vulpe together; and whether a nation with no enemies for months acquires its first once its towns begin to border someone. The peace tag and the empty enemy list are a policy, and policies end.",
+  "why_it_matters": "Sumer has crossed two hundred residents, the thirty-first largest nation on the server, with no enemies and eight allies — but its own panel puts eighty-eight of the two hundred inactive and eleven of its twenty-four towns hold a single resident each, so the milestone measures a recruitment drive, not a mobilised power.",
+  "links_to_scan_data": [
+    "Sumer",
+    "Agrabah",
+    "Babylon",
+    "New_Reykjavik",
+    "Lagash",
+    "Aaru",
+    "Nubia",
+    "Songhai",
+    "Narmada",
+    "Egypt",
+    "Angola",
+    "Mali",
+    "Arabia",
+    "Kush",
+    "Andakira",
+    "Parthia"
+  ]
+}

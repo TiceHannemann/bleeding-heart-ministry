@@ -1,0 +1,35 @@
+{
+ "message_id": "1579496149453119580",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-07T14:30:40.805Z",
+ "posted_at": "2026-12-07T13:53:47.649000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Royal News \n# Sumer has reached 200 active members! :sumer:",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579496149453119580",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 37870,
+   "url": "https://cdn.discordapp.com/attachments/1549454775391752212/1579496112358953110/image.png?ex=6b180be2&is=6b16ba62&hm=2b48f530a796e3622f3a00dfefb3b1a1f605f675bd4dab3bab95d94e95e39fab&",
+   "saved": "intel/attachments/1579496149453119580-1579496112358953110-image.png"
+  }
+ ],
+ "reactions": 0
+}

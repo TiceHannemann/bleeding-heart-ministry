@@ -1,0 +1,59 @@
+{
+  "item_id": "bh-20261207-1579494419655041034-prussia-founded-at-alytus",
+  "captured_at": "2026-12-07T14:36:00Z",
+  "type": "server_news",
+  "nations": [
+    "Prussia",
+    "PLC"
+  ],
+  "summary": "A player account named 01kd founded the nation of Prussia at 13:01 on 7 December 2026, eighteen seconds after registering the town of Alytus as its capital, a one-resident state of four claimed blocks with an empty treasury planted in the middle of the Commonwealth's Lithuanian holdings, which within the hour listed PLC, France, Romania and the Soviet Union as its enemies.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-07T13:46:55.233000+00:00",
+  "tags_from_source": [
+    "nation"
+  ],
+  "sources": [
+    {
+      "message_id": "1579494419655041034",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579494419655041034",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-07T13:46:55.233000+00:00",
+      "attachment": "intel/attachments/1579494419655041034-1579494068935729212-image.png",
+      "extraction": "vision-ocr + Ministry archive cross-check"
+    }
+  ],
+  "evidence": {
+    "document_type": "A single cropped line of in-game chat, one line deep, on a dark translucent chat background over in-game blocks: a player head at the left, the gold plugin tag '[Towny]', and the automated founding notice in aqua. No border, no map, no flag; the whole image is nine kilobytes.",
+    "issuing_authority": "The server itself, through the Towny plugin's founding broadcast, captured by an unidentified player and reposted by The Nostra Times with the caption 'The nation Prussia was founded', tagged 'nation' and credited to @jinvinho.",
+    "key_text": "'[Towny] 01kd created a new nation called Prussia'",
+    "trigger": "None stated. The broadcast is automatic on nation creation and carries no reason, no claim and no addressee.",
+    "timing": "The post is stamped 13:46:55Z on 7 December 2026, forty-five minutes after the founding it reports. The Ministry archive scan closing at 14:05:09Z, nineteen minutes after the post and sixty-four minutes after the creation, already carries the nation, which is how the record below is settled.",
+    "reactions": "Zero reactions recorded on the relayed copy.",
+    "ocr_notes": "The line is short and was read clean twice, and the founder's name was then settled against the registry rather than by eye: the registry registers '01kd' as king of Prussia and as founder and mayor of its capital, so the leading zero is confirmed by the game rather than by the font. Nothing in the image is in doubt. The caption's leading ':emoji:' is Discord markup the outlet leaves unfilled.",
+    "full_transcription": "Caption: :emoji: ****The nation Prussia was founded****\n\nTags: `nation`\nReported by: @jinvinho\n\nImage, in-game chat: [Towny] 01kd created a new nation called Prussia"
+  },
+  "analyst_notes": "What the record establishes. The registry scan at 14:05:09Z shows Prussia registered at 13:01:30Z with 01kd as king, Alytus as capital, one resident, one town, four claimed blocks out of a sixteen-block cap, a national treasury of zero and a town treasury of sixteen gold. Alytus itself registered at 13:01:12Z, eighteen seconds before the nation, which is the signature of a brand-new account founding a town and elevating it in one sitting rather than of an existing town changing flags. The nation does not appear in the 08:05Z scan, so it is a genuine new registration and not a rename. It is not a namesake problem of the kind that usually attends a founding: there is exactly one Prussia in the registry, and the Commonwealth's 'Duke of Prussia' announced this morning is a title held over Konigsberg, not a nation.\n\nWhere it sits is the whole of the interest. Alytus lies at chunk 533,-857, sixteen chunks from a town actually named Latinuania which belongs to Poland, eighteen from PLC's Kaunas, and inside a ring of Commonwealth towns — Vilkija at twenty-four, Kernave at twenty-six, Augustow at twenty-seven, Grodno at twenty-eight, Vilnius at thirty-four, Panevezys at thirty-nine, Siauliai at forty-seven — while Konigsberg, the seat of the Commonwealth's Prussian dukedom, stands seventy-six chunks west. A one-man nation flying the Prussian name has therefore been planted in the Lithuanian duchy that the Commonwealth's new senate claims, on the same ground where its war with Poland is being fought, and sixteen chunks from a Polish town whose name is the claim itself.\n\nThe enemy list needs care, because it is the part that looks like a war and is not yet one. Prussia's record names PLC, the Soviet Union, France and Romania as enemies within the hour of its founding, and no nation on the server lists Prussia as an enemy in return; the Commonwealth's own list reads Poland and SPQR only. So the record shows one-way declarations made by a nation with one resident and no gold, not a coalition forming against it, and it would be wrong to read four great powers as having moved. Two readings are open and the scan cannot separate them: a new account that has carried a grudge list into its first nation — which is how a player outlawed by several powers would look on founding — or a deliberate flag-plant by someone who wants the enmity on the board. The check that would settle it is the account's history, which the archive does not hold; the next scan's diff will show whether the enemies hold or fall away.\n\nOne small domestic detail is worth recording because it cuts against the Commonwealth's own form. Prussia's rank store already defines four offices — Chancellor, Treasurer, Colonist and Diplomat — on the day of its founding, where the Commonwealth's own diplomatic rank stands empty after this morning's cabinet. A one-resident state has a diplomat and the seventh-largest nation on the server does not.\n\nWhat to watch. Whether Alytus survives its first upkeep cycle at sixteen gold, whether it recruits a second town, and whether any of the four named enemies reciprocates. A second Prussian town inside the Commonwealth's Lithuanian ring would turn a flag into a claim, and the Commonwealth has no foreign office to answer it with.",
+  "why_it_matters": "A one-resident nation has taken the name Prussia and planted it inside the Commonwealth's claimed Lithuania, sixteen chunks from a Polish town called Latinuania, and listed four great powers as enemies within the hour — a name claim on contested ground arriving on the day PLC's new senate restated its ducal claims there.",
+  "links_to_scan_data": [
+    "Prussia",
+    "PLC",
+    "Poland",
+    "France",
+    "Romania",
+    "Soviet_Union",
+    "Alytus",
+    "Konigsberg",
+    "Kaunas",
+    "Vilnius",
+    "Latinuania",
+    "Grodno",
+    "Panevezys",
+    "Siauliai",
+    "01kd"
+  ]
+}
