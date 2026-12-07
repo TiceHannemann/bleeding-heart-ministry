@@ -1,0 +1,35 @@
+{
+ "message_id": "1579506811805896846",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-07T14:53:11.066Z",
+ "posted_at": "2026-12-07T14:36:09.752000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: ****PLC announces its new government****\n\nTags: `governance`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579506811805896846",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 405098,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579506387271155825/image.png?ex=6b181574&is=6b16c3f4&hm=3df9b7015e08ce8417865c216bcbbf96b01a46b43912e307340dee119dd7d2c0&",
+   "saved": "intel/attachments/1579506811805896846-1579506387271155825-image.png"
+  }
+ ],
+ "reactions": 0
+}

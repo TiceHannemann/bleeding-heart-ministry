@@ -1,0 +1,35 @@
+{
+ "message_id": "1579512168934674463",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-07T15:08:45.077Z",
+ "posted_at": "2026-12-07T14:57:26.991000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: ****Macedon announces its new constitution**\nhttps://cdn.discordapp.com/attachments/1464720880344109330/1579508160513712148/macedon_3.pdf?ex=6b18171b&is=6b16c59b&hm=1fedfe188b6f1122e3705e72f067e95548797**\n\nTags: `governance`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579512168934674463",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-07_224931.png",
+   "size": 77703,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579511934330339520/Screenshot_2026-12-07_224931.png?ex=6b181a9f&is=6b16c91f&hm=17434f33b8f45292ce46f2a1e58939b83454f005d5c22ebe5c14a1e6e066f817&",
+   "saved": "intel/attachments/1579512168934674463-1579511934330339520-Screenshot_2026-12-07_224931.png"
+  }
+ ],
+ "reactions": 0
+}

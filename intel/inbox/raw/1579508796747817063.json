@@ -1,0 +1,35 @@
+{
+ "message_id": "1579508796747817063",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-07T14:53:11.528Z",
+ "posted_at": "2026-12-07T14:44:02.999000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: ****Prussia declares war on the Soviet Union and the Polish Lithuanian Commonwealth (PLC)****\n\nTags: `conflict`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579508796747817063",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 27676,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579508662362316820/image.png?ex=6b181792&is=6b16c612&hm=8e4fbb8a61c7349368ae731539e66623c8c8f57b0ff8340ae23012ce082d2b3d&",
+   "saved": "intel/attachments/1579508796747817063-1579508662362316820-image.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,11 @@
+{
+  "message_id": "1579506811805896846",
+  "discarded_at": "2026-12-07T15:48:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_message_id": "1579506811805896846",
+  "posted_at": "2026-12-07T14:36:09.752000+00:00",
+  "reason_code": "duplicate_of_item",
+  "reason": "The Nostra Times republished at 14:36:09Z on 7 December 2026, under the headline 'PLC announces its new government', a screenshot of a Discord post with the clock 19:41 headed 'New Royal Government': 'After a nationwide election, I hereby present the new government of the Polish-Lithuanian Commonwealth', followed by the Royal House, Royal Government and Royal Senate listings, the flourish 'For Faith, Law, and King' and the signature 'TheMagicTom'. The roster is identical, office for office and town for town, to the one this relay already holds from the Commonwealth's own announcements channel - King TheMagicTom | Warsaw, Royal Advisor Eggz | Königsberg, Royal Judge Kris / Warsaw, Grand General Huxf | Gotland, Grand Chancellor whatmilo | Polska, Vice Chancellor Reece | Casino, the six secretaries, Senator 7Kar / Gdansk and the eight dukes - posted at 11:42:15.675Z the same morning and written up as bh-20261207-1579463048115126342-plc-new-royal-government, sent to the Ministry server and processed. Both the 11:42:15Z post and this screenshot's 19:41 clock are consistent with one announcement, the second being the newspaper's picture of it. A repost of an event already sent is not a second event, and a screenshot of text this relay transcribed from the source is a weaker copy of it, so nothing is written and nothing is re-sent. One detail worth keeping in the register: the newspaper's picture shows no secretary for foreign affairs and no treasury office on the roster, which is the omission the existing item records.",
+  "attachments": 1
+}

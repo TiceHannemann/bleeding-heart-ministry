@@ -1,0 +1,11 @@
+{
+  "message_id": "1579512168934674463",
+  "discarded_at": "2026-12-07T15:48:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_message_id": "1579512168934674463",
+  "posted_at": "2026-12-07T14:57:26.991000+00:00",
+  "reason_code": "meme",
+  "reason": "The Nostra Times republished at 14:57:26Z on 7 December 2026 a screenshot of a post by 'Tendonkeys' at 22:41 reading, in full: 'Constitution of Macedon BIG DONKEY WILL RISE AND MACEDON IT / Yap Georgia ???? / Larp Macedonian / Big Donkey is king / Yabadaba ding' with an @everyone mention, above an attached file 'macedon (3).pdf' (128.04 KB) that is not among this relay's attachments. Tendonkeys is the registry's king of Macedon, a nation of seven residents in its one town of Antalisa, so the poster is genuine - but the post describes itself as a larp, names a person called Big Donkey as king against the registry's Tendonkeys, and carries no office, no article, no signatory and no date that a constitution would carry. The document itself could not be read: the Discord CDN link in the message text was fetched at analysis and returned 'This content is no longer available.', so the constitution's text is not on this record and cannot be summarised, and a joke caption over an unreadable file is not an event. If the file resurfaces, or Macedon's own announcements channel carries the constitution as text, it can be read then; a seven-resident nation's founding document would in any case be minor governance rather than a shift in anything. The joke caption is preserved here because the raw record retains the message.",
+  "attachments": 1
+}
