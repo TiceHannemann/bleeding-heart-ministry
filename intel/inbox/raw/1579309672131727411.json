@@ -1,0 +1,35 @@
+{
+ "message_id": "1579309672131727411",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-07T02:09:39.190Z",
+ "posted_at": "2026-12-07T01:32:47.991000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: ****Nubia and Egypt signed a treaty****\n\nTags: `alliance`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579309672131727411",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 125541,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579309312852107334/image.png?ex=6b175dea&is=6b160c6a&hm=7e464c64e6683c676604aa88fca9cfb81a2fdcc971df90cb34b184a2bce004bf&",
+   "saved": "intel/attachments/1579309672131727411-1579309312852107334-image.png"
+  }
+ ],
+ "reactions": 0
+}
