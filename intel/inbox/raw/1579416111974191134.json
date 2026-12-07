@@ -1,0 +1,35 @@
+{
+ "message_id": "1579416111974191134",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-07T09:19:39.985Z",
+ "posted_at": "2026-12-07T08:35:45.227000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Oceania Announces Its New Government**\n\nTags: `governance`\nReported by: @pengpy (Credit: @kobikraft24)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579416111974191134",
+ "attachments": [
+  {
+   "filename": "image.webp",
+   "size": 36182,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579415945674494052/image.webp?ex=6b17c139&is=6b166fb9&hm=de88629f37335885e1abfadde72a091f0bd93e0703d7fd8a70022eaec4ea9b2a&",
+   "saved": "intel/attachments/1579416111974191134-1579415945674494052-image.webp"
+  }
+ ],
+ "reactions": 0
+}
