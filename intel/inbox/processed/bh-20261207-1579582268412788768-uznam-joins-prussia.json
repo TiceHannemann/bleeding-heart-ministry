@@ -1,0 +1,55 @@
+{
+  "item_id": "bh-20261207-1579582268412788768-uznam-joins-prussia",
+  "captured_at": "2026-12-07T19:56:00Z",
+  "type": "town_transfer",
+  "nations": [
+    "Poland",
+    "Prussia"
+  ],
+  "summary": "The Polish town of Uznam, a settlement of three residents and 239 claimed blocks at the mouth of the Oder near Szczecin, joined Prussia between the Ministry's scans of 6 and 7 December 2026, leaving Poland within hours of Prussia's founding at Alytus and giving the new nation all but four of the 243 blocks it now claims.",
+  "confidence": "high",
+  "status": "reported",
+  "importance": 2,
+  "at": "2026-12-07T18:05:13.310000+00:00",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1579582268412788768",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579582268412788768",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-07T19:36:00.009000+00:00",
+      "attachment": "intel/attachments/1579582268412788768-1579582071565848576-IMG_1518.png",
+      "extraction": "not in the image: registry frames diff over the Ministry archive, lastScan.at 2026-12-07T18:05:13.310Z (frames 2026-12-06T22:05:10.920Z and 2026-12-07T18:05:13.313Z)"
+    }
+  ],
+  "evidence": {
+    "document_type": "No document. The finding is a registry fact, read from two consecutive daily snapshots in the Ministry archive rather than from anything the newspaper printed. It is written as an item because it is the single fact that makes the morning's announcement and the evening's rejection read differently, and because the image that prompted the check - a Towny panel for the nation Prussia - is already two days out of date in its own numbers.",
+    "issuing_authority": "The server's own registry, through the Towny plugin, as mirrored by the Ministry's scan at 18:05:13.310Z on 7 December 2026.",
+    "key_text": "Frame 2026-12-06T22:05:10.920Z: Uznam - nation Poland, 239 blocks, 3 residents, mayor Wolk__. Frame 2026-12-07T18:05:13.313Z: Uznam - nation Prussia, 239 blocks, 3 residents, mayor Wolk__.",
+    "trigger": "Not recorded. A town changing nation needs the mayor's own act or the consent of both nations, and the registry records the result, never the reason. The town's mayor Wolk__ stands on the Commonwealth's outlaw list, and Poland has been at war with the Commonwealth since before the change.",
+    "timing": "The change falls between the two frames. It cannot predate Prussia itself, which registered at 13:01:30Z on 7 December, so the town joined Prussia on the afternoon of the same day it was founded - within roughly five hours of the founding and two to five hours before the Soviet rejection was posted.",
+    "reactions": "None; the registry records no reactions.",
+    "ocr_notes": "No image was read for this item beyond the Towny panel that prompted the check, and that panel is a day-stale capture: it shows 'Residents: 1', 'Bonus: 0', 'Size: 4' for Land of Prussia, which was true at 13:01Z and was already false by 18:05Z. The panel's left edge is cropped, so its founded line is illegible; the founding date used here comes from the registry (2026-12-07T13:01:30.125Z) and not from the game screen. Town coordinates in the archive's frames are in blocks and in town details in chunks; both are converted to chunks here before any distance is quoted.",
+    "full_transcription": "Ministry archive, lastScan.at 2026-12-07T18:05:13.310Z.\\nPrussia: king 01kd, capital Alytus, 4 residents, 2 towns, 243 blocks, balance 0, allies none, enemies PLC, Soviet_Union, France, Romania, outlaws none, ranks Chancellor/Treasurer/Colonist/Diplomat all empty, public, open, neutral, registered 2026-12-07T13:01:30.125Z.\\nAlytus: mayor 01kd, 1 resident, 4 blocks, balance 16, home block 533,-857, registered 2026-12-07T13:01:12.214Z.\\nUznam: mayor Wolk__, 3 residents (Wolk__, genoACID, squeku), 239 blocks, balance 504, home block 323,-840, registered 2026-05-01T16:34:30.369Z, nation Prussia.\\nPoland: king Tomekirys, 51 residents, 18 towns, allies Palestine, Romania, Ukraine, Netherlands, Sicily, SPQR, Yugoslavia, Namibia, enemies PLC, Italy, Ottomans, Spain, Czech_Republic.\\nNearest towns to Uznam, in chunks: Wolin (SPQR) 4, Szczecin (SPQR) 13, ORP_Wolin (SPQR) 13, Police (SPQR) 15, Anklam (SPQR) 18, Oderberg (Germany) 24, PLN_Livonia (PLC) 25, Gorzow (Poland) 28, Neo_Prussia (Germany) 30, Tzasgyow (PLC) 31. Distance Uznam to Alytus: 211 chunks."
+  },
+  "analyst_notes": "What happened. Between the scans of 6 and 7 December the town of Uznam sat in Poland at 239 blocks with three residents under mayor Wolk__, and on the afternoon of 7 December, hours after Prussia came into being that morning at the four-block town of Alytus, Uznam is in Prussia. No population moved: the same three residents, the same mayor, the same 239 blocks. This is a change of flag, not a migration, and it therefore adds a going concern to a nation that until the afternoon consisted of one player on four blocks. Prussia's claimed ground goes from four blocks to 243, its headcount from one to four, and its second town stands 211 chunks from its capital, on the Oder beside Szczecin rather than anywhere near Lithuania.\n\nWhy it is worth an item. The whole of the day's coverage so far - the founding at Alytus, the declaration, the Soviet rejection with its 'we cannot even find them on the map' - rests on Prussia being negligible. That was true at 13:01 and stopped being true some time before 18:05. A nation that absorbs an existing town on its first afternoon is being used as a flag by someone with a town to put under it, which is a different thing from a one-man joke, and it is the sort of thing that only shows in a diff of two scans a day apart. The embedded panel the newspaper posted still reads 'Residents: 1, Size: 4'; anyone briefing from the image alone is briefing from yesterday.\n\nThe company Uznam keeps is the other half of it. Four chunks from it stands Wolin, thirteen Szczecin and ORP_Wolin, fifteen Police, eighteen Anklam - all one-resident remnants of SPQR - with a German town called Neo_Prussia thirty chunks east and PLC's PLN_Livonia twenty-five away. The town's mayor Wolk__ is on the Commonwealth's outlaw list, and Poland, which has just lost the town, is at war with the Commonwealth. So the defection lands a town already hostile to Warsaw's enemy inside a Prussian nation that named that same enemy, and Warsaw's list of enemies does not include Prussia.\n\nWhat would settle it. The registry records the result and not the motive: whether this is 01kd recruiting a sympathetic neighbour, a rebrand by Wolk__ riding a new name, or a paid transfer cannot be read from two frames. Ask Wolk__, or watch whether Uznam's blocks grow under the Prussian cap - a town that quietly expands after changing flags was bought; one that sits still was a flag of convenience.",
+  "why_it_matters": "Prussia stopped being a four-block joke within five hours of its founding by taking in a 239-block Polish town whose mayor is already outlawed by the Commonwealth.",
+  "links_to_scan_data": [
+    "Prussia",
+    "Poland",
+    "Uznam",
+    "Alytus",
+    "Szczecin",
+    "Wolin",
+    "PLC",
+    "SPQR",
+    "Germany",
+    "Wolk__",
+    "01kd",
+    "Neo_Prussia",
+    "PLN_Livonia"
+  ]
+}

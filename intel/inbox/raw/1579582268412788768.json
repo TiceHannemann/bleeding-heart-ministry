@@ -1,0 +1,35 @@
+{
+ "message_id": "1579582268412788768",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-07T19:52:41.163Z",
+ "posted_at": "2026-12-07T19:36:00.009000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Soviet Union rejects Prussia’s declaration of war**\n\nTags: `conflict`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579582268412788768",
+ "attachments": [
+  {
+   "filename": "IMG_1518.png",
+   "size": 914477,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579582071565848576/IMG_1518.png?ex=6b185bf1&is=6b170a71&hm=515e08ad3bc45dbee7bc969dd8175c9a47d8afb6978ea2dfce609dab607e3542&",
+   "saved": "intel/attachments/1579582268412788768-1579582071565848576-IMG_1518.png"
+  }
+ ],
+ "reactions": 0
+}

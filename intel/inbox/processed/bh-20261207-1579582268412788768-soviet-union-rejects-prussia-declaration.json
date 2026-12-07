@@ -1,0 +1,58 @@
+{
+  "item_id": "bh-20261207-1579582268412788768-soviet-union-rejects-prussia-declaration",
+  "captured_at": "2026-12-07T19:56:00Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "Soviet_Union",
+    "Prussia"
+  ],
+  "summary": "An account posting under Soviet emblems publicly rejected Prussia's declaration of war on the evening of 7 December 2026, saying the Soviet Union could not find Prussia on the map at all and that a nation too small to locate could not be fought, while the Ministry's registry at 18:05Z recorded Prussia's king on the Soviet Union's list of outlaws and no nation anywhere on the world listing Prussia as an enemy in return.",
+  "relation": "hostile",
+  "confidence": "moderate",
+  "status": "reported",
+  "importance": 2,
+  "at": "2026-12-07T19:19:00.000000+00:00",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "sources": [
+    {
+      "message_id": "1579582268412788768",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579582268412788768",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-07T19:36:00.009000+00:00",
+      "attachment": "intel/attachments/1579582268412788768-1579582071565848576-IMG_1518.png",
+      "attachment_bytes": 914477,
+      "extraction": "vision-ocr of a Discord client screenshot + Ministry registry archive (lastScan.at 2026-12-07T18:05:13.310Z)"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of one Discord thread from the mobile client, dark theme, 914,477 bytes: the account 'Meel.' with a grey role pill reading 'DOKI' behind a pixel heart, the clock '2:19 PM', three lines of message text wrapping at the right margin, a reaction row of three pills carrying a saluting face at six, the Soviet state emblem at two and the Soviet flag at two, then a reply bubble from 'Selena Ramirez' reading 'Wallahi it's poszan' beneath the quoted line 'I did the same twinnn', and below that an @everyone mention over a second embedded image, an in-game Towny nation panel for 'Land of Prussia' with a purple tooltip reading 'Residents: 1', 'Bonus: 0', 'Size: 4'. There is no letterhead, seal, article, date line, signature or addressee: the whole document is one sentence of refusal plus the derisive nation panel.",
+    "issuing_authority": "The account 'Meel.', whose role pill reads 'DOKI'. That is a Discord server tag and not an EarthMC nation - no nation of that name stands in the registry - and the Ministry's archive at 18:05:13Z carries no resident, mayor, founder or office-holder named Meel anywhere on the server, so nothing in the record ties the poster to the Soviet crown, cabinet or foreign ministry. The claim to speak for the Soviet Union rests on the Soviet state emblem and flag reactions the post carries and on its subject, not on an identified office. The one point of contact that the record does support is the replier: 'Selena Ramirez' matches the account s313n4_r4m1r3z, one of six Chancellors of the Soviet Union in that scan, a probable rather than exact identification.",
+    "key_text": "'We reject Prussia's declaration of war as we cant even find them on the map(size doesnt matter usually but this is way too small)'",
+    "trigger": "Prussia's declaration of war on the Soviet Union and the Commonwealth, published by the account Poszan at about 14:21Z the same afternoon and carried by The Nostra Times at 14:44Z. The rejection gives no grounds beyond Prussia's size, offers no demand, sets no term, and does not dispute that a declaration was made - only that it is worth answering.",
+    "timing": "The screenshot's clock reads 2:19 PM against the outlet's post at 19:36:00.009Z, seventeen minutes later, which places the poster in a UTC-5 zone and the statement at about 19:19Z. The relay staged it at 19:52:41Z. The registry scan used here closes at 18:05:13.310Z, seventy-four minutes before the statement and four hours after the declaration, so every record below precedes the rejection and can show no consequence of it.",
+    "reactions": "Six saluting faces, two Soviet state emblems and two Soviet flags on the post itself, and a skull at five on the embedded nation panel - mockery, unanimously, with no dissent recorded in the thread as cropped.",
+    "ocr_notes": "The message wraps and clips at the right margin: 'declaration of w', 'on the map(si', 'way too s' are stems of 'war', 'size' and 'small', read twice at full resolution and at a crop and reconstructed rather than guessed. The reply bubble's quoted line 'I did the same twinnn' is legible; 'Wallahi it's poszan' is read clean, its lower-case 'poszan' being the handle Poszan who posted the declaration. 'DOKI' is read clean and matches no nation in the registry. The embedded panel is a photograph of a game screen, slightly cropped on the left, and reads 'Land of Prussia (Nation)', '(Open) (Public) (Peaceful)', 'Residents: 1', 'Bonus: 0', 'Size: 4', with fragments of a founded line and the coordinates 533, -85 visible behind the tooltip. Those coordinates are Alytus's, 533,-857, truncated at the right margin.",
+    "full_transcription": "Caption, as relayed: :emoji: ****Soviet Union rejects Prussia's declaration of war****\\n\\nTags: `conflict`\\nReported by: @yerg_9347\\n\\nImage, Discord mobile client, dark theme:\\nMeel.   [pill: DOKI]   2:19 PM\\nWe reject Prussia's declaration of war as we cant even find them on the map(size doesnt matter usually but this is way too small)\\n[reactions: saluting face 6 | Soviet state emblem 2 | Soviet flag 2]\\n> I did the same twinnn\\n> Selena Ramirez   Wallahi it's poszan\\n@everyone\\n[embedded image] .[ Land of Prussia (Nation) ]...   (Open) (Public) (Peaceful)\\nSettlement 533, -85   [tooltip] Residents: 1 | Bonus: 0 | Size: 4\\n[reactions: skull 5]   Peep the nation tho\\n\\n--- Registry read-back (Ministry archive, lastScan.at 2026-12-07T18:05:13.310Z) ---\\nPrussia: king 01kd, 4 residents, 2 towns, 243 blocks, balance 0, allies none, enemies PLC, Soviet_Union, France, Romania, no outlaws; towns Alytus (533,-857; 4 blocks; 1 resident; mayor 01kd; balance 16) and Uznam (323,-840; 239 blocks; 3 residents; mayor Wolk__, balance 504, registered 2026-05-01T16:34:30Z).\\nSoviet_Union: king jotjotj0t, capital Moscow, 194 residents, 69 towns, 4,795 blocks, balance 0, allies Finland, PRC, Cuba, Hungary, Sahara, AC, enemies Kazakhstan, Sumatra, Japan, 47 outlaws including 01kd.\\nPLC: king TheMagicTom, capital Warsaw, 495 residents, 159 towns, 16,063 blocks, balance 8,378, allies Italy, France, Denmark, Yugoslavia, enemies Poland, SPQR, 35 outlaws including 01kd and Wolk__.\\nPoland: king Tomekirys, 51 residents, 18 towns, allies Palestine, Romania, Ukraine, Netherlands, Sicily, SPQR, Yugoslavia, Namibia, enemies PLC, Italy, Ottomans, Spain, Czech_Republic.\\nNations listing Prussia as an enemy, of 259 in the scan: none."
+  },
+  "analyst_notes": "What this adds. The declaration made at 14:21Z named the Commonwealth and the Soviet Union; this is the first answer from either, and it is a refusal to be at war. The reasoning offered is not legal but cartographic - a nation four blocks wide cannot be found, therefore cannot be fought - and the thread around it is unanimous derision, six salutes and two Soviet emblems on the post and five skulls on the nation panel it embeds. That is a real datum about how the server's largest state is treating the affair: not as a threat to be mobilised against, but as a joke to be reposted. It also forecloses, for now, the one outcome that would have mattered - a reciprocal declaration, which would have turned a one-sided list into a war with two sides.\n\nWhat it does not establish. The speaker is unidentified. 'Meel.' appears nowhere in the registry as resident, mayor, founder or office-holder, and the 'DOKI' pill is a Discord community tag, not a nation, so the record cannot show that this is the Soviet government rather than a Soviet-flagged player speaking in a channel where Soviet players gather. The reading that it is close to the government is supported only indirectly, by the reply from Selena Ramirez, probably the Chancellor s313n4_r4m1r3z, and by the fact that the Soviet Union had already acted in the matter: its registry at 18:05Z lists 01kd, Prussia's king, among forty-seven outlaws, as does the Commonwealth's - an outlawing is a state act, done before the post was written, and it is the only hard evidence in the record that Moscow has responded at all. Settle the speaker by asking the Soviet foreign ministry, or by watching whether Moscow publishes anything in its own channels; treat the outlawing, not the post, as the fact.\n\nThe stated reason is also, by the hour of speaking, out of date. At 13:01Z Prussia was one resident on four blocks. At 18:05Z it was four residents and two towns: Alytus still four blocks in the Lithuanian ground, and Uznam, an existing 239-block town of three residents that walked out of Poland that afternoon (bh-20261207-1579582268412788768-uznam-joins-prussia). Prussia has therefore multiplied its claimed ground sixty-fold within five hours of being founded, which is precisely the growth the dismissal says cannot happen. The Soviet statement is not wrong that Prussia is negligible - 243 blocks against its own 4,795, four residents against 194 - but 'we cannot find them' was already false when it was typed, and a nation that has just recruited a seven-month-old town is not a joke with a fixed punchline.\n\nWhat to watch. Whether Moscow's outlawing of 01kd is followed by anything material: an outlaw is a kill-on-sight designation and costs nothing to issue. Whether Uznam stays - a town that changed flags once in a month can change again - and whether Prussia's outlaws list, still empty, fills with the Soviet king's name. And whether the Commonwealth, the other addressee, answers with the same contempt or with a claim on Alytus, which stands sixteen chunks from its own Kaunas.",
+  "why_it_matters": "The first answer to Prussia's declaration is a Soviet dismissal by size rather than a war, and by the hour it was written Prussia had already grown from four blocks to two towns and four residents.",
+  "links_to_scan_data": [
+    "Prussia",
+    "Soviet_Union",
+    "PLC",
+    "Poland",
+    "Alytus",
+    "Uznam",
+    "Moscow",
+    "Warsaw",
+    "01kd",
+    "Wolk__",
+    "jotjotj0t",
+    "s313n4_r4m1r3z"
+  ]
+}
