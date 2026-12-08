@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261208-1579834934602760282-bagratid-prussia-alliance",
+  "captured_at": "2026-12-08T13:30:00.000Z",
+  "type": "alliance",
+  "nations": ["Bagratid", "Prussia"],
+  "summary": "The Kingdom of Bagratid and the nation of Prussia signed a mutual ally pact on 8 December 2026, published jointly to their Discord audiences and signed for Bagratid by its king Tldigi, two days after its founding and one day after it declared war on the Polish-Lithuanian Commonwealth and the Soviet Union.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-12-08T12:20:00.323Z",
+  "tags_from_source": ["alliance"],
+  "sources": [{
+    "message_id": "1579834934602760282",
+    "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579834934602760282",
+    "origin": "The Nostra Times News #nostra-times",
+    "origin_guild_id": "1433001747277676635",
+    "origin_message_id": "1579834934602760282",
+    "relayed_via": "#chat-a",
+    "posted_at": "2026-12-08T12:20:00.323Z",
+    "attachment": "intel/attachments/1579834934602760282-1579834614070116443-image.png",
+    "extraction": "vision-ocr"
+  }],
+  "evidence": {
+    "document_type": "bilateral treaty poster (parchment graphic) inside a Discord announcement",
+    "issuing_authority": "The Kingdom of Bagratid and Prussia jointly; posted by Brainwashh, the in-game mayor of the Prussian town of Prienai",
+    "key_text": "\"THE Bagratid-Prussian ALLIANCE\"; \"The Kingdom of Bagratid and Prussia have officially established a Mutual Ally Pact, built upon friendship, cooperation, mutual support, and peace.\"; Article I — \"In the event of either nation being attacked, both nations will act with (if not all), then some effort to aide the other nation. This is unconditional.\"; Article IV — \"If a nation breaks out into conflict with an ally of the other nation, the other nation has its right to do what it feels is best for their country. Whether it's breaking up the alliance, or stepping back and letting things handle itself.\"; signed \"tldigi\", King of Bagratid, and a second signature over \"King of Prussia\"",
+    "trigger": "Prussia's founding on 7 December and its declaration of war on the PLC and the Soviet Union the same evening; Bagratid has been at war with Armenia since 12 November and is denounced by Georgia, Nunavut, the Pacific and Ukraine",
+    "timing": "posted 12:20Z on 8 December 2026, one day after Prussia's war declaration and two days after its founding; the Ministry's registry scan of 12:05:08Z the same morning therefore predates it",
+    "reactions": "0",
+    "ocr_notes": "The treaty poster is a stylised graphic and its script signatures are not legible; the printed titles read \"King of Bagratid\" and \"King of Prussia\" with no dates. The Bagratid signature reads tldigi, matching the in-game king Tldigi of Bagratid (capital Gyumri). The Prussian signatory is not named on the document and is presumed to be 01kd, king of Prussia; the poster's Discord author is Brainwashh, mayor of Prienai, not the king. Article I's parenthetical \"(if not all)\" is verbatim.",
+    "full_transcription": "Duke Brainwashh | Prienai — 4:53 PM — @everyone\n⚜️ 《 THE Bagratid-Prussian ALLIANCE 》 ⚜️\n——————————————————\n📜 A new chapter in diplomacy begins!\nThe Kingdom of Bagratid and Prussia have officially established a Mutual Ally Pact, built upon friendship, cooperation, mutual support, and peace.\n🤝 May this alliance bring prosperity and strength to both nations!\nLONG LIVE Prussia!\nLONG LIVE Bagratid!\n——————————————————\n⚔️ Signed in friendship, united in alliance. ⚜️\n\n[Attached poster]\nBagratid - Prussian Mutual Ally Pact\nArticle I - Military Alliance: In the event of either nation being attacked, both nations will act with (if not all), then some effort to aide the other nation. This is unconditional.\nArticle II - Economic Trade Opportunities: Both nations agree to work together to create great economic opportunities for each other. This includes assisting in essential projects (to a very low extent required), and the opening of trade between both nations.\nArticle III - Border Agreements: Regardless of the distance between nations, both nations will agree, recognize, and respect each other's borders in a respective manner with due respect.\nArticle IV - Alliance Support: If a nation breaks out into conflict with an ally of the other nation, the other nation has its right to do what it feels is best for their country. Whether it's breaking up the alliance, or stepping back and letting things handle itself.\nArticle V - Friendship and Peace: Both nations will treat each country's citizens with respect, and as friends. As if they were in their nation. All hatred and dispute should be handled civilly, and in peaceful manners before aggressive actions are made.\n[signature] tldigi — King of Bagratid\n[signature] — King of Prussia"
+  },
+  "analyst_notes": "What the record establishes. Bagratid is a substantial Caucasian belligerent: fourteen towns, fifty residents with twenty-six in its capital Gyumri, three allies (Persia, European_Union, Russian_Republic) and a standing war with Armenia (declared 12 November) and hostility with Chechnya. Prussia is a day old — Alytus, Prienai and Uznam, five residents in total, king 01kd — founded at 13:01Z on 7 December inside the Commonwealth's Lithuanian holdings and at war since that evening with the PLC, the Soviet Union, France and Romania, none of whom list Prussia in return. The pact is therefore asymmetric in everything but paper: Bagratid brings the towns, Prussia brings a war. What the treaty actually obliges is weak in two places. Article I promises \"(if not all), then some effort\" — an escape hatch written into the same sentence that calls the obligation unconditional — and Article IV lets either party abandon the alliance outright if the other's war touches one of its own allies, which is precisely Bagratid's position: Prussia is at war with France and Romania, and Bagratid is allied to the European_Union while Armenia, its enemy, counts Romania among its six allies. The first test of Article IV will arrive the moment Prussia's war and Bagratid's alliance bloc touch. Claim versus knowledge: the pact itself is officially announced and signed, hence high confidence; that Prussia's king rather than its posting mayor is the signatory is inference from the in-game record, not from the document. The registry at 12:05:08Z shows Bagratid's allies as Persia, European_Union and Russian_Republic and Prussia with none, so neither list yet carries the other — the next scan should show the pair mutual, and a failure to appear would mean the treaty was posted but never entered in-game. Watch next: whether Bagratid moves against the PLC or the Soviet Union on Prussia's behalf, whether Prussia's war declaration is reciprocated now that it has a patron, and whether the Russian_Republic or Persia — both of whom have just shed alliances this week — are drawn in.",
+  "why_it_matters": "A nation at war with two of the largest powers in Europe has acquired its first ally, and the ally is a Caucasian state already fighting Armenia — the first bridge between the Baltic war and the Caucasus war.",
+  "links_to_scan_data": ["Bagratid", "Prussia", "Armenia", "PLC", "Soviet_Union"],
+  "relation": "formed",
+  "contact": "Tldigi (in-game, King of Bagratid); 01kd (in-game, King of Prussia)"
+}
