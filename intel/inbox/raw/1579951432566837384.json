@@ -1,0 +1,35 @@
+{
+ "message_id": "1579951432566837384",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-08T20:47:43.589Z",
+ "posted_at": "2026-12-08T20:02:55.602000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada and Zion sign an alliance.**\n\nTags: `alliance`\nReported by: @fancyroyal",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579951432566837384",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-08_145923.png",
+   "size": 208142,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579950952356642887/Screenshot_2026-12-08_145923.png?ex=6b19b37d&is=6b1861fd&hm=eadf2948673cc60852baaedf87ffbca0584bbcfdad4936b52ae06a75a7b7d1c4&",
+   "saved": "intel/attachments/1579951432566837384-1579950952356642887-Screenshot_2026-12-08_145923.png"
+  }
+ ],
+ "reactions": 0
+}
