@@ -1,0 +1,12 @@
+{
+  "message_id": "1572061485801148477",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-b",
+  "origin": "Florida - EarthMC",
+  "origin_message_id": "1406033868057743471",
+  "posted_at": "2026-11-17T01:31:05.705000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "Florida own government statement confirming signature of the North American Treaty and founding membership. Text-only message, read in full; it is already the official half of the recorded NATO item and adds no term the item lacks. Covered by bh-20261117-1572064464830996580-nato-founded.",
+  "covered_by": "bh-20261117-1572064464830996580-nato-founded.json",
+  "attachments": 0
+}

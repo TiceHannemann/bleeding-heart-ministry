@@ -1,0 +1,12 @@
+{
+  "message_id": "1575925291317071972",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News",
+  "origin_message_id": "1464009020963557542",
+  "posted_at": "2026-11-27T17:24:28.726000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "Brazil announcement of the November-January government after its first ministerial and parliamentary elections, transcribed in full with every office and holder. It is already a source of the recorded Brazil government item and names no one the item lacks. Covered by bh-20261127-1575924562695295224-brazil-government.",
+  "covered_by": "bh-20261127-1575924562695295224-brazil-government.json",
+  "attachments": 1
+}

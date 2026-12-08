@@ -1,0 +1,12 @@
+{
+  "message_id": "1572730123717845136",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "The Golden Globe",
+  "origin_message_id": "1542923408956858408",
+  "posted_at": "2026-11-18T21:48:01.407000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "The Golden Globe feature on divided Iberia was transcribed in full and read against the record. Its political content restates the two-Spain split, the SPQR dispute, Mauretanian expansion, the Al-Andalus retraction and the persona-non-grata of 0Miura, all already on the relay record; it adds analysis and interviews, not an act. It is already a source of the Iberia item. Covered by bh-20261118-1572730008047190106-iberia-two-spains.",
+  "covered_by": "bh-20261118-1572730008047190106-iberia-two-spains.json",
+  "attachments": 1
+}

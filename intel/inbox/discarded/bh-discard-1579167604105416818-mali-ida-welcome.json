@@ -1,0 +1,12 @@
+{
+  "message_id": "1579167604105416818",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News",
+  "origin_message_id": "1464009020963557542",
+  "posted_at": "2026-12-06T16:08:16.334000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "The IDA welcome of Mali into membership at 16:08Z on 6 December. It is already the first of the two sources in the recorded Mali item, which covers the accession and the departure fifteen minutes later. Nothing in it is unrecorded. Covered by bh-20261206-1579171464777695414-mali-leaves-ida.",
+  "covered_by": "bh-20261206-1579171464777695414-mali-leaves-ida.json",
+  "attachments": 1
+}

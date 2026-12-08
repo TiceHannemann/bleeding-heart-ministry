@@ -1,0 +1,12 @@
+{
+  "message_id": "1567218380191301804",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News",
+  "origin_message_id": "1464009020963557542",
+  "posted_at": "2026-11-03T16:46:19.347000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "Read at full resolution: the same Russian Republic denouncement of Sumer that the outlet relayed twice on 3 November, identical in wording to the first relay. It is already the second source of the recorded item, which notes that the two images are one document and not two statements. Nothing in it is new. Covered by bh-20261103-1567214886000529521-rusrep-sumer.",
+  "covered_by": "bh-20261103-1567214886000529521-rusrep-sumer.json",
+  "attachments": 1
+}

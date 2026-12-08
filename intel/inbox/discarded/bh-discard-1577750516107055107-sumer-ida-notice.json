@@ -1,0 +1,12 @@
+{
+  "message_id": "1577750516107055107",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "Kingdom of Sumer",
+  "origin_message_id": "1549454775391752212",
+  "posted_at": "2026-12-02T18:17:16.227000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "Sumeria own one-line announcement, issued under its Royal News ping, that Sumer had joined the IDA. It is the source of the recorded accession item and carries nothing further: no date of entry, no terms, no vote. Covered by bh-20261202-1577753468431507617-sumer-joins-ida.",
+  "covered_by": "bh-20261202-1577753468431507617-sumer-joins-ida.json",
+  "attachments": 0
+}

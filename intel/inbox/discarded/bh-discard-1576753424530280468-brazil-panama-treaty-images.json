@@ -1,0 +1,12 @@
+{
+  "message_id": "1576753424530280468",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News",
+  "origin_message_id": "1464009020963557542",
+  "posted_at": "2026-11-30T00:15:11.070000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "The announcement and both renderings of the Brazil-Panama treaty were transcribed, all six articles and both signatures. The treaty is already recorded with these two images as its sources; the item carries the same terms. Covered by bh-20261130-1576752537724526704-brazil-panama-alliance.",
+  "covered_by": "bh-20261130-1576752537724526704-brazil-panama-alliance.json",
+  "attachments": 2
+}

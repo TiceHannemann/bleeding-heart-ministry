@@ -1,0 +1,12 @@
+{
+  "message_id": "1571608040233369713",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News",
+  "origin_message_id": "1464009020963557542",
+  "posted_at": "2026-11-15T19:29:15.857000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "In-game Towny notice that RioGrandeDoSul was disbanded and agreed to merge into Brazil. It is the same act already recorded from the outlet report, and is already cited as the item second source. Covered by bh-20261115-1571606572449136720-riograndedosul-merges-brazil.",
+  "covered_by": "bh-20261115-1571606572449136720-riograndedosul-merges-brazil.json",
+  "attachments": 1
+}

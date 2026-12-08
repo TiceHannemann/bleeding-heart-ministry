@@ -1,0 +1,12 @@
+{
+  "message_id": "1573525955685650646",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News",
+  "origin_message_id": "1464009020963557542",
+  "posted_at": "2026-11-21T02:30:22.534000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "Both attachments are the Norway-Sumer non-aggression treaty, one a capture of the announcement and one the instrument itself; all three articles and both signatures were transcribed. The treaty is already recorded with these images as sources and no term is missing from the item. Covered by bh-20261121-1573525282755842158-norway-sumer-nap.",
+  "covered_by": "bh-20261121-1573525282755842158-norway-sumer-nap.json",
+  "attachments": 2
+}

@@ -1,0 +1,12 @@
+{
+  "message_id": "1571207782454005942",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "The Nostra Times News",
+  "origin_message_id": "1464009020963557542",
+  "posted_at": "2026-11-14T16:58:46.966000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "Both attached treaty sheets were transcribed in full, English and French, including all five articles and both imperial signatures. The treaty is already recorded, with both of these images as its sources; nothing in the sheets goes beyond the item. Covered by bh-20261114-1571206208445087784-france-japan-economic-alliance.",
+  "covered_by": "bh-20261114-1571206208445087784-france-japan-economic-alliance.json",
+  "attachments": 2
+}

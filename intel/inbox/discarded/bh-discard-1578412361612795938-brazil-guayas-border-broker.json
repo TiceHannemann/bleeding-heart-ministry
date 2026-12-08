@@ -1,0 +1,12 @@
+{
+  "message_id": "1578412361612795938",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "Empire of Brazil | EMC",
+  "origin_message_id": "1489358506745139410",
+  "posted_at": "2026-12-04T14:07:12.492000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "Brazil follow-up, five minutes after announcing the Guayas accession, offering to broker territorial agreements for its new member. It is already cited in the Guayas item, which reads the two posts together; the sentence is not a separate event. Covered by bh-20261204-1578411279184298173-guayas-joins-brazil.",
+  "covered_by": "bh-20261204-1578411279184298173-guayas-joins-brazil.json",
+  "attachments": 0
+}

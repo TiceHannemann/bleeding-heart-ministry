@@ -1,0 +1,12 @@
+{
+  "message_id": "1572061299255414827",
+  "discarded_at": "2026-12-08T00:20:00Z",
+  "channel": "#chat-a",
+  "origin": "The Golden Globe",
+  "origin_message_id": "1542923408956858408",
+  "posted_at": "2026-11-17T01:30:21.229000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "The Golden Globe special edition announcing the North American Treaty Organization was transcribed in full. Every fact it carries — the four prospective founders, the Article 5 clause, the ratification condition, the quotes from Pixy, WokeBob and Pinkp3nther — is already in the recorded NATO item, of which this image is a source. Covered by bh-20261117-1572064464830996580-nato-founded.",
+  "covered_by": "bh-20261117-1572064464830996580-nato-founded.json",
+  "attachments": 1
+}
