@@ -1,0 +1,35 @@
+{
+ "message_id": "1579991566414774305",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-08T22:57:44.316Z",
+ "posted_at": "2026-12-08T22:42:24.257000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Rhodesia announces its new constitution\nhttps://docs.google.com/document/d/1uwi7gYnd9WyoHUuSu_DPC8VO0e5RYq-80hV1cmU_zrk/edit?tab=t.0**\n\nTags: `nation`\nReported by: @yerg_9347\nConstitution of the State of Rhodesia\nConstitution of the State of Rhodesia In Salisbury December 12 2026 With amendments on: Signatures: Goulash23 President of the State of Rhodesia In order to uphold the status of Rhodesia as a constitutional, multi-party democracy, the National Assembly and the President hereby establish the fol...",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579991566414774305",
+ "attachments": [
+  {
+   "filename": "IMG_1528.png",
+   "size": 1388586,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579991311409352804/IMG_1528.png?ex=6b19d913&is=6b188793&hm=6f2df31a3da6b8415cb8eab9c412bf85b24923cea0140c3718c51611285424b3&",
+   "saved": "intel/attachments/1579991566414774305-1579991311409352804-IMG_1528.png"
+  }
+ ],
+ "reactions": 0
+}

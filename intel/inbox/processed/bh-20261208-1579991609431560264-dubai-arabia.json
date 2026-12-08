@@ -1,0 +1,40 @@
+{
+  "item_id": "bh-20261208-1579991609431560264-dubai-arabia",
+  "captured_at": "2026-12-08T23:16:00Z",
+  "type": "town_transfer",
+  "nations": ["Arabia"],
+  "summary": "The town of Dubai joined Arabia on 7 December 2026, leaving the nation of Umayyad, and Arabia's public channel announced the return on the evening of 8 December with a new mayor, TheReal_Jeff, in place; the registry confirms the town under Arabia with six residents, thirty-six town blocks, an empty bank and a board inviting buyers, while the announcement's claim that an outsider named kidespiao tried to take the town rests on no record available here.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-08T22:42:34.513Z",
+  "tags_from_source": [],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1579991609431560264",
+      "url": "https://discord.com/channels/1567139487673487441/1567145449951989900/1579991609431560264",
+      "origin": "Kingdom of Arabia | TN #📣・public-announcements",
+      "origin_guild_id": "1303074517517729912",
+      "origin_channel_id": "1494182489738969108",
+      "relayed_via": "#chat-c",
+      "posted_at": "2026-12-08T22:42:34.513Z",
+      "attachment": "intel/attachments/1579991609431560264-1579991560312061993-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot, 2.1 MB and 1179 by 1278 pixels, of a live web map - the server's dynmap - showing the Gulf coast around Dubai in square terrain tiles, with a town-info popup pinned over the claim. The popup is the plugin's own card: town and nation, an italic town message, mayor, founding date, PvP and public flags, claimed blocks, bank balance and a collapsible resident list. There is no document, no statement of terms and no instrument of transfer; the announcement itself is a two-line Discord caption carrying a taunt, a name and a welcome.",
+    "issuing_authority": "The post arrives by channel-follow from Arabia's own public-announcements webhook, so it is an official publication of the Kingdom of Arabia's community rather than a private claim, but it is unsigned: no office, no author, no king's name. The registry account behind the welcome is named in the caption only as the Discord handle @fakejeffishere, while the town's registered mayor is TheReal_Jeff, who is the only account of that kind in the town's record; the identification is probable, not exact. The registry read at 22:05:05Z shows Arabia under King Omariuss at Mecca with 137 residents in 34 towns, nine allies and no declared enemy, with Dubai among its towns.",
+    "key_text": "\"stinky kidespiao tried to get dubai but arabia better lwk @Arab News\" / \"welcome dubai back into arabia! Led by @fakejeffishere\" / [map popup] \"Dubai (Arabia)\" / \"for sale guys\" / \"Mayor: TheReal_Jeff\" / \"Founded: Apr 22, 2026\" / \"PVP: false\" / \"Public: true\" / \"Claims: 36\" / \"Balance: 0 gold\" / \"Residents: 6\"",
+    "trigger": "The caption gives a contest as the cause: an outsider's attempt on the town, defeated, with the town now held by a named mayor. The registry supplies the sequence the caption omits - Dubai was in the nation of Umayyad until the 7 December scan, when it moved to Arabia, and its mayor changed twice within twenty-four hours, from Quaggas to dDelirious_ on 7 December and from dDelirious_ to TheReal_Jeff on 8 December - so the return preceded tonight's announcement by a day and a half and the mayor named in it had held the town for six and a half hours.",
+    "timing": "The outlet relayed Arabia's post at 22:42:34.513Z and the relay staged it at 22:57:45Z. The transfer itself is dated by the registry's own event list to the scan of 2026-12-07T11:05:26.003Z, which is when the switch from Umayyad to Arabia appears; the mayor change to TheReal_Jeff appears at the scan of 2026-12-08T16:05:06.406Z. The map popup cannot be dated by itself: it shows the town as it stood when the screenshot was taken, which the caption places on 8 December.",
+    "reactions": "The raw record logs zero reactions in the collection server; the map image carries none.",
+    "ocr_notes": "The popup was read whole and again in a crop at native resolution, and the figure that mattered most was checked twice: the claim count is 36 town blocks, not 501 as a first pass suggested, and the registry gives numTownBlocks 36 against a cap of 176. Three further points belong on the record. First, the popup's mayor field is clipped at the right edge of the crop and the registry supplies the full string TheReal_Jeff. Second, the founding date reads Apr 22 2026 on the card and the registry timestamp is 2026-04-21T23:02:29Z, which is the same moment read in local time. Third, the town message 'for sale guys' is a board text, not a listed sale: the registry's forSalePrice is null, so the town is advertised in prose but not formally offered through the plugin. The caption's 'kidespiao' is spelled as written and matches no account in the registry's town table.",
+    "full_transcription": "[Discord caption, Arabia public-announcements, relayed via #chat-c]\nstinky kidespiao tried to get dubai but arabia better lwk @Arab News\n\nwelcome dubai back into arabia! Led by @fakejeffishere\n\n[Dynmap town popup]\nDubai (Arabia)\nfor sale guys\n\nMayor: TheReal_Jeff\nFounded: Apr 22, 2026\nPVP: false\nPublic: true\nClaims: 36\nBalance: 0 gold\n> Residents: 6"
+  },
+  "analyst_notes": "What is established: a town of six residents and thirty-six blocks moved from Umayyad to Arabia on 7 December, its mayor changed twice in the same window, and Arabia's own channel announced it on 8 December as a recovery. The registry settles all four facts. What is not established is the contest the caption describes. 'kidespiao' appears in no town, as no mayor and on no resident list in the archive, so either the account was never in the town, or it was a bidder rather than a holder, or the name is a Discord handle that does not match an in-game account; an Arabia channel taunting a failed rival is a claim about intent, not a record of a claim having been made. Confidence is high for the transfer and low for the story around it.\n\nWhat the town is worth. Dubai's own figures are modest and revealing: six residents, thirty-six claimed blocks against a cap of 176, an empty bank, PVP off and public on. A town at a fifth of its claim cap with no money in the bank is a place that has been maintained for its name rather than built out - and its board invites buyers. That sits oddly with a triumphal announcement. Either the new mayor intends to develop it, or Arabia has secured a named city that is still on the market; the board has not been changed as of the 22:05Z scan, which is the detail a minister should keep.\n\nThe loss to Umayyad is the other half. Umayyad now stands at eleven residents in four inland towns - Fallujah, Hit, Karbala and Kufa, its capital Kufa - with no allies and no declared enemies. Dubai was its only Gulf-coast holding, so the switch stripped a landlocked nation of its seaport and gave Arabia back a coast it evidently regards as its own. That is why this is worth an item at importance two rather than one: not for six residents, but because a small nation lost its only outlet to the sea and a large one consolidated a coastline without a shot.\n\nNext check: whether the board text changes and whether a buyer appears, which would make this a sale rather than a recovery; and whether Umayyad reacts in any channel, since a nation that has just lost its port and says nothing is either resigned or has already been paid.",
+  "why_it_matters": "Arabia recovered a Gulf-coast town and Umayyad lost its only seaport without a fight, and the town it recovered is publicly advertising itself for sale with an empty bank - a consolidation that may still be a transaction.",
+  "links_to_scan_data": ["Arabia", "Umayyad", "Greece", "Dubai", "Mecca", "Kufa", "Omariuss", "TheReal_Jeff", "dDelirious_", "Quaggas", "WSZN"],
+  "contact": "TheReal_Jeff (in-game; mayor of Dubai under Arabia, the account the announcement calls fakejeffishere)"
+}

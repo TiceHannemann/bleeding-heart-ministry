@@ -1,0 +1,35 @@
+{
+ "message_id": "1579991609431560264",
+ "kind": "content",
+ "channel": {
+  "id": "1567145449951989900",
+  "name": "chat-c",
+  "type": 0
+ },
+ "captured_at": "2026-12-08T22:57:45.958Z",
+ "posted_at": "2026-12-08T22:42:34.513000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1303074517517729912",
+  "channel_id": "1494182489738969108",
+  "label": "Kingdom of Arabia | TN",
+  "channel": "📣・public-announcements"
+ },
+ "author": {
+  "id": "1578275602853662751",
+  "name": "Kingdom of Arabia | TN #📣・public-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "stinky kidespiao tried to get dubai but arabia better lwk @Arab News \n\nwelcome dubai back into arabia! Led by @fakejeffishere",
+ "url": "https://discord.com/channels/1567139487673487441/1567145449951989900/1579991609431560264",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 2185105,
+   "url": "https://cdn.discordapp.com/attachments/1494182489738969108/1579991560312061993/image.png?ex=6b19d94e&is=6b1887ce&hm=dc1e55edc7ba32cdd3d397ffb7b1c137567d8ee99d88ac2bb66f1fb7461b13ad&",
+   "saved": "intel/attachments/1579991609431560264-1579991560312061993-image.png"
+  }
+ ],
+ "reactions": 0
+}

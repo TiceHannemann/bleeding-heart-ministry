@@ -1,0 +1,35 @@
+{
+ "message_id": "1579988467100819496",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-08T22:57:43.999Z",
+ "posted_at": "2026-12-08T22:30:05.323000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Silesia Announces its New Government**\n\nTags: `governance`\nReported by: @7hoi (Credit: @shadowwface)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579988467100819496",
+ "attachments": [
+  {
+   "filename": "IMG_8407.webp",
+   "size": 55366,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579987907140386966/IMG_8407.webp?ex=6b19d5e7&is=6b188467&hm=c4239900b73f5c768a133272f0c0df5043ad33eb767cd69a4669847c8e608d71&",
+   "saved": "intel/attachments/1579988467100819496-1579987907140386966-IMG_8407.webp"
+  }
+ ],
+ "reactions": 0
+}
