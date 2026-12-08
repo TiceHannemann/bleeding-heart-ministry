@@ -1,0 +1,12 @@
+{
+  "message_id": "1579881485370917057",
+  "discarded_at": "2026-12-08T15:42:00Z",
+  "channel": "#chat-b",
+  "origin": "[EMC] Holy Catholic Church #episcopal-announcements",
+  "origin_guild_id": "688590442157178901",
+  "origin_channel_id": "1077048649353277510",
+  "origin_message_id": "1579881485370917057",
+  "posted_at": "2026-12-08T15:24:58Z",
+  "reason_code": "pastoral_bulletin",
+  "reason": "A feast-day pastoral letter from the Diocese of Salzburg: 'Epistula pastoralis ad solemnitatem Immaculatae Conceptionis Beatae Mariae Virginis', posted through the Holy Catholic Church's episcopal-announcements webhook at 15:24:58Z on 8 December 2026 and mirrored into #chat-b by channel-follow. The body is a short devotional preface to the solemnity of the Immaculate Conception - 'Today in the quiet yet hopeful waiting for Advent, the Church lifts our eyes to Mary' - announcing that the bishop publishes a pastoral letter to the faithful and clergy of his diocese, subscribed 'His Excellency the Most Reverend TikTak, ICRSS, Bishop of Salzburg' with the motto 'Ministrare non ministrari'. It is not an act of government: it erects no jurisdiction, appoints no officeholder, suppresses nothing, seals no treaty, pact or embargo, transfers no town and declares no hostility, and it names no EarthMC nation at all. Both names in it are already settled on this relay's record rather than new. TikTak is the Salzburg ordinary whose monthly report this relay examined and discarded as a pastoral bulletin on 20 November 2026 (bh-discard-1573380151662739613-salzburg-monthly-report), where the same subscription was resolved to the registry account TikTakMine1992, a resident of the nation Hungary; and on the same date the registry was checked and found to hold no nation named Salzburg among its 253, the see being named for the town SalzBurg in the nation Germany, where it is a town and not a state. The letter therefore adds a liturgical occasion to an officeholder already carried in the record and confers nothing new on him. No attachment was on the message (imgs=0), so nothing was withheld and no image was to be OCR'd; the message body is the whole document, preserved in intel/inbox/raw/1579881485370917057.json. This is the same class as the Salzburg monthly report, the ordination notice of 19 November (bh-discard-1573086081203708027) and the church-service notice of 7 November (bh-discard-1568644603513544864), and it is discarded for the same reason: church-community publishing with no act between nations and no state office to register. No item."
+}

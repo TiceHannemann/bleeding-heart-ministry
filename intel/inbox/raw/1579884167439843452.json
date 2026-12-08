@@ -1,0 +1,35 @@
+{
+ "message_id": "1579884167439843452",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-12-08T15:37:43.641Z",
+ "posted_at": "2026-12-08T15:35:38.346000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "1077048649353277510",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "episcopal-announcements"
+ },
+ "author": {
+  "id": "1567143187661725706",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #episcopal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":Diocese_of_Toledo: | @Diocese of Toledo \n🇪🇸 **| Feast of the Immaculate Conception**\n\nDear brothers and sisters,\n\nToday in Spain, we celebrate the Solemnity of the Immaculate Conception of the Blessed Virgin Mary. From the first moment of her life, Mary was preserved from original sin by God’s grace, in view of the saving work of Jesus Christ. Her holiness was not something she earned, but a gift of God’s love, preparing her to become the mother of the Savior.\n\nWhen the angel brings her God’s message, Mary responds with trust and humility: “Let it be done to me according to your word.” She does not know everything that lies ahead, but she entrusts herself to God. Her “yes” opens the way for Christ to come into the world.\n\nMary’s example invites us to listen for God’s voice and welcome his grace in our daily lives. When we face uncertainty or difficulty, we can ask her to help us trust God and follow him with generous hearts.\n\nMay Mary, the Immaculate Conception, pray for Spain and for us all, and lead us ever closer to her Son. **Santa María, ruega por nosotros.**\n\n*Crux Est Via Ad Veritatem*\nHis Excellency, bishop 1lum1nat1, ICRSS of Toledo and Primate of Spain",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1579884167439843452",
+ "attachments": [
+  {
+   "filename": "IMG_25b4b3fd-ed2a-464d-b3f6-e45263a94e0e.jpg",
+   "size": 78359,
+   "url": "https://cdn.discordapp.com/attachments/1077048649353277510/1579881737205321883/IMG_25b4b3fd-ed2a-464d-b3f6-e45263a94e0e.jpg?ex=6b197306&is=6b182186&hm=87c3ce8f66b8fe0bfa6553f248f61f99f207d9285ef0ca2a69b4f743ff893b08&",
+   "saved": "intel/attachments/1579884167439843452-1579881737205321883-IMG_25b4b3fd-ed2a-464d-b3f6-e45263a94e0e.jpg"
+  }
+ ],
+ "reactions": 0
+}

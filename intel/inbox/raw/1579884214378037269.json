@@ -1,0 +1,35 @@
+{
+ "message_id": "1579884214378037269",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-12-08T15:37:44.033Z",
+ "posted_at": "2026-12-08T15:35:49.537000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "706710184638021673",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "papal-announcements"
+ },
+ "author": {
+  "id": "1567143164257632306",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #papal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Faithful \n:Holy_See: **| Immaculate Conception**\n\nMy dear brothers and sisters, peace and blessings to all of you.\n\nToday we celebrate the Immaculate Conception of Mary, which means \"without stain\" that is, conceived pure and without sin, ready to say her \"yes\" to the Archangel and bear the Son of the Most High in her womb.\n\nThough she knew no man, Mary put her faith in the Lord. In the first reading, taken from the Book of Genesis we already catch a glimpse of the beginning of this promise of salvation, and God chose her specifically to bring His Son into the world.\n\nOn this feast day, we ask Her to help us keep our hearts clean, pray simply, and never lose the joy of walking with the Lord.\n\nMay Her example guide each of us, our beloved families, our everyday lives, and the journey we’re sharing together here on EMC with the towns, churches and basilicas we’ve built and are still building, the shared projects, friendships, and many moments of dialogue and prayer. May Mary teach us to build spaces of respect, collaboration, and peace, even online where we meet every day. And since today is such a special feast day, I warmly encourage you to take some time and attend to Mass at your parish to truly meet Jesus in the Eucharist, and to spend this day with your families and loved ones, enjoying your time together.\n\nWe entrust ourselves to Mary Immaculate. God bless.\n\nIn Christ,\nBenedictvs P. P. XVIII",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1579884214378037269",
+ "attachments": [
+  {
+   "filename": "7c1eab88-db5f-4e12-8f27-b7b110a7ff6c.png",
+   "size": 776916,
+   "url": "https://cdn.discordapp.com/attachments/706710184638021673/1579883992176398536/7c1eab88-db5f-4e12-8f27-b7b110a7ff6c.png?ex=6b197520&is=6b1823a0&hm=4078e901bedc6e4b83773ffe7dfbb75958734574e0847d6de63af096d32afb98&",
+   "saved": "intel/attachments/1579884214378037269-1579883992176398536-7c1eab88-db5f-4e12-8f27-b7b110a7ff6c.png"
+  }
+ ],
+ "reactions": 0
+}
