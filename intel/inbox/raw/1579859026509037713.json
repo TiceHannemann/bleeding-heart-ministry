@@ -1,0 +1,35 @@
+{
+ "message_id": "1579859026509037713",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-08T14:30:43.346Z",
+ "posted_at": "2026-12-08T13:55:44.281000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Vinland and Vym sign an alliance**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1579859026509037713",
+ "attachments": [
+  {
+   "filename": "IMG_1526.png",
+   "size": 387348,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1579858798712193144/IMG_1526.png?ex=6b195da9&is=6b180c29&hm=dbb33eb01516e4f90db57c8aafba9ab8966b3aaf37a8bb4c5f00884943d51901&",
+   "saved": "intel/attachments/1579859026509037713-1579858798712193144-IMG_1526.png"
+  }
+ ],
+ "reactions": 0
+}
