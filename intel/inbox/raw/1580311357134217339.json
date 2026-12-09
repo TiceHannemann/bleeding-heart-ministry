@@ -1,0 +1,47 @@
+{
+ "message_id": "1580311357134217339",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-09T20:48:47.421Z",
+ "posted_at": "2026-12-09T19:53:08.306000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Macedon and Yugoslavia sign a Friendship Treaty**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580311357134217339",
+ "attachments": [
+  {
+   "filename": "IMG_1546.png",
+   "size": 1010910,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580310709278081065/IMG_1546.png?ex=6b1b0289&is=6b19b109&hm=cbbc49e28fb461123cd10d1eab89a19251f8e9badcf8e8b653e05a9829fb4c88&",
+   "saved": "intel/attachments/1580311357134217339-1580310709278081065-IMG_1546.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 2659432,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580310709915361450/image.png?ex=6b1b0289&is=6b19b109&hm=8aa2a2d9e2e5ce7839b170e321470a3f97271af61ec70d89fc57d0bf3ddd29b6&",
+   "saved": "intel/attachments/1580311357134217339-1580310709915361450-image.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 2386935,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580310710624460971/image.png?ex=6b1b028a&is=6b19b10a&hm=dc00d089429cbcc067c083f0c2e5b74a2481e7feba43600dab44ec73075ae752&",
+   "saved": "intel/attachments/1580311357134217339-1580310710624460971-image.png"
+  }
+ ],
+ "reactions": 0
+}
