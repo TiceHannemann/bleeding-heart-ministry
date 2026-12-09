@@ -1,0 +1,42 @@
+{
+  "item_id": "bh-20261209-1580013913318228094-emc-changelog-26-4-clients",
+  "captured_at": "2026-12-09T01:20:00Z",
+  "type": "server_news",
+  "nations": [],
+  "summary": "EarthMC's changelog for 9 December 2026 announced that the server now accepts players joining on Minecraft Java 26.4, the game drop released the previous day, so clients that had updated to the new version are no longer locked out of the server.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 1,
+  "at": "2026-12-09T00:11:12.174Z",
+  "tags_from_source": [
+    "server"
+  ],
+  "sources": [
+    {
+      "message_id": "1580013913318228094",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580013913318228094",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-09T00:11:12.174000+00:00",
+      "attachment": "intel/attachments/1580013913318228094-1580013472039702628-SmartSelect_20261209_053705_Discord.jpg",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A cropped Discord screenshot, 76 KB, taken with Samsung's SmartSelect tool: a date divider, one author line and a single two-line message. The crop is partial - the outlet's caption calls it 'Changelog as of 9th December', so this is one bullet lifted out of a longer changelog post, and no other bullet appears in the image.",
+    "issuing_authority": "The account displaying as 'Warriorrr', carrying a pink heart pill reading 'CUTE' and the server's cyan developer wrench badge - the same staff badge that carried the 3 November API-key note (item bh-20261103-1567310277958045887-emc-api-keys under the display name 'Fix') and the 12 November, 19 November and 26 November changelogs. The changelog is first-party: it is issued on EarthMC's own Discord by a staff-badged account, not by a nation or an outlet. The 'CUTE' pill is a social role, not an office; the badge is the constant.",
+    "key_text": "\"Added support for joining with the newly released 26.4 version\"",
+    "trigger": "The release of the 26.4 game drop is the trigger by implication: the bullet says 'newly released', and Mojang published Java Edition 26.4, named Deep Freeze, on 8 December 2026, the day before this changelog. No claim, combat or API change appears in the portion of the changelog captured.",
+    "timing": "The relayed copy is stamped 2026-12-09T00:11:12.174Z. The image carries two clocks of its own: the message line reads 03:24 and the SmartSelect filename stamps the capture 05:37:05. The two are 2h13m apart while the capture sits ten minutes before the relay, which places the reader's device about five and a half hours ahead of UTC and the original post late on 8 December by UTC - that is an inference from clock offsets, not a printed date. The screenshot's own date divider reads 9 December 2026, consistent with a post made after midnight locally and before midnight UTC.",
+    "reactions": "The raw record logs zero reactions in the collection server, and the crop ends above any reaction bar.",
+    "ocr_notes": "The image was read whole and then re-read at native resolution for the author line and the message. Four points belong on the record. First, only one bullet is present; the changelog almost certainly carried more, and none of it can be recovered from this crop, so nothing is said here about claims, combat, the API or the reset - the four subjects that carried the substance in the 12, 19 and 26 November changelogs. Second, the avatar shows an anime-style sketch with a small blue loading ring over it, which is the user's own avatar image and not a server status indicator. Third, the 'CUTE' pill and the wrench are Discord roles rendered beside the name, recorded as read from the author line rather than quoted. Fourth, '26.4' is transcribed as printed; the earlier convention in this repository's records was three-part Minecraft versions, and the change to a year-based scheme is the game's, not a misreading.",
+    "full_transcription": "--------------------------- 9 December 2026 ---------------------------\n\nWarriorrr [pink heart pill: CUTE] [cyan developer wrench badge] 03:24\nAdded support for joining with the newly\nreleased 26.4 version\n\n[Outlet caption, relayed via #chat-a]\n:emoji: **Changelog as of 9th December. Support is now available for 26.4 clients**\n\nTags: `server`\nReported by: @melix16"
+  },
+  "analyst_notes": "A short bullet and a small event, recorded because the server's own changelog is the primary record of the rules the scans and the raiders both live under; the previous three changelog items in this archive each changed something operational, and this one is the exception. Its plain content is that the client gate has moved: between the 26.4 release on 8 December and this note on 9 December, a player whose launcher had auto-updated could not join EarthMC at all, and the fix restores them. For the Kingdom the practical reading is narrow but real - any member or ally who updates on patch day is out of the game until the server follows, so a raid or a defence scheduled across a game-drop day can lose bodies to a version mismatch and nothing else.\n\nWhat is claimed against what is known. The bullet is first-party and the release is corroborated independently: Mojang published Java Edition 26.4, Deep Freeze, on 8 December 2026, adding ice caves, icicles, ice crystals, brittle ice, frostbites and a calcite block set. The changelog says nothing about how the new blocks behave on the server, and no claim is made here that they change anything. The crop's silence is the main limit: the 19 November changelog altered claim bonuses and overclaim immunity, and the 26 November one altered the API and towns - a single bullet cannot rule out a comparable change elsewhere in the 9 December post.\n\nNext check: the full 9 December changelog, either on the EarthMC forum or from a later relay of the same post, for any bullet touching claims, combat tagging, the API or the reset; and whether the scan archive records a dip in active residents across 8-9 December consistent with clients being locked out for a day.\n\nKeying: this is server-wide news with no nation as actor or host, so 'nations' is deliberately empty. The site's import drops an event with an empty nation array, so this item is a record for the archive and the briefings rather than a signal that will surface in a nation's assessment.",
+  "why_it_matters": "The server was a day behind the 8 December 26.4 game drop and has now caught up, which closes a short window in which any player who had updated could not log in - the one kind of outage that empties a defence without an enemy doing anything.",
+  "links_to_scan_data": [
+    "EarthMC"
+  ]
+}
