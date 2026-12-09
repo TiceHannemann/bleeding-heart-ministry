@@ -1,0 +1,86 @@
+{
+  "item_id": "bh-20261209-1580055937136205946-canada-florida-miami",
+  "captured_at": "2026-12-09T03:20:00Z",
+  "type": "alliance",
+  "nations": [
+    "Canada",
+    "Florida"
+  ],
+  "summary": "The Commonwealth of Canada announced on 9 December 2026, under a server-wide ping from the account of Vicky151, that the Treaty of Miami had been signed with Florida, a four-section instrument under which the two nations recognise each other's borders, agree an indefinite alliance and mutual defence pact, forswear the poaching of towns, the hunting of citizens, overclaiming and claim blocking, undertake to settle disputes cooperatively and to encourage partnership, ideas and commerce across their frontier, signed by Vicky151 as Governor General of the Commonwealth of Canada and by xTheWardenx as King of Florida, the register already carrying the two as allies under a pact recorded since 22 August 2026 and the paper itself undated.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-09T02:58:11.433000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1580055937136205946",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580055937136205946",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-09T02:58:11.433000+00:00",
+      "attachment": "intel/attachments/1580055937136205946-1580055630662738001-IMG_1537.png",
+      "extraction": "vision-ocr"
+    },
+    {
+      "message_id": "1580055937136205946",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580055937136205946",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-09T02:58:11.433000+00:00",
+      "attachment": "intel/attachments/1580055937136205946-1580055631031705662-image.png",
+      "extraction": "vision-ocr"
+    },
+    {
+      "message_id": "1580055937136205946",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580055937136205946",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-09T02:58:11.433000+00:00",
+      "attachment": "intel/attachments/1580055937136205946-1580055631304593479-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Three images on the message. The first, 699,320 bytes of PNG named IMG_1537.png, is a screenshot taken inside the Discord client in dark theme and cropped to a single message: a decorated avatar of an armoured soldier, a display name in a red role colour, a pill reading 'CHUD' behind a mushroom emoji, a clock reading 9:43 PM, four lines of prose with one server-wide mention, and beneath them two white pages of treaty set side by side on the dark ground. The second and third images, 93,934 and 32,174 bytes of PNG both named image.png, are the same two pages at larger size, and they are the primary source: page one carries the title 'Treaty of Miami' above the flags of Canada and Florida, Sections I (Definitions), II (Borders) and III (Diplomacy); page two carries Section IV (Friendship & Cooperation) and a SIGNATURES block. Neither page carries a preamble, a date line, a place of signature, a seal, a witness, a page number or a document number.",
+    "issuing_authority": "The posting account displays as 'Vicky151 | Western_Canada' in a red role colour with a pill reading 'CHUD', a player-side community tag that resolves to no nation, alliance or office. The same name is registry-settled: the account Vicky151 is mayor of the Canadian town Western_Canada, four residents, founded 19 April 2026, and one of the ten holders of Canada's crown rank Chancellor in the scan of 9 December 2026 at 00:05:12Z, beside Bon_Kranch, TOSd, RoomyBuffalo, CookiesByGeorge, Navye, Alucart, EIijah, GreshamBTW and TechnoKitty911. The instrument's own signature styles him 'Governor General of the Commonwealth of Canada'. The Florida side is registry-settled exactly: the register's king of Florida is xTheWardenx, mayor of the capital town Miami, 43 residents, founded 17 April 2026, and the paper styles him 'King of Florida'.",
+    "key_text": "The post: \"@everyone The Treaty of Miami was signed.\" - \"The Commonwealth of Canada and Florida are now allies as for the longest time we have been good friends of Florida and have had a friendship pact since the start oof the reset.\" - \"Canada True North Strong and Free!!!\" with the maple leaf and Canadian flag emoji - \"Long live Florida!!!\" with a custom Florida flag emoji. The instrument, Section I (2): \"Commonwealth of Canada - All language referring to 'Canada' shall represent the in-game nation of Canada and their constituent meganation members.\" Section I (1): \"Florida - All language referring to 'Florida' shall represent the in-game nation.\" Section II (1): \"Borders - Commonwealth of Canada and Florida shall recognize the borders set out by each other as the respective territory of the other.\" Section III (1): \"Alliance - The Commonwealth of Canada and Florida shall agree to an indefinite alliance and mutual defence pact.\" Section III (2): \"Towns - Neither signatory shall poach existing towns, hunt citizens of either nation, overclaim, claim block in any territory, or otherwise engage in aggressive conduct towards one another.\" Section III (3): \"Dialogue - Any conflicts or disputes shall be settled cooperatively.\" Section IV (1): \"Friendship - Commonwealth of Canada and Florida shall whenever possible encourage acts of partnership between their two nations, and encourage the free flow of ideas and commerce across their respective borders.\" Over the signature block: \"Vicky151 / Governor General of the Commonwealth of Canada:\" with a drawn mark, a tight knot of loops running into a long horizontal line, and \"xTheWardenx / King of Florida:\" with the name written again below in a script face.",
+    "trigger": "No grievance is recited and no adversary is named. The post's own account of cause is friendship of long standing and a pact in place 'since the start oof the reset', which the treaty now puts on paper. Nothing in the frame names Gulf_Union, Cascadia, James_Bay or any other state on either nation's enemy list.",
+    "timing": "The outlet carried the post into the collection server at 02:58:11.433Z on 9 December 2026 and the relay staged it twelve minutes later. The frame's clock reads 9:43 PM with no date and no zone. The instrument carries no date of its own, so what it dates is the writing and not the alliance: the register's pact record for the pair reads sender Canada, receiver Florida, status ACTIVE, created at 2026-08-22T02:14:56.344Z with no expiry, and both nations have carried each other on their ally lists at every scan this relay holds from 17 November 2026 onward. The paper follows the tie by fifteen weeks and five days.",
+    "reactions": "The raw record logs zero reactions on the relayed copy in the collection server, a followed channel not carrying its counters through. The screenshot's own foot shows a row of two: a red heart at one and a Florida alligator at one. No conclusion rests on it.",
+    "ocr_notes": "The three images were read whole and then page by page at original resolution, and one correction is on the record. A first whole-image pass returned an invented structure for this treaty - a preamble naming a 'State of Florida', seven articles headed Recognition of Sovereignty, Non-Aggression and Non-Interference, Economic Cooperation, Mutual Defence, Resolution of Disputes, Duration and Review, and a clause requiring twenty-four hours' notice before any public denouncement or military action. Page-level reads at original resolution do not bear any of that out: the instrument is the same four-section template this relay has now recorded three times from Canada, with no preamble, no article numbering, no notice period, no review clause and no mention of a 'State of Florida'. The invented structure is discarded and nothing in this item rests on it. What stands: the title 'Treaty of Miami', the two flags, Sections I to IV as quoted, and the two signatures - each read twice, whole and cropped, with the passes agreeing. Points recorded rather than resolved. First, Section I numbers the definition of Canada (2) before that of Florida (1), as the Canadian template does in every copy this relay holds; the order is transcribed as printed. Second, the Florida signature appears twice - once as 'xTheWardenx' above the title, once as 'XTheWardenX' in the script line beneath - and both renderings are given as read, the register holding the account as xTheWardenx. Third, the post's own typo 'oof' is transcribed as printed. Fourth, the Florida flag at the end of the post is a custom server emoji, not a national flag emoji, and cannot be named from the frame. Fifth, the two pages are undated, unnumbered, unsealed and unwitnessed, and the drawn mark under the Canadian signature is a scribble, not a legible name.",
+    "full_transcription": "DISCORD POST (screenshot, dark theme, cropped to one message, 699,320 bytes PNG, named IMG_1537.png)\n[header: armoured-soldier avatar - display name 'Vicky151 | Western_Canada' in a red role colour - role pill: mushroom emoji + 'CHUD' - clock 9:43 PM - no date divider, no server name, no channel name]\n\n@everyone The Treaty of Miami was signed.\n\nThe Commonwealth of Canada and Florida are now allies as for the longest time we have been good friends of Florida and have had a friendship pact since the start oof the reset.\n\nCanada True North Strong and Free!!! [maple leaf] [Canadian flag]\n\nLong live Florida!!! [Florida flag emoji - custom server emoji]\n\n[ATTACHMENT: two white pages side by side]\n\nPAGE ONE\n[Canada flag] [Florida state flag]\nTreaty of Miami\n\nSECTION I - DEFINITIONS\n(2). Commonwealth of Canada - All language referring to 'Canada' shall represent the in-game nation of Canada and their constituent meganation members.\n(1). Florida - All language referring to 'Florida' shall represent the in-game nation.\n\nSECTION II - BORDERS\n(1). Borders - Commonwealth of Canada and Florida shall recognize the borders set out by each other as the respective territory of the other.\n\nSECTION III - DIPLOMACY\n(1). Alliance - The Commonwealth of Canada and Florida shall agree to an indefinite alliance and mutual defence pact.\n(2). Towns - Neither signatory shall poach existing towns, hunt citizens of either nation, overclaim, claim block in any territory, or otherwise engage in aggressive conduct towards one another.\n(3). Dialogue - Any conflicts or disputes shall be settled cooperatively.\n\nPAGE TWO\nSECTION IV - FRIENDSHIP & COOPERATION\n(1). Friendship - Commonwealth of Canada and Florida shall whenever possible encourage acts of partnership between their two nations, and encourage the free flow of ideas and commerce across their respective borders.\n\nSIGNATURES\nVicky151\nGovernor General of the Commonwealth of Canada:\n[drawn mark - loops running into a horizontal line]\n\nxTheWardenx\nKing of Florida:\n[XTheWardenX, in a script face]\n\nReactions on the frame: red heart 1, Florida alligator 1.\n\nOutlet caption, as relayed: :emoji: **Canada and Florida sign an alliance** - Tags: `alliance` - Reported by: @yerg_9347"
+  },
+  "analyst_notes": "What is established. Canada's government published from a Canadian office-holder's account, under a server-wide ping, that a treaty with Florida had been signed, and attached the instrument. It is a short one: both parties are defined, each recognises the other's borders, the alliance and mutual defence pact is indefinite, poaching, hunting citizens, overclaiming and claim blocking are forbidden in both directions, disputes are to be settled cooperatively, and a friendship article adds partnership, ideas and commerce. Both signatories resolve in the register exactly - Vicky151, a Canadian Chancellor and mayor of Western_Canada; xTheWardenx, king of Florida and mayor of Miami - so the chain from post to page to person is closed on both sides, which is rare in this collection and is why confidence is high.\n\nWhat is not established, and is worth more than the ceremony. The alliance is fifteen weeks old. The register carries the pair's pact as ACTIVE from 22 August 2026 with no expiry, and both ally lists have carried each other at every scan this relay holds from 17 November; the treaty's own text says as much - a friendship pact 'since the start oof the reset' now put on paper. What has changed is the form of the tie, not its existence, which is why importance sits at two.\n\nThe pattern is the point. This is the third Canadian instrument of identical shape and wording this relay has read in two days: the Zion treaty of 8 December, this one, and - sixty seconds after it - the Arctic Isles accession. Sections I and II, clauses (1) to (3) and Section IV are the same sentences with the names swapped, down to the reversed numbering of the definitions. Canada is running a template through its friendships one ally at a time, converting handshake agreements into signed paper with a standard set of clauses. That is a government tidying its diplomacy rather than one answering a threat, and it tells us Canada now has a written, uniform code for what it promises allies - useful to the Kingdom because a partner who signs templates will sign one, and because the template is thin: no notice period, no consultation duty before war, no duration beyond 'indefinite', no arbitration, no exit.\n\nOn the board. Canada stands at 163 towns and 403 residents in the scan of 9 December 2026 at 00:05:12Z with eight registered enemies - Namibia, James_Bay, Ming, PRC, FengTian, Earth, ROC and Cascadia - and Florida at 51 towns and 177 residents with nine allies and, for the first time in this relay's record, no registered enemy at all; the Gulf_Union enmity the register carried in November has gone from its list. So the treaty pairs a state with eight enemies with one that currently has none, and the mutual defence clause is not symmetric in effect: Florida's list now underwrites Canada's quarrels with Cascadia and James_Bay, while Canada takes on nothing Florida is currently fighting. Whether that is a gift or a purchase is the question a Florida reading of the same paper would ask.\n\nWhat to watch. Whether Florida's diplomacy screen shows Canada as an ally of record or the pact alone, since the treaty does not change the register; whether Florida's enemy list stays empty as Canada's quarrel with Cascadia continues; and whether the next Canadian template goes to the remaining names on its ally list - Australia, Baja, Texas, New_York, Vinland and Japan - which would mark a deliberate programme rather than three convenient signatures.",
+  "why_it_matters": "Canada has put its oldest North American friendship into the same written template it used for Zion a day earlier, binding Florida - a nation with no current enemies - into mutual defence with a nation that has eight, and doing so without adding a notice period, a consultation duty or an exit.",
+  "links_to_scan_data": [
+    "Canada",
+    "Florida",
+    "Vancouver",
+    "Miami",
+    "Western_Canada",
+    "Vicky151",
+    "xTheWardenx",
+    "Nautical77",
+    "Gulf_Union",
+    "Cascadia",
+    "James_Bay",
+    "Zion",
+    "Vinland",
+    "Japan",
+    "Australia",
+    "Texas",
+    "New_York",
+    "Baja"
+  ],
+  "contact": "Vicky151 (in-game; Canada, Chancellor and mayor of the town Western_Canada, four residents; the negotiator and the Canadian signatory, and the publisher of this post) and xTheWardenx (in-game; Florida, king and mayor of the capital Miami, 43 residents; the Florida signatory) - the pair this relay now holds as the working points of contact for the Canada-Florida relationship."
+}

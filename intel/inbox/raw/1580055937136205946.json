@@ -1,0 +1,47 @@
+{
+ "message_id": "1580055937136205946",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-09T03:10:44.267Z",
+ "posted_at": "2026-12-09T02:58:11.433000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada and Florida sign an alliance**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580055937136205946",
+ "attachments": [
+  {
+   "filename": "IMG_1537.png",
+   "size": 699320,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580055630662738001/IMG_1537.png?ex=6b1a14fa&is=6b18c37a&hm=eb501d1b0611d6d0d0ef024bda763f864fb3d1788944aba721cab2986a941e86&",
+   "saved": "intel/attachments/1580055937136205946-1580055630662738001-IMG_1537.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 93934,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580055631031705662/image.png?ex=6b1a14fa&is=6b18c37a&hm=fdf2bb2a6996b4ffce26bd47cc0ee770d78e0a73179bf215d5f40b565a7ed67f&",
+   "saved": "intel/attachments/1580055937136205946-1580055631031705662-image.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 32174,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580055631304593479/image.png?ex=6b1a14fa&is=6b18c37a&hm=0aa06b8db1b00144de3876b9246f9a2493623548e555a9029e79629c7202af0f&",
+   "saved": "intel/attachments/1580055937136205946-1580055631304593479-image.png"
+  }
+ ],
+ "reactions": 0
+}
