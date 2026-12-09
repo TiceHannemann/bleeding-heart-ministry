@@ -1,0 +1,35 @@
+{
+ "message_id": "1580083922975596575",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-09T05:23:45.119Z",
+ "posted_at": "2026-12-09T04:49:23.777000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Yan and Guatemala have established diplomatic relations**\n\nTags: `nation, alliance`\nReported by: @melix16 (Credit: @roctwn_46703)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580083922975596575",
+ "attachments": [
+  {
+   "filename": "d861ab2c7e9e2b7f1779175859f8179b_720.png",
+   "size": 1928019,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580083631219671080/d861ab2c7e9e2b7f1779175859f8179b_720.png?ex=6b1a2f0e&is=6b18dd8e&hm=cee08bfea9fbcb40a9713c2d1966bbad1c3be79478c10c649dd632d43f75d758&",
+   "saved": "intel/attachments/1580083922975596575-1580083631219671080-d861ab2c7e9e2b7f1779175859f8179b_720.png"
+  }
+ ],
+ "reactions": 0
+}

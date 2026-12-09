@@ -1,0 +1,35 @@
+{
+ "message_id": "1580081996653395971",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-09T05:23:44.708Z",
+ "posted_at": "2026-12-09T04:41:44.506000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Urguay, Cuba, Amazon, Czech Republic and Severnaya Semlya form The Worker's Union**\n\nTags: `alliance`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580081996653395971",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 295154,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580081748052545570/image.png?ex=6b1a2d4d&is=6b18dbcd&hm=6981cd3963992616b96cc1e64bf49167ffaf82fc3ea2ac4dd7ee200b9118251c&",
+   "saved": "intel/attachments/1580081996653395971-1580081748052545570-image.png"
+  }
+ ],
+ "reactions": 0
+}
