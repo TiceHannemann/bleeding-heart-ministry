@@ -1,0 +1,41 @@
+{
+ "message_id": "1580583869915209901",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-10T14:12:47.859Z",
+ "posted_at": "2026-12-10T13:56:00.416000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mojave and Prussia sign an NAP**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580583869915209901",
+ "attachments": [
+  {
+   "filename": "IMG_1554.png",
+   "size": 954999,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580583613265875136/IMG_1554.png?ex=6b1c00b3&is=6b1aaf33&hm=f116e454f8defae5a932de495f520d8403531bd32882b18ed8a283836aa29f39&",
+   "saved": "intel/attachments/1580583869915209901-1580583613265875136-IMG_1554.png"
+  },
+  {
+   "filename": "Untitled_Design_24.png",
+   "size": 355735,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580583614176034906/Untitled_Design_24.png?ex=6b1c00b3&is=6b1aaf33&hm=f72c65fb0c2c5fab0c90398f3f39888722d3e0d5ab63306e4fa5997e658306b9&",
+   "saved": "intel/attachments/1580583869915209901-1580583614176034906-Untitled_Design_24.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1580585223186550957",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-10T14:12:48.993Z",
+ "posted_at": "2026-12-10T14:01:23.061000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Mojave and Iowa sign a NAP**\n\nTags: `alliance`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580585223186550957",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 271788,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580584809401557064/image.png?ex=6b1c01d0&is=6b1ab050&hm=99c8114a28a34fafb0eb7e718d40445a118c9bb3ab9c31b4ba8ade1e32a9d354&",
+   "saved": "intel/attachments/1580585223186550957-1580584809401557064-image.png"
+  }
+ ],
+ "reactions": 0
+}
