@@ -1,0 +1,28 @@
+{
+ "message_id": "1580981213932298271",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-11T16:57:50.824Z",
+ "posted_at": "2026-12-11T16:14:54.612000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "Re-updated the consitution.\nhttps://docs.google.com/document/d/1FlvBfmzcc6YnDuJxgBAB3nqC5tzHTEKMJcjgpXRnGyg/edit?usp=sharing\nThe Sumerian Consitution\n◆   ◆   ◆ THE CONSTITUTION OF THE KINGDOM OF SUMER Decreed by the Sonion of Agrabah KING OF SUMER “Do you want the aladeen or the aladeen news?” PAX SUMERIA  ARTICLE I THE ROYAL FAMILY ◆  ◆  ◆ Sumer is an absolute monarchy. The Royal Family consists of the Sonion of Agrabah, King of Sumer ...",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580981213932298271",
+ "attachments": [],
+ "reactions": 0
+}

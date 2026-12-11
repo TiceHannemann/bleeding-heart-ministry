@@ -1,0 +1,41 @@
+{
+ "message_id": "1580988587468660772",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-11T16:57:50.825Z",
+ "posted_at": "2026-12-11T16:44:12.600000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Australia and Cuba sign an NAP**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580988587468660772",
+ "attachments": [
+  {
+   "filename": "IMG_1555.png",
+   "size": 714942,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580988323776831538/IMG_1555.png?ex=6b1d799d&is=6b1c281d&hm=f0bf57e8b12e470becfec204b7783685bd31852138ccff4828221e7c449401c7&",
+   "saved": "intel/attachments/1580988587468660772-1580988323776831538-IMG_1555.png"
+  },
+  {
+   "filename": "image.png",
+   "size": 89104,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580988324074758216/image.png?ex=6b1d799d&is=6b1c281d&hm=bd98d382447134357082086b01a3d43ff2d6eaa36a458c832fb1e11c1e674f02&",
+   "saved": "intel/attachments/1580988587468660772-1580988324074758216-image.png"
+  }
+ ],
+ "reactions": 0
+}
