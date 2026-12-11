@@ -1,0 +1,35 @@
+{
+ "message_id": "1580733479262490705",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-11T00:26:48.985Z",
+ "posted_at": "2026-12-10T23:50:30.064000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sakha Republic announces its new government.**\n\nTags: `governance`\nReported by: @fancyroyal (Credit: @xavi22_10)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580733479262490705",
+ "attachments": [
+  {
+   "filename": "image-9.webp",
+   "size": 73207,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580733010364342402/image-9.webp?ex=6b1c8bd6&is=6b1b3a56&hm=2cb4bc8dda1f2e44699f92e5b41a49531be44858d9db68703a9d08b25e327735&",
+   "saved": "intel/attachments/1580733479262490705-1580733010364342402-image-9.webp"
+  }
+ ],
+ "reactions": 0
+}

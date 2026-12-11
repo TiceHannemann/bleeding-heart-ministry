@@ -1,0 +1,60 @@
+{
+  "item_id": "bh-20261210-1580733479262490705-sakha-seventh-cabinet",
+  "captured_at": "2026-12-11T00:29:30Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Sakha_Republic"
+  ],
+  "summary": "The Sakha_Republic announced its seventh socialist cabinet on 10 December 2026, Xavi22210 continuing as prime minister and Pansebjorn taking the presidency after an inconclusive election on 9 December that the Social Union of Sakha resolved by a pact with the Ghibellines and an investiture vote of 60.72 per cent.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-10T23:50:30Z",
+  "tags_from_source": [
+    "governance"
+  ],
+  "sources": [
+    {
+      "message_id": "1580733479262490705",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580733479262490705",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-10T23:50:30Z",
+      "attachment": "intel/attachments/1580733479262490705-1580733010364342402-image-9.webp",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a single Discord message in the game's dark-mode client: a role-pill heading flanked by rose emoji, two paragraphs of prose, then a list of offices carrying Discord role and user mentions, an @everyone mention and two reaction counts. There is no letterhead, seal, article or signature block; the instrument is a cabinet list, not a treaty.",
+    "issuing_authority": "Posted by the Discord user Xavi22210, who is the game's registered king of Sakha_Republic and the author of the earlier election and cabinet announcements this relay holds. The relayed caption reads 'Sakha Republic announces its new government' and credits the report to @fancyroyal with the screenshot from @xavi22_10, so the newspaper carries a minister's own post rather than writing it.",
+    "key_text": "\"7th Socialist Cabinet of Sakha Republic\" — \"Back on the 9th, the elections gave no clear winner to form Government. @Social Union of Sakha secured a pact with the @Ghibellines in order to be invested as ruling party and be able to make a functioning Government Alone. The Investiture session concluded with 60.72% in support, more than necessary from the 50% required.\" — \"@Prime Minister: @Xavi22210\" — \"@President: @Pansebjorn\" — \"Industry and Science: @Spicy Manx\" — \"Culture: @RYouExperienced\" — \"Foreign Affairs: @Pansebjorn\" — \"Transport: @Cobra003\" — \"Building: @zten\" — \"@Chief of Justice: @[L-ARBUZ]\" — \"@Judges: @thcmas\"",
+    "trigger": "An inconclusive election on 9 December 2026. The text says the vote gave no clear winner, that the Social Union of Sakha then secured a pact with the Ghibellines in order to be invested as ruling party, and that the investiture session returned 60.72 per cent against a fifty per cent threshold. It states no resignation, dismissal, defection or outside intervention.",
+    "timing": "The post carries a client clock of 11:52 PM and no date; the relayed copy carries 10 December 2026 at 23:50:30Z, and the message refers to the election as having happened 'back on the 9th'. The relay copy therefore dates the announcement to the night of 10 December. The cabinet is described as the one that will serve 'the following month', but the text never says when the term begins or how long it runs.",
+    "reactions": "Five rose reactions and two custom nebula reactions on the original post; the relayed copy logs zero. Public-interest signal only.",
+    "ocr_notes": "The image was read whole, then in four horizontal strips at 4x and three crops at 6x. Three points belong on the record. First, the parties and offices are Discord role mentions and the personal names are user mentions, so the printed strings are display names, not registry accounts: 'Pansebjorn' resolves to the resident Pansebjorn_, 'zten' to zten__ and '[L-ARBUZ]' to DJ____ARBUZ, all three on Sakha_Republic's roll, while 'Spicy Manx' resolves to Spicy_Manx, also a resident. Second, 'Cobra003' does not resolve: the closest account on the roll is CorentinCobra, and no account named Cobra003 appears anywhere in the scan, so the transport portfolio's holder is unsettled. Third, the election date reads 'the 9th' on every pass and is corroborated by the relay timestamp of 10 December; an early pass read 'the 15th', which is impossible for a post of 10 December and is rejected.",
+    "full_transcription": "Xavi22210 [EMC]  11:52 PM\n\n🌹 7th Socialist Cabinet of Sakha Republic 🌹\n\nBack on the 9th, the elections gave no clear winner to form Government. @Social Union of Sakha secured a pact with the @Ghibellines in order to be invested as ruling party and be able to make a functioning Government Alone. The Investiture session concluded with 60.72% in support, more than necessary from the 50% required.\n\nTherefore I present you the cabinet that will continue to make Sakha Republic better the following month:\n\n@Prime Minister: @Xavi22210\n@President: @Pansebjorn\n@Ministers:\n• Industry and Science: @Spicy Manx\n• Culture: @RYouExperienced\n• Foreign Affairs: @Pansebjorn\n• Transport: @Cobra003\n• Building: @zten\n\n@Chief of Justice: @[L-ARBUZ]\n@Judges: @thcmas\n\n@everyone\n\n[reactions: 🌹 5  🌌 2]"
+  },
+  "analyst_notes": "Sakha_Republic is the only nation in the Ministry archive's 10 December scan matching the name (scan at 22:05Z, 5,911 towns, 261 nations): registered 10 May 2026, king Xavi22210, capital Yakutsk, 153 residents in 32 towns, 2,122 claimed blocks, balance 6,700, seven allies (FE, Angara, Kingdom_Of_Spain, Kamchatka, Korea, Yenisei, AC) and no enemies; fortieth of 261 by residents. Since the November election this relay recorded, when the Social Union of Sakha took 76.92 per cent, the nation has grown from 133 residents in 28 towns to 153 in 32, so the government being re-formed is one in good order rather than a crisis administration.\n\nThe substance is the arithmetic, not the personalities. In November the Social Union of Sakha won 76.92 per cent alone; this time the election 'gave no clear winner', and the party needed a pact with the Ghibellines to be invested at 60.72 per cent, still well above the fifty per cent line but a fall of more than sixteen points from the previous result and the first time in this relay's record that Sakha's ruling party has had to bargain for a majority. That the text describes the arrangement as allowing the party to 'make a functioning Government Alone' is the telling phrase: the pact bought votes for the investiture, not portfolios, and every minister named sits on the Social Union's own bench. The Ghibellines therefore supported a government they do not sit in, which is the weakest form of coalition and the one most likely to be repriced at the next budget or crisis.\n\nThe offices in the list are Discord roles inside Sakha_Republic's own server, not game offices, and they do not map one-for-one onto the registry. The registry carries three populated ranks, Chancellor (Pansebjorn_, DJ____ARBUZ) and Diplomat (Pansebjorn_), plus Colonist (Spicy_Manx, RYouExperienced, zten__), so the 'President' is also the in-game Chancellor and the 'Chief of Justice' holds the second Chancellor seat; Xavi22210 remains king whatever his Discord title of Prime Minister. A reader should not take the cabinet as a change of head of state: the crown did not move, and the registry will show no change at all from this announcement. The transport portfolio is the one gap, Cobra003 not being on the roll under that name, which is a housekeeping point rather than a finding.\n\nWhat to watch: whether the Ghibellines receive any office before the next election, and whether the sixteen-point fall in the ruling party's share is the start of a trend or the price of one bad month. The check that would settle the parties' real strength is the November result against this one at the same electorate; the check that would settle their weight in the game is nil, since neither party exists in the registry.",
+  "why_it_matters": "It fixes who governs a 153-resident Siberian ally of Kingdom_Of_Spain for the coming term and records the first coalition bargain in Sakha's recent electoral history, on a sixteen-point fall in the ruling party's share.",
+  "links_to_scan_data": [
+    "Sakha_Republic",
+    "Yakutsk",
+    "Xavi22210",
+    "Pansebjorn_",
+    "Spicy_Manx",
+    "RYouExperienced",
+    "zten__",
+    "DJ____ARBUZ",
+    "thcmas",
+    "CorentinCobra",
+    "Kingdom_Of_Spain",
+    "FE",
+    "Angara",
+    "Kamchatka",
+    "Korea",
+    "Yenisei"
+  ],
+  "contact": "Xavi22210 (in-game; king of Sakha_Republic, prime minister in the cabinet and author of the announcement)"
+}
