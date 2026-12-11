@@ -1,0 +1,28 @@
+{
+ "message_id": "1581045086438039775",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-12-11T21:15:51.837Z",
+ "posted_at": "2026-12-11T20:28:43.004000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "706710184638021673",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "papal-announcements"
+ },
+ "author": {
+  "id": "1567143164257632306",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #papal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Faithful \n:Holy_See: **| Encyclical Letter Caritas Ultra Mundum**\n\nMy dear brothers and sisters in Christ,\n\nToday, with great joy, I am publishing my first encyclical letter, Caritas Ultra Mundum \"Charity beyond this world.\"\n\nAfter weeks of reflection and writing, I have finally completed this encyclical, my first since the beginning of my Pontificate. I want to offer all of you a clear and sincere reflection on who we are and how we walk together here on EarthMC. Behind every screen, every minecraft character, and every role, there is a real person with their own life, struggles, and dignity.\n\nIn this letter, I invite everyone to return to what matters most. Living the game seriously without ever confusing it with the real Church and its sacraments, respecting roles while leaving behind empty formalism and chasing titles, rolling up our sleeves with concrete work and humility, and never leaving anyone behind always keeping our feet on the ground and our hearts rooted in faith, family, and charity.\n\nI encourage all of you, clergy and all our brothers and sisters, to take some time to read the full document attached below and reflect on how we can build a healthier, kinder, and more welcoming community together here on EarthMC.\n\nMay the Lord bless you and your families, and may Mary guide our path.\n\nHappy reading!\n\nhttps://drive.google.com/file/d/1cEqDbML2LRxxwES_jQZuwHQTPQqJSRex/view?usp=sharing\n\nIn Christ,\nBenedictvs P. P. XVIII\nCaritas Ultra Mundum.pdf",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1581045086438039775",
+ "attachments": [],
+ "reactions": 0
+}
