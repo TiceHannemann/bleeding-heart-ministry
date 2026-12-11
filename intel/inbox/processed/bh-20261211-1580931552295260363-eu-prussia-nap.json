@@ -1,0 +1,52 @@
+{
+  "item_id": "bh-20261211-1580931552295260363-eu-prussia-nap",
+  "captured_at": "2026-12-11T13:51:54Z",
+  "type": "non_aggression_pact",
+  "nations": [
+    "European Union",
+    "Prussia"
+  ],
+  "summary": "The European Union and the newly founded nation of Prussia signed a non-aggression pact on 11 December 2026, its five articles binding both to abstain from war against one another and to compensate cross-border damage, to withhold resources and support from each other's enemies, to answer requests for diplomatic and defensive aid in wartime, and to give sixty hours' notice before withdrawal, and committing the European Union to build an ice-rail connection to Prussia at bedrock level.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-12-11T12:57:34.355000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "pact",
+  "contact": "01kd (in-game, King of Prussia); Martinoudu62 (in-game, founder of European Union)",
+  "sources": [
+    {
+      "message_id": "1580931552295260363",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580931552295260363",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_message_id": "1580930995358793848",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-11T12:57:34.355000+00:00",
+      "attachment": "intel/attachments/1580931552295260363-1580930995358793848-IMG_3951.jpg",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A parchment-style instrument headed 'Non Aggression Pact & Treaty', signed by both nations, preceded by a Discord announcement post by the European Union's vice-president.",
+    "issuing_authority": "The European Union, announced by the account 'Vice-President ChefStokes' with an @everyone ping; the Nostra Times News relayed the post as 'The European Union and Prussia sign a NAP', credited to @fancyroyal and @chef_stokes.",
+    "key_text": "\"THIS DOCUMENT SEALS OUR ALLIANCE AND SIGNIFIES BOTH CONTRACTED NATIONS COMMITMENT TOWARDS PEACE, MUTUALITY, DIPLOMACY AND FOREIGN AID\" / \"ARTICLE I: PROHIBITION OF HOSTILITY — Both Nations agree that neither party will take part in any acts of war against eachother and they are held responsible to replace any damages caused by opposing residents\" / \"ARTICLE II: TRANSIT — The EU will commission an icersail that goes to prussia via our underground ice-rail networrk which is set at bedrock\" / \"ARTICLE III: NEUTRALITY\" / \"ARTICLE IV: DEFENSE\" / \"ARTICLE V: TERMINATION OF CONTRACT\" — sixty hours' notice, articles upheld during the cooling-off period.",
+    "trigger": "Prussia's recent founding; the Discord caption describes Prussia as 'the newly founded nation of Prussia' and presents the pact as the opening of a relationship expected 'to grow'.",
+    "timing": "Posted at 12:57:34 UTC on 11 December 2026, four days after Prussia's founding on 7 December and its declaration of war on the Soviet Union and the Polish-Lithuanian Commonwealth.",
+    "reactions": "None on the relayed copy in the collection server.",
+    "ocr_notes": "The instrument is legible throughout. Signatures are handwritten: the European Union's reads as Cyrillic cursive 'Мартину', which resolves to the player Martinoudu62, the nation's founder; Prussia's reads 'O1kd' or '01kd', the account that founded Prussia. The body contains the source's own misspellings ('eachother', 'icersail', 'networrk', 'prussia' uncapitalised), preserved verbatim. No date appears inside the instrument itself.",
+    "full_transcription": "Discord announcement — Vice-President ChefStokes, 6:43 pm: @everyone PRUSSIA NAP. Hello all, We are excited to announce a nap with the newly founded nation of Prussia as have our allies Bagratid and look forward to our relationships to grow\n\nDocument — NON AGGRESSION PACT & TREATY [European Union flag] [laurel] [Prussian eagle] EUROPEAN UNION ... PRUSSIA\nTHIS DOCUMENT SEALS OUR ALLIANCE AND SIGNIFIES BOTH CONTRACTED NATIONS COMMITMENT TOWARDS PEACE, MUTUALITY, DIPLOMACY AND FOREIGN AID\nARTICLE I: PROHIBITION OF HOSTILITY — Both Nations agree that neither party will take part in any acts of war against eachother and they are held responsible to replace any damages caused by opposing residents\nARTICLE II: TRANSIT — The EU will commission an icersail that goes to prussia via our underground ice-rail networrk which is set at bedrock\nARTICLE III: NEUTRALITY — Both contracted Nations agree to prohibit the supply of resources and of support another nation that is at War with either party\nARTICLE IV: DEFENSE — In a time of war both parties can ask for some support on basic things like diplomatic aid and in some cases people to help pvp in which the nation asking for aid should supply the necessary gears and supplies needed unless they dont have the funds to do so\nARTICLE V: TERMINATION OF CONTRACT — Both Nations will uphold this NAP until at least 60 hours notice is given, during the cooling off period both Nations will continue to uphold these articles\n[signature: Мартину] European Union   [laurel]   [signature: O1kd] Prussia"
+  },
+  "analyst_notes": "This is a documented instrument, not a bare announcement: the image carries the signed text, so the pact is high confidence as an act of the European Union. What it is not is a symmetric alliance in substance. The material clause sits in Article II, where only the European Union undertakes to build — an ice-rail running to Prussia at bedrock level, an infrastructure gift to a nation that at founding held one town, Alytus, four claimed blocks and an empty treasury. Article III is the clause with consequences beyond the pair: it obliges the European Union to withhold resources and support from any nation at war with Prussia, and Prussia declared war on the Soviet Union and the Polish-Lithuanian Commonwealth on 7 December and has listed the Commonwealth, France, Romania and the Soviet Union as enemies since the hour of its founding. Read strictly, the pact therefore pulls the European Union toward Prussia's side in a war it has not joined, and cuts against whatever the European Union owes France, whose hostility to it dates from November. Whether the European Union's own registry now lists Prussia as an ally, and whether its existing alliances with France or the Commonwealth survive this, are the checks that would settle the contradiction. Article IV is soft: aid is request-based, and the requesting party supplies the gear, so it commits little. The caption's claim that the European Union's ally Bagratid has concluded the same pact is carried in a separate item, unsupported by any document here.",
+  "why_it_matters": "A major bloc has put its signature to a pact with a four-day-old, single-town nation whose enemy list includes the Commonwealth, France, Romania and the Soviet Union, and has promised to build it infrastructure — a commitment that reads as sponsorship rather than neutrality.",
+  "links_to_scan_data": [
+    "European Union",
+    "Prussia",
+    "Bagratid",
+    "PLC",
+    "France",
+    "Soviet Union"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "item_id": "bh-20261211-1580931552295260363-bagratid-prussia-nap",
+  "captured_at": "2026-12-11T13:51:54Z",
+  "type": "non_aggression_pact",
+  "nations": [
+    "Bagratid",
+    "Prussia"
+  ],
+  "summary": "The European Union stated on 11 December 2026 that its ally Bagratid had also concluded a non-aggression pact with Prussia, a claim made in the same post as the European Union's own signed treaty with Prussia but supported by no document of its own.",
+  "confidence": "moderate",
+  "status": "reported",
+  "importance": 2,
+  "at": "2026-12-11T12:57:34.355000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "pact",
+  "sources": [
+    {
+      "message_id": "1580931552295260363",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580931552295260363",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_message_id": "1580930995358793848",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-11T12:57:34.355000+00:00",
+      "attachment": "intel/attachments/1580931552295260363-1580930995358793848-IMG_3951.jpg",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A single sentence in a Discord announcement post by the European Union's vice-president; no instrument for this pact appears in the image, which carries only the European Union–Prussia text.",
+    "issuing_authority": "The European Union, through the account 'Vice-President ChefStokes'; relayed by The Nostra Times News as part of its report entitled 'The European Union and Prussia sign a NAP'.",
+    "key_text": "\"We are excited to announce a nap with the newly founded nation of Prussia as have our allies Bagratid and look forward to our relationships to grow\"",
+    "trigger": "Presented as a joint move by the European Union and its allies toward the newly founded Prussia.",
+    "timing": "Same post as the European Union's own signed pact, 12:57:34 UTC on 11 December 2026; the Bagratid agreement is described as already made, so it predates this post.",
+    "reactions": "None on the relayed copy in the collection server.",
+    "ocr_notes": "The nation name reads clearly as 'Bagratid'. The clause is ambiguous as to who moved first and whether Bagratid's pact was signed before or alongside the European Union's; 'as have our allies Bagratid' asserts only that a pact exists.",
+    "full_transcription": "Discord announcement — Vice-President ChefStokes, 6:43 pm: @everyone PRUSSIA NAP. Hello all, We are excited to announce a nap with the newly founded nation of Prussia as have our allies Bagratid and look forward to our relationships to grow\n\n[The attached instrument, transcribed in full under item bh-20261211-1580931552295260363-eu-prussia-nap, names only the European Union and Prussia as signatories.]"
+  },
+  "analyst_notes": "This item rests on a single clause by a third party: the European Union says Bagratid has made the same pact, but no Bagratid or Prussian document appears in the image and the instrument shown names only the European Union and Prussia. It is recorded separately rather than folded into the European Union item because the party is different and the standing is different — a signed instrument in one case, an assertion about an ally in the other. The likely reading is that the European Union and Bagratid moved together, which would fit the two having acted in concert before, but nothing here establishes Bagratid's terms, timing or whether it carries a neutrality clause of the kind that pulls a signatory away from Prussia's enemies. Bagratid has been under denunciation and war declarations from Armenia, Byzantium, Georgia and Nunavut through November, so a fresh pact with a nation at war with the Commonwealth and the Soviet Union is worth watching for whether it spreads that alignment. What would settle it: Bagratid's own announcement, or its registry listing Prussia as an ally.",
+  "why_it_matters": "If true, the European Union's pact with Prussia is not a single act but part of a bloc alignment, which changes it from a bilateral courtesy into a coalition position toward a nation at war with the Commonwealth and the Soviet Union.",
+  "links_to_scan_data": [
+    "Bagratid",
+    "Prussia",
+    "European Union"
+  ]
+}
