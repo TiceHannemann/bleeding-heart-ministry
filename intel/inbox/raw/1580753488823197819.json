@@ -1,0 +1,35 @@
+{
+ "message_id": "1580753488823197819",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-11T01:30:49.214Z",
+ "posted_at": "2026-12-11T01:10:00.715000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The nation of Bharat was disbanded**\n\nTags: `nation`\nReported by: @fancyroyal (Credit: @lue)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580753488823197819",
+ "attachments": [
+  {
+   "filename": "image-10.webp",
+   "size": 3746,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580753270425780304/image-10.webp?ex=6b1c9eb4&is=6b1b4d34&hm=a8a5f79c76cdd4b55820dd2802c07c6f30c8bac731da8b5bfde0e59b51d68905&",
+   "saved": "intel/attachments/1580753488823197819-1580753270425780304-image-10.webp"
+  }
+ ],
+ "reactions": 0
+}

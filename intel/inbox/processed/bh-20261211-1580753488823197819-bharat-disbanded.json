@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261211-1580753488823197819-bharat-disbanded",
+  "captured_at": "2026-12-11T01:34:00Z",
+  "type": "merger_or_annexation",
+  "nations": ["Bharat", "Narmada"],
+  "summary": "The nation of Bharat was dissolved on 10 December after its only town, Delhi, transferred to Narmada, leaving the nation with no towns to hold it in being.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-11T01:10:00.715Z",
+  "tags_from_source": ["nation"],
+  "sources": [
+    {
+      "message_id": "1580753488823197819",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580753488823197819",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_message_id": "1580753270425780304",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-11T01:10:00.715Z",
+      "attachment": "intel/attachments/1580753488823197819-1580753270425780304-image-10.webp",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "in-game Towny broadcast, screenshotted",
+    "issuing_authority": "Towny server plugin on Terra Nostra, relayed by The Nostra Times",
+    "key_text": "\"[Towny] The nation Bharat was disbanded!\"",
+    "trigger": "Delhi, Bharat's capital and its only town, left the nation for Narmada; a nation holding no towns is disbanded by the plugin.",
+    "timing": "The broadcast carries no date. The Ministry archive's frames show Delhi under Bharat at 22:05Z on 9 December and no town under Bharat by 22:05Z on 10 December; Delhi's registry record dates its entry into Narmada to 13:07Z on 10 December, and the archive's moves rows record all six of Delhi's residents transferring from Bharat to Narmada at 20:29:46Z that day. The newspaper's post at 01:10Z on 11 December therefore lags the event by roughly half a day.",
+    "reactions": "0",
+    "ocr_notes": "The image is a narrow crop of the chat window with one previous line's descenders cut off at the top; only the single Towny line is legible. No nation tag, date or reporter is visible in the image itself. Namesake warning: the archive's nation list contains no Bharat, but it does contain a one-resident nation called India whose capital town is named Bharat; that town, in India, is a different entity from the dissolved nation, whose capital was Delhi.",
+    "full_transcription": "[Towny] The nation Bharat was disbanded!"
+  },
+  "analyst_notes": "The caption and the outlet's tag (nation) are accurate but carry none of the substance: this was not a war loss but a town walking. Bharat was a one-town nation — Delhi, 200 blocks against a 176-block cap, six residents, mayor Prettyfastturtle, 1,515 gold — so the announcement of dissolution is bookkeeping for the loss of its capital, not the fall of a power. Narmada, which received it, is a substantial state: 189 residents in 65 towns at the 00:05Z scan of 11 December, thirty-second of 261 by residents, capital Sita, king Solasaur, eight allies including India, Sumer, Korea, FE, Angara and Katanga, no enemies, and a non-aggression pact with the Soviet Union signed on 1 December. The direction of the transfer is worth noting for the briefing: Delhi joined a nation eight times its own population's size and with a standing pact with the Union, so the ex-Bharat town has moved from the periphery into a protected bloc. Unsettled: whether the transfer was negotiated or forced is not in the record; Delhi's overclaim (200 blocks against a 176 cap, nation bonus of 80) suggests the town needed a larger nation's claim room, which is an economical explanation before any political one. The check that would settle it is whether any other Delhi resident spoke, or whether Narmada recruited publicly — neither is in this message.",
+  "why_it_matters": "A subcontinent one-town nation has been absorbed by its strongest neighbour without a shot, extending Narmada's reach over the Delhi claim.",
+  "links_to_scan_data": ["Bharat", "Narmada", "India", "Delhi"]
+}
