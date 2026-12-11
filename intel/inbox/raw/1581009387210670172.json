@@ -1,0 +1,28 @@
+{
+ "message_id": "1581009387210670172",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-12-11T18:09:08.426Z",
+ "posted_at": "2026-12-11T18:06:51.645000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "1077048649353277510",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "episcopal-announcements"
+ },
+ "author": {
+  "id": "1567143187661725706",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #episcopal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":DIocese_Salzburg:| @Diocese of Salzburg \n 🇩🇪  | **Missa Cantata**\n \nMass celebrated by @Rev. Canon Majster, PG ICRSS  , the mass starts now\n\nhttps://discord.com/events/688590442157178901/1581006994167431308\n\nSancte Ruperte, ora pro nobis.\n Sancte Virgili, ora pro nobis.\n Sancta Maria, Mater Ecclesiae, ora pro nobis.\n\n✠ His Excellency the Most Reverend TikTak, ICRSS\nBishop of Salzburg\n*Ministrare non ministrari*",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1581009387210670172",
+ "attachments": [],
+ "reactions": 0
+}

@@ -1,0 +1,40 @@
+{
+  "item_id": "bh-20261211-1581020648933953597-huxf-claimblock-town",
+  "captured_at": "2026-12-11T19:22:00Z",
+  "type": "other_intel",
+  "nations": ["PLC", "Italy", "Poland"],
+  "summary": "A town named Huxf, fifty-five chunks, was founded on 11 December 2026 in the Lithuanian borderland nine chunks from Prussia's capital and placed in the nation of PLC, by a founder who is a resident of Italy and the founder of Rome, and it became the stated cause of Poland's declaration of war on Italy the same day.",
+  "confidence": "high",
+  "status": "reported",
+  "importance": 2,
+  "at": "2026-12-11T16:05:10.703Z",
+  "tags_from_source": ["conflict"],
+  "sources": [
+    {
+      "message_id": "1581020648933953597",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581020648933953597",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-11T18:51:36.649000+00:00",
+      "attachment": "intel/attachments/1581020648933953597-1581020423850565714-image-20.png",
+      "extraction": "vision-ocr + Ministry archive town and player records (scan 18:05Z, 11 December)"
+    }
+  ],
+  "evidence": {
+    "document_type": "An earthmc dynmap capture embedded in a Discord denouncement, the town information popup open on the contested settlement and the claim outlines visible around it.",
+    "issuing_authority": "The map is the poster's own evidence, produced by 'Minister Królowania' in the same message that denounces Italy. The town's facts are otherwise the server register's.",
+    "key_text": "Huxf (PLC) — Mayor: Frede — Founded: Dec 11, 2026 — PvP: false — Public: true — Claims: 55 — Balance: 0 gold — Residents: 2.",
+    "trigger": "Not applicable; the town is the act, not a response to one.",
+    "timing": "Registered at 16:05:10Z on 11 December 2026, two hours and forty-six minutes before the denouncement was relayed and two hours before the registry scan that records it. The screenshot shows a mayoralty of 'Frede' and two residents; the 18:05Z scan has 'siliaa' as mayor and one resident, so the map was captured between the founding and the mayoralty change.",
+    "reactions": "None visible.",
+    "ocr_notes": "The town name was read twice at full and cropped resolution and reads 'Huxf' consistently; the register confirms the exact string, so the popup's name is not an OCR artefact. The nation tag reads '(PLC)'. The popup's 'Residents: 2' and 'Mayor: Frede' disagree with the 18:05Z register, which has one resident and mayor 'siliaa'; the difference is an ordinary mayoral change and a resident leaving within three hours of founding, not a misreading, since the chunk count of fifty-five and the founding date agree exactly.",
+    "full_transcription": "Huxf (PLC)\nMayor: Frede\nFounded: Dec 11, 2026\nPvP: false\nPublic: true\nClaims: 55\nBalance: 0 gold\nResidents: 2\n\n(Register, 18:05Z 11 December: nation PLC, mayor siliaa, founder Frede, 1 resident, 55 chunks of a 116 maximum, 42 trusted, balance 0, home block [542,-854])"
+  },
+  "analyst_notes": "This is the physical fact standing behind the declaration, and it deserves its own record because the declaration will be argued about and the town will not. Huxf was registered at 16:05Z on 11 December with fifty-five chunks and forty-two trusted players, in the gap between Prussia's capital Alytus, nine chunks west, and the Commonwealth's Lithuanian cluster — Kaunas twenty-three chunks away, Grodno twenty-five, Vilnius twenty-nine — with Poland's Latinuania twenty-five chunks off and SPQR's Lithuania eighteen. The nearest towns in every direction are PLC's or Prussia's; there is no Polish town touching it.\\n\\nIt entered PLC, which is Italy's ally and Poland's enemy, and its founder Frede is a resident of Italy and the founder of Rome. On the register that is a well-connected hand placing a town in an allied nation's contested borderland, which is a different act from an Italian king planting his own flag: it keeps Italy's own name out of the town's nation column while the ground changes hands. Whether the treasury that paid for fifty-five chunks was Italian is not visible anywhere in the record and is not asserted here.\\n\\nContext for the size of it: PLC has added five towns and six hundred and fifty-two chunks in the nine days to 11 December, and Poland has lost fifteen residents and four towns in the same span. Huxf is one of those five towns, and it is the first to be dropped where Prussia's capital can feel it. Prussia, twelve residents in five towns, founded on 7 December, has grown from four residents in two towns in four days — a young nation expanding into ground that the Commonwealth is also claiming, which is why a single fifty-five-chunk town reads as an encirclement rather than a hamlet.\\n\\nThe check worth running is Huxf's later history: if it switches to another nation, or its mayor changes twice in a week, it is a bridgehead being rotated rather than a settlement; if it grows past a hundred chunks, the claimblock reading is confirmed and Prussia's capital is the target. The forty-two trusted players on a one-resident town are the number to watch — trusted access at that scale is an operating base, not a home.",
+  "why_it_matters": "A fifty-five-chunk town planted by a founder of Rome, in Warsaw's nation, nine chunks from Prussia's capital is the kind of quiet land-taking that precedes a war rather than follows it — and here it preceded the declaration by under three hours.",
+  "links_to_scan_data": ["PLC", "Italy", "Poland", "Prussia", "SPQR", "Huxf", "Alytus", "Varda", "Kaunas", "Grodno", "Vilnius", "Latinuania", "Rome"],
+  "relation": "hostile",
+  "contact": "Frede (founder of Huxf and of Rome, resident of Italy); siliaa (mayor of Huxf at the 18:05Z scan)"
+}

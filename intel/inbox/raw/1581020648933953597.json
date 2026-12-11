@@ -1,0 +1,35 @@
+{
+ "message_id": "1581020648933953597",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-11T19:06:44.581Z",
+ "posted_at": "2026-12-11T18:51:36.649000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Poland declares war on Italy**\n\nTags: `conflict`\nReported by: @fancyroyal",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581020648933953597",
+ "attachments": [
+  {
+   "filename": "image-20.png",
+   "size": 323821,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581020423850565714/image-20.png?ex=6b1d9782&is=6b1c4602&hm=946d5d398e95c2c99983b71dcb32384f95849b0ed435c195813851b9f768d09b&",
+   "saved": "intel/attachments/1581020648933953597-1581020423850565714-image-20.png"
+  }
+ ],
+ "reactions": 0
+}
