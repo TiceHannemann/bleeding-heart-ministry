@@ -1,0 +1,66 @@
+{
+  "item_id": "bh-20261211-1580960881536278569-silesia-joins-workers-union",
+  "captured_at": "2026-12-11T15:57:00Z",
+  "type": "alliance",
+  "nations": [
+    "Silesia"
+  ],
+  "summary": "The Workers Union admitted Silesia as its sixth chapter on 11 December 2026, in a notice posted from the union's own application account that names BillyBJones, the registry's King of Silesia, as the nation's leader and designates it Local 006; the union is the partnership founded on 8 December by Uruguay, Cuba, Amazon, the Czech Republic and Severnaya Zemlya, and no member's ally list records the new chapter as an alliance.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-11T14:54:06.991Z",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1580960881536278569",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580960881536278569",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-11T14:54:06.991Z",
+      "attachment": "intel/attachments/1580960881536278569-1580960545069338674-image.jpeg",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A cropped screenshot of one Discord post in the dark client, 82 KB as a JPEG, bearing the display name 'OSHA' in an orange role colour with a blue APP badge, an avatar of a worker in a hard hat and safety glasses inside a cog, laurel leaves and a banner reading OSHA, a client clock at 13:32, a megaphone glyph before the heading 'From the Board', four lines of body text, and a decorative tear-off calendar reading JUL 17. It has no letterhead, no seal, no article, no signature and no date line: a membership notice from a union's bot account, not an instrument.",
+    "issuing_authority": "An application account displaying as 'OSHA', the union's own announcement bot, whose avatar and banner take the American workplace-safety agency's acronym as a joke; the post is made by no named player. The outlet's caption credits @shadowwface, the Discord handle of ShadowFace_, king of the Czech Republic and the account that posted the union's founding charter on 8 December, which places the material with the Czech crown. The Silesian side is named rather than speaking: the notice announces that @BillyBJones has brought the nation in, and the registry at 14:05:04Z has BillyBJones as King of Silesia at its capital Zakopane.",
+    "key_text": "\"From the Board\" / \"The nation of Silesia joins the Union, led by @BillyBJones\" / \"Silesia has joined the union as Local 006 · Silesia. Welcome to the crew!\" / \"Days without an accident: let's keep counting.\" Outlet caption: \"Silesia has joined the Workers Union\" — \"Tags: alliance\" — \"Reported by: @jinvinho (Credit: @shadowwface)\".",
+    "trigger": "No cause is recited. The notice names no grievance, no threat, no war, no treaty and no counterparty outside the union; it is a welcome in the idiom of a trade-union branch admitting a shop, and the only other line is the safety slogan.",
+    "timing": "Posted 14:54:06.991Z on 11 December 2026 and relayed by the outlet in the same minute; the screenshot's own clock reads 13:32, which fits a client at UTC+1 and would put the union's post at about 12:32Z, two hours before the outlet carried it. The registry scan used here is stamped 14:05:04.464Z, forty-nine minutes before the outlet's copy, so the nation's size and alliances are confirmed by a reading independent of the document. The union itself was founded on 8 December, three days and ten hours before.",
+    "reactions": "The relayed copy carries no reactions; the screenshot is cropped above the reaction bar, so the reception cannot be read.",
+    "ocr_notes": "The image was read whole and again in a crop of the message body; both passes agree on the heading, the four body lines, 'Local 006' and the mentioned handle. Three points belong on the record. First, 'OSHA' is a display name on an application account and not a person, so it cannot be resolved to a registry player. Second, the calendar glyph at the foot reads JUL 17, which cannot be reconciled with an 11 December post and appears nowhere else in the notice; it is treated as decoration of the bot's template and not as a date. Third, the tighter crop cuts the right margin, truncating 'the Union' to 'the U' and 'let's keep counting' mid-sentence; the full lines come from the uncropped pass and agree with the caption.",
+    "full_transcription": "OSHA  APP  13:32\n\n[From the Board]\nThe nation of Silesia joins the Union, led by\n@BillyBJones\nSilesia has joined the union as Local 006 · Silesia. Welcome to the crew!\nDays without an accident: let's keep counting.\n[JUL 17 calendar glyph]\n\n[Outlet caption, relayed via #chat-a]\nSilesia has joined the Workers Union\n\nTags: alliance\nReported by: @jinvinho (Credit: @shadowwface)"
+  },
+  "analyst_notes": "What is established. A notice from the union's own account, in the union's own house style, admitting Silesia as a numbered local and naming the man the registry shows as its king. The registry at 14:05:04Z confirms Silesia as a nation of forty residents in seven towns, balance zero, public, open and neutral, board 'NIECH SLASK ZYJE NA ZAWSZE', no Discord link, with BillyBJones as king at Zakopane. Document and register agree on the party and on its ruler, so confidence in the event is high. What is not established is any obligation: there is no text of membership, no article, no term, no subscription, no defence undertaking and no withdrawal procedure, either in the notice or in the charter this relay holds from 8 December. The 'Local 006' numbering is the only structural information in it, and the inference it invites — five founding locals for the five founding nations, Silesia the sixth — is an inference and not a statement, though it fits the charter's provision for a Local chapter and Stewards for each member nation.\n\nWhich side pulled. The union was founded on 8 December by Uruguay, Cuba, Amazon, the Czech Republic and Severnaya Zemlya, and the relay's item on its public launch asked whether any growth would come from Amazon's Pacific side or from the Czech Republic's European one. The answer is the Czech side, and unambiguously so: the new member is the Czech Republic's own Silesian borderland, carved out of it three days earlier in a single minute of town transfers, still on Prague's ally list, and the credit for the notice runs to the Czech crown. Uruguay's king remains the union's recruiting voice and Amazon its weight, but its first expansion is Prague's client rather than Amazon's.\n\nWhat the registry says about the union, and does not. This settles the check the founding item set. None of the five founders lists Silesia among its allies in the 14:05Z scan, and Silesia lists none of the five except the Czech Republic — an edge that predates the union by three days and belongs to the partition rather than the partnership. Amazon carries Uruguay, Cuba and Severnaya Zemlya; Cuba carries Amazon, the Czech Republic and Severnaya Zemlya; the Czech Republic carries Cuba, Germany, Ostafrika, Genoa, AC and Silesia; Uruguay carries Amazon and Australia; Severnaya Zemlya carries Cuba and Amazon. The union's unregistered pairs are still unregistered a week on, so membership of the Workers Union is nowhere an alliance in the game's own record. A minister should read this as a cooperative gaining a chapter, not a bloc gaining a member; the outlet's own tag of 'alliance' is the outlet's classification, not the register's.\n\nThe member is in mid-collapse, and that is the consequential part. Silesia stood at 69 residents in four towns on 8 December, 70 in six on the 9th, 71 in seven on the 10th, and 40 in seven at the 14:05Z scan on the 11th. The fall is one town: Pogorzyce, 33 residents, whose mayor was 3LeVi — Silesia's Chancellor in the registry and its self-styled Prime Minister in its own announcement of 8 December — moved to the Netherlands at about 08:30Z on 11 December, taking some thirty players with it. Pogorzyce's flag history is the context: Netherlands, SPQR, Italy, Silesia inside a week, and by the relay's earlier count sixteen switches in a month. So the nation that joined the union at midday had hours earlier lost its largest town and the minister who ran it, and now holds thirty of its forty residents in Zakopane alone, with five towns of one or two people around it. Joining a labour cooperative in that hour is better read as a search for standing and for a banner than as a gain for the union: a chapter of a forty-person state with a balance of zero is not reinforcement. The new member's alignments also point elsewhere — Namibia, the Czech Republic, AC, Prussia and Sahara as allies, Bagratid as its declared enemy, and Bagratid's king Tldigi among its outlaws — while Prussia, its new ally, carries Bagratid and the European Union as allies of its own. Silesia has moved toward the Prussia and European Union axis while fighting a nation that axis protects, a contradiction its forty residents cannot hold for long.\n\nWhat to watch. Whether any founder adds Silesia to its ally list, which would turn a chapter into a treaty; whether Pogorzyce returns, or its thirty players are absorbed by the Netherlands and Silesia's headcount falls again; whether a seventh local follows and from where, since a second European client would make the union Prague's instrument while a Pacific one would make it LakeFish's; and whether the union's bot account ever posts anything that carries an obligation, at which point the cooperative becomes something a minister has to price.",
+  "why_it_matters": "The Workers Union has taken its first member beyond the five founders, and it is the Czech crown's own client — a state that lost its largest town and half its people the same morning — so the union has gained a chapter and a problem rather than a recruit.",
+  "links_to_scan_data": [
+    "Silesia",
+    "Czech_Republic",
+    "Uruguay",
+    "Cuba",
+    "Amazon",
+    "Severnaya_Zemlya",
+    "Netherlands",
+    "Prussia",
+    "Bagratid",
+    "Namibia",
+    "AC",
+    "Sahara",
+    "Pogorzyce",
+    "Zakopane",
+    "Moravia",
+    "Katowlce",
+    "BillyBJones",
+    "3LeVi",
+    "ShadowFace_",
+    "Tldigi",
+    "LakeFish19"
+  ],
+  "contact": "BillyBJones (in-game; King of Silesia at Zakopane, named in the notice as the nation's leader)"
+}

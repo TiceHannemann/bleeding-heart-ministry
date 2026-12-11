@@ -1,0 +1,35 @@
+{
+ "message_id": "1580960881536278569",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-11T15:54:50.494Z",
+ "posted_at": "2026-12-11T14:54:06.991000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Silesia has joined the Workers Union**\n\nTags: `alliance`\nReported by: @jinvinho (Credit: @shadowwface)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1580960881536278569",
+ "attachments": [
+  {
+   "filename": "image.jpeg",
+   "size": 81665,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1580960545069338674/image.jpeg?ex=6b1d5fbe&is=6b1c0e3e&hm=d312d12d4a7ee30c7705141c128d619787cb368f99c41e79d4a05f02d1b34c2a&",
+   "saved": "intel/attachments/1580960881536278569-1580960545069338674-image.jpeg"
+  }
+ ],
+ "reactions": 0
+}
