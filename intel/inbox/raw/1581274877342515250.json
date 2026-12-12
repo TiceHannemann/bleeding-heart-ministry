@@ -1,0 +1,35 @@
+{
+ "message_id": "1581274877342515250",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-12T11:48:52.846Z",
+ "posted_at": "2026-12-12T11:41:49.425000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The European Union cancels its NAP with Mojave**\n\nTags: `alliance`\nReported by: @jinvinho (Credit: @chef_stokes)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581274877342515250",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 318824,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581274657120714894/image.png?ex=6b1e8448&is=6b1d32c8&hm=c590e07dc35acb9d121b6f5fec6c49b1b91e805f670747b6df610a05d9e59618&",
+   "saved": "intel/attachments/1581274877342515250-1581274657120714894-image.png"
+  }
+ ],
+ "reactions": 0
+}
