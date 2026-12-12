@@ -1,0 +1,55 @@
+{
+  "item_id": "bh-20261212-1581395741572603988-sumer-vizier-gh0st666",
+  "captured_at": "2026-12-12T20:20:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Sumer"
+  ],
+  "summary": "Sumer promoted Gh0stTripleSix, founder and mayor of the Sumerian town of Taji, to the office of Vizier on 12 December 2026, in a one-line notice carried by the Kingdom's own announcements channel.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-12T19:42:05.703Z",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1581395741572603988",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581395741572603988",
+      "origin": "Kingdom of Sumer #announcements",
+      "origin_guild_id": "1512334178094678137",
+      "origin_message_id": "1581395741572603988",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-12T19:42:05.703000+00:00",
+      "extraction": "relay-text — no attachment on the message; the caption is the whole document"
+    }
+  ],
+  "evidence": {
+    "document_type": "One-line promotion notice posted by the Kingdom of Sumer in its own announcements channel and mirrored into the collection server by channel-follow. No image, no letterhead, no signed instrument.",
+    "issuing_authority": "The Kingdom of Sumer, posted through the announcements-channel webhook ('Kingdom of Sumer #announcements'), so the individual author is not shown.",
+    "key_text": "\"@Royal News Promotion alert! :Alert:\" — \"@Gh0st666 | Taji --> Vizier\"",
+    "trigger": "None stated. The notice names the man, the town and the office; no portfolio, no cause, no predecessor, no ceremony.",
+    "timing": "Posted at 19:42:05 UTC on 12 December 2026 and staged by the relay thirty-three minutes later. It is the first Sumerian appointment this relay has recorded since Avesa_Vulpe was named Grand Vizier on 16 November 2026, a gap of twenty-six days.",
+    "reactions": "Zero at capture; the post was half an hour old when mirrored, so this is latency rather than indifference.",
+    "ocr_notes": "No image was attached, so nothing was OCR'd and no letterform is in question; the evidence is the relay's own transcription of the message text. Two readings are recorded. First, the display-name convention in this community is 'name | town' (KataSheep | Agrabah, Avesa_Vulpe | Lagash), so the line reads as 'Gh0st666, of Taji, promoted to Vizier'; the registry confirms Taji as a Sumer town and its mayor as Gh0stTripleSix, so the Discord handle '@Gh0st666' is identified with the account Gh0stTripleSix as probable rather than exact — the strings differ, and 'Gh0st666' returns no account in a full-name search of the 12 December scan. Second, ':Alert:' is Discord's normalisation of the warning emoji in the notice template, not a substantive marking. The '@Royal News' mention is a routing artifact of the template, not a second recipient.",
+    "full_transcription": "@Royal News Promotion alert! :Alert:\n\n@Gh0st666 | Taji --> Vizier\n\nSource: Kingdom of Sumer #announcements, relayed to #chat-a at 19:42:05.703Z on 12 December 2026, no attachment."
+  },
+  "analyst_notes": "Claim against knowledge. What the notice establishes: Sumer's own announcements channel carried, on 12 December 2026, a promotion of the account behind the town of Taji to the office of Vizier. The registry scan of 12 December 2026, 20:05Z — twenty-three minutes after the post — settles the town: Taji is a Sumer town of three residents and 2,044 blocks, founded 4 November 2026, its founder and mayor Gh0stTripleSix, at home block 991/-275. What it does not establish: the string in the notice is '@Gh0st666', not 'Gh0stTripleSix'; no account of that name exists in the scan, so the identification rests on the town match, the office pattern and the coincidence of the digits, and is recorded as probable. Second, the office itself is not a game rank. Sumer's registry rank fields at the same scan read Chancellor (Andariyen, Mine_bee, Avesa_Vulpe), Treasurer (empty), Colonist (eleven accounts, including Oscario01 and Arsonixum), Diplomat (empty); there is no Vizier rank in the game and Gh0stTripleSix holds none of the four that exist. 'Vizier' is therefore a court or Discord-side title, as it was for the earlier notices this relay has recorded (KataSheep, 7 November; Avesa_Vulpe as Grand Vizier, 16 November), and the promotion confers standing in the Kingdom's councils rather than any Towny power. The check that would settle the portfolio is the next change to Sumer's rank lists or a further notice naming Taji or a duty.\n\nWhat has changed on the board around this notice, from the same scan. Sumer now stands at 219 residents in 28 towns, capital Agrabah (69 residents), its crown Andakira; its registered allies are nine — Nubia, Songhai, Narmada, Egypt, Angola, Mali, Arabia, Kush and Katanga — and its registered enemies list is empty. That last point is a change worth recording: this relay's November items carried Saudi_Arabia as Sumer's registered enemy, and the current scan carries no enemy at all while giving Arabia an allied entry. The relay's earlier judgement that the quarrel with Saudi_Arabia ran one way — Persia listing Sumer, Sumer listing Saudi_Arabia — should not be carried forward as current without a fresh read; the registry now shows Sumer with no enemy list, which is either a settlement, a delisting, or an artefact of ranking, and none of the three is established here.\n\nWhy the appointment of a three-resident frontier town's mayor matters at all: Sumer's bench has thinned in the record this autumn — Oscario, KataSheep and Avesa_Vulpe were all raised to minister-level office inside three weeks in November, and nothing has been recorded since. A new Vizier three weeks later, drawn from a small town rather than the capital, is consistent with a court still filling seats rather than one consolidating them, and it adds a reachable name to the contact register for a nation that borders the Kingdom's own sphere. It is not evidence of a policy change, and no posture toward any other nation is announced.",
+  "why_it_matters": "Sumer has named a fourth minister-level officer since November, and done it from a small frontier town rather than the capital, adding a reachable name to the court's register while its registered enemy list has gone empty.",
+  "links_to_scan_data": [
+    "Sumer",
+    "Taji",
+    "Agrabah",
+    "Andakira",
+    "Gh0stTripleSix",
+    "Gh0st666",
+    "Mine_bee",
+    "Avesa_Vulpe",
+    "Oscario01",
+    "Arsonixum",
+    "Threnodie",
+    "Saudi_Arabia",
+    "Arabia",
+    "Nubia"
+  ],
+  "contact": "Gh0stTripleSix (in-game), founder and mayor of the Sumer town of Taji, 3 residents, 2,044 blocks, founded 4 November 2026, styled Vizier in the notice of 12 December 2026 under the Discord handle '@Gh0st666'. The crown of Sumer remains Andakira, capital Agrabah."
+}
