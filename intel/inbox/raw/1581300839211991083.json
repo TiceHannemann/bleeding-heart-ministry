@@ -1,0 +1,35 @@
+{
+ "message_id": "1581300839211991083",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-12T13:59:53.162Z",
+ "posted_at": "2026-12-12T13:24:59.217000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Prussia cancels its NAP with Mojave.**\n\nTags: `alliance`\nReported by: @fancyroyal (Credit: @speedyx63)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581300839211991083",
+ "attachments": [
+  {
+   "filename": "image-12.webp",
+   "size": 32671,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581300589097259199/image-12.webp?ex=6b1e9c6f&is=6b1d4aef&hm=d3267543b15bf565a245f186112c2f45f1ebbdf39b7e6d367de0b2655f3a2d83&",
+   "saved": "intel/attachments/1581300839211991083-1581300589097259199-image-12.webp"
+  }
+ ],
+ "reactions": 0
+}

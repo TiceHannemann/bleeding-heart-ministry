@@ -1,0 +1,28 @@
+{
+ "message_id": "1581301120427499601",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-12-12T13:59:53.983Z",
+ "posted_at": "2026-12-12T13:26:06.264000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "1077048649353277510",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "episcopal-announcements"
+ },
+ "author": {
+  "id": "1567143187661725706",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #episcopal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":Holy_See: | @Diocese of Rome  \n:Coat_of_Arms_ICRSS: | @ICRSS \n🇻🇦 | **Solemn High Mass in Rome**\n\nLaudetur Iesus Christus et Maria semper Virgo\nCarissimi fratres et sorores in Christo,\n\nToday on the Saturday after the second Sunday of Advent @Rev. Canon Majster, PG ICRSS  will celebrate a Solemn High Mass in the Church of St. Catherine in rome for the whole Institute, along with the faithful and clergy of the Diocese of Rome. Everyone is invited to attend this beatifull ceremony.\nhttps://discord.com/events/688590442157178901/1581274620496052284\n\n✠ His Excellency the Most Reverend TikTak, ICRSS\nBishop of Salzburg \nVicar General of the ICRSS\n*Ministrare non ministrari*",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1581301120427499601",
+ "attachments": [],
+ "reactions": 0
+}
