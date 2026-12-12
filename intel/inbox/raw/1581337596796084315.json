@@ -1,0 +1,41 @@
+{
+ "message_id": "1581337596796084315",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-12T16:07:15.894Z",
+ "posted_at": "2026-12-12T15:51:02.908000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Liao and European Union formed an alliance**\n\nTags: `alliance`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581337596796084315",
+ "attachments": [
+  {
+   "filename": "Screenshot_20261212_234753_Discord.jpg",
+   "size": 464702,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581337279287263312/Screenshot_20261212_234753_Discord.jpg?ex=6b1ebe9b&is=6b1d6d1b&hm=930f2423521b892746d6b9c05f862cd2ca57a98eb98a4c8809fc87c4f0d16ae9&",
+   "saved": "intel/attachments/1581337596796084315-1581337279287263312-Screenshot_20261212_234753_Discord.jpg"
+  },
+  {
+   "filename": "image.png",
+   "size": 2457543,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581337279627272304/image.png?ex=6b1ebe9b&is=6b1d6d1b&hm=2d5e1bce88751cd9abc2318af6a92a8fcb1fa00fa7bf480f2fd9987a13b4c930&",
+   "saved": "intel/attachments/1581337596796084315-1581337279627272304-image.png"
+  }
+ ],
+ "reactions": 0
+}
