@@ -1,0 +1,37 @@
+{
+ "item_id": "bh-20261212-1581439692962922627-slovakia-expelled-workers-union",
+ "captured_at": "2026-12-12T23:30:00Z",
+ "type": "alliance",
+ "nations": ["Slovakia"],
+ "summary": "Slovakia was expelled from the Workers Union on 12 December 2026, the union's board announcing that the nation had stolen from a funding member and that the union does not associate with such conduct.",
+ "confidence": "high",
+ "status": "announced_officially",
+ "importance": 2,
+ "at": "2026-12-12T22:36:44.531Z",
+ "tags_from_source": ["alliance"],
+ "sources": [{
+  "message_id": "1581439692962922627",
+  "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581439692962922627",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1464009020963557542",
+  "relayed_via": "#chat-a",
+  "posted_at": "2026-12-12T22:36:44.531000+00:00",
+  "attachment": "intel/attachments/1581439692962922627-1581439269690413258-image.png",
+  "extraction": "vision-ocr"
+ }],
+ "evidence": {
+  "document_type": "Discord announcement posted by an application account, 'OSHA', on behalf of the board of the Workers Union; a plain-text bulletin of four lines with the union's logo as its avatar.",
+  "issuing_authority": "The Board of the Workers Union, published through the OSHA application account. The Workers Union is not a nation in the registry; it is an alliance body with no registry presence of its own.",
+  "key_text": "\"The nation of Slovakia (former Silesia) is kicked from the Workers Union after stealing from a Funding member. The Workers Union doesnt associate with such beheviors.\"",
+  "trigger": "Theft from a member the union describes as a funding member.",
+  "timing": "Posted at 21:29 on the screenshot's own clock; the relay records 22:36:44Z. The screenshot carries only a wall-clock time with no date or timezone, so it cannot be reconciled against UTC and is left unlocated.",
+  "reactions": "One heart reaction.",
+  "ocr_notes": "The last word is misspelt in the original and reads either 'beheviors' or 'behevior' between reads; it is reproduced as printed. 'former Silesia' is printed as 'former' without a hyphen.",
+  "full_transcription": "OSHA [APP] 21:29\n📢 From the Board\nThe nation of Slovakia (former Silesia) is kicked from the Workers Union after stealing from a Funding member. The Workers Union doesnt associate with such beheviors.\n❤️ 1"
+ },
+ "analyst_notes": "The expulsion is a reputational sanction, not a material one: no territory, treaty obligation or trade term is named, and the Workers Union has no standing in the registry. Its weight comes from what it corroborates. Slovakia is the Silesian polity under a new name - the archive's population moves log records a Zakopane resident transferring from nation 'Silesia' to nation 'Slovakia', the registry lists Slovakia's capital as Zakopane and its national board as 'NIECH SLASK ZYJE NA ZAWSZE' (Long live Silesia), and the nation was registered only on 8 December 2026 at 74 residents and eight towns. The same evening Slovakia was announced as a member of the Lechian Empire, so the sequence reads as a nation that had already abandoned one patron being formally shown the door by another body. What would settle whether the theft is believed elsewhere is whether other union members attach sanctions; none had within the hour.",
+ "why_it_matters": "A small, exposed nation was expelled from an alliance bloc by name for theft on the same evening it joined a new patron, which tells the briefings where Slovakia now stands and who will not defend it.",
+ "links_to_scan_data": ["Slovakia", "Czech_Republic"],
+ "relation": "ended"
+}

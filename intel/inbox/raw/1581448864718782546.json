@@ -1,0 +1,35 @@
+{
+ "message_id": "1581448864718782546",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-12T23:21:55.616Z",
+ "posted_at": "2026-12-12T23:13:11.248000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Greece and the Netherlands Sign an Alliance**\n\nTags: `alliance`\nReported by: @hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581448864718782546",
+ "attachments": [
+  {
+   "filename": "IMG_8468.webp",
+   "size": 686006,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581448681100415056/IMG_8468.webp?ex=6b1f265b&is=6b1dd4db&hm=142baba1786e752c4adbb105fb197e8a6410fce7a154b4c138e65df8fb729f4c&",
+   "saved": "intel/attachments/1581448864718782546-1581448681100415056-IMG_8468.webp"
+  }
+ ],
+ "reactions": 0
+}

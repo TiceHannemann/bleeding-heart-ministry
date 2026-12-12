@@ -1,0 +1,37 @@
+{
+ "item_id": "bh-20261212-1581440234191855667-czech-republic-cancels-slovakia-alliance",
+ "captured_at": "2026-12-12T23:30:00Z",
+ "type": "alliance",
+ "nations": ["Czech_Republic", "Slovakia"],
+ "summary": "Czech_Republic cancelled its alliance with Silesia, now Slovakia, on 12 December 2026, its king accusing the Silesians of stealing his collection of decorative heads and cutting ties with the Polish-Lithuanian Commonwealth at the same time, then raising signs in-game urging Silesian residents to defect to Czech_Republic and to the Czech town of Olomouc.",
+ "confidence": "high",
+ "status": "announced_officially",
+ "importance": 3,
+ "at": "2026-12-12T22:38:53.570Z",
+ "tags_from_source": ["alliance"],
+ "sources": [{
+  "message_id": "1581440234191855667",
+  "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581440234191855667",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1464009020963557542",
+  "relayed_via": "#chat-a",
+  "posted_at": "2026-12-12T22:38:53.570000+00:00",
+  "attachment": "intel/attachments/1581440234191855667-1581439862853079272-Screenshot_2026-12-12_173326.png",
+  "extraction": "vision-ocr"
+ }],
+ "evidence": {
+  "document_type": "Screenshot of two Discord posts by the same account, 'shadow', carrying a role badge reading 'BULK': a written 'International announcement' and, below it, an in-game screenshot of three wooden signs planted around an armoured figure in a town square, which is a recruitment monument rather than a document.",
+  "issuing_authority": "The account 'shadow' is, on the registry's evidence, ShadowFace_, king of Czech_Republic (111 residents, 27 towns, capital Czech, registered 26 August 2026). The identification is probable rather than certain: the display name is a prefix of the account name and the poster speaks as the nation's sovereign.",
+  "key_text": "\"The Nation of Silesia is officially not wanted in the Czech Republic after cold bloodedly stealing all my heads and shit. We cancel the alliance and also dont fw with plc anymore. This isnt a war declaration.\" Signs: \"/n leave silesia and /n join czech_republic\"; \"Kill count: 2 / Dumbass silesian / betraying rat\"; \"/t leave zakopane /t join Olomouc\".",
+  "trigger": "Theft of the king's collection of decorative player heads.",
+  "timing": "The written announcement is stamped 11:50 AM and the monument at 12:41 PM on the screenshot's own clock; the relay records the relayed post at 22:38:53Z. The screenshot gives wall-clock times with no date or timezone, so they are left unlocated.",
+  "reactions": "Two hearts on the announcement; three hearts and one laughing reaction on the monument.",
+  "ocr_notes": "The left-hand sign is read one way as '/n leave silesia' and another as '/t leave silesia'; the command that would follow the printed '/n join czech_republic' is the national one, but the town form cannot be excluded and both readings are preserved here rather than one chosen. The named player on the centre sign is read as 'BillyBJones' on the first pass and 'Kily0Jones' on the second; the identity is unsettled and is not used in the item. 'plc' appears in lower case in the original.",
+  "full_transcription": "shadow [✦ BULK] 11:50 AM\nInternational announcement\nThe Nation of Silesia is officially not wanted in the Czech Republic after cold bloodedly stealing all my heads and shit.\nWe cancel the alliance and also dont fw with plc anymore. This isnt a war declaration.\nFuck yall\n@everyone (edited)\n❤️ 2\n\nshadow [✦ BULK] 12:41 PM\n[in-game screenshot: armoured figure holding an enchanted diamond sword and a banner shield, standing in rain before a monument; F3 chunk borders visible]\nLeft sign: Please do /n leave silesia and /n join czech_republic\nCentre sign: BillyBJones / Kill count: 2 / Dumbass silesian / betraying rat\nRight sign: Or do /t leave zakopane /t join Olomouc\n❤️ 3  😆 1"
+ },
+ "analyst_notes": "This is the grievance behind the evening's realignment, and the registry corroborates it: Czech_Republic now carries Slovakia in its enemies list, while Slovakia's own list carries only the Polish-Lithuanian Commonwealth, so the enmity is so far one-directional - Prague has declared it, Bratislava has not answered. The monument is aimed at the capital: Zakopane is Slovakia's capital in the registry and holds its king, and Olomouc is a Czech_Republic town that took a Bavarian resident in the same day's moves log, so the sign is a standing invitation to walk out of the Slovak state rather than a slogan. The king's line about the Polish-Lithuanian Commonwealth matters separately: PLC is the largest nation in the region at 505 residents and 162 towns, allied to France, Italy, Denmark and Yugoslavia, and Prague has now publicly distanced itself from it while its own ally list holds Germany, Cuba, Ostafrika, Genoa, AC and Hawaii. The express denial that this is a war declaration is worth noting because the two signatories of the later Lechian announcement would claim the Czech state had been dismantled within hours.",
+ "why_it_matters": "A crowned king publicly dissolved an alliance and opened a defection campaign against his neighbour's capital on the same day that neighbour joined an empire, which is the local quarrel that the larger alignment news sits on top of.",
+ "links_to_scan_data": ["Czech_Republic", "Slovakia", "PLC", "Poland"],
+ "relation": "ended"
+}

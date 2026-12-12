@@ -1,0 +1,37 @@
+{
+ "item_id": "bh-20261212-1581448864718782546-greece-netherlands-alliance",
+ "captured_at": "2026-12-12T23:30:00Z",
+ "type": "alliance",
+ "nations": ["Greece", "Netherlands"],
+ "summary": "Greece and the Netherlands signed a treaty of alliance on 12 December 2026 binding each to respect the other's sovereignty, territorial integrity and claims, to condemn and answer hostile action against the other, and to abstain from funding the other's enemies or blocking its claims.",
+ "confidence": "high",
+ "status": "announced_officially",
+ "importance": 4,
+ "at": "2026-12-12T23:13:11.248Z",
+ "tags_from_source": ["alliance"],
+ "sources": [{
+  "message_id": "1581448864718782546",
+  "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581448864718782546",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1464009020963557542",
+  "relayed_via": "#chat-a",
+  "posted_at": "2026-12-12T23:13:11.248000+00:00",
+  "attachment": "intel/attachments/1581448864718782546-1581448681100415056-IMG_8468.webp",
+  "extraction": "vision-ocr"
+ }],
+ "evidence": {
+  "document_type": "A designed treaty document in the style of aged parchment with a ruled border and calligraphic corners, the greater arms of the Netherlands at the head left and the arms of Greece at the head right, four numbered articles and two signature lines.",
+  "issuing_authority": "Signed by Addychi01 as 'De Nederlandse vertegenwoordiger' (the Dutch representative) and by BlolGR as 'Ο Έλληνας εκπρόσωπος' (the Greek representative). Neither is a head of state in the registry - the Netherlands' king is MattieMirakel and Greece's is Manoia - and both signers are confirmed only as residents of their nations, so the treaty is signed by envoys and not by the crowns.",
+  "key_text": "Article 1: \"Both nations affirm and respect their sovereignty, territorial integrity and claims.\" Article 2: \"Both nations condemn any hostile action committed to the other nation and are committed to help each other in the event of one.\" Article 3: \"Both nations agree to not partake in any hostilities that could harm or sabotage the other, such as funding enemies and claim blocking.\" Article 4: free movement and membership across each other's lands.",
+  "trigger": "Not stated; the document is a standing alliance rather than a response to an event.",
+  "timing": "Dated 11/12/2026 on its face and relayed at 23:13:11Z on 12 December, so it is dated the day before it was published.",
+  "reactions": "None visible.",
+  "ocr_notes": "The date is printed as '11/12/2026' with no month name; it is read as 11 December 2026 on the European order used throughout the document's Dutch and Greek lettering, and is recorded as dated rather than as an event time. The Greek signature line is split over two lines in the original. Article 2's commitment is to 'help each other in the event of one' - the antecedent is the hostile action, and the document does not promise a declaration of war.",
+  "full_transcription": "JE MAINTIENDRAI\n\nTREATY OF GRECO-DUTCH ALLIANCE 11/12/2026\n\nArticle 1:\nBoth nations affirm and respect their sovereignty, territorial integrity and claims.\n\nArticle 2:\nBoth nations condemn any hostile action committed to the other nation and are committed to help each other in the event of one.\n\nArticle 3:\nBoth nations agree to not partake in any hostilities that could harm or sabotage the other, such as funding enemies and claim blocking.\n\nArticle 4:\nBoth nation members are permitted to freely become a member and travel through the other nation's lands for as long as it doesn't contradict any article of this treaty.\n\nAddychi01\nDe Nederlandse vertegenwoordiger\n\nBlolGR\nΟ Έλληνας\nεκπρόσωπος"
+ },
+ "analyst_notes": "This is the day's most consequential accord because of who signed rather than what it says: the Netherlands is 484 residents across 97 towns and Greece 328 across 69, so the two together are 812 residents and 166 towns - a bloc of the same order as France after its absorption of Byzantium. The registry at 22:05:07Z does not yet show the tie: the Netherlands lists Denmark, Brazil, Poland, Eire, Tang, Sahul, Ethiopia and Korea as allies and Greece lists Han, NewCaledonia, Georgia, Ottomans and Yugoslavia, with neither naming the other, so the treaty is signed and published but not yet registered - the next scan is the check that settles it. Article 2 is not decorative: the Netherlands carries Ireland, Germany, the United Kingdom and Belgium in its enemies list, which means a Greek obligation to answer hostile action against the Dutch is a live commitment rather than a hypothetical. It also joins Greece's eastern consolidation to the Dutch-Polish western grouping, since the Netherlands is allied to Poland (47 residents, 18 towns, at enmity with PLC and Czech_Republic). The title is styled 'Greco-Dutch' with the Dutch arms given the left-hand position, which is the senior place in a bilateral document and suggests who drafted it.",
+ "why_it_matters": "The two largest nations of western and south-eastern Europe put a mutual-defence clause in writing on the same evening France became the server's largest power, which is the first counterweight to appear.",
+ "links_to_scan_data": ["Greece", "Netherlands", "Poland", "France"],
+ "relation": "formed"
+}

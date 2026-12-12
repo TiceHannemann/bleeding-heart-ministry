@@ -1,0 +1,35 @@
+{
+ "message_id": "1581440234191855667",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-12T23:21:55.196Z",
+ "posted_at": "2026-12-12T22:38:53.570000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The Czech Empire is disbanded**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @shadowwface)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581440234191855667",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-12_173326.png",
+   "size": 292233,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581439862853079272/Screenshot_2026-12-12_173326.png?ex=6b1f1e25&is=6b1dcca5&hm=c96b0c890b651f7fe9a34cbdd2de4ca35f1fc372b995ddba9b55bb9db1a91d47&",
+   "saved": "intel/attachments/1581440234191855667-1581439862853079272-Screenshot_2026-12-12_173326.png"
+  }
+ ],
+ "reactions": 0
+}

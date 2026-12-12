@@ -1,0 +1,37 @@
+{
+ "item_id": "bh-20261212-1581441738852278284-slovakia-joins-lechian-empire",
+ "captured_at": "2026-12-12T23:30:00Z",
+ "type": "merger_or_annexation",
+ "nations": ["Slovakia"],
+ "summary": "Slovakia entered the Lechian Empire on 12 December 2026, the accession announced publicly by the empire's minister of reigning, who stated in the same post that the Czech Empire had thereby been dismantled.",
+ "confidence": "moderate",
+ "status": "announced_officially",
+ "importance": 3,
+ "at": "2026-12-12T22:44:52.309Z",
+ "tags_from_source": ["alliance"],
+ "sources": [{
+  "message_id": "1581441738852278284",
+  "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581441738852278284",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1464009020963557542",
+  "relayed_via": "#chat-a",
+  "posted_at": "2026-12-12T22:44:52.309000+00:00",
+  "attachment": "intel/attachments/1581441738852278284-1581441574150344906-Screenshot_2026-12-12_173853.png",
+  "extraction": "vision-ocr"
+ }],
+ "evidence": {
+  "document_type": "Screenshot of a single Discord post in a nation server, carrying a role badge reading 'PZ' and a Slovak and a red-and-gold sunburst flag, with an @everyone ping; three lines of prose and no treaty text, articles or signatures.",
+  "issuing_authority": "An account styled 'Minister Królowania' - minister of reigning - announced on behalf of the Lechian Empire. The post names 'minister słowacji' as Slovakia's leader, which does not match the registry: Slovakia's king is 3meraldK, so the Slovak 'minister' is either an office under the crown or a title used in the empire's own hierarchy.",
+  "key_text": "\"New nation just joined Lechian Empire! It's Slovakia led by @minister słowacji ! By this, we announce, that czech Empire is dismantled!\"",
+  "trigger": "Slovakia's accession to the Lechian Empire.",
+  "timing": "Posted at 4:50 PM on the screenshot's own clock; the relay records 22:44:52Z. No date or timezone is shown, so the timestamp is left unlocated.",
+  "reactions": "None visible.",
+  "ocr_notes": "The account handle is Polish and is reproduced as printed, including the diacritic; the mention '@minister słowacji' is likewise as printed. 'czech Empire' is printed with a lower-case 'c'. The flag glyphs are described, not transcribed.",
+  "full_transcription": "Minister Królowania [💀PZ] 4:50 PM\nNew nation just joined Lechian Empire! It's Slovakia led by @minister słowacji !\nBy this, we announce, that czech Empire is dismantled!\n@everyone\n🇸🇰 [red-and-gold sunburst flag emoji]"
+ },
+ "analyst_notes": "The claim that the Czech Empire has been dismantled is not supported by anything in the record and is contradicted by the registry: the 22:05:07Z scan, taken within roughly a quarter of an hour of this post, lists Czech_Republic alive at 111 residents and 27 towns under ShadowFace_, with its capital at Czech. The same king had posted hours earlier that his cancellation of the Silesian alliance 'isnt a war declaration', which is not the language of a state about to dissolve. Two readings remain open - that 'the Czech Empire' names an imperial structure over other nations rather than Czech_Republic itself, or that the minister is claiming a collapse that has not happened; the registry cannot distinguish them and neither can this item. The Lechian Empire itself is not a nation in the registry, and no nation name containing 'Lech' exists in the scan; the only account named CrownOfLech in the registry is the king of DPRK, which is not named in the post, so the seat of the empire is unresolved and is deliberately not asserted. Slovakia, by contrast, is confirmed at 74 residents and eight towns, capital Zakopane, registered 8 December 2026, with its allies listed as Namibia, AC, Prussia, Sahara, Oregon and Bagratid - none of them a Lechian entity, which is the check that would show the accession has been registered.",
+ "why_it_matters": "A nation of 74 residents that had just been expelled from one bloc and disowned by its neighbour was absorbed into a second, and the announcing minister used the occasion to declare a neighbouring state dissolved - a claim the registry does not bear out.",
+ "links_to_scan_data": ["Slovakia", "Czech_Republic", "DPRK", "PLC"],
+ "relation": "ended"
+}

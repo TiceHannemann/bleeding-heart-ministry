@@ -1,0 +1,35 @@
+{
+ "message_id": "1581441738852278284",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-12T23:21:55.311Z",
+ "posted_at": "2026-12-12T22:44:52.309000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Slovakia joins the Lechian Empire**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581441738852278284",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-12_173853.png",
+   "size": 28687,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581441574150344906/Screenshot_2026-12-12_173853.png?ex=6b1f1fbd&is=6b1dce3d&hm=d76cb6522f2e4e2fb7e0664308d0145af7c469b250a7591aeee92b2d49fd2616&",
+   "saved": "intel/attachments/1581441738852278284-1581441574150344906-Screenshot_2026-12-12_173853.png"
+  }
+ ],
+ "reactions": 0
+}

@@ -1,0 +1,37 @@
+{
+ "item_id": "bh-20261212-1581442904088383491-bali-attacks-alaska-capital",
+ "captured_at": "2026-12-12T23:30:00Z",
+ "type": "war_or_hostility",
+ "nations": ["Bali", "Alaska"],
+ "summary": "Bali attacked and overclaimed part of Alaska's capital Kaktovik on 12 December 2026, drawing a public condemnation from Panama's council, which published a map of the encroached ground and pledged solidarity with Alaska's king and queen.",
+ "confidence": "moderate",
+ "status": "reported",
+ "importance": 2,
+ "at": "2026-12-12T22:49:30.123Z",
+ "tags_from_source": ["conflict"],
+ "sources": [{
+  "message_id": "1581442904088383491",
+  "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581442904088383491",
+  "origin": "The Nostra Times News #nostra-times",
+  "origin_guild_id": "1433001747277676635",
+  "origin_channel_id": "1464009020963557542",
+  "relayed_via": "#chat-a",
+  "posted_at": "2026-12-12T22:49:30.123000+00:00",
+  "attachment": "intel/attachments/1581442904088383491-1581442667349282907-image.png",
+  "extraction": "vision-ocr"
+ }],
+ "evidence": {
+  "document_type": "A statement of solidarity issued by Panama's council, headed 'Panama Stands with Alaska' and signed 'Panama Council', accompanied by a map screenshot of Alaska's capital with an overclaiming box laid across part of the town.",
+  "issuing_authority": "Panama's council, posted by the account 'AmspyPlayz'. It speaks for the council and is signed as such; the registry's king of Panama is Matiasole, who is not the poster.",
+  "key_text": "\"Panama Stands with Alaska. We condemn this attack completely... something this beautiful should never have been attacked it shouldn't be lost to overclaiming either... To the King and Queen of Alaska, our hearts go out to you... Signing out, Panama Council\"",
+  "trigger": "An attack and overclaim on Alaska's capital.",
+  "timing": "Posted at 22:41 on the screenshot's own clock; relayed at 22:49:30Z.",
+  "reactions": "None visible.",
+  "ocr_notes": "The statement does not name the attacker. The only nation named is Alaska; the attack is described in the passive ('after the recent attack on their land'), and the map shows the overclaimed area but no attacker label. The post names no player either; 'AmspyPlayz' is the posting account's display name only.",
+  "full_transcription": "AmspyPlayz | Ping me 22:41\nPanama Stands with Alaska\n\nOur friends in Alaska after the recent attack on their land. We condemn this attack completely, because griefing and attacks like this hurt the whole EarthMC community, not just the nation that gets targeted.\n\nAlaska is home to some of the most amazing builders on the server and they have built an incredible capital with fair head prices, lots of easter eggs to explore and a really welcoming atmosphere and something this beautiful should never have been attacked it shouldn't be lost to overclaiming either. We hope the capital will be safe and secure again soon.\n\nTo the King and Queen of Alaska, our hearts go out to you. We know how much work and love went into building your nation and we feel for you during this hard time.\n\nStay strong, Alaska.\n\nSigning out,\nPanama Council"
+ },
+ "analyst_notes": "The image names no attacker; the outlet's caption attributes the attack to Bali, and the registry is what makes that attribution usable: Alaska's enemies list holds exactly one name, Bali, and Bali's holds exactly one, Alaska, so the enmity is mutual and exclusive on both sides. That is corroboration of a state of hostility, not proof that Bali carried out this particular overclaim, which is why the item is set at moderate confidence and reported rather than announced. Scale matters here: Alaska is 51 residents across 16 towns with a balance of zero and a capital at Kaktovik, and Bali is 46 residents across six towns, so this is a quarrel between two small nations rather than a shift between blocs. Panama's part is sympathy and nothing more - its own enemies list carries only Khabarovsk, it is allied to ten nations including Brazil, Cuba and Mexico, and it commits to no action; the value of the statement is that a 130-resident nation chose to publish a map of the damage, which is how a local raid becomes a community question about overclaiming.",
+ "why_it_matters": "A capital was overclaimed and griefed by a nation the registry confirms as its only enemy, and a mid-sized power published the damage - the kind of local attack that sets the tone for how the server treats overclaiming.",
+ "links_to_scan_data": ["Alaska", "Bali", "Panama"],
+ "relation": "hostile"
+}
