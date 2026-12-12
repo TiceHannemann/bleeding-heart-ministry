@@ -1,0 +1,58 @@
+{
+  "item_id": "bh-20261212-1581158414577438744-mojave-claims-victory-over-pacific",
+  "captured_at": "2026-12-12T04:36:40Z",
+  "type": "war_or_hostility",
+  "nations": [
+    "Mojave",
+    "Pacific"
+  ],
+  "summary": "Mojave declared victory over the Pacific Republic on 12 December 2026 in a message from the account that styles itself President, Vorticks, announcing 'amazing territorial gains' and asserting that Pacific 'doesn't even play' and that Mojave would continue to take what is left of it, the claim illustrated by a map edit of the western United States captioned that a sub-five inactive nation has no right to exist.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-12-12T03:59:02.538Z",
+  "tags_from_source": [
+    "conflict"
+  ],
+  "sources": [
+    {
+      "message_id": "1581158414577438744",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581158414577438744",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-12T03:59:02.538Z",
+      "attachment": "intel/attachments/1581158414577438744-1581157891707109506-image.png",
+      "extraction": "vision-ocr (three passes: whole image, text block, header crop)"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a Discord announcement, 540 KB png, captured inside the messaging client at 06:13 and relayed by The Nostra Times under the caption 'Mojave declares victory over Pacific', tagged `conflict` and credited 'Reported by: @jinvinho'. The post is from the account whose display name is 'PRES. VORTICKS | PACIFICA' with a crossed-swords badge, avatared with a squirrel on a miniature toilet reading a newspaper, opening with a full-server ping; it carries a headline in the outlet's bold style, five lines of body text, and below them an embedded video whose thumbnail is a dynmap capture of the American south-west with a white meme caption laid over it.",
+    "issuing_authority": "Vorticks, styling himself President of Pacifica: the former president of the Pacific Republic who on 20 November 2026 signed the revolution against Pacific as 'Former President Vorticks', published Mojave's interim government two minutes later, and was given the presidency and the press portfolio in Mojave's first legislation of 11 December 2026. The claim therefore comes from the head of the government that is fighting the war, not from a neutral observer or from the server.",
+    "key_text": "'### Mojave Declares Victory over Pacific' - 'We've had amazing territorial gains and they don't even play so its a great win for us!' - 'We will continue to take whats left of them ofc but this is victory' - 'Also watch this absolutely dogshit edit i spent a few hours on (had to lower quality so its in discord's file limit):' - meme caption over the map: 'Sub-5 Buns inactive nation thinking they have a right to exist' - 'Vorticks'.",
+    "trigger": "The announcement follows the collapse of Pacific's holdings rather than any single engagement: the poster gives no date, no town, no battle and no treaty, and the only event named is 'territorial gains', already made, with the remainder described as a future task. The relay's own reading of the register on the previous evening found Pacific at fifty-six residents and a zero balance against Mojave at two hundred and seven residents in twenty-seven towns.",
+    "timing": "Posted at 03:59Z on 12 December 2026, in the twentieth day of the civil war that Mojave declared on 20 November, and three hours before the relay staged it at 04:06Z. The Discord client's own clock reads 06:13, a local time the screenshot does not identify. The preceding relay item, Mojave's first government legislation, was posted on the evening of 11 December, so the victory is declared within hours of the rebel cabinet constituting itself as a standing government.",
+    "reactions": "Six fire reactions and an add-reaction button are visible beneath the message in the screenshot; the relayed copy in the collection server logs zero, a followed channel's counts not being carried through.",
+    "ocr_notes": "The headline and body read identically on the whole-image pass and on a crop of the text block. Two readings are recorded as uncertain. First, the display name's surname was returned as 'VORTICKS' on the first pass, then as 'VORDICKS' and 'VORGICKS' on a tighter crop of the header; 'Vorticks' is the spelling used by every earlier document this relay holds for the same account, including Pacific's second legislation of 16 November and Mojave's interim government of 20 November, and is adopted here. Second, the tag after the name reads 'PACIFICA', not 'PACIFIC'; it is that account's standing self-styling, used identically in Pacific's denunciation of Bagratid and its declaration of war on the Gulf Union in November, and is not a nation, a party or a new state - it must not be read as evidence of a renamed Pacific. The meme caption's third word renders as 'Buns'; whether it is 'bums', a currency reference or something else cannot be settled from the image and is left as written. The map thumbnail is a video still, small and partly cropped, and its labels are listed for geography only: none of them is a claim, and no border in it should be measured.",
+    "full_transcription": "DISCORD SCREENSHOT\n\nPRES. VORTICKS | PACIFICA  [crossed-swords badge] :)   06:13\n@everyone\n\n### Mojave Declares Victory over Pacific\n\nWe've had amazing territorial gains and they don't even play so its a great win for us!\nWe will continue to take whats left of them ofc but this is victory\n\nAlso watch this absolutely dogshit edit i spent a few hours on (had to lower quality so its in discord's file limit):\n\n[EMBEDDED VIDEO THUMBNAIL - dynmap capture of the American south-west]\nOverlay text: \"Sub-5 Buns inactive nation thinking they have a right to exist\"  /  watermark: \"Vorticks\"\nMap labels visible: CROW, Seattle, Meridian, MONTANA, ZION, Twin Falls, Salt Lake City, CALIFORNIA, San Francisco, CENTRAL COAST, PACIFIC, NEVADA, Osasco, ARIZONA, BAJA\n\n[Reactions] fire x6\n\nOUTLET CAPTION: Mojave declares victory over Pacific  -  Tags: `conflict`  -  Reported by: @jinvinho"
+  },
+  "analyst_notes": "What is established is that the head of Mojave's government said on 12 December that the war with Pacific is won and that he intends to take what remains; that is a public act by an office-holder and is not in doubt. What is not established by it is any of the substance. 'They don't even play' is the claim of the party that benefits from the description, and it is the same charge - ultra-inactivity, a crown absent forty-two days - that Vorticks used to justify the revolution on 20 November, so it is a continuation of his framing rather than an independent finding. The check that would settle it is the scan archive's resident and town counts for Pacific across the last three weeks, and this relay's readings a week apart already point the same way: Pacific stood at 155 residents in 31 towns when the revolution was declared on 20 November, and at 56 residents when last surveyed on the evening of 11 December, a fall of about three fifths while Mojave rose from 101 residents in eight towns to 207 in 27. Nothing in the announcement says how much of that movement was conquest and how much was the defection the recruitment drive of 20 November invited.\n\nThe register adds one thing the announcement does not, and it cuts against the tidiness of 'victory'. The archive frame of 10 December records Mojave's declared enemies as Pacific alone, and Pacific's declared enemies as Central_Coast alone - not Mojave. A civil war fought from inside a state does not always produce a reciprocal enmity flag, and the asymmetry is worth watching rather than over-reading; but Central_Coast, a nation under lntuit at the capital Luxury_Estates, allied to Wallis, the USA and Somali, is at enmity with Pacific, California and Zion simultaneously, and it is the party Pacific names as its enemy while Mojave takes its towns. That the map in this very post shows CENTRAL COAST and PACIFIC as separate territorial blocks suggests the Pacific the President claims to have beaten is no longer the only thing on that coast.\n\nClaims to be careful with. The post names no town, no date and no figure, and its 'victory' is asserted over a state whose remaining towns he says he has yet to take - a war declared won in the same breath as unfinished. The embedded video is a propaganda edit by the author's own description, and its caption mocks the enemy's means; nothing in it should be measured as a map. Whether Pacific's rump still holds Los Angeles, whether its king RK30_ remains in place, and whether any of its towns have passed to Mojave by transfer rather than by abandonment are all answerable only from the scans, which are the check to run next. Watch also whether a peace or absorption instrument follows this boast; a state that has 'won' a civil war usually needs a document to say what it now governs, and Mojave has yet to publish one that names Pacific's towns.",
+  "why_it_matters": "Mojave's president has put on the record that the civil war is over in his favour and that annexation of what remains will continue, which converts a rebel campaign into a stated claim of conquest and sets the terms for whatever instrument follows - while the last survey shows Pacific already reduced from 155 residents in 31 towns to 56.",
+  "links_to_scan_data": [
+    "Mojave",
+    "Pacific",
+    "Central_Coast",
+    "California",
+    "Zion",
+    "Nevada",
+    "Baja",
+    "RK30_",
+    "MikW02",
+    "Vorticks",
+    "lntuit",
+    "LosAngeles"
+  ],
+  "relation": "hostile",
+  "contact": "Vorticks (in-game; President of Mojave and formerly of Pacific, posting as 'PRES. VORTICKS | PACIFICA') - the author of the claim and the government's point of contact. MikW02 is registered king of Mojave and RK30_ registered king of Pacific."
+}
