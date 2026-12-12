@@ -1,0 +1,35 @@
+{
+ "message_id": "1581218628391669831",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-12T08:39:52.626Z",
+ "posted_at": "2026-12-12T07:58:18.630000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Prussia Declares War on Italy**\n\nTags: `conflict`\nReported by: @7hoi (Credit: @speedyx63)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581218628391669831",
+ "attachments": [
+  {
+   "filename": "image_2026-12-12_175642868.png",
+   "size": 252138,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581218452914442412/image_2026-12-12_175642868.png?ex=6b1e4ff0&is=6b1cfe70&hm=9c90e70304a9b82cd58bb15fdab7459220d8e5258f6499d55fd601ea32583595&",
+   "saved": "intel/attachments/1581218628391669831-1581218452914442412-image_2026-12-12_175642868.png"
+  }
+ ],
+ "reactions": 0
+}
