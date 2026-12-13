@@ -1,0 +1,28 @@
+{
+ "message_id": "1581701289782280212",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-12-13T16:08:26.909Z",
+ "posted_at": "2026-12-13T15:56:14.073000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "1077048649353277510",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "episcopal-announcements"
+ },
+ "author": {
+  "id": "1567143187661725706",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #episcopal-announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":DIocese_Salzburg: | @Diocese of Salzburg \n🇩🇪 | **Monthly Diocesan Announcement and Pastoral Letter**\n\nLaudetur Iesus Christus et Maria semper Virgo\nCarissimi fratres et sorores in Christo,\n\nAs we enter the latter part of December and Advent, I wish to share with you some of the developments within our Diocese of Salzburg over the past month.\n\nI am pleased to announce that the construction and consecration of our Pro-Cathedral have been successfully completed, marking an important milestone for our local Church. Furthermore, the town of Salisburgum has begun planning its overall layout, including houses, gardens, the cathedral, a monastery, and other important buildings. The construction of a second church is also currently underway.\nOur diocese continues to grow in both clergy and faithful. Since our previous report, one deacon has been ordained and another has joined the diocese. Two priestly ordinations are currently being planned, and several new members have joined our community. Our pastoral activities have also continued through various announcements and pastoral letters.\nRelations with the Kingdom of Germany have calmed considerably. Despite some external pressure concerning the status of Salisburgum, the town remains within the nation of the Papal States to preserve its neutrality and peaceful relations with neighbouring nations.\n\nOverall, I am very pleased with the progress made throughout this month. I wish to sincerely thank all clergy and faithful who have contributed to the growth and development of our diocese.\n\nFinally, below you will find a newly published Pastoral Letter for the Third Sunday of Advent (Gaudete Sunday). I warmly encourage everyone to read it and reflect upon its message as we prepare for the Nativity of Our Lord.\n\n✠ His Excellency Most Reverend TikTak\nPrince Bishop of Salzburg\n*Ministrare non Ministrari*",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1581701289782280212",
+ "attachments": [],
+ "reactions": 0
+}
