@@ -1,0 +1,35 @@
+{
+ "message_id": "1581787643954466918",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-13T22:06:56.429Z",
+ "posted_at": "2026-12-13T21:39:22.512000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **3meraldK is the new leader of Slovakia**\n\nTags: `nation`\nReported by: @fancyroyal (Credit: @3meraldk)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581787643954466918",
+ "attachments": [
+  {
+   "filename": "image-11.webp",
+   "size": 88929,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581787437506625546/image-11.webp?ex=6b2061d9&is=6b1f1059&hm=e521405c0e9cb7afeafd7b5a9d155b568519e87175a136bb3cca6e364e0d08e3&",
+   "saved": "intel/attachments/1581787643954466918-1581787437506625546-image-11.webp"
+  }
+ ],
+ "reactions": 0
+}

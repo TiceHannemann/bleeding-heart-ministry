@@ -1,0 +1,48 @@
+{
+ "item_id": "bh-20261213-1581787643954466918-pogorzyce-joins-bavaria",
+ "captured_at": "2026-12-13T22:20:00Z",
+ "type": "town_transfer",
+ "nations": [
+  "Slovakia",
+  "Bavaria"
+ ],
+ "summary": "Pogorzyce, until 13 December 2026 the largest town of Slovakia and home to thirty of its thirty-seven residents, joined Bavaria at 12:52Z that day under its mayor 3LeVi, the prime minister named in the Silesian government of 8 December.",
+ "confidence": "high",
+ "status": "reported",
+ "importance": 3,
+ "at": "2026-12-13T12:52:08Z",
+ "tags_from_source": [
+  "nation"
+ ],
+ "sources": [
+  {
+   "message_id": "1581787643954466918",
+   "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581787643954466918",
+   "origin": "The Nostra Times News #nostra-times",
+   "origin_guild_id": "1433001747277676635",
+   "origin_channel_id": "1464009020963557542",
+   "relayed_via": "#chat-a",
+   "posted_at": "2026-12-13T21:39:22.512000+00:00",
+   "attachment": "intel/attachments/1581787643954466918-1581787437506625546-image-11.webp",
+   "extraction": "registry-diff"
+  }
+ ],
+ "evidence": {
+  "document_type": "Registry record rather than a document: the Ministry archive's town record for Pogorzyce, whose timestamps.joinedNationAt reads 2026-12-13T12:52:08.628Z with nation Bavaria.",
+  "issuing_authority": "EarthMC registry, via the Ministry server's full scan of 2026-12-13T22:05:12Z.",
+  "key_text": "Pogorzyce: nation Bavaria, mayor 3LeVi, 30 residents, joinedNationAt 2026-12-13T12:52:08.628Z; Slovakia at the same scan holds 37 residents in five towns with a national balance of zero.",
+  "trigger": "None stated anywhere in the record; the town changed nation without a public notice that this relay has seen.",
+  "timing": "Switch recorded at 2026-12-13T12:52:08Z, about nine hours before the newspaper announced the new Slovak king.",
+  "reactions": "Not applicable.",
+  "ocr_notes": "No image carries this event. It is read from the registry dump and cross-checked against the 2026-12-12T22:05:10Z frame, in which Pogorzyce still sat in Slovakia at 30 residents.",
+  "full_transcription": "not applicable - registry record"
+ },
+ "analyst_notes": "This is the largest material change to Slovakia this week and the post that prompted the analysis does not mention it: the nation lost about four fifths of its population in a single move. Pogorzyce is a habitual flag-changer, sixteen switches between 4 November and 5 December across seven nations in the archive's event log, so the departure is a mayor taking his residents to whichever nation suits him rather than a political defection, and it must not be briefed as Slovakia falling into Bavaria's camp. What makes it worth recording is who walked: 3LeVi was named prime minister in Silesia's 8 December government announcement, so the founder, the prime minister and the marshal of that five-day-old state have now all left it. Bavaria stands at 88 residents in eleven towns under Masterplan28, holds a balance of 268, has no allies and lists Czech_Republic as its only enemy, so Pogorzyce has moved from a state at odds with the Commonwealth into a state at war with Prague. The registry cannot show whether residents moved with the town; the frame showing 30 residents on both sides of the switch suggests they did.",
+ "why_it_matters": "Slovakia's largest town and most of its people left for Bavaria on the same day the crown changed hands, which is the truest measure of what the new king inherited.",
+ "links_to_scan_data": [
+  "Pogorzyce",
+  "Bavaria",
+  "Slovakia"
+ ],
+ "relation": "ended"
+}

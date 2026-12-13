@@ -1,0 +1,50 @@
+{
+ "item_id": "bh-20261213-1581787643954466918-slovakia-crown-passes-to-3meraldk",
+ "captured_at": "2026-12-13T22:20:00Z",
+ "type": "leadership_or_internal",
+ "nations": [
+  "Slovakia"
+ ],
+ "summary": "The Nostra Times reported on 13 December 2026 that 3meraldK is the new leader of Slovakia, publishing the nation's in-game status screen showing him as King at Zakopane; the registry had already recorded the crown in his hands on the previous day, and it places him until then in the Icelandic town of Nowa_Lechia rather than in Slovakia.",
+ "confidence": "high",
+ "status": "announced_officially",
+ "importance": 2,
+ "at": "2026-12-13T21:39:22.512000+00:00",
+ "tags_from_source": [
+  "nation"
+ ],
+ "sources": [
+  {
+   "message_id": "1581787643954466918",
+   "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581787643954466918",
+   "origin": "The Nostra Times News #nostra-times",
+   "origin_guild_id": "1433001747277676635",
+   "origin_channel_id": "1464009020963557542",
+   "relayed_via": "#chat-a",
+   "posted_at": "2026-12-13T21:39:22.512000+00:00",
+   "attachment": "intel/attachments/1581787643954466918-1581787437506625546-image-11.webp",
+   "extraction": "vision-ocr"
+  }
+ ],
+ "evidence": {
+  "document_type": "In-game Towny nation status screen (/n) for the Kingdom of Slovakia, posted as a single small image under a one-line newspaper caption; no document, proclamation, date or signature.",
+  "issuing_authority": "The Nostra Times News (#nostra-times), reported by @fancyroyal with credit to @3meraldk, so the incoming king supplied his own elevation to the paper.",
+  "key_text": "\"3meraldK is the new leader of Slovakia\" (caption) / \"Leader: King 3meraldK\" / \"Capital: Zakopane (Large Town)\" / \"Bank: 0G\" / \"Founded: Dec 8 2026\" / \"Board: NIECH SLASK ZYJE NA ZAWSZE\"",
+  "trigger": "A change of crown in Slovakia; the post carries no reason, no abdication notice and no mention of the outgoing king.",
+  "timing": "Posted 2026-12-13T21:39:22Z. The registry snapshot of 2026-12-13T22:05:12Z, twenty-six minutes later, shows 3meraldK as king. The archive's daily frames put the change between the 2026-12-11T22:05:09Z frame, when Silesia was still BillyBJones's and Zakopane held 30 residents under him, and the 2026-12-12T22:05:10Z frame, when the nation reads Slovakia and Zakopane's mayor is 3meraldK. The announcement therefore lags the registry fact by about a day.",
+  "reactions": "None recorded by the relay.",
+  "ocr_notes": "The image is 952 by 196 pixels and was read twice, at three- and six-times magnification. Every line agreed between the passes except the founded year, which read as 2026 at one scale and 2020 at another; the registry settles it at 8 December 2026, the registration date carried through the Silesia-to-Slovakia rename. The board motto is Polish and is reproduced as printed, without diacritics because the screen renders none. No rank list, town count or resident figure is visible, so none is claimed from the screen.",
+  "full_transcription": ".oOo.___________.[ Kingdom of Slovakia (Nation) ].___________..oOo.\n .)I(.               (Open) (Public) (Peaceful)               .)I(.\nBoard: NIECH SLASK ZYJE NA ZAWSZE  Founded: Dec 8 2026\nBank: 0G  [Home: 441, -702]  Leader: King 3meraldK\nCapital: Zakopane (Large Town)\n[Rank List] [Towns] [Allies] [Enemies]\n[Sanctioned Towns] [Stats] [Pacts] [Embargoes]"
+ },
+ "analyst_notes": "The caption is the claim and the screen only confirms it, because the screen would read identically whether the crown moved today or a week ago; the dating comes from the registry, not from the post. What the registry adds is where the new king came from. In the 2026-12-12T08:05Z scan 3meraldK was a resident of Nowa_Lechia, a single-resident town in Iceland kept by the Lechian diaspora, and he appeared nowhere among the state's 42 residents at that scan. He took the capital and the crown within the same day that the Lechian Empire announced Slovakia's accession and that Czech_Republic cancelled its Silesian alliance, so the accession was less a treaty between states than a change of personnel at the top, and the empire's man now wears the crown. The outgoing king, BillyBJones, who founded Silesia on 8 December and named himself its king, is absent from the whole registry at the 2026-12-13T22:05:12Z snapshot: no town lists him as mayor, founder or resident, so he is townless or gone, and no abdication is on the record. What 3meraldK inherits is a rump - 37 residents in five towns, 122 claimed blocks, national balance zero, one enemy in PLC and six allies in Namibia, AC, Prussia, Sahara, Oregon and Bagratid. The board still reads Long Live Silesia, so the new king has not restyled the state. The check that would settle whether this is a Lechian annexation in fact is whether Slovakia's alliances follow Prussia's and Bagratid's bloc over the coming week, or whether the new king keeps the Czech quarrel running. Neither the post nor the registry states a cause; abdication, sale, coup and simple handover all fit the record and the item does not choose between them.",
+ "why_it_matters": "The crown of a nation at odds with the Polish-Lithuanian Commonwealth has passed to a player who arrived from the Lechian diaspora, turning the 12 December accession from a paper claim into a change of ruler.",
+ "links_to_scan_data": [
+  "Slovakia",
+  "Bavaria",
+  "Czech_Republic",
+  "Prussia",
+  "Bagratid",
+  "Iceland"
+ ],
+ "contact": "3meraldK (in-game; King of Slovakia at Zakopane, the incoming leader credited in the post)"
+}
