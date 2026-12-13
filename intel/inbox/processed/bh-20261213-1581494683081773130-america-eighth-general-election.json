@@ -1,0 +1,60 @@
+{
+  "item_id": "bh-20261213-1581494683081773130-america-eighth-general-election",
+  "captured_at": "2026-12-13T02:35:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "America"
+  ],
+  "summary": "An American administrator published on the evening of 12 December 2026 the results of what the notice calls the nation's eighth general election, returning WokeBob to the presidency on a ticket with LarryWaiter that it credits with 60.66 per cent of first-preference votes, naming a cabinet in which four of six portfolios await House approval, and seating fourteen representatives across the Western, Great Lakes and Eastern districts with the fourth Great Lakes seat left to a special election caused by the president's own victory.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-12-13T02:15:15.197000+00:00",
+  "tags_from_source": [
+    "governance"
+  ],
+  "sources": [
+    {
+      "message_id": "1581494683081773130",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581494683081773130",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_message_id": "1581494364902006816",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-13T02:15:15.197000+00:00",
+      "attachment": "intel/attachments/1581494683081773130-1581494364902006816-Screenshot_2026-12-12_211330.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a Discord announcement in an American government channel, posted at 9:12 PM by an administrator styled 'Justice Aghast | Traverse City' with an EMC server tag, opened with an @everyone ping and laid out in four blocks: executive, cabinet, House by region, and two local offices.",
+    "issuing_authority": "Justice Aghast of Traverse City, an American official posting to the nation's own channel. The notice names no returning officer, publishes no tally and cites no statute, so the result rests on the administration's own word.",
+    "key_text": "\"The 8th general election of America has concluded. Here are the results:\" — \"WokeBob is re-elected as President of America.\" — \"WokeBob & LarryWaiter's ticket received 60.66% of the first-preference vote.\" — \"Secretary of National Defense - @ethanol | Columbia (pending House approval)\" — \"Special election pending due to WokeBob's re-election to the presidency\" — \"Minnesota residents elected @Vorobyevite as the Governor of Minnesota, and Milwaukee residents also elected @small law (The Charisma) as Milwaukee City Executive!\"",
+    "trigger": "The close of an ordinary electoral cycle. No vacancy, crisis or resignation is announced; the only structural change is the one the election itself creates, the Great Lakes seat vacated when its holder took the presidency.",
+    "timing": "Posted at 21:12 local on 12 December 2026, received by the relay at 02:15:15Z on 13 December. It falls two days before the 14 December date that America's town board was advertising for its general election on 6 December, and the notice does not say when the ballot was held.",
+    "reactions": "None recorded on the relayed copy.",
+    "ocr_notes": "Read in full and again in two crops; the heading was re-read to settle that it says '8th' and not '7th', and the percentage was confirmed as 60.66% of the first-preference vote for the WokeBob and LarryWaiter ticket. Discord display names and handles diverge and are reproduced as printed: the same account appears as 'ethanol' and 'propylethanol', LarryWaiter as '@✨LarryWaiter | Disneytown✨' in the Executive block and again among the Eastern members, and JoeSheisty's tag renders as 'Sabrina <3 | Cincinnati'. The Milwaukee winner is ambiguous in the screenshot: the handle appears as 'small law' with the nickname 'The Charisma', so the account name is not certain. Seat counts (six Western, three Great Lakes with one vacancy, five Eastern) are counted from the list as printed; the post itself gives no totals.",
+    "full_transcription": "Justice Aghast | Traverse City  EMC  9:12 PM\n@everyone The 8th general election of America has concluded. Here are the results:\n\nPresident and Vice President:\n@President - @President Woke\n@Vice President - @✨LarryWaiter | Disneytown✨\nWokeBob is re-elected as President of America.\nWokeBob & LarryWaiter's ticket received 60.66% of the first-preference vote.\n\nThe WokeBob Cabinet:\n@Secretary of State - @Hawaiian | Milwaukee\n@Treasurer - @CruxyMC | Blue Water\n@Secretary of National Defense - @ethanol | Columbia (pending House approval)\n@Attorney General - @The St Willis Willis Willis Man (pending House approval)\n@Secretary of Public Works - @Hadleymaku | Tennessee City (pending House approval)\n@Home Secretary - @yergmite (pending House approval)\n\nHouse of Representatives:\n[8th Congress]\nWestern:\n1. ro_1022210 @ro ro ro your boat (ro_1022210) [i]\n2. Vorobyevite @Vorobyevite [i]\n3. Jspry8403 @Jspry8403 St-Paul\n4. LarryTheWiz @Larrythewiz - Bloomington\n5. Giddy_5_year_old @Giddy5yrold | Kansas City\n6. propylethanol @ethanol | Columbia [i]\nGreat Lakes:\n1. _Telz @Telz [i]\n2. Yoshikaga_Kira1 @Yoshikaga_Kira1 | Detroit\n3. SMPLover @SMPLover | Brownsburg\n4. Special election pending due to WokeBob's re-election to the presidency\nEastern:\n1. yergmite @yergmite [i]\n2. LarryWaiter @✨LarryWaiter | Disneytown✨ [i]\n3. TheeGolden @Golden - Golden Globe [i]\n4. JoeSheisty @Sabrina <3 | Cincinnati [i]\n5. HaydenPcJev @The St Willis Willis Willis Man\n\nMinnesota residents elected @Vorobyevite as the Governor of Minnesota, and Milwaukee residents also elected @small law (The Charisma) as Milwaukee City Executive!"
+  },
+  "analyst_notes": "The substance is a second WokeBob term and a House that has turned over at the edges. What is knowledge: an American administrator published this notice in the nation's own channel, and it is the most authoritative statement of an American result this relay has seen. What is claim: the 60.66 per cent. No tally, no candidate list and no opponent's figure accompany it, and a vote share published without turnout cannot be checked; it is reproduced because the administration says it, not because it is verified. The same applies to the title 'eighth': on 6 December America's town board was still advertising 'the 7th General Election' for 14 December, and the relay's record of the November certification described the seventh election closing with WokeBob elected ninth President. The notice now dates itself to 12 December, two days before that advertised poll, and numbers itself eighth. The likeliest reading is that the board's text was stale and the certificate is authoritative, with the nation renumbering a cycle it counted twice; the alternative, that a poll advertised for 14 December has been held early and renumbered, cannot be ruled out from a screenshot. Either way the numbering in the nation's own documents does not yet agree, and the check that settles it is the next look at the town board. The composition is worth noting for what it drops: against the seven Eastern members the relay recorded in November, only yergmite, LarryWaiter and JoeSheisty survive, and alktat, BrickbyBrick46, Artihst and CryptoCommie appear in neither chamber. They may have retired, lost a primary the notice does not describe, or moved district; nothing here says which, and the omission is the sort of quiet turnover that reshapes a legislature without an announcement. Three points bear on the Kingdom's reading of America. First, the cabinet is provisional: only State, held by Hawaiian of Milwaukee, and the Treasury, held by CruxyMC of Blue Water, are confirmed, while defence, justice, public works and the interior are all listed as pending House approval, so the chamber that was just elected can still refuse half the executive. Second, the paper's publisher is now inside the House: TheeGolden, who The Golden Globe endorsed on 6 December in a race this relay then doubted he held, appears as the third Eastern member marked incumbent, which answers the open question in that item in his favour and puts the server's loudest newspaper directly in the legislature. Third, the local tier is being used as a proving ground — Vorobyevite holds a Western seat and the Minnesota governorship simultaneously, and the Milwaukee executive is a second office beneath the cabinet's Secretary of State in the same city.",
+  "why_it_matters": "America, the server's second power by population, has confirmed a second WokeBob term and a half-provisional cabinet, and the legislature that must confirm the rest has itself lost four of its November Eastern members.",
+  "links_to_scan_data": [
+    "America",
+    "WokeBob",
+    "LarryWaiter",
+    "TheeGolden",
+    "yergmite",
+    "Vorobyevite",
+    "CruxyMC",
+    "Hawaiian",
+    "ethanol",
+    "JoeSheisty",
+    "_Telz",
+    "Golden_Globe",
+    "Milwaukee",
+    "Disneytown",
+    "Cincinnati",
+    "Columbia"
+  ],
+  "contact": "WokeBob (in-game), re-elected President of America; Justice Aghast of Traverse City posts the nation's electoral returns."
+}
