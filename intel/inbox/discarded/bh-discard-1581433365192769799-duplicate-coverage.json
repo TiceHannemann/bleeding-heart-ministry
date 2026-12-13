@@ -1,0 +1,11 @@
+{
+  "message_id": "1581433365192769799",
+  "discarded_at": "2026-12-13T06:38:30Z",
+  "channel": "#chat-a",
+  "origin": "𝐅𝐫𝐚𝐧𝐜𝐞 [𝐄𝐌𝐂 𝐓𝐍] #📯・𝐀𝐧𝐧𝐨𝐧𝐜𝐞𝐬",
+  "origin_message_id": "1581433365192769799",
+  "posted_at": "2026-12-12T22:11:35.873000+00:00",
+  "reason_code": "duplicate_coverage",
+  "reason": "The Imperial announcement of France, in French with an English translation beneath, declaring that Byzantium has merged into France with effect from 12 December 2026. Read in full and found to carry no event beyond one already on this relay's record: the item written three minutes earlier from The Nostra Times bulletin, bh-20261212-1581432542853075027-byzantium-merges-into-france, already cites this message as its second source, quotes all five of its provisions verbatim in key_text and full_transcription, and rests its constitutional reading on them — the prefecture of Byzantium seated at Constantinople, the mayor holding governor and prefect concurrently, the express clause that courtesy titles confer no political power, and the claimed jurisdiction over French cities east of the Adriatic. Nothing in the text arrives here unseen; the absence of an attachment means there is no image left unread. Discarded so the message is not analysed again on every run. No new item was written, and the earlier item stands unaltered because it was already sent.",
+  "attachments": 0
+}
