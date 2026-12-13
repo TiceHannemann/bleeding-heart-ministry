@@ -1,0 +1,35 @@
+{
+ "message_id": "1581651373454270638",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-13T12:47:55.375Z",
+ "posted_at": "2026-12-13T12:37:53.093000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Hungary joins the Workers Union**\n\nTags: `alliance`\nReported by: @jinvinho (Credit: @shadowwface)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581651373454270638",
+ "attachments": [
+  {
+   "filename": "image.jpeg",
+   "size": 55027,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581650954514731048/image.jpeg?ex=6b1fe2bd&is=6b1e913d&hm=4b1c4260a4289a8f2a5a157928b659efb8e08b4b5fcaf3081316eae57c918b14&",
+   "saved": "intel/attachments/1581651373454270638-1581650954514731048-image.jpeg"
+  }
+ ],
+ "reactions": 0
+}
