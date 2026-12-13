@@ -1,0 +1,49 @@
+{
+  "item_id": "bh-20261213-1581529284013588532-kara-joins-ross-sea",
+  "captured_at": "2026-12-13T04:40:00Z",
+  "type": "merger_or_annexation",
+  "nations": [
+    "Kara",
+    "Ross Sea"
+  ],
+  "summary": "The nation of Kara joined the Ross Sea as an autonomous state effective immediately on 13 December 2026, retaining its local leadership and regional identity while passing under the Ross Sea's protection, diplomatic treaties and unified governance, and taking representation in its government.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 4,
+  "at": "2026-12-13T04:32:44.702000+00:00",
+  "tags_from_source": [
+    "nation"
+  ],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1581529284013588532",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581529284013588532",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-13T04:32:44.702000+00:00",
+      "attachment": "intel/attachments/1581529284013588532-1581529104409301054-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a Discord announcement posted by Jinvinho under the server badge 'BULK', a headed proclamation addressed to the citizens of both nations, a body of four paragraphs, three bullet points setting out the terms of union, and a joint signature closing 'The Government of the Ross Sea' and 'Leadership of Kara'. It carries no letterhead, seal, date line or clause numbering — a communiqué rather than a treaty instrument, with the underlying agreement unpublished.",
+    "issuing_authority": "A joint statement signed by the Government of the Ross Sea and the Leadership of Kara, posted by Jinvinho, who relays most of this outlet's material. Neither signatory is named as an individual officeholder.",
+    "key_text": "\"We are pleased to announce that the nation of Kara is officially joining the Ross Sea as an autonomous state, effective immediately.\" — \"Kara will retain its local leadership and regional identity while operating under the banner, protection, and unified governance of the Ross Sea.\" — \"Kara is now under the full protection and diplomatic treaties of the Ross Sea.\" — \"Current leadership in Kara will continue to oversee local state affairs while representing the region in the Ross Sea government.\" — \"Signed, The Government of the Ross Sea & Leadership of Kara\"",
+    "trigger": "Not stated. The notice gives no precipitating event — no war, no purchase, no vote, no expiring protectorate — and describes only the benefits of union. What moved Kara to surrender separate standing is unexplained.",
+    "timing": "The on-screen clock reads 01:57; the relay received the message at 04:32:44Z on 13 December 2026, twelve seconds behind the Korean cabinet post from the same outlet. The union is declared 'effective immediately', so it takes effect before any ratification this relay can see.",
+    "reactions": "None recorded on the relayed copy.",
+    "ocr_notes": "Read in full. No towns, no player names and no figures appear anywhere in the document beyond the poster's handle and the on-screen clock, so there is nothing to misread and nothing to cross-check against the registry from the text alone. The badge 'BULK' is the poster's server role and is not part of the announcement.",
+    "full_transcription": "Jinvinho  ✦ BULK  01:57\n\n# The nation of Kara is officially joining Ross Sea as an autonomous state\n\nDear the Citizens of Ross Sea and Kara,\n\nWe are pleased to announce that the nation of Kara is officially joining the Ross Sea as an autonomous state, effective immediately.\n\nThis union strengthens our shared presence, economy, and diplomatic standing on the server. Under this agreement, Kara will retain its local leadership and regional identity while operating under the banner, protection, and unified governance of the Ross Sea.\n\nWhat this means going forward:\n• Unified Defense & Diplomacy: Kara is now under the full protection and diplomatic treaties of the Ross Sea.\n• Shared Growth: Citizens of both regions will have access to shared infrastructure, trade networks, and collaborative building projects.\n• Leadership: Current leadership in Kara will continue to oversee local state affairs while representing the region in the Ross Sea government.\n\nWe look forward to a prosperous future together and welcome all players to visit our expanding territories.\n\nSigned,\nThe Government of the Ross Sea & Leadership of Kara\n\n@everyone"
+  },
+  "analyst_notes": "This is the most consequential thing in the batch and it is also the thinnest document: a nation has given up separate standing, and the announcement runs to four paragraphs, none of which says what Kara received, who signed for either side, or what happens if it wants out. What is knowledge: a joint statement in both nations' names, published by the outlet that carries Ross Sea material, declares Kara an autonomous state of the Ross Sea effective immediately. What is claim: everything about the terms. 'Autonomous' is asserted and undefined; the retention of local leadership is promised without an instrument; and the three benefits — protection, treaties, shared infrastructure — are the benefits a protectorate always advertises. Two things about it deserve the Kingdom's attention. First, the diplomatic consequence is silent and large: Kara was a treaty partner of its own, and this notice says Kara now sits under the Ross Sea's treaties, which means every pact Kara signed is either inherited, suspended or void, and the document does not say which. The relay has Kara's own instruments on file — the friendship treaty with Sumatra of 9 November and the non-aggression pact with the Netherlands of 25 November — and whether either survives is now a question for Ross Sea, not for Kara. Second, the word 'autonomous' is doing work the structure does not support: Kara keeps its domestic offices but its foreign policy, defence and banner pass upward, which is the profile of a protectorate wearing a federal name, and the Kingdom should treat it as an annexation in substance until Ross Sea's own government pages show Kara with real standing. The check that settles it is the next EarthMC registry read: if Kara still appears as a nation with its own king, this is a treaty arrangement and Kara remains an actor; if it has disappeared from the nation list or been folded into Ross Sea's towns, the merger is real. Until then this is recorded as announced, at high confidence, because the source is a joint statement rather than a rumour — not because the terms are evidenced. It also bears on the previous item's question of movement in the Pacific: Kara and Korea are neighbours in that basin, and a Ross Sea that absorbs an autonomous state in one announcement is a power to watch on the Kingdom's eastern flank.",
+  "why_it_matters": "A nation has surrendered its separate foreign policy and defence to the Ross Sea in a four-paragraph notice, and Kara's existing treaties with Sumatra and the Netherlands are left without a stated successor.",
+  "links_to_scan_data": [
+    "Kara",
+    "Ross Sea",
+    "Korea",
+    "Sumatra",
+    "Netherlands"
+  ]
+}

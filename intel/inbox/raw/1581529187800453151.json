@@ -1,0 +1,35 @@
+{
+ "message_id": "1581529187800453151",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-13T04:33:54.612Z",
+ "posted_at": "2026-12-13T04:32:21.763000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Korea announces its new government**\n\nTags: `governance`\nReported by: @jinvinho",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581529187800453151",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 173992,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1581528659762610308/image.png?ex=6b1f70d7&is=6b1e1f57&hm=b21a4e3242c1ccb3c2def62c10ff2ce40fd22a615cc679dd6395468e260a5791&",
+   "saved": "intel/attachments/1581529187800453151-1581528659762610308-image.png"
+  }
+ ],
+ "reactions": 0
+}

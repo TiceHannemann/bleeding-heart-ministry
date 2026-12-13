@@ -1,0 +1,58 @@
+{
+  "item_id": "bh-20261213-1581529187800453151-korea-next-cabinet",
+  "captured_at": "2026-12-13T04:40:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Korea"
+  ],
+  "summary": "The Republic of Korea announced on 13 December 2026 a new cabinet taking office until the end of March, naming Druid of Seoraksan as President, Mishidia as Prime Minister and eight ministers including RU3NLING of Seoul, the account the registry recorded as Korea's king in November.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-12-13T04:32:21.763000+00:00",
+  "tags_from_source": [
+    "governance"
+  ],
+  "sources": [
+    {
+      "message_id": "1581529187800453151",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581529187800453151",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-13T04:32:21.763000+00:00",
+      "attachment": "intel/attachments/1581529187800453151-1581528659762610308-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A screenshot of a Discord post in a Korean government channel, opened with an @everyone ping and headed in bold 'The next Korean cabinet', followed by a one-line statement of the term and then three blocks: President, Prime minister, and Minister, with holders given as Discord mentions carrying their towns.",
+    "issuing_authority": "Druid of Seoraksan, posting under the role tag 'President' with the server badge BNUY. It is the government's own channel and its own officers, so the composition is the administration's word about itself, but nothing here is a claim about a third party.",
+    "key_text": "\"The next Korean cabinet\" — \"Hereby the next cabinet of the Republic of Korea is taking up office until the end of march.\" — \"President: @Druid | Seoraksan | President\" — \"Prime minister: @Mishidia | Prime Minister\" — \"@RU3NLING | Seoul | Nation Leader\" — \"If other active members wish to participate in the cabinet as a minister, feel free to write the Prime Minister or President\"",
+    "trigger": "The expiry or renewal of the previous cabinet's term. The notice gives no reason beyond taking office, names no election, and publishes no vote or appointment instrument.",
+    "timing": "The on-screen clock on the screenshot reads 05:34; the relay received the message at 04:32:21Z on 13 December 2026. The term is stated only as running to the end of March, with no year and no start date beyond taking office now.",
+    "reactions": "Sixteen reactions visible in the screenshot (ten on the Korean taegeuk mark, three on a blue square '6' emoji, three on a third), the strongest engagement this relay has seen on a Korean post.",
+    "ocr_notes": "Read in full and in two crops. 'Druid' is legible in the mention tag and matches the signatory name previously read on the Korea–Netherlands instrument of 25 November, where a first pass had rendered it 'Driid'; the crop now supports 'Druid'. Non-Latin handles appear as '기화 Kihwa' and '나펭 NaPeng' and are reproduced as printed; the Latin forms are not certain renderings of the underlying accounts. Two minister mentions carry no town at all (Kihwa, NaPeng and Gil_Han), so the count of eight ministers is a count of mentions, not of identified officeholders. The trailing decorations ('❀' after Pyongsong) are the players' own nickname styling.",
+    "full_transcription": "Druid | Seoraksan | President  BNUY  05:34\n@everyone\n\nThe next Korean cabinet\n\nHereby the next cabinet of the Republic of Korea is taking up office until the end of march.\n\nPresident: @Druid | Seoraksan | President\n\nPrime minister: @Mishidia | Prime Minister\n\nMinister:\n@Silverphoenix28 | Taean\n@Pixie | Pyongsong ❀\n@Toblerone_Agent | Yangju\n@Thompson.pl | Incheon\n@기화 Kihwa\n@나펭 NaPeng\n@RU3NLING | Seoul | Nation Leader\n@Gil_Han\n\nIf other active members wish to participate in the cabinet as a minister, feel free to write the Prime Minister or President\n\n[reactions: taegeuk 10, blue square 6 emoji 3, third emoji 3]"
+  },
+  "analyst_notes": "The substance is a full executive: a president, a prime minister and eight ministers, which is a heavier cabinet than most EarthMC nations publish and points to a functioning administration rather than a nameplate. What is notable is the officeholding, not the offices. RU3NLING of Seoul is listed as a minister while carrying the tag 'Nation Leader', and the registry read on 9 November recorded RU3NLING as Korea's king, its capital Seoul and its board 'Hongik-ingan'. Either Korea has separated the in-game crown from the political presidency and seated the crown inside a president's cabinet, or the in-game leader has changed hands and the tag is stale. Nothing in this notice says which, and the check that settles it is the next EarthMC registry read of Korea's king field against this cabinet list. If RU3NLING remains king, this is a constitutional arrangement worth recording, because the Kingdom's own experience is that a nation whose in-game owner sits below its political head is one succession dispute away from a schism. The second thing worth watching is that the cabinet is openly short of people: the closing line invites any active member to write the Prime Minister or President to join as a minister, which is a recruitment call dressed as a courtesy, at a moment when the roster already lists eight. Druid, the new president, is the same name that signed the Korea–Netherlands non-aggression pact in November, so this is continuity of personnel rather than a change of governing faction, and the Kingdom's existing reading of Korea as neutral and pact-minded should survive the reshuffle until something contradicts it. The term to the end of March is the first dated Korean commitment this relay has seen; it gives the Kingdom a calendar against which to judge whether the cabinet lasts.",
+  "why_it_matters": "Korea has published a full executive with a dated term and seated its in-game nation leader as a minister, which is either a constitutional separation of crown and presidency or an unreported change of king.",
+  "links_to_scan_data": [
+    "Korea",
+    "Druid",
+    "Mishidia",
+    "RU3NLING",
+    "Seoul",
+    "Seoraksan",
+    "Taean",
+    "Pyongsong",
+    "Yangju",
+    "Incheon",
+    "Silverphoenix28",
+    "Pixie",
+    "Toblerone_Agent",
+    "Thompson.pl",
+    "Gil_Han"
+  ],
+  "contact": "Druid of Seoraksan (President of Korea); Mishidia (Prime Minister), named as the route for ministerial applications."
+}
