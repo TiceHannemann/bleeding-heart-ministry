@@ -1,0 +1,35 @@
+{
+ "message_id": "1582175009126752267",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-14T23:46:58.841Z",
+ "posted_at": "2026-12-14T23:18:37.566000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada and Cuba have signed an alliance**\n\nTags: `alliance`\nReported by: @jinvinho (Credit: @limao_mao)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582175009126752267",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 97383,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582174658227077200/image.png?ex=6b21ca79&is=6b2078f9&hm=356cf4522aeb1b607af3338983707ade3115370a70222ce93b9b7b40ef7cbfd0&",
+   "saved": "intel/attachments/1582175009126752267-1582174658227077200-image.png"
+  }
+ ],
+ "reactions": 0
+}
