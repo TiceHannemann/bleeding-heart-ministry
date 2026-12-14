@@ -1,0 +1,49 @@
+{
+  "item_id": "bh-20261214-1581833400589746241-kara-renamed-arctic-ocean",
+  "captured_at": "2026-12-14T01:18:25Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Arctic_Ocean",
+    "Ross_Sea"
+  ],
+  "summary": "The nation of Kara was renamed Arctic Ocean and its crown passed from C_A_Xi to Jinvinho, until the day before the mayor of McMurdo in the Ross Sea, with all five of its towns, its board, its resident roll and its five alliances carried across unchanged and an active pact with the Ross Sea recorded the same day.",
+  "confidence": "high",
+  "status": "reported",
+  "importance": 2,
+  "at": "2026-12-14T00:41:11.744000+00:00",
+  "tags_from_source": [],
+  "relation": "formed",
+  "sources": [
+    {
+      "message_id": "1581833400589746241",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1581833400589746241",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-14T00:41:11.744000+00:00",
+      "attachment": "intel/attachments/1581833400589746241-1581675482577895475-image.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A single line of newspaper copy with a supplied in-game screenshot: the nation panel for 'Land of Arctic Ocean' — header, status tags, board, bank and home block, leader, capital and the standard button row. There is no proclamation, no statement in either government's name, no signature and no explanation of any kind.",
+    "issuing_authority": "The Nostra Times, a player newspaper, carrying the credit '@jinvinho' — the account that now holds the crown. The document therefore reports a change it does not witness, and its credit line names the beneficiary.",
+    "key_text": "\"Kara renames to Arctic Ocean\" — \"Credit: @jinvinho\" — \"Board: Polar Towns Alliance Founded: Oct 18 2026\" — \"Bank: 0G  [Home: 2033, -1910]\" — \"Leader: Polar Emperor Jinvinho\" — \"Capital: Arctic Ocean (Settlement)\" — \"(Open) (Public) (Peaceful)\"",
+    "trigger": "Not stated. The newspaper gives one line and no cause, and the screenshot is the ordinary nation panel any player can pull up, so the document contains nothing that could explain why the name and the crown moved.",
+    "timing": "Posted at 00:41:11Z on 14 December 2026. The Ministry archive's scan of 22:05:12Z on 13 December — two and a half hours earlier — already carries the renamed nation and the new king, so the change was executed before the notice was published; the notice trails the fact.",
+    "reactions": "None recorded on the relayed copy.",
+    "ocr_notes": "The header reads 'Land of Arctic Ocean (Nation)': 'Land of' is the panel's display prefix, and the registry name is Arctic_Ocean, so the nation is not called 'Land of Arctic Ocean' anywhere in the record. The founded date read as 2020 at one magnification and 2026 at another; the registry settles it at 18 October 2026, the nation's registered stamp (2026-10-18T22:33:38Z), with the capital town registered two days earlier on 16 October 2026. 'Polar Emperor' is Jinvinho's in-game title, not a rank in any other nation. No figure in the panel is ambiguous once the registry is beside it.",
+    "full_transcription": ".oOo._____________.[ Land of Arctic Ocean (Nation) ]._____________.oOo.\n.][.                     (Open) (Public) (Peaceful)                     .][.\nBoard: Polar Towns Alliance Founded: Oct 18 2026\nBank: 0G  [Home: 2033, -1910]\nLeader: Polar Emperor Jinvinho\nCapital: Arctic Ocean (Settlement)\n[Rank List] [Towns] [Allies] [Stats] [Pacts] [Embargoes]\n[Wiki] [Discord]\n\nKara renames to Arctic Ocean\nCredit: @jinvinho"
+  },
+  "analyst_notes": "The newspaper's one line understates what the registry shows. At the Ministry scan of 12 December 08:05Z the record stands as: nation Kara, king C_A_Xi, capital town Kara held by C_A_Xi with 360 blocks and registered 16 October, twelve residents across five towns — Favela, Kara, Oakville, Severograd, SpoookyHollow — board 'Polar Towns Alliance', allies Liao, Ross_Sea, Chunghua, Quebec and Guatemala, seven outlaws, no enemies, no gold; and Jinvinho a one-resident mayor of McMurdo in the Ross Sea. At the scan of 13 December 22:05Z the same nation carries the same registered stamp of 18 October, the same twelve residents with C_A_Xi swapped out and Jinvinho in, the same five towns with the same mayors, the same board, the same five alliances — Liao's own list now reads Arctic_Ocean where it read Kara, which is how an alliance carried through a rename looks — 506 blocks, no gold and no enemies; the name is now Arctic_Ocean, the capital town is Arctic_Ocean with Jinvinho as mayor, and the crown is his. A pact with the Ross Sea, sender Arctic_Ocean, is recorded ACTIVE with a creation stamp of 2026-12-13T09:58:02Z. C_A_Xi is meanwhile the mayor of Huoyanshan in Liao, a 68-block one-resident town that shaoyunb111 held the previous day; Liao stands at 234 residents and 81 towns, the largest of Kara's allies by an order of magnitude. What is knowledge, then, is narrow and hard: one nation and its capital were renamed, one crown changed hands, the old king is now a mayor in Liao, and the incoming king came from the Ross Sea. What is claim is everything about why — no abdication, sale, election, ultimatum or agreement appears in any document this relay holds, and the newspaper supplies no cause at all. The orderliness is itself evidence of a kind: the resident roll, the board and every alliance survived the handover intact, which is what a negotiated transfer looks like and not what a purge or a collapse looks like; a nation sale, which is the commonest way a crown moves on EarthMC for gold, fits as well as a voluntary abdication, and the outgoing king's landing in an allied nation reads equally as a payoff, a refuge or an ordinary move. One hypothesis can be priced out: nothing in the treasury moved, because there was nothing in it — the nation holds no gold — while the Ross Sea's own balance fell from 1,872G to zero across the same day as its blocks rose from 169 to 281, so at least part of that spend is claims, and no purchase price can be read off it. The reason this matters beyond a twelve-resident nation is the sequence. On 13 December at 04:32Z a joint statement announced that Kara was joining the Ross Sea as an autonomous state, retaining its local leadership and regional identity; the pact formalising it was stamped at 09:58Z; and within the day the regional identity was a name from the Ross Sea's own vocabulary for the Arctic and the local leadership was a Ross Sea mayor. The test this relay set when it recorded that accession — whether Kara survives as an actor or is absorbed — now resolves as: the entity survives, with its own crown, its own twelve residents and its own five towns, distinct from the Ross Sea's seventeen; it was not annexed. But the crown it keeps is no longer the head that signed away its foreign policy, and the announcement of the accession was itself posted by the man who now wears it, under a credit line that carries his name. That is not proof of bad faith; it is proof that the Kingdom should read the Ross Sea's federal language about autonomy against the registry rather than against the press release, because in this case the autonomy consisted of a rename and the local leadership consisted of the appointee. The check that would settle the mechanism is a gold transfer or a town-sale notice between Jinvinho, C_A_Xi and the Ross Sea treasury, and the next scan's confirmation that McMurdo has a new mayor and Huoyanshan still holds C_A_Xi.",
+  "why_it_matters": "The nation that surrendered its foreign policy to the Ross Sea two days ago now bears a Ross Sea name for the Arctic and a Ross Sea mayor on its throne, so the autonomous leadership it was promised lasted less than a day.",
+  "links_to_scan_data": [
+    "Arctic_Ocean",
+    "Kara",
+    "Ross_Sea",
+    "Liao",
+    "Mcmurdo",
+    "Huoyanshan"
+  ],
+  "contact": "Jinvinho (in-game)"
+}
