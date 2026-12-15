@@ -1,0 +1,58 @@
+{
+  "item_id": "bh-20261215-1582440526781751307-oregon-iowa-nap",
+  "captured_at": "2026-12-15T17:21:40Z",
+  "type": "non_aggression_pact",
+  "nations": [
+    "Oregon",
+    "Iowa"
+  ],
+  "summary": "Oregon and Iowa published a non-aggression pact on 15 December 2026, announced by Vorticks as King of Oregon in an @everyone post headed 'Oregon NAPs with Iowa', the treaty existing only as a Minecraft written book rather than a posted document, and the two nations having already stood on each other's ally list in the registry scan of 16:05Z that morning.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-15T16:53:41.908000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "sources": [
+    {
+      "message_id": "1582440526781751307",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582440526781751307",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": null,
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-15T16:53:41.908000+00:00",
+      "attachment": "intel/attachments/1582440526781751307-1582440269683630131-IMG_1567.png",
+      "extraction": "vision-ocr + Ministry registry archive (lastScan.at 2026-12-15T16:05:11Z)"
+    }
+  ],
+  "evidence": {
+    "document_type": "One screenshot of a Discord announcement, dark theme, 1206 by 1222 pixels: a circular avatar of a squirrel seated on a toilet reading a newspaper, the display name 'King Vorticks | Pacifica' with a sword-and-smiley status, the timestamp '6:59 AM', an @everyone mention on its own line, a bold heading 'Oregon NAPs with Iowa', four lines of informal commentary, and two attached images side by side - an in-game night view of a player avatar standing on a brick path by water with a large sailing ship and buildings behind, and a cropped Minecraft item tooltip for a written book. There is no letterhead, seal, date line or signature: the treaty itself is a book in the game and is not shown open.",
+    "issuing_authority": "Vorticks, king of the nation of Oregon in the registry since its founding on 12 December 2026, posting under the display name 'King Vorticks | Pacifica' - Pacifica being his capital town and formerly a Mojave town. The Nostra Times republished the screenshot two minutes later at 16:53:41Z under the headline 'Oregon and Iowa sign an NAP', tagged 'alliance' and credited to @yerg_9347. The book's author field reads 'pixeldddd', the account that is king of Iowa and is named as 'pixel' in the commentary, so Iowa appears to be the party that drafted the instrument.",
+    "key_text": "'Oregon NAPs with Iowa' / 'I mean i dont think this stops all the gank ppl from hunting but wtv also its in a book cuz pixel is too lazy to use discord for this' / [book tooltip, fragmentary] 'Oregon' / 'pixeldddd' / 'Original' / 'minecraft:written_book'",
+    "trigger": "The commentary gives none, and the document gives none. The pact is announced without a stated cause, which for two young North American nations allied to a common patron - both Oregon and Iowa carry the European Union and Slovakia on their ally lists - reads as consolidation inside an existing bloc rather than a new alignment between strangers.",
+    "timing": "The Discord clock on the screenshot reads 6:59 AM; The Nostra Times posted at 16:53:41Z on 15 December 2026. The registry scan of 16:05:11Z, forty-eight minutes earlier, already carries Iowa on Oregon's ally list and Oregon on Iowa's, so the in-game link was set before the treaty was announced - the announcement published an arrangement the mechanics already held.",
+    "reactions": "The relay records zero reactions on the followed copy; the screenshot is cropped above the reaction row, so no public-response signal exists at capture.",
+    "ocr_notes": "The book tooltip is badly cropped and was not read cleanly: the item name 'Oregon' and the author 'pixeldddd' are clear, but the generation line and the item id survive only as fragments ('al', 'raft:writte', 'mponent{s'), reconstructed as 'Original', 'minecraft:written_book' and a CustomModelData component. No article of the treaty is legible anywhere in the image, so none is transcribed and none is claimed. The heading was read twice and agreed: 'Oregon NAPs with Iowa'.",
+    "full_transcription": "Caption, as relayed: :emoji: **Oregon and Iowa sign an NAP**\\n\\nTags: `alliance`\\nReported by: @yerg_9347\\n\\nImage, Discord client, dark theme:\\nKing Vorticks | Pacifica  [sword-glyph ':)' status]  6:59 AM\\n@everyone\\n**Oregon NAPs with Iowa**\\nI mean i dont think this stops all the gank ppl from hunting but wtv also its in a book cuz pixel is too lazy to use discord for this\\n[image 1: Minecraft night scene, player avatar on a brick path beside water, sailing ship and buildings behind, spruce taiga under a star field; a nametag fragment reads '...pixeldddd']\\n[image 2: cropped Minecraft item tooltip - 'Oregon' / 'pixeldddd' / 'Original' / 'minecraft:written_book']\\n\\n--- Registry read-back (Ministry archive, lastScan.at 2026-12-15T16:05:11Z; 263 nations) ---\\nOregon: king Vorticks, capital Pacifica, 3 towns (Pacifica, CoeurD_Alene, Eugene), 29 residents, registered 2026-12-12T11:40:19Z; allies European_Union, Slovakia, Iowa, Uzbekistan; enemies none. 126th of 263 by residents, 186th by towns.\\nIowa: king pixeldddd, capital Iowaa, 12 towns (Iowaa, Iowaaa, Loll, Malawi_Dont_Sad, Nevermore, Nyx, TDSrealm, Ultrakill, Mole, Dartcity, Ganktown, Jolly), 51 residents, registered 2026-09-19T05:39:54Z; allies Micronesia, Hawaii, Alaska, Sahara, Congo, Libya, Songhai, Russian_Republic, Oregon; enemies none. 102nd by residents, 102nd by towns."
+  },
+  "analyst_notes": "What is established. A post over Vorticks's own account, styled King of Oregon, announces a non-aggression pact with Iowa; the registry's ally lists forty-eight minutes earlier already held the pair both ways, so the pact is a formalisation of a link set in the game, not a new one. The instrument itself is a Minecraft written book written by Iowa's king, and its text was never published, so the terms - duration, notice, whether it covers third parties - are unknown and cannot be recovered from this source. What can be said about its character comes from the commentary, which treats it as thin: Vorticks himself says he does not think it stops raiders hunting, and Iowa's town list, carrying a town named Ganktown, gives that remark some weight.\\n\\nWhat it means. Oregon, four days old, is now tied to two mid-sized North American nations - Iowa at 51 residents and twelve towns, the larger of the two - and through them to a bloc already anchored by the European Union and Slovakia, which are on both nations' ally lists. The Kingdom's interest is not the pact's text but the direction: Vorticks, thrown out of Mojave's presidency on 12 December, has rebuilt a position in under a week by attaching his new state to the Union's clients rather than by force.\\n\\nThe check that would settle the rest. Whether the book's terms differ from a bare alliance - a NAP and an alliance are the same link in the game's mechanics, so the registry can never distinguish them - and whether Iowa's nine-slot ally list, which has room, later takes Oregon's other partner Prussia.",
+  "why_it_matters": "A four-day-old Oregon has formalised its second North American tie and locked itself into the European Union's client network, which is the pattern to watch rather than the pact's unreadable terms.",
+  "links_to_scan_data": [
+    "Oregon",
+    "Iowa",
+    "Pacifica",
+    "Iowaa",
+    "Mojave",
+    "European_Union",
+    "Slovakia",
+    "Uzbekistan",
+    "Vorticks",
+    "pixeldddd",
+    "Ganktown"
+  ],
+  "relation": "pact",
+  "contact": "Vorticks (in-game, king of Oregon); pixeldddd (in-game, king of Iowa)"
+}

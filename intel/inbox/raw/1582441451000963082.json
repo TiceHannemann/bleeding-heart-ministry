@@ -1,0 +1,41 @@
+{
+ "message_id": "1582441451000963082",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-15T17:17:01.685Z",
+ "posted_at": "2026-12-15T16:57:22.259000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Sumer and Nusantara sign a NAP**\n\nTags: `alliance`\nReported by: @fordaloz",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582441451000963082",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-15_at_4.54.39_pm.png",
+   "size": 340475,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582441043830509758/Screenshot_2026-12-15_at_4.54.39_pm.png?ex=6b22c291&is=6b217111&hm=622e185d7a9ba30be49d63d552bb739c06bdaa8937850fb5326863a6bc39c245&",
+   "saved": "intel/attachments/1582441451000963082-1582441043830509758-Screenshot_2026-12-15_at_4.54.39_pm.png"
+  },
+  {
+   "filename": "image.webp",
+   "size": 228190,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582441044140761209/image.webp?ex=6b22c291&is=6b217111&hm=2044e2dea064f90465e3a31638d6687b2c717d3d7417f69cc854ae0568b0f827&",
+   "saved": "intel/attachments/1582441451000963082-1582441044140761209-image.webp"
+  }
+ ],
+ "reactions": 0
+}

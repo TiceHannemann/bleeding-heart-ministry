@@ -1,0 +1,71 @@
+{
+  "item_id": "bh-20261215-1582440762723934351-oregon-prussia-alliance",
+  "captured_at": "2026-12-15T17:21:40Z",
+  "type": "alliance",
+  "nations": [
+    "Oregon",
+    "Prussia"
+  ],
+  "summary": "Oregon and Prussia signed a 'Mutual Ally Pact' on 15 December 2026, published by Vorticks as King of Oregon under a post headed 'NAP with Prussia' but containing a five-article instrument whose first article obliges each party to come to the other's aid in any attack 'unconditionally', signed by Vorticks for Oregon and by a Prussian monogram for Prussia, and not yet present on either nation's ally list in the registry scan of 16:05Z.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-12-15T16:54:38.161000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "sources": [
+    {
+      "message_id": "1582440762723934351",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582440762723934351",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": null,
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-15T16:54:38.161000+00:00",
+      "attachment": "intel/attachments/1582440762723934351-1582440539876499496-IMG_1568.png",
+      "extraction": "vision-ocr + Ministry registry archive (lastScan.at 2026-12-15T16:05:11Z)"
+    }
+  ],
+  "evidence": {
+    "document_type": "One screenshot of a Discord post, dark theme, 1206 by 1512 pixels: the display name 'King Vorticks | Pacifica' with a sword-and-smiley status, the timestamp '8:07 AM', a bold heading 'NAP with Prussia', an @everyone mention, and an embedded treaty image. The treaty image itself is a parchment-toned page inside a thin violet border, headed by two emblems side by side - the flag of the State of Oregon at the left bearing 'OREGON / STATE OF OREGON / 1859', and the crowned Prussian eagle with the royal monogram 'FR' grasping a sceptre and orb at the right - above five numbered articles, a signature block at the foot, and one heart reaction beneath.",
+    "issuing_authority": "Vorticks, king of Oregon in the registry, posting as 'King Vorticks | Pacifica'. The document is headed 'Crowned Republic of Oregon - Prussian Mutual Ally Pact' and carries two signatures: 'Vorticks' over the typed line 'King of Oregon', and an undecipherable hand-drawn monogram over the typed line 'King of Prussia'. No Prussian account is named anywhere in the document; the registry's king of Prussia at 16:05Z was Twagbe_, though the crown has moved since 12 December, when it was 01kd.",
+    "key_text": "'NAP with Prussia' / 'Crowned Republic of Oregon - Prussian Mutual Ally Pact' / 'Article I - Military Alliance: In the event of either nation being attacked, both nations will act with (if not all), then some effort to aide the other nation. This is unconditional.' / 'Article IV - Alliance Support: If a nation breaks out into conflict with an ally of the other nation, the other nation has its right to do what it feels is best for their country. Whether it's breaking up the alliance, or stepping back and letting things handle itself.' / 'Article V - Friendship and Peace: Both nations will treat each country's citizens with respect, and as friends. As if they were in their nation. All hatred and dispute should be handled civilly, and in peaceful manners before aggressive actions are made.'",
+    "trigger": "None is stated. The instrument reads as a bilateral defence and trade pact negotiated in one sitting - the post's own commentary jokes about 'negotiating at 2am' - rather than as the settlement of any dispute between the two nations, and the registry shows no Prussian or Oregonian enmity with the other.",
+    "timing": "The screenshot's clock reads 8:07 AM; The Nostra Times posted at 16:54:38Z on 15 December 2026. The registry scan of 16:05:11Z, forty-nine minutes before the post, carries neither nation on the other's ally list, so the tie had not been set in the game at that hour; whether it was set afterwards is not known to this record and is the check to make on the next scan.",
+    "reactions": "One heart reaction visible beneath the embed; the relay records zero reactions on the followed copy.",
+    "ocr_notes": "The Prussian signature is a drawn monogram and was read variously as 'FwK', 'Fwk' and 'FMK'; it is recorded as unreadable rather than guessed, since the document types no name beneath it. The heading 'NAP with Prussia' is unambiguous, and is the one place where the post and its own document disagree about what was signed: a non-aggression pact is the heading, a mutual ally pact with an unconditional military article is the instrument. Article II was read at two crops and agreed apart from its last clause, which is cut at the right edge in the layout but complete in the page: 'assisting in essential projects (to a very low extent required), and the opening of trade between both nations'.",
+    "full_transcription": "Caption, as relayed: :emoji: **Oregon and Prussia sign an alliance**\\n\\nTags: `alliance`\\nReported by: @yerg_9347 (Credit: @speedyx63)\\n\\nImage, Discord client, dark theme:\\nKing Vorticks | Pacifica  [sword-glyph ':)' status]  8:07 AM\\n**NAP with Prussia**\\n@everyone\\n[embedded treaty page]\\n[emblem left: flag of the State of Oregon - 'OREGON', 'STATE OF OREGON', '1859']\\n[emblem right: crowned Prussian eagle, monogram 'FR', sceptre and orb]\\n**Crowned Republic of Oregon - Prussian Mutual Ally Pact**\\n**Article I - Military Alliance**\\nIn the event of either nation being attacked, both nations will act with (if not all), then some effort to aide the other nation. This is unconditional.\\n**Article II - Economic Trade Opportunities**\\nBoth nations agree to work together to create great economic opportunities for each other. This includes assisting in essential projects (to a very low extent required), and the opening of trade between both nations.\\n**Article III - Border Agreements**\\nRegardless of the distance between nations, both nations will agree, recognize, and respect each other's borders in a respective manner with due respect.\\n**Article IV - Alliance Support**\\nIf a nation breaks out into conflict with an ally of the other nation, the other nation has its right to do what it feels is best for their country. Whether it's breaking up the alliance, or stepping back and letting things handle itself.\\n**Article V - Friendship and Peace**\\nBoth nations will treat each country's citizens with respect, and as friends. As if they were in their nation. All hatred and dispute should be handled civilly, and in peaceful manners before aggressive actions are made.\\n[signature left] Vorticks / King of Oregon\\n[signature right] [monogram, unresolved] / King of Prussia\\n[reaction: heart 1]\\n\\n--- Registry read-back (Ministry archive, lastScan.at 2026-12-15T16:05:11Z; 263 nations) ---\\nOregon: king Vorticks, capital Pacifica, 3 towns, 29 residents, registered 2026-12-12T11:40:19Z; allies European_Union, Slovakia, Iowa, Uzbekistan; enemies none.\\nPrussia: king Twagbe_, capital Alytus, 5 towns (Alytus, Kanash, Saint_Sebastian, Uznam, Varda), 10 residents, registered 2026-12-07T13:01:30Z; allies Bagratid, European_Union, SPQR, Sumatra, Vaygach, Slovakia, Yugoslavia; enemies PLC, Soviet_Union, France, Italy. 174th of 263 by residents, 153rd by towns.\\nPrussian residents: Joppie0, Luixtiter, Le_Pacu, Aril7890, Twagbe_, tigershark252, Mako_Jomdako, PORRIG_12, Wolk__, tortella47. 01kd, Prussia's king of record on 12 December, is now a resident of Nubia."
+  },
+  "analyst_notes": "What the document actually is. The post calls it an NAP; the instrument it carries is a full mutual-defence and trade pact. Article I is the load-bearing clause - assistance to an attacked party, explicitly unconditional - and Article IV is the escape hatch, letting a party abandon the alliance when the other's ally is the one in the fight. The two clauses sit badly together: a pact that promises unconditional aid and then permits withdrawal whenever the casus foederis involves a third party's ally has reserved almost all of the discretion it claimed to give up. Any briefing should describe it as an alliance with a written exit.\\n\\nWhy size matters here. This is not a meeting of powers. Oregon is four days old, 29 residents and three towns, 126th on the server; Prussia is 10 residents and five towns, 174th. What makes the pact worth recording is not their weight but Prussia's wars: the registry carries the PLC, the Soviet Union, France and Italy on Prussia's enemy list, which it acquired on 7 and 12 December, and Oregon has now signed an unconditional aid clause with a nation fighting four of them. Oregon's other allies - the European Union and Slovakia - sit on Prussia's side, so the pact joins a camp that already existed rather than opening a new front, but a nation founded on 12 December has now taken on a war obligation inside a week of existing.\\n\\nWho signed for Prussia. Nobody the document names. The typed line reads 'King of Prussia' and the signature above it is a drawn monogram. The registry's king at 16:05Z was Twagbe_, but the crown has moved since 12 December, when our own record of Prussia's declaration of war against Italy gave 01kd as king; 01kd is now a resident of Nubia. Whether Twagbe_ succeeded him by election or by the crown passing with a town transfer is not settled by this source, and the point to verify is the leadership change itself, not the monogram.\\n\\nThe checks that would settle the rest. Whether the alliance is set in the game - neither nation's ally list carried the other at 16:05Z, and the pair should be read again on the next scan; and whether Iowa, Oregon's NAP partner of ninety-seven seconds earlier, is drawn in, since Oregon's two new ties point in different directions, Iowa's list being independent of Prussia's wars.",
+  "why_it_matters": "A nation four days old has signed an unconditional aid clause with a state at war with the PLC, France, Italy and the Soviet Union - the alliance's size is trivial but the obligation it took on is not.",
+  "links_to_scan_data": [
+    "Oregon",
+    "Prussia",
+    "Pacifica",
+    "Alytus",
+    "Uznam",
+    "Varda",
+    "Kanash",
+    "Saint_Sebastian",
+    "European_Union",
+    "Slovakia",
+    "SPQR",
+    "Yugoslavia",
+    "Sumatra",
+    "Vaygach",
+    "Bagratid",
+    "PLC",
+    "Soviet_Union",
+    "France",
+    "Italy",
+    "Iowa",
+    "Nubia",
+    "Vorticks",
+    "Twagbe_",
+    "01kd"
+  ],
+  "relation": "formed",
+  "contact": "Vorticks (in-game, king of Oregon); Twagbe_ (in-game, king of Prussia)"
+}

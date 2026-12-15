@@ -1,0 +1,35 @@
+{
+ "message_id": "1582440762723934351",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-15T17:17:01.282Z",
+ "posted_at": "2026-12-15T16:54:38.161000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Oregon and Prussia sign an alliance**\n\nTags: `alliance`\nReported by: @yerg_9347 (Credit: @speedyx63)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582440762723934351",
+ "attachments": [
+  {
+   "filename": "IMG_1568.png",
+   "size": 1346158,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582440539876499496/IMG_1568.png?ex=6b22c219&is=6b217099&hm=a498e71c8dc3370fb95b99e7453b3b1cbc802a5a5c9148b20dfd1a90cbb4ac0a&",
+   "saved": "intel/attachments/1582440762723934351-1582440539876499496-IMG_1568.png"
+  }
+ ],
+ "reactions": 0
+}

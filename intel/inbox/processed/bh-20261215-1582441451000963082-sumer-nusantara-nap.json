@@ -1,0 +1,82 @@
+{
+  "item_id": "bh-20261215-1582441451000963082-sumer-nusantara-nap",
+  "captured_at": "2026-12-15T17:21:40Z",
+  "type": "non_aggression_pact",
+  "nations": [
+    "Sumer",
+    "Nusantara"
+  ],
+  "summary": "The Kingdom of Sumer and Nusantara concluded a non-aggression pact on 15 December 2026, announced by Andakira, king of Sumer, in the Sumer server's announcement channel, the document binding both to recognise the other's sovereignty, to abstain from killing, attacking, scamming, town sniping and griefing against the other's members, and to settle disputes by diplomacy, and signed by Andakira for Sumer and AyamB for Nusantara.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 3,
+  "at": "2026-12-15T16:57:22.259000+00:00",
+  "tags_from_source": [
+    "alliance"
+  ],
+  "sources": [
+    {
+      "message_id": "1582441451000963082",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582441451000963082",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": null,
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-15T16:57:22.259000+00:00",
+      "attachment": "intel/attachments/1582441451000963082-1582441043830509758-Screenshot_2026-12-15_at_4.54.39_pm.png",
+      "extraction": "vision-ocr (two renders: a Discord screenshot at 1180 px and the treaty page itself at webp, read independently) + Ministry registry archive (lastScan.at 2026-12-15T16:05:11Z)"
+    },
+    {
+      "message_id": "1582441451000963082",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582441451000963082",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "origin_message_id": null,
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-15T16:57:22.259000+00:00",
+      "attachment": "intel/attachments/1582441451000963082-1582441044140761209-image.webp",
+      "extraction": "vision-ocr (treaty page, full render)"
+    }
+  ],
+  "evidence": {
+    "document_type": "One screenshot of a Discord announcement, 15 December 2026, carrying an embedded image of a formal treaty page and a downloadable PDF beneath it. The Discord frame shows the display name 'Andakira | Agrabah' with an avatar, the time '12:01 pm', the ping '@Royal News', the heading 'NAP with Nusantara', a three-paragraph announcement, and two motto lines with emblems - a rayed Sumerian star with 'Pax Sumeria!' and a Nusantara flag with 'Bhinneka Tunggal Ika!'. The treaty page is a white sheet headed 'Nusantara - Kingdom of Sumer' over an underlined 'NON-AGGRESSION PACT', with the Nusantara flag at the left and the Sumerian star at the right, an italic preamble, three numbered articles, and two signature columns at the foot. A file attachment named NAP_Nusantara-Sumer.pdf, 214.87 KB, is shown but was not relayed; only the two images were downloaded.",
+    "issuing_authority": "Andakira, king of Sumer in the registry, whose capital is Agrabah and who posts under the display name 'Andakira | Agrabah'; the post runs in a channel marked '@Royal News', which is the Sumer server's own announcement channel rather than a third-party outlet. The Nostra Times republished the screenshot at 16:57:22Z under the headline 'Sumer and Nusantara sign a NAP', tagged 'alliance' and credited to @fordaloz. The treaty is signed 'Anda.' for the 'Kingdom of sumer' and with a stylised mark for 'Nusantara', the latter belonging to AyamB, Nusantara's king and the account named in its diplomat rank list.",
+    "key_text": "'NAP with Nusantara' / 'I am happy to announce the formation of a Non-aggression pact between Sumer & Nusantara!' / 'Over the course of a couple days, our friendly visits to each of our capitals and discussions have led to a desire for this treaty to be formed.' / 'May this be the first step to our relations with Nusantara!' / 'Pax Sumeria!' / 'Bhinneka Tunggal Ika!' / 'Article II - Non-Aggression: Neither nation shall engage in killing, attacking, scamming, town sniping, or griefing against members of the other nation. Any disputes shall be resolved through diplomatic means.' / 'Article III - Mutual Cooperation: Both nations shall maintain peaceful diplomatic relations and seek to promote cooperation, communication, and mutual benefit between their peoples.'",
+    "trigger": "None beyond the stated courtship: the announcement says the two governments exchanged visits to each other's capitals and negotiated over several days, and presents the pact as the opening of a relationship rather than the settlement of a dispute. Neither nation had the other on an enemy list beforehand.",
+    "trigger_note": null,
+    "timeline": "Posted 15 December; the scan of 16:05:11Z is fifty-two minutes earlier and carries neither nation on the other's ally list.",
+    "timing": "The Discord clock reads 12:01 pm on 15 December 2026; The Nostra Times posted at 16:57:22Z the same day. The registry scan closing at 16:05:11Z carries neither nation on the other's ally list, so at that hour the tie existed on paper only, if at all; the next scan settles whether an ally link was set. The document carries no date line of its own.",
+    "reactions": "'🔥 6' and a Sumerian star glyph at '7' beneath the announcement in the screenshot; the relay records zero reactions on the followed copy.",
+    "ocr_notes": "The treaty was read twice from two independent renders - the Discord screenshot and the webp of the page itself - and the article texts agreed word for word, which is unusual for this relay and is why the wording is quoted in full. Two readings remain uncertain: the Nusantara signature is a stylised mark that at one pass suggested the letters 'AYAMB' and at another was illegible, so the signatory is identified from the registry (AyamB is Nusantara's king) rather than from the signature; and the Sumerian signature 'Anda.' is truncated by the page edge, plausibly 'Andakira'. The Sumerian typed line is lower-case 'Kingdom of sumer' as printed. The PDF shown in the frame was not among the relayed attachments, so its text layer, which would be the cleanest source, was never read.",
+    "full_transcription": "Caption, as relayed: :emoji: **Sumer and Nusantara sign a NAP**\\n\\nTags: `alliance`\\nReported by: @fordaloz\\n\\nImage, Discord client:\\n15 December 2026\\nAndakira | Agrabah  12:01 pm\\n@Royal News\\n**NAP with Nusantara**\\nI am happy to announce the formation of a Non-aggression pact between Sumer & Nusantara!\\nOver the course of a couple days, our friendly visits to each of our capitals and discussions have led to a desire for this treaty to be formed.\\nMay this be the first step to our relations with Nusantara!\\n[rayed star emblem] Pax Sumeria!\\n[Nusantara flag] Bhinneka Tunggal Ika!\\n[embedded treaty page]\\n**Nusantara - Kingdom of Sumer**\\n**NON-AGGRESSION PACT**\\nThe following Non-Aggression Pact (NAP) is established between the participating nations to ensure mutual respect, peaceful relations, and the recognition of each nation's sovereignty. Both parties agree to uphold the terms outlined below:\\n**Article I - Mutual Sovereignty**\\nBoth nations recognize each other as sovereign and independent states and shall respect each other's borders and territory.\\n**Article II - Non-Aggression**\\nNeither nation shall engage in killing, attacking, scamming, town sniping, or griefing against members of the other nation. Any disputes shall be resolved through diplomatic means.\\n**Article III - Mutual Cooperation**\\nBoth nations shall maintain peaceful diplomatic relations and seek to promote cooperation, communication, and mutual benefit between their peoples.\\n[signature left] Nusantara / [stylised mark]\\n[signature right] Kingdom of sumer / Anda.-\\n[file attachment] NAP_Nusantara-Sumer.pdf  214.87 KB\\n[reactions] fire 6 | star 7\\n\\n--- Registry read-back (Ministry archive, lastScan.at 2026-12-15T16:05:11Z; 263 nations) ---\\nSumer: king Andakira, capital Agrabah, 30 towns (Aaru, Adab, Aer, Agrabah, Akkad, Ashur, Babylon, Basra, Bubby_City, Eridu, Hawler, Itud, Jewish_Quarter, Kish, Lagash, ...), 222 residents, registered 2026-06-19T05:46:46Z; allies Nubia, Songhai, Narmada, Egypt, Angola, Mali, Arabia, Kush, Katanga, Sumatra (ten, the registry's maximum); enemies none. 26th of 263 by residents, 53rd by towns. Ranks: Chancellor - Andariyen, Mine_bee, Avesa_Vulpe.\\nNusantara: king AyamB, capital Jakarta, 12 towns (Bandung, Boni, Geane, Issuria, Jakarta, Magelang, Makassar, Ruteng, Seaside, Sukabumi, Surabaya, Tangerang), 79 residents, registered 2026-05-04T05:44:03Z; allies Papua_New_Guinea, Persia, Sumatra; enemies Indonesia. 116th by residents, 103rd by towns. Ranks: Diplomat - LegoLucca, _Yam___.\\nIndonesia: king VIInOni, 1 town, 5 residents - a remnant, not a power."
+  },
+  "analyst_notes": "What the document is. A short, clean, three-article non-aggression pact of the standard server template: sovereignty, an enumeration of the prohibited acts that includes town sniping and scamming as well as killing, and a cooperation clause with no obligation in it. Nothing in it binds either party to aid the other, and unlike the Oregon-Prussia instrument of the same afternoon there is no escape clause because there is nothing to escape. It is a de-escalation device, and the announcement's own framing - 'may this be the first step' - says plainly that it is meant to precede something more.\\n\\nThe parties, sized. Sumer is the substantial one: 222 residents and thirty towns, 26th of 263 nations by population, ruled from Agrabah by Andakira, with the Mesopotamian town list that has made it the anchor of the Fertile Crescent group - Nubia, Egypt, Kush, Katanga, Mali, Arabia and Songhai all on its ally list. Nusantara is a mid-tier archipelago state, 79 residents across twelve towns from Jakarta to Makassar, allied to Persia, Papua New Guinea and Sumatra, with one enemy, Indonesia, which the registry shows as a five-resident single-town remnant and which is therefore not a war in any meaningful sense. The gap between them is roughly three to one in residents and the pact is Sumer reaching down, not a meeting of equals.\\n\\nThe constraint worth watching. Sumer's ally list already holds ten nations, which is the registry's ceiling - thirty nations sit at exactly ten and none above - so a formal alliance with Nusantara cannot be recorded without Sumer dropping someone, and the pact may stay diplomatic rather than mechanical. Nusantara has room, with three of ten used. That asymmetry is the reason to read the next scan: if Nusantara's list gains Sumer while Sumer's stays at ten, the alliance was set from Jakarta's side alone and the game's own list will understate the tie; if Sumer's list shows eleven or a dropped name, the relationship has been mechanised.\\n\\nWhat is claimed rather than known. The announcement says the two courts exchanged visits to each other's capitals over several days; that is Sumer's own account of its diplomacy and nothing independent in this record corroborates it. The commercial consequence the second article implies - open trade between the Gulf and the archipelago - is not in the document at all, and should not be briefed as if it were.\\n\\nThe check that would settle the rest. Whether the PDF's text layer matches the page image, since the two images agree and the PDF is the instrument actually circulated; and whether Persia, Nusantara's ally, treats a Sumerian tie as reinforcement or as encroachment, given that Sumer and Persia share no alliance and Persia keeps Armenia as its sole enemy.",
+  "why_it_matters": "Sumer, the Fertile Crescent's anchor at 222 residents, has opened a relationship with a mid-tier archipelago state on the far side of the Indian Ocean, and its ally list being full means the tie will show in the registry only if someone is dropped.",
+  "links_to_scan_data": [
+    "Sumer",
+    "Nusantara",
+    "Agrabah",
+    "Jakarta",
+    "Makassar",
+    "Persia",
+    "Sumatra",
+    "Papua_New_Guinea",
+    "Indonesia",
+    "Nubia",
+    "Egypt",
+    "Kush",
+    "Katanga",
+    "Arabia",
+    "Songhai",
+    "Mali",
+    "Narmada",
+    "Angola",
+    "Andakira",
+    "AyamB",
+    "VIInOni"
+  ],
+  "relation": "pact",
+  "contact": "Andakira (in-game, king of Sumer); AyamB (in-game, king of Nusantara)"
+}

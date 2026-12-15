@@ -1,0 +1,35 @@
+{
+ "message_id": "1582440526781751307",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-15T17:17:00.769Z",
+ "posted_at": "2026-12-15T16:53:41.908000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Oregon and Iowa sign an NAP**\n\nTags: `alliance`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582440526781751307",
+ "attachments": [
+  {
+   "filename": "IMG_1567.png",
+   "size": 754572,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582440269683630131/IMG_1567.png?ex=6b22c1d8&is=6b217058&hm=a9725c9254c02c689b72f6393ca0d0107d92cf2cd51219a72c9f72ec587cc1cc&",
+   "saved": "intel/attachments/1582440526781751307-1582440269683630131-IMG_1567.png"
+  }
+ ],
+ "reactions": 0
+}
