@@ -1,0 +1,35 @@
+{
+ "message_id": "1582254595290300538",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-15T04:58:59.334Z",
+ "posted_at": "2026-12-15T04:34:52.386000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Rhodesia announces its new government**\n\nTags: `governance`\nReported by: @jinvinho (Credit: @jmillz1908)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582254595290300538",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 534335,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582254395712606359/image.png?ex=6b2214bc&is=6b20c33c&hm=7a220cb2146ec268cab70602b79b80713b667a8e809a1630252f623b01a511fb&",
+   "saved": "intel/attachments/1582254595290300538-1582254395712606359-image.png"
+  }
+ ],
+ "reactions": 0
+}
