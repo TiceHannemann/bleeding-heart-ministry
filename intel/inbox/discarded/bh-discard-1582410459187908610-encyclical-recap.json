@@ -1,0 +1,13 @@
+{
+  "message_id": "1582410459187908610",
+  "discarded_at": "2026-12-15T15:15:03Z",
+  "channel": "#chat-b",
+  "origin": "[EMC] Holy Catholic Church #vatican-news",
+  "origin_message_id": "1582410459187908610",
+  "posted_at": "2026-12-15T14:54:13.235000+00:00",
+  "reason_code": "duplicate_of_item",
+  "reason": "A four-day-late recap of an event already carried in the store: item bh-20261211-1581045086438039775-encyclical-caritas-ultra-mundum recorded the first encyclical of Benedict XVIII, Caritas Ultra Mundum, on 11 December from the seven-page PDF itself - its own text layer, not an image - and that item was sent to the Ministry server that day. This message adds no event: it announces the same letter, repeats three of its themes in the same order (the church holds no real authority and behind each member is a real person; clergy with hollow titles should turn to labour and humble service; charity beyond the screen, no toxicity, hospitality to every player), and says nothing about a treaty, appointment, town, territory, sanction or headcount. The only detail it carries that the earlier item does not is a drafting credit, 'Written by Bishop 1lum1nat1', and a drafter's name is not an act of state. Writing a second item here would put the same encyclical into the daily summary twice, once on 11 December and once on 15, for a post that begins 'Some days ago, on December 11th'. No item; the earlier record stands and is the fuller one.",
+  "attachments": 1,
+  "notes": "The drafting credit does settle one small thing for the contact register rather than for the signals store: 1lum1nat1 is a resident of Santiago, in Spain, at the 12 December scan - he holds no office in Papal_States, whose only filled rank is Chancellor, held by Arcanum_Maximum. The Church's documents are drafted by men who live in other nations, which is consistent with the Curia reform of 14 November having filled fifteen offices from men drawn across the server. That matters for who to talk to, not for what happened on 11 December.",
+  "ocr_notes": "The attachment is a 1920x1009 Minecraft render of a seated figure in red and white at a dark-wood desk with candles, a mural behind him and a window to a city street; vision confirms the frame contains no alphanumeric text whatsoever, so there is nothing to transcribe and no OCR disagreement to record. The substance of the message is its Discord text, quoted in full in raw/1582410459187908610.json. A first vision call on the 37 KB banner in the preceding message returned an HTTP 500; the file was re-read locally without incident and no image was skipped."
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1582410369660362775",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-12-15T15:13:00.775Z",
+ "posted_at": "2026-12-15T14:53:51.890000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "689974158041284652",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "vatican-news"
+ },
+ "author": {
+  "id": "1567143138001297408",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #vatican-news",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1582410369660362775",
+ "attachments": [
+  {
+   "filename": "Vatican_News.png",
+   "size": 37513,
+   "url": "https://cdn.discordapp.com/attachments/689974158041284652/1582410033210065028/Vatican_News.png?ex=6b22a5af&is=6b21542f&hm=1ddd65da4340f0754a927db0dbe9e9eaf5751c28d4cf4503ed46455dba4dc436&",
+   "saved": "intel/attachments/1582410369660362775-1582410033210065028-Vatican_News.png"
+  }
+ ],
+ "reactions": 0
+}

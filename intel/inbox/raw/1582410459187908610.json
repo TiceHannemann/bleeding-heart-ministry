@@ -1,0 +1,35 @@
+{
+ "message_id": "1582410459187908610",
+ "kind": "content",
+ "channel": {
+  "id": "1567142766549663795",
+  "name": "chat-b",
+  "type": 0
+ },
+ "captured_at": "2026-12-15T15:13:01.087Z",
+ "posted_at": "2026-12-15T14:54:13.235000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "688590442157178901",
+  "channel_id": "689974158041284652",
+  "label": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡",
+  "channel": "vatican-news"
+ },
+ "author": {
+  "id": "1567143138001297408",
+  "name": "[EMC] 𝐇𝐨𝐥𝐲 𝐂𝐚𝐭𝐡𝐨𝐥𝐢𝐜 𝐂𝐡𝐮𝐫𝐜𝐡 #vatican-news",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "**FIRST ENCYCLICAL LETTER OF POPE BENEDICT XVIII: CARITAS ULTRA MUNDUM**\n*11/12/2026*\n\nSome days ago, on December 11th, His Holiness, Pope Benedict XVIII published his first encyclical letter: Caritas Ultra Mundum - \"Charity Beyond This World.\"\n\nThis document has been written and designed having in mind the seven years of this community in the server, expanding the teachings of the late EMC Pope John Paul III, his predecesor.\n\nFirstly, His Holiness speaks about how the church in EarthMC holds no real authority and that, behind each member is a person with their own life, struggles and soul, separating the symbolism of this community and the actual sacramental reality.\nSecondly he informed and warned the clergy about clergy that have hollow titles, and that there should be a great focus towards labor, construction and serving humbly.\n\nFinally, the encyclical tells the faithful to be charitable beyond the screen, and asking to reject all toxicity and exclusion, in favor of hospitality towards every player, and prudence regarding real pastoral and professional care.\n\nEntrusting the Church on EarthMC to the maternal intercession of the Blessed Virgin Mary, the Holy Father calls upon every member of the faithful to examine their conscience and build up the community not merely in word, but in deed and in truth.\n\nWritten by Bishop 1lum1nat1.",
+ "url": "https://discord.com/channels/1567139487673487441/1567142766549663795/1582410459187908610",
+ "attachments": [
+  {
+   "filename": "2026-12-15_15.40.54.png",
+   "size": 3776614,
+   "url": "https://cdn.discordapp.com/attachments/689974158041284652/1582410041095360542/2026-12-15_15.40.54.png?ex=6b22a5b1&is=6b215431&hm=510909779bb067c442ac8587525ab60dd138ae5481daac814f3accabc08cc673&",
+   "saved": "intel/attachments/1582410459187908610-1582410041095360542-2026-12-15_15.40.54.png"
+  }
+ ],
+ "reactions": 0
+}

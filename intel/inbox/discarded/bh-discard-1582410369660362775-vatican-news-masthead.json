@@ -1,0 +1,12 @@
+{
+  "message_id": "1582410369660362775",
+  "discarded_at": "2026-12-15T15:15:03Z",
+  "channel": "#chat-b",
+  "origin": "[EMC] Holy Catholic Church #vatican-news",
+  "origin_message_id": "1582410369660362775",
+  "posted_at": "2026-12-15T14:53:51.890000+00:00",
+  "reason_code": "deleted_stub",
+  "reason": "A content-free masthead: the message carries no text at all and its single attachment is a 465x179 pixel 'VATICAN NEWS' banner, which is the whole of its content on OCR. It was posted 22 seconds before the encyclical notice that follows it in the same channel and is that notice's header graphic, so it announces nothing of its own. Nothing is withheld: no caption, no embed, no link, no nation, town, office or date. The header is not new branding either - the vatican-news channel already carried the Roman Curia reform of 14 November and the Gniezno metropolitan elevation of 25 November as sources - so it does not evidence a new outlet opening. No item.",
+  "attachments": 1,
+  "ocr_notes": "Windows OCR of the 465x179 banner returns only 'VATICAN NEWS' across two lines. A vision pass on the same file was not needed: the frame is under 200 pixels tall and holds no body text."
+}
