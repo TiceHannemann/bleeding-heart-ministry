@@ -1,0 +1,28 @@
+{
+ "message_id": "1582811971592519714",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-16T18:11:16.048Z",
+ "posted_at": "2026-12-16T17:29:41.252000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "@Royal News \n\nHey cutie patooties, I'll be going back home to meet @Andariyen | Agrabah IRL for some time (christmas break) tomorrow !\n\nI don't want to return to everyone twerking and logging on to my capital completely nuked!\n\n||**IM WATCHING U.**||\n\nxoxo,\nAndakira\n\nKing of Sumer",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582811971592519714",
+ "attachments": [],
+ "reactions": 0
+}

@@ -1,0 +1,35 @@
+{
+ "message_id": "1582812397473636406",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-16T18:11:16.051Z",
+ "posted_at": "2026-12-16T17:31:22.790000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1512334178094678137",
+  "channel_id": "1549454775391752212",
+  "label": "Kingdom of Sumer",
+  "channel": "announcements"
+ },
+ "author": {
+  "id": "1567140541957799947",
+  "name": "Kingdom of Sumer #announcements",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582812397473636406",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 9056,
+   "url": "https://cdn.discordapp.com/attachments/1549454775391752212/1582812326669713660/image.png?ex=6b241c59&is=6b22cad9&hm=ef358c8d9cbfc386082a0a5d4f2a42725044de894f848db1dd3575f6fda568f3&",
+   "saved": "intel/attachments/1582812397473636406-1582812326669713660-image.png"
+  }
+ ],
+ "reactions": 0
+}
