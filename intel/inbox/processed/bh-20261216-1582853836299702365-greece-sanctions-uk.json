@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261216-1582853836299702365-greece-sanctions-uk",
+  "captured_at": "2026-12-16T21:27:00Z",
+  "type": "sanctions_or_trade",
+  "nations": ["Greece", "United_Kingdom"],
+  "summary": "Greece undertook by the treaty of 16 December 2026 to join the sanctions against the United Kingdom, pledging to put it on its enemy list and to embargo it in the game, neither of which the register showed by the close of the day.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-16T20:16:02.576Z",
+  "tags_from_source": ["alliance"],
+  "sources": [{
+    "message_id": "1582853836299702365",
+    "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582853836299702365",
+    "origin": "The Nostra Times News #nostra-times",
+    "origin_guild_id": "1433001747277676635",
+    "origin_channel_id": "1464009020963557542",
+    "relayed_via": "#chat-a",
+    "posted_at": "2026-12-16T20:16:02.576000+00:00",
+    "attachment": "intel/attachments/1582853836299702365-1582853479364563064-InShot_20261214_192054003.jpg",
+    "extraction": "vision-ocr"
+  }],
+  "evidence": {
+    "document_type": "Clause five of the Eire-Greece Treaty of Friendship & Cooperation, which is the only operative commitment in the instrument and the only one naming a third nation.",
+    "issuing_authority": "Greece's crown, Manoia, King of Greece, is the undertaking party; the clause is written as a Greek obligation rather than a mutual one. SlyPrince, High King of Ireland, is the other subscriber and Eire is the state that already carries the measures Greece is joining.",
+    "key_text": "Greece agrees to join the sanctions against the United_Kingdom (/n enemy & /n embargo).",
+    "trigger": "None stated. Eire's own measures against the United Kingdom long predate the treaty: its embargo list carries the United Kingdom and it sanctions the town of London, and its enemy list has carried both the United Kingdom and the rival nation Ireland throughout every daily frame from 6 December.",
+    "timing": "Undated on the document; published within the Eire-Greece announcement of 16 December 2026 at 20:16:02Z. The register read at 20:05:07Z that day, eleven minutes before publication, records Greece with zero enemies and no embargo of any kind, so the order had not been executed at the time of the post.",
+    "reactions": "Not separately discernible; the clause sits inside an announcement whose engagement is recorded in the alliance item.",
+    "ocr_notes": "The clause prints the nation name as United_Kingdom, with the underscore of the command token, alongside the two commands in parentheses. Read identically on the clean treaty graphic and on the Discord screenshot. It is not stated whether the sanction is to be nation-wide or confined to the capital; the commands given are the nation-level ones.",
+    "full_transcription": "5. Greece agrees to join the sanctions against the United_Kingdom (/n enemy & /n embargo)"
+  },
+  "analyst_notes": "This is a subordinate item and is kept deliberately small, but it is not nothing. The United Kingdom is a rump of 96 residents across seven towns, its capital at London under uhtred_of_bb, and it is already the most sanctioned state on the register: eleven nations declare it an enemy - Australia, Greenland, France, Palestine, Brazil, St_Kilda, Denmark, America, the Netherlands, Wales and Eire - while only Greenland and Eire embargo it. Greece's accession would make it the twelfth enemy and the third embargo, and the embargo is the part that bites, since an enemy flag alone changes little for a state already at the bottom of the map's pecking order. What makes it worth recording is the posture it breaks. Greece has fought nobody: its enemy list is empty in every frame and its embargo list is empty today, and the register still carries its neutral flag, so a clause binding it to enmity and embargo is that nation's first hostile act in the record. It also tells against the idea that the treaty is a decorative friendship page: clause five is specific, names the command, and gives Greece the initiative to execute it, while clauses one to four are boilerplate. Two caveats belong on the record. The undertaking is a promise, not a fact: nothing in the register shows Greece has run the commands, and the check that settles it is whether the next scan shows United_Kingdom on Greece's enemy list and embargo list. And the United Kingdom is not without friends of its own - its ally list carries Scotland, Germany and the rival nation Ireland - so a Greek embargo is a further narrowing rather than a death blow. The framing benefit here is Eire's: it gets a large nation to adopt a quarrel it already had, at no cost to itself.",
+  "why_it_matters": "Greece, until now with no enemies at all, writes its first hostile commitment into a friendship treaty, widening the already lopsided isolation of the United Kingdom.",
+  "links_to_scan_data": ["Greece", "United_Kingdom", "Eire", "Ireland", "Netherlands", "France", "Greenland", "London", "Manoia", "uhtred_of_bb"],
+  "relation": "hostile",
+  "contact": "Manoia (in-game), King of Greece, capital Athens"
+}
