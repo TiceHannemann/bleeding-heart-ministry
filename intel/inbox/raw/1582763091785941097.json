@@ -1,0 +1,41 @@
+{
+ "message_id": "1582763091785941097",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-16T14:51:28.637Z",
+ "posted_at": "2026-12-16T14:15:27.398000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Hungary and Bosnia formed he Austro-Hungarian Empire**\n\nTags: `alliance`\nReported by: @jinvinho (Credit: @nf_miracle.)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582763091785941097",
+ "attachments": [
+  {
+   "filename": "Screenshot_20261216_221012_Discord.jpg",
+   "size": 91566,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582762619670896720/Screenshot_20261216_221012_Discord.jpg?ex=6b23ee0e&is=6b229c8e&hm=36850b9c7cf3b3c2c9d3a1f1de03cd72ef66e147c2610675f8861c2fa4a4595e&",
+   "saved": "intel/attachments/1582763091785941097-1582762619670896720-Screenshot_20261216_221012_Discord.jpg"
+  },
+  {
+   "filename": "image.png",
+   "size": 2600886,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582762620144844922/image.png?ex=6b23ee0e&is=6b229c8e&hm=1ddeb06ade0864fa0a955a788fa948e4228520a00229f7ba1c2cf01e7d1e6930&",
+   "saved": "intel/attachments/1582763091785941097-1582762620144844922-image.png"
+  }
+ ],
+ "reactions": 0
+}

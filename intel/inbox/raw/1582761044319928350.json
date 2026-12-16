@@ -1,0 +1,35 @@
+{
+ "message_id": "1582761044319928350",
+ "kind": "content",
+ "channel": {
+  "id": "1567145449951989900",
+  "name": "chat-c",
+  "type": 0
+ },
+ "captured_at": "2026-12-16T14:51:30.200Z",
+ "posted_at": "2026-12-16T14:07:19.244000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1496911574194192414",
+  "channel_id": "1496927040308510830",
+  "label": "Kingdom of Hungary | TN",
+  "channel": "「📢」𝔸ℕℕ𝕆𝕌ℕℂ𝔼𝕄𝔼ℕ𝕋𝕊"
+ },
+ "author": {
+  "id": "1567161068361486416",
+  "name": "Kingdom of Hungary | TN #「📢」𝔸ℕℕ𝕆𝕌ℕℂ𝔼𝕄𝔼ℕ𝕋𝕊",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "#International Announcement \n\nAs of today, I’m more than happy to announce the formation of the\n **Austro-Hungarian Empire 🇦🇹🇭🇺**\n__Bosnia__ 🇧🇦 (lead by @jqmxl | Bosna ) is officially the first nation to join the meganation\n-# more nations will be joining soon\n\nLong live Hungary 🇭🇺\nLong live Bosnia 🇧🇦\nLong live Austria-Hungary :AUTRIAHUNGARY: \n\n|| @Austria-Hungary citizen @Citizen 🇭🇺 @Ally 🤝 ||",
+ "url": "https://discord.com/channels/1567139487673487441/1567145449951989900/1582761044319928350",
+ "attachments": [
+  {
+   "filename": "image.png",
+   "size": 2600886,
+   "url": "https://cdn.discordapp.com/attachments/1496927040308510830/1582760951982334173/image.png?ex=6b23ec81&is=6b229b01&hm=ab80f1f443678c49935b3077d9b1af40d2b49a4a8dd973bca8e04d060c1443b6&",
+   "saved": "intel/attachments/1582761044319928350-1582760951982334173-image.png"
+  }
+ ],
+ "reactions": 0
+}
