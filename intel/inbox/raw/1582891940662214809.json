@@ -1,0 +1,35 @@
+{
+ "message_id": "1582891940662214809",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-16T23:07:26.764Z",
+ "posted_at": "2026-12-16T22:47:27.364000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Turkiye and Korea Sign a Treaty**\n\nTags: `alliance`\nReported by: @hoi",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582891940662214809",
+ "attachments": [
+  {
+   "filename": "IMG_8511.jpeg",
+   "size": 202326,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582891620649533520/IMG_8511.jpeg?ex=6b246633&is=6b2314b3&hm=e1ba2351716b3dd4a162c7394aa998e4e2a7c2807cfb2b279f0c531f25411df5&",
+   "saved": "intel/attachments/1582891940662214809-1582891620649533520-IMG_8511.jpeg"
+  }
+ ],
+ "reactions": 0
+}
