@@ -1,0 +1,66 @@
+{
+  "item_id": "bh-20261216-1582877824912597076-texas-sean-elephant-president",
+  "captured_at": "2026-12-16T22:40:00Z",
+  "type": "leadership_or_internal",
+  "nations": [
+    "Texas"
+  ],
+  "summary": "The Golden Globe, in its twenty-third issue on 16 December 2026, named SeanElephant1 — a resident of Texas whom the paper calls President of the Republic of Texas — as its second Person of the Month, on an interview in which he estimated that the nation had lost approximately sixty per cent of its active residents and named the regrowth of the Gulf Coast as his aim, a figure the registry does not bear out: the scan taken fourteen minutes after the post counts 102 residents in 32 towns against 120 residents in 33 towns on 17 November, a fall of fifteen per cent, with the residents the archive marks active down from 43 to 32, while the crown of Texas rests with MrBendy453 and the interviewed man holds no office in the nation's ranks.",
+  "confidence": "moderate",
+  "status": "reported",
+  "importance": 2,
+  "at": "2026-12-16T21:51:21.907000+00:00",
+  "tags_from_source": [],
+  "sources": [
+    {
+      "message_id": "1582877824912597076",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582877824912597076",
+      "origin": "The Golden Globe #golden-globe📰",
+      "origin_guild_id": "1542903014224953514",
+      "origin_channel_id": "1542923408956858408",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-16T21:51:21.907000+00:00",
+      "attachment": "intel/attachments/1582877824912597076-1582877641789411388-MONTH_player.png",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "A PNG of 913,697 bytes, a newspaper page set on a light ground in the paper's house style: a rule at the head carrying 'ISSUE XXIII', 'TERRA NOSTRA' and 'WEDNESDAY EDITION', the masthead 'THE GOLDEN GLOBE' in gold capitals, the headline 'OUR SECOND PERSON OF THE MONTH DECLARED' over a byline to the editor-in-chief, a framed portrait panel at the right headed 'The Golden Globe's Person of the Month' containing a rendered Minecraft avatar in a white and red space suit and, beneath it, the account name 'SeanElephant1' in red capitals, and four body sections running 'From Starbase to the Presidency', 'The Rebirth of Texas' and 'Never Stop Dreaming' between a portrait and the closing paragraph.",
+    "issuing_authority": "The Golden Globe, a player newspaper on Terra Nostra, posting through its announcement webhook in its own server; the page is bylined to its editor-in-chief, who signs as 'Golden'. It is a feature and an interview, not a government instrument: no nation speaks through it, and Texas's own announcements channel did not carry it.",
+    "key_text": "\"OUR SECOND PERSON OF THE MONTH DECLARED\" / \"SeanElephant1: Our second Person of the Month\" / \"From recreating a SpaceX launch site on Terra Aurora to leading the Republic of Texas on Terra Nostra, SeanElephant1 has spent the past two years leaving his mark on EarthMC.\" / \"Despite his optimism, Sean acknowledges that Texas is currently fighting an uphill battle to return to relevance, estimating that the nation has lost approximately 60% of its active residents.\" / \"His ambition is to oversee the regrowth and rebirth of Texas into a large and prosperous nation along the Gulf Coast.\" / \"Despite reaching the highest office in Texas, Sean emphasises that being President does not make one an all-powerful figure. He considers cooperation with cabinet members essential, particularly when making difficult decisions.\" / \"'Texas is forever my home in EarthMC and real life.'\" / \"When asked what he wishes to be remembered for, Sean places the Texan people above personal glory, expressing his desire to leave behind a legacy of service to the Republic and its citizens.\" / \"Beyond EarthMC, Sean also speaks proudly of his achievements within a real-life Air Force cadet auxiliary, where he says he has attained the rank of Chief Master Sergeant.\" / \"'Never give up on your dreams. In EarthMC and especially real life.'\" / \"For his dedication to Texas, his contributions to its community and his ambition both within and beyond EarthMC, SeanElephant1 is TTG's second Person of the Month.\"",
+    "trigger": "None. The page records an editorial award and an interview; it names no grievance, no war, no treaty and no counterparty, and the only forward intention in it is the subject's own wish to rebuild his nation.",
+    "timing": "The Golden Globe posted at 21:51:21Z on 16 December 2026, the same evening it also published the second page of the issue. The Ministry archive's registry scan is stamped 22:05:15Z, thirteen minutes and fifty-four seconds after the post, so the numbers quoted here are the first taken after it and cannot yet show any change made in response to the interview. The baseline of 17 November comes from the archive dump the repository has held since that date: 120 residents across 33 towns. The intermediate frame series runs from 6 December, when Texas stood at 110 residents across 33 towns.",
+    "reactions": "None. The relayed copy carried no reaction row when it was staged at 22:05Z.",
+    "ocr_notes": "The page is clean and was read in one pass without ambiguity; the account name in the portrait panel, 'SeanElephant1', agrees with the byline's spelling in the body and with the registry, which carries a resident of that exact name in Texas and no other account of the name anywhere on the server. Two points are the paper's own and not the analysis's: the closing line calls the award 'TTG's' where the masthead says 'The Golden Globe', an editorial slip; and the title 'President of the Republic of Texas' is the paper's description of the subject, not a registry office — Texas's ranks carry Chancellor, Treasurer, Colonist and Diplomat, with the Chancellorship held by Lavko, Derp0716 and FelinaCMW, and its crown by MrBendy453. Nothing in the page states whether the subject holds an informal cabinet post or none at all, and the paper does not say who he succeeded or when he took office.",
+    "full_transcription": "ISSUE XXIII — TERRA NOSTRA — WEDNESDAY EDITION\n\nTHE GOLDEN GLOBE\n\nOUR SECOND PERSON OF THE MONTH DECLARED\n\nArticle By The Golden Globe EDITOR-IN-CHIEF; \"Golden\"\n\nThe Golden Globe's Person of the Month — [rendered avatar in a white and red space suit] — SEANELEPHANT1\n\nSEANELEPHANT1: OUR SECOND PERSON OF THE MONTH. From recreating a SpaceX launch site on Terra Aurora to leading the Republic of Texas on Terra Nostra, SeanElephant1 has spent the past two years leaving his mark on EarthMC. This month, The Golden Globe recognises him as our second-ever Person of the Month! We spoke with the Texan President about his beginnings, his experiences in government, the friendships he has formed, and his ambitions for a nation facing an increasingly challenging period.\n\nFROM STARBASE TO THE PRESIDENCY. Sean first joined EarthMC in 2024 with a rather specific ambition: recreating the SpaceX launch site, Starbase. Being a Texan himself, choosing where to settle came very naturally. \"Texas is forever my home in EarthMC and real life.\" What began as a building project eventually developed into a journey through national politics, government and leadership. Despite reaching the highest office in Texas, Sean emphasises that being President does not make one an all-powerful figure. He considers cooperation with cabinet members essential, particularly when making difficult decisions.\n\nTHE REBIRTH OF TEXAS. Despite his optimism, Sean acknowledges that Texas is currently fighting an uphill battle to return to relevance, estimating that the nation has lost approximately 60% of its active residents. His ambition is to oversee the regrowth and rebirth of Texas into a large and prosperous nation along the Gulf Coast. When asked what he wishes to be remembered for, Sean places the Texan people above personal glory, expressing his desire to leave behind a legacy of service to the Republic and its citizens.\n\nNEVER STOP DREAMING. Beyond EarthMC, Sean also speaks proudly of his achievements within a real-life Air Force cadet auxiliary, where he says he has attained the rank of Chief Master Sergeant. He concludes our interview with a message that extends considerably beyond the borders of Texas, or indeed the world of emc itself: \"Never give up on your dreams. In EarthMC and especially real life.\" For his dedication to Texas, his contributions to its community and his ambition both within and beyond EarthMC, SeanElephant1 is TTG's second Person of the Month."
+  },
+  "analyst_notes": "What is established. A Texas resident named SeanElephant1 exists on the registry, the newspaper interviewed him, and the interview contains a specific and checkable statement about his nation's decline. That statement is the only load-bearing content on the page, and it does not survive the check. Texas's membership is 102 today against 120 on 17 November, a fall of eighteen, or fifteen per cent, over the month; the archive's count of residents flagged active is 32 against 43 over the same interval, a fall of a quarter. Sixty per cent would be seventy-two residents gone. The nearest thing to a sixty per cent figure in the record is the share of Texas's members who are not counted active — 70 of 102 — which is a statement about how quiet the nation is, not about how much it has shrunk, and a reader may suspect the subject is describing that pressure in the language of collapse. Where the decline is concentrated is visible in the ten-day frame series from 6 December: Dallas has gone from 22 residents to 16, Port_Lavaca from 3 to 1, Galveston from 5 to 3, Texas_City from 3 to 1, and the one-resident town The_Alamo has left the frame altogether, while College_Station rose from 6 to 9 and Starbase, the town the profile is built around, from 10 to 11. That is a second city emptying a few residents at a time and a core holding, not a nation in flight.\n\nWhat is claimed. The presidency is the paper's word. Texas's registered crown is MrBendy453 and its ranks list three Chancellors and nobody else; SeanElephant1 is a plain resident by the registry, though a resident of long standing with a town named after his own project. Either he holds an office the game does not record, or the paper has taken a self-description at face value, which is the ordinary hazard of an interview conducted by a player newspaper with no press office to check against. The briefings should carry him as a Texas figure the Kingdom may deal with, not as Texas's head of state, until something official says otherwise.\n\nThe framing and who benefits. The Golden Globe's Person of the Month is an editorial award and the paper's own promotion; it has now given the honour twice, and it evidently seeks the kind of access that produces a presidential interview with a nation of Texas's size — 102 residents across ten allies, one of the larger American powers, and neutral, with an empty enemy list and a treasury of 204 gold. The subject benefits more than the paper: a president who tells a newspaper his nation has lost most of its people is asking to be read as a man rebuilding rather than a man presiding over decline, and the sixty per cent figure, quoted without correction, does that work. For the Kingdom the practical value is the contact and the shape of the American west, not the arithmetic.\n\nWhat to watch. Texas is neutral with ten allies spanning Cuba, America, Canada, Mexico, Florida, Arizona, Zion, New_York, Morocco and Yucatan, which is a bloc rather than a nation, and its crown has not changed since before 17 November. If the rebuilding is real, membership returns toward 120 while Dallas recovers and no town leaves; if the sixty per cent is a description of activity rather than headcount, the members will stay and the active count will keep falling, which is the version the archive currently supports. Watch also whether Texas's own announcements channel ever uses the presidency, which would settle the office; nothing in the record has yet.",
+  "why_it_matters": "The newspaper that speaks for the American west has put a Texas resident forward as the nation's president and printed his claim that Texas has lost sixty per cent of its active residents, where the registry shows a fall of fifteen per cent in membership and no such office.",
+  "links_to_scan_data": [
+    "Texas",
+    "SeanElephant1",
+    "MrBendy453",
+    "Lavko",
+    "Derp0716",
+    "FelinaCMW",
+    "Texas_City",
+    "Dallas",
+    "Starbase",
+    "Houston",
+    "Galveston",
+    "Port_Lavaca",
+    "College_Station",
+    "The_Alamo",
+    "Cuba",
+    "America",
+    "Canada",
+    "Mexico",
+    "Florida",
+    "Arizona",
+    "Zion",
+    "New_York",
+    "Morocco",
+    "Yucatan"
+  ],
+  "contact": "SeanElephant1 (in-game; a Texas resident presented by The Golden Globe as President of the Republic of Texas, holding no office in the nation's registered ranks)"
+}

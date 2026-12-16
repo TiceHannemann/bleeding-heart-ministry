@@ -1,0 +1,35 @@
+{
+ "message_id": "1582877824912597076",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-16T22:05:12.504Z",
+ "posted_at": "2026-12-16T21:51:21.907000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1542903014224953514",
+  "channel_id": "1542923408956858408",
+  "label": "The Golden Globe",
+  "channel": "golden-globe📰"
+ },
+ "author": {
+  "id": "1567139587812495420",
+  "name": "The Golden Globe #golden-globe📰",
+  "bot": true,
+  "webhook": true
+ },
+ "text": "## The Golden Globe, ISSUE XXIII\n\n@everyone",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582877824912597076",
+ "attachments": [
+  {
+   "filename": "MONTH_player.png",
+   "size": 913697,
+   "url": "https://cdn.discordapp.com/attachments/1542923408956858408/1582877641789411388/MONTH_player.png?ex=6b24592e&is=6b2307ae&hm=6af4093ef3a3be23497cb6c4b489ccc15462a01b795bb914b07c34f494067d31&",
+   "saved": "intel/attachments/1582877824912597076-1582877641789411388-MONTH_player.png"
+  }
+ ],
+ "reactions": 0
+}
