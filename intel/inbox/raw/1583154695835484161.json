@@ -1,0 +1,35 @@
+{
+ "message_id": "1583154695835484161",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-17T17:06:05.757Z",
+ "posted_at": "2026-12-17T16:11:33.079000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Changelog as of 17/12/26**\n\nTags: `server`\nReported by: @yerg_9347",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1583154695835484161",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-17_110823.png",
+   "size": 238886,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1583154433515200613/Screenshot_2026-12-17_110823.png?ex=6b255af6&is=6b240976&hm=1d2048de61fc41947cfdbd860397197ea52c78b95bfc8d89553febe6e88f9595&",
+   "saved": "intel/attachments/1583154695835484161-1583154433515200613-Screenshot_2026-12-17_110823.png"
+  }
+ ],
+ "reactions": 0
+}
