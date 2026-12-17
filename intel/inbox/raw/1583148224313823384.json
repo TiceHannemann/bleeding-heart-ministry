@@ -1,0 +1,41 @@
+{
+ "message_id": "1583148224313823384",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-17T15:59:05.590Z",
+ "posted_at": "2026-12-17T15:45:50.148000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Prussia declares victory over PLC**\n\nTags: `conflict`\nReported by: @jinvinho (Credit: @speedyx63)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1583148224313823384",
+ "attachments": [
+  {
+   "filename": "Screenshot_20261217_234140_Discord.jpg",
+   "size": 628757,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1583147767813898240/Screenshot_20261217_234140_Discord.jpg?ex=6b2554c1&is=6b240341&hm=8b0c67854e261edd4a1497453774fcf2e11bbe6b37c17cd64c262409b2d4fbee&",
+   "saved": "intel/attachments/1583148224313823384-1583147767813898240-Screenshot_20261217_234140_Discord.jpg"
+  },
+  {
+   "filename": "image.png",
+   "size": 202133,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1583147768099377347/image.png?ex=6b2554c1&is=6b240341&hm=123157b80333e02071d5316c74a7f91892247e8fcaa0959160bd6fea993a0f1d&",
+   "saved": "intel/attachments/1583148224313823384-1583147768099377347-image.png"
+  }
+ ],
+ "reactions": 0
+}
