@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261216-1582904191620227224-arctic-disbanded",
+  "captured_at": "2026-12-17T00:36:00Z",
+  "type": "server_news",
+  "nations": ["Arctic"],
+  "summary": "The nation of Arctic was disbanded on the evening of 16 December 2026 in a Towny broadcast carried by The Nostra Times, ending a northern nation registered on 1 October that the 12 December registry scan recorded at three towns — the capital Polaris, Bikini_Bottom and Raccoon_City — seven residents, thirty-nine plots and an empty national bank, neutral, holding neither ally nor enemy of its own while Brazil, Chicagoland, Cuba and the Russian Republic each carried it as an enemy, and whose two outlying towns stood at 00:27Z the following morning without a nation and with one resident apiece, the capital gone from the map.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-16T23:36:08.220000+00:00",
+  "tags_from_source": ["nation"],
+  "sources": [
+    {
+      "message_id": "1582904191620227224",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582904191620227224",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "origin_channel_id": "1464009020963557542",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-16T23:36:08.220000+00:00",
+      "attachment": "intel/attachments/1582904191620227224-1582903970584600586-Screenshot_2026-12-16_183224.webp",
+      "extraction": "vision-ocr"
+    }
+  ],
+  "evidence": {
+    "document_type": "Towny server broadcast, captured as a single-line chat screenshot",
+    "issuing_authority": "Towny, the server's nation plugin on EarthMC (Terra Nostra), broadcasting to all players",
+    "key_text": "[Towny] The nation Arctic was disbanded!",
+    "trigger": "Not stated. The broadcast records the fact of dissolution only; it names no cause, no actor and no debt.",
+    "timing": "The broadcast itself carries no timestamp. The newspaper's screenshot was posted at 23:36:08Z on 16 December 2026, within minutes of the evening's events.",
+    "reactions": "None recorded on the relayed post.",
+    "ocr_notes": "The image is a 420 by 24 pixel crop, six kilobytes, holding one readable line of Minecraft chat. The line above is cut to one or two pixels of letter tops and the line below to letter edges; neither is legible, so nothing has been inferred from them. '[Towny]' is gold and the sentence aqua, both with the game's drop shadow. No other text, no numbers, no player name.",
+    "full_transcription": "[Towny] The nation Arctic was disbanded!"
+  },
+  "analyst_notes": "What is established. The line is a plugin broadcast rather than a player's claim: Towny prints it to the whole server when a nation stops existing, and the newspaper carried the screenshot without editorial gloss. Three separate readings agree that Arctic is gone. First, the live Squaremap at 00:27Z on 17 December lists 6,107 town markers and not one town whose nation reads Arctic. Second, the capital, Polaris, near 64400, -32100 and holding thirty-six plots, is absent from the map altogether, while the two outlying towns survive with their mayors unchanged — Bikini_Bottom under Foxfools and Raccoon_City under loveproblemhihi — each down to a single resident and neither showing a nation. Third, the Ministry's own intel brief at 00:29Z lists 'Arctic dissolved' among the day's changes, arrived at independently of the relay. Confidence in the event is high and does not rest on the newspaper's judgement. What Arctic was. The relay's archived scan of 12 December 08:05Z carries the full record: nation Arctic, board 'The Most Isolated Nation on Earth', king the_cool_smiths, capital Polaris, three towns, seven residents — Foxfools, the_cool_smiths, santy34675, AvocadoApache, gorillafork, lucas14231 and loveproblemhihi — thirty-nine plots, a national bank at zero, neutral, no ally, no enemy, no pact, one outlaw, registered on 1 October 2026. Its history in that archive is a slow contraction: two towns and eight residents at the end of October, a peak of eleven residents and four towns on 19 November, the loss of a town between 5 and 6 December, which took it from nine residents, four towns and fifty-five plots to eight, three and thirty-nine, and then nothing but seven residents and three towns until it died. The one thing that stands out. Four nations carried Arctic as an enemy — Brazil, Chicagoland, Cuba and the Russian Republic — while Arctic carried none itself, and the Russian Republic's single registered enemy in the relay's item of 17 November was Arctic. A seven-resident nation with no army, no allies and an empty treasury had collected enemies on three continents without ever answering them: a nation people marked for later rather than one anybody feared. What is not established, and the check that would settle it. The cause. Towny prints the same sentence for a king deleting his own nation and for one that cannot pay its upkeep, and Arctic's bank stood at zero with three towns to maintain, so an empty treasury and a deliberate closure are both open; no statement from the_cool_smiths has been found. Nor is it settled whether the capital was ruined by a raider or deleted by its mayor, since the map shows Polaris gone and the rump towns standing, which is what a dead capital looks like either way; the registry's ruin flag on Polaris, read while the nation is still in the record, would separate the two. Who benefits from the framing. Nobody: this is a mechanical notice no player wrote. The useful read is geographic. Arctic held the far north-east of the map, the land is now claimed by no one, and two one-resident towns stand nationless on it — an invitation to whoever reaches it first. The three Arctic-named entities should not be confused: Arctic, Arctic_Ocean (Kara, renamed on 14 December) and Arctic_Isles are separate nations, and only the first is gone.",
+  "why_it_matters": "A small neutral northern nation has vanished with its capital, leaving unclaimed land and two nationless towns where four powers had marked it an enemy.",
+  "links_to_scan_data": ["Arctic", "Polaris", "Bikini_Bottom", "Raccoon_City", "Russian_Republic", "Cuba", "Brazil", "Chicagoland"]
+}
