@@ -1,0 +1,35 @@
+{
+ "message_id": "1582931767848079473",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-17T01:35:04.026Z",
+ "posted_at": "2026-12-17T01:25:42.905000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Zion Denounces Oregon**\n\nTags: `conflict`\nReported by: @hoi (Credit: @cyproheptadine)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582931767848079473",
+ "attachments": [
+  {
+   "filename": "IMG_8512.webp",
+   "size": 258464,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582931517871620288/IMG_8512.webp?ex=6b248b5b&is=6b2339db&hm=088b3e4445ab931ded23d58c1a82a451eadac2562cd700ac398285120eee8b57&",
+   "saved": "intel/attachments/1582931767848079473-1582931517871620288-IMG_8512.webp"
+  }
+ ],
+ "reactions": 0
+}

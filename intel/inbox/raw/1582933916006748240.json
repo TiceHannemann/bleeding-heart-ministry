@@ -1,0 +1,35 @@
+{
+ "message_id": "1582933916006748240",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-17T01:35:04.354Z",
+ "posted_at": "2026-12-17T01:34:15.066000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **Canada denounces Oregon**\n\nTags: `nation, conflict`\nReported by: @fancyroyal",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582933916006748240",
+ "attachments": [
+  {
+   "filename": "Screenshot_2026-12-16_203049.png",
+   "size": 101860,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582933717855375360/Screenshot_2026-12-16_203049.png?ex=6b248d67&is=6b233be7&hm=fb2c6e46e7b99d680392f3a38ed0d965c9668f664e531e5d56e64f9ecdc6635f&",
+   "saved": "intel/attachments/1582933916006748240-1582933717855375360-Screenshot_2026-12-16_203049.png"
+  }
+ ],
+ "reactions": 0
+}
