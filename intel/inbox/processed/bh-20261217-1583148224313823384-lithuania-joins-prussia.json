@@ -1,0 +1,38 @@
+{
+  "item_id": "bh-20261217-1583148224313823384-lithuania-joins-prussia",
+  "captured_at": "2026-12-17T16:20:00Z",
+  "type": "town_transfer",
+  "nations": ["SPQR", "Prussia"],
+  "summary": "The town of Lithuania, a five-resident holding of seventy-five claimed blocks nine and a half chunks from Kernave whose mayor posts as Duke Brainwashh, left SPQR and joined Prussia at 09:42:18Z on 17 December 2026, six hours before Prussia announced its victory at Kernave.",
+  "confidence": "high",
+  "status": "reported",
+  "importance": 3,
+  "at": "2026-12-17T09:42:18.864Z",
+  "tags_from_source": ["conflict"],
+  "sources": [
+    {
+      "message_id": "1583148224313823384",
+      "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1583148224313823384",
+      "origin": "The Nostra Times News #nostra-times",
+      "origin_guild_id": "1433001747277676635",
+      "relayed_via": "#chat-a",
+      "posted_at": "2026-12-17T15:45:50.148Z",
+      "attachment": "intel/attachments/1583148224313823384-1583147767813898240-Screenshot_20261217_234140_Discord.jpg",
+      "extraction": "registry frames (Ministry archive) + vision-ocr of the same post"
+    }
+  ],
+  "evidence": {
+    "document_type": "A change of nation in the game registry, read from the Ministry archive's consecutive daily frames and the town record's own joined-nation timestamp. No announcement was issued by either nation; the only document in the file is the Prussian victory communique of the same afternoon, which does not mention the transfer.",
+    "issuing_authority": "The EarthMC registry itself: the town record carries joinedNationAt 2026-12-17T09:42:18.864Z with nation Prussia and Prussia's own nation uuid, and the frame of 2026-12-16T22:05:03Z still shows the same town, the same mayor and the same 75 claimed blocks under SPQR.",
+    "key_evidence": "Town Lithuania, home block 540/-872: in the frame of 2026-12-16T22:05:03Z its nation reads SPQR; in the frame of 2026-12-17T12:05:06Z it reads Prussia, with the same mayor QariBrainwash, the same five residents and the same seventy-five claimed blocks; the town record's joinedNationAt is 2026-12-17T09:42:18Z against Prussia's nation uuid.",
+    "trigger": "Not stated anywhere in the record. The timing - the morning of the Battle of Kernave, nine and a half chunks away - is the only evidence of intent.",
+    "timing": "Between the frame of 2026-12-16T22:05:03Z (SPQR) and the frame of 2026-12-17T12:05:06Z (Prussia); the town record narrows it to 09:42:18Z on 17 December 2026.",
+    "reactions": "None recorded. No statement from SPQR or from the Prussian government on the transfer exists in the collection server's relayed channels.",
+    "ocr_notes": "This item rests on registry fields, not on OCR. The town's name is 'Lithuania', which is also the name of a real-world country and of no nation on the world, so the site must key the town by its name and its home block (540,-872) rather than confounding it with a nation; the same confusion applies to the person, whose Discord display name 'Duke Brainwashh | Lithuania' reads as a town tag.",
+    "full_transcription": "Frame 2026-12-16T22:05:03Z: Lithuania - nation SPQR - mayor QariBrainwash - residents 5 - blocks 75 - ruined 0 - x 8640 z -13946. Frame 2026-12-17T12:05:06Z: Lithuania - nation Prussia - mayor QariBrainwash - residents 5 - blocks 75 - x 8640 z -13946. Town record at the 12:05Z scan: registered 2026-12-08T10:38:36Z; joinedNationAt 2026-12-17T09:42:18Z; nation Prussia (uuid 9b6c7b12-f0c9-44b4-b268-7e49cc6389df); 5 residents (QariBrainwash, RustySalvage999, Rip_man321, Newtar, Balvonax); 75 blocks against a cap of 80; balance 5 gold; not the capital; not over-claimed; home block 540/-872. Prussia at the same scan: 6 towns, 15 residents, 416 claimed blocks, ranked 157 of 265 by population. SPQR at the same scan: 89 towns, 302 residents, 8,810 blocks, ranked 18. PLC at the same scan: 165 towns, 501 residents, 16,863 blocks, ranked 6."
+  },
+  "analyst_notes": "The registry is unambiguous and the inference is narrow. On the evening of 16 December the town of Lithuania stood in SPQR with five residents and seventy-five claimed blocks; at 09:42:18Z on 17 December its nation field turned to Prussia, with the same mayor, the same home block at 540/-872 and the same claim, and the Berlin uuid of Prussia's nation record. It was not re-founded: the town's registered timestamp remains 8 December. This is the missing link in the afternoon's communique. The document says the Chancellor of Prussia 'summoned 0P2W, the King of SPQR', and reads oddly until one sees that the Chancellor's own town had left SPQR that morning: the man doing the summoning was, until six hours earlier, a Roman town mayor, and the emperor he called on was his former sovereign. It also explains why the fight was possible at all. Kernave lies nine and a half chunks from this town and twenty-five from Prussia's capital Alytus; before 09:42Z Prussia's nearest ground to Kernave was a day's walk, and after it Prussia held a five-resident, seventy-five-block base with the Commonwealth's one-resident stubs Panevezys, Kaunas and Vilnius at thirteen, fourteen and nineteen chunks around it. Prussia's growth, in other words, is being conducted by absorbing other nations' small towns rather than by settling: Uznam came out of Poland in the first hours after Prussia's founding on 7 December, and Lithuania has now come out of SPQR. That pattern has a cost the registry also shows - Prussia's second-largest holding, Uznam, sits at 239 claimed blocks against a cap of 16, so the nation is accumulating claim it cannot pay for, and Alytus is at 89 of a possible 96. What is not known is how SPQR regards the loss. Its emperor fought beside the town's mayor hours later, which is not the behaviour of a state treating this as a defection, but SPQR has issued no statement and its treaty obligations - a non-aggression pact with Norway of 21 November, an alliance with Namibia of 24 November - say nothing about a town leaving voluntarily, since voluntary departure is not an act of war. Two checks settle the rest: whether SPQR publishes any statement on the transfer, and whether the next scan shows further Commonwealth stubs turning, which would mark this as the first piece of a general redistribution of the Lithuanian belt rather than one town's change of flag.",
+  "why_it_matters": "Prussia's chancellor brought his own town out of SPQR and into Prussia six hours before the battle, giving a twelve-resident nation a forward base nine chunks from Kernave and turning the Roman emperor's appearance into an ex-sovereign's favour rather than a Roman war.",
+  "links_to_scan_data": ["Lithuania", "SPQR", "Prussia", "Kernave", "PLC", "Alytus", "Panevezys", "Kaunas", "Vilnius"],
+  "contact": "QariBrainwash (in-game, mayor of the town Lithuania, posting as 'Duke Brainwashh | Lithuania')"
+}
