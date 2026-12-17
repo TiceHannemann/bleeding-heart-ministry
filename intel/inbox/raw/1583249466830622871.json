@@ -1,0 +1,41 @@
+{
+ "message_id": "1583249466830622871",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-17T23:05:28.567Z",
+ "posted_at": "2026-12-17T22:28:08.245000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **European Union declares support for Oregon**\n\nTags: `alliance`\nReported by: @fancyroyal (Credit: @chef_stokes)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1583249466830622871",
+ "attachments": [
+  {
+   "filename": "IMG_4035.png",
+   "size": 1223006,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1583248957738455170/IMG_4035.png?ex=6b25b2fe&is=6b24617e&hm=fdd728f444c0ed03077c16c667fdeb936372ddad396ffb86102448a90782fb78&",
+   "saved": "intel/attachments/1583249466830622871-1583248957738455170-IMG_4035.png"
+  },
+  {
+   "filename": "IMG_4036.png",
+   "size": 1219858,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1583248958308753440/IMG_4036.png?ex=6b25b2ff&is=6b24617f&hm=3bf4bb65f4ba6ca255fbfae31602a2107056fa17c04c8771743889d9c90a84fe&",
+   "saved": "intel/attachments/1583249466830622871-1583248958308753440-IMG_4036.png"
+  }
+ ],
+ "reactions": 0
+}

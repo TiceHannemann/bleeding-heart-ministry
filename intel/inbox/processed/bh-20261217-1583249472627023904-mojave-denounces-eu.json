@@ -1,0 +1,36 @@
+{
+  "item_id": "bh-20261217-1583249472627023904-mojave-denounces-eu",
+  "captured_at": "2026-12-17T23:17:10Z",
+  "type": "other_intel",
+  "nations": ["Mojave", "European_Union"],
+  "summary": "Mojave rejected the European Union's statement as a lie on the evening of 17 December 2026, its king MikW02 answering in an @everyone announcement that Vorticks's removal had been a constitutional impeachment voted by the king and vice-president under Article III, that the Union is a single small nation ruled by a king rather than a bloc, and that the Union's president had been messaging Mojave's mayors to persuade them to defect to Oregon.",
+  "confidence": "high",
+  "status": "announced_officially",
+  "importance": 2,
+  "at": "2026-12-17T22:28:09.627000+00:00",
+  "tags_from_source": ["conflict"],
+  "sources": [{
+    "message_id": "1583249472627023904",
+    "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1583249472627023904",
+    "origin": "The Nostra Times News #nostra-times",
+    "origin_guild_id": "1433001747277676635",
+    "origin_channel_id": "1464009020963557542",
+    "relayed_via": "#chat-a",
+    "posted_at": "2026-12-17T22:28:09.627000+00:00",
+    "attachment": "intel/attachments/1583249472627023904-1583249272579694804-mojave_denounceing_of_Eu.png",
+    "extraction": "vision-ocr"
+  }],
+  "evidence": {
+    "document_type": "Screenshot of a Discord announcement headed 'Mojave Denounces EU Nation', carrying an @everyone mention and an apology for the ping",
+    "issuing_authority": "MikW02, posting under the display name 'MikW02 | King' and signing '— MikW02, King of Mojave'; the 20:05Z registry scan seats MikW02 as king of Mojave, so the document is the crown speaking in its own voice.",
+    "key_text": "'What the EU posted is a lie. Removing Vorticks wasn't only my decision. As King, I called an impeachment vote, which our constitution allows (Article III), and me and the VP, who were the council at the time, both agreed.' — 'Vorticks was put in office by me, as President in Mojave's first government. He was never elected at any point.' — 'Also, don't let the name fool you: the \"European Union\" doesn't represent multiple nations in Europe. It's just one nation, and a small one by European standards.' — 'Martinoudu62, the same guy who wrote that announcement, has been DMing our mayors trying to poach their towns to Oregon. ALL our mayors got messages from him, one of them saying \"Join Oregon, Mojave is a true dictatorship.\"'",
+    "trigger": "The European Union's statement of the same evening, posted a second or two earlier according to the relay's timestamps.",
+    "timing": "Relayed at 22:28:09Z on 17 December 2026, immediately after the Union's statement and seventeen minutes before Zion's. The screenshot's own clock reads 5:41 PM and carries no timezone; the relay timestamp is used for dating.",
+    "reactions": "None visible in the screenshot at the time of capture.",
+    "ocr_notes": "Read full-frame and again at full resolution; the two readings agree. 'MikW02' is the registry account name of Mojave's king. The emoji before the heading is a landscape emoji whose exact glyph is not settled and is not quoted in the record. The window in the tweet-style quotation marks around 'Join Oregon, Mojave is a true dictatorship' is reported as the one message MikW02 chose to quote, not as the wording of every message sent to every mayor.",
+    "full_transcription": "MikW02 | King — 5:41 PM\\n🌄 Mojave Denounces EU Nation\\nWhat the EU posted is a lie. Removing Vorticks wasn't only my decision. As King, I called an impeachment vote, which our constitution allows (Article III), and me and the VP, who were the council at the time, both agreed. So for those who care about LARP, it was constitutional.\\nI'd also like to remind everyone that Vorticks was put in office by me, as President in Mojave's first government. He was never elected at any point. We're now electing someone from Mojave to come in as VP.\\nAlso, don't let the name fool you: the \"European Union\" doesn't represent multiple nations in Europe. It's just one nation, and a small one by European standards.\\nMeanwhile, the EU is ruled by a KING, and the EU's representatives are personal friends of Vorticks. They're not doing this for justice, they're doing it to support their friend, like he said himself: \"I will support my friends.\"\\nOn top of that, Martinoudu62, the same guy who wrote that announcement, has been DMing our mayors trying to poach their towns to Oregon. ALL our mayors got messages from him, one of them saying \"Join Oregon, Mojave is a true dictatorship.\" He calls me a dictator while trying to steal our towns.\\nEverything I announce here is backed by facts, while all they do is make baseless accusations and try to poach our towns.\\n— MikW02, King of Mojave\\n@everyone (sorry for the ping, is important for you guys to know)"
+  },
+  "analyst_notes": "This is a rebuttal and a counter-allegation, and the two halves are worth different weights. The constitutional argument cannot be settled from the record: Mojave's own government had a presidency, which the registry does not recognise as an office — its ranks are Towny's default four — so whether Article III required a vote, who sat on the council, and whether Vorticks was appointed or elected are questions of Mojave's internal law that only its constitution answers, and neither party has produced it. MikW02 concedes the essential fact rather than disputing it: Vorticks was removed by his decision, and he says the removal was lawful. That concession is what the Union's case rests on, and MikW02 does not deny it, only its colour. The counter-allegation is the more serious claim and the more checkable one: that Martinoudu62, the Union's king, has been messaging every Mojave mayor to pull their towns to Oregon, quoting 'Join Oregon, Mojave is a true dictatorship'. That is a specific, dated, reproducible accusation — a mayoral screenshot would settle it, and Mojave has not offered one. The registry at 20:05Z on 17 December offers only a negative: no Mojave town stands under Oregon's flag, and Oregon still holds the same three towns it held at founding — Pacifica, Eugene and CoeurD_Alene — so if the approach has been made it has not yet worked. The claim that the Union is small is fair on the numbers and overstated in its use: a hundred and thirty-two residents and nineteen towns is smaller than Mojave's two hundred and thirteen and twenty-eight, but its treasury of two thousand one hundred and ninety-one dwarfs Mojave's one hundred and twenty, and it keeps thirty-three outlaws to Mojave's ten, which is a company that fights. What this item records is not a change in the registry — neither nation carries the other in its enemies list at 20:05Z — but a public rupture in which each crown has now called the other's account a lie, which means the next move is likelier to be a town movement than a statement.",
+  "why_it_matters": "Mojave has put on the record that the Union's king is approaching its mayors directly, which turns a war of statements into an allegation of covert action on the map.",
+  "links_to_scan_data": ["Mojave", "European_Union", "Oregon", "Pacifica", "Eugene", "CoeurD_Alene", "Palm_Beach", "Salem_OR"]
+}
