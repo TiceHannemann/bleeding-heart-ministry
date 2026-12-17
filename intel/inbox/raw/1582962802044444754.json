@@ -1,0 +1,35 @@
+{
+ "message_id": "1582962802044444754",
+ "kind": "content",
+ "channel": {
+  "id": "1567139488801759415",
+  "name": "chat-a",
+  "type": 0
+ },
+ "captured_at": "2026-12-17T03:40:04.422Z",
+ "posted_at": "2026-12-17T03:29:02.034000+00:00",
+ "forwarded": true,
+ "source": {
+  "guild_id": "1433001747277676635",
+  "channel_id": "1464009020963557542",
+  "label": "The Nostra Times News",
+  "channel": "nostra-times"
+ },
+ "author": {
+  "id": "1567141058763034675",
+  "name": "The Nostra Times News #nostra-times",
+  "bot": true,
+  "webhook": true
+ },
+ "text": ":emoji: **The nation of Fraser has been established**\n\nTags: `nation`\nReported by: @fancyroyal (Credit: @lue)",
+ "url": "https://discord.com/channels/1567139487673487441/1567139488801759415/1582962802044444754",
+ "attachments": [
+  {
+   "filename": "image-2.webp",
+   "size": 4984,
+   "url": "https://cdn.discordapp.com/attachments/1464009020963557542/1582962650701234346/image-2.webp?ex=6b24a859&is=6b2356d9&hm=24cb7435aedc3b9133de8afadbe79bd3c66fe26a533e954a6b917e147a127772&",
+   "saved": "intel/attachments/1582962802044444754-1582962650701234346-image-2.webp"
+  }
+ ],
+ "reactions": 0
+}
